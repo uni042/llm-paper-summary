@@ -23,7 +23,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - [06-moe-quantization-compression](../06-moe-quantization-compression/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（464本）
+## 自動生成の論文一覧（466本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/09-kernel-runtime-compilation/)
 
@@ -578,6 +578,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：✓ ・ リポジトリ内被引用：0  
   Gemma 4の全体注意層でキーと値が同じ射影から決まる冗長性を使い、640値の行を二つの重なるビューで既存カーネルに読ませてKVキャッシュを一度だけ保存することで、注意カーネル無改変のまま定常デコードのKVメモリを1.34倍から1.40倍小さくするvLLM試作。
 
+- **2026-11 · [Specification-Guided Generation for Large Language Models](2026-2610.41511-specification-guided-generation-for-large-language-models.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  文法では表せない変数同士の論理の制約を、各割当ての前に可能な領域を計算して文法へ変換することで生成の構成により保証し、模型の呼び出しを却下標本化より大幅に減らし、後戻りで促しに合わない割当てを九十八件中九十二件から十三件へ減らしたと報告した。
+
 - **2026-11 · [ResServe: Accurate and Efficient FP4 LLM Inference with Residue Compensation](2026-2611.08713-resserve-accurate-and-efficient-fp4-llm-inference-with-residue-compensat.md)**  
   実装：[✓](https://github.com/ShawRong/resserve) ・ リポジトリ内被引用：0  
   FP4量子化で失われた活性値の残差を、デコード時の細長い行列の空き容量でもう1つのFP4計算として実行し、チップ上で結合して精度を回復するvLLM統合システム。W4A4に近い遅延（追加最大3.4%）で、コード生成精度を同一形式比で平均15.04%（NVFP4）／53.57%（MXFP4）相対改善した。
@@ -729,6 +733,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2026-10 · [Fast and Exact Relative-Position Attention via Structure-Aware Kernels](2026-2611.01182-fast-and-exact-relative-position-attention-via-structure-aware-kernels.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   相対位置アテンションの加算項を稠密なバイアス行列にせず、届く範囲だけへの射影、同じ関係行になるタイルでの読み出し再利用、オフセット単位の原子操作なし勾配集約によってFlashAttention式タイル計算へ正確に組み込むカーネル研究。
+
+- **2026-10 · [DConstrain: Compiling Context-Parameterized Transitions for Diffusion Language Model Constrained Decoding](2026-2610.30920-dconstrain-compiling-context-parameterized-transitions-for-diffusion-lan.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  拡散言語モデルの制約付きデコードで、スタックとフィールド履歴を実行時パラメータとして残す遷移プログラムへスキーマをコンパイルし、プロパティの任意順序でも厳密な同時推論を可能にしてBFCL遅延を最大46.26倍削減する方式。
 
 - **2026-10 · [CompileMask: Bridging the Gap Between Expressiveness and Efficiency in Attention Masking](2026-2610.13474-compilemask-bridging-the-gap-between-expressiveness-and-efficiency-in-at.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -1793,7 +1801,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 ### 4年前（2023-01〜2023-12）
 
 - **2023-07 · [FlashAttention-2: Faster Attention with Better Parallelism and Work Partitioning](2023-2307.08691-flashattention-2.md)**  
-  実装：[✓](https://github.com/Dao-AILab/flash-attention) ・ リポジトリ内被引用：756  
+  実装：[✓](https://github.com/Dao-AILab/flash-attention) ・ リポジトリ内被引用：757  
   初代FlashAttentionのオンライン・ソフトマックスとタイル分割を保ちつつ、行列積以外の演算とブロック・ワープ間の仕事分割を再設計し、A100で理論演算性能の最大73%と初代比約2倍の高速化を達成する。
 
 - **2023-10 · [Deja Vu: Contextual Sparsity for Efficient LLMs at Inference Time](2023-2310.17157-deja-vu-contextual-sparsity-for-efficient-llms-at-inference-time.md)**  
@@ -1818,7 +1826,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 
 - **2023-10 · [Sparse Fine-tuning for Inference Acceleration of Large Language Models](2023-2310.06927-sparse-fine-tuning-for-inference-acceleration-of-large-language-models.md)**  
   実装：[✓](https://github.com/IST-DASLab/SparseFinetuning) ・ リポジトリ内被引用：10  
-  本研究は、大規模言語モデル（LLM）を高い重み疎性へ枝刈りしたうえで下流タスクへ微調整し、精度を回復する学習法と、その疎性をCPU/GPUの実際の推論高速化へ変換する実行系を一体で評価する。
+  事前学習済みモデルを下流タスクへ微調整しながら重みを疎化すると、理論上は演算量と重み転送量の両方を減らせるが、通常のタスク損失だけでは高疎性で学習が発散したり精度が回復しなかったりする。
 
 - **2023-05 · [Blockwise Parallel Transformer for Large Context Models](2023-2305.19370-blockwise-parallel-transformer-for-large-context-models.md)**  
   実装：[✓](https://github.com/haoliuhl/ringattention) ・ リポジトリ内被引用：5  

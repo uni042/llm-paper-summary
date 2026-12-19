@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（906本）
+## 自動生成の論文一覧（896本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -260,10 +260,6 @@
   実装：✓ ・ リポジトリ内被引用：1  
   ハイブリッドモデルの「深い記憶の書き込みは浅い層から出せる」「再帰状態はシンク＋低ランク」という二性質を使い、プリフィルの層数を最大63%まで削り再帰状態を2.0〜3.9倍小さくして、公式試験ほぼ無損失のままスループットを1.2〜1.4倍にするサービング手法SEED。
 
-- **2026-11 · [Quantizing Recurrent Language Models Is Easier Than You Think](2026-2611.01864-quantizing-recurrent-language-models-is-easier-than-you-think.md)**  
-  実装：[✓](https://github.com/camail-official/LoReS) ・ リポジトリ内被引用：1  
-  リカレント言語モデルの量子化を状態外と状態内へ分け、減衰型リカレンスは外れ値が弱く量子化しやすいことと、バリュー軸グルーピング・減衰ベース混合精度・確率的丸めからなるLoReSで状態を8ビット化しても大規模ハイブリッドの精度がほぼ保たれることを示す研究。
-
 - **2026-10 · [When Dynamic Scaling Fails: A Scale-State Feedback Governs Recurrent-State Quantization in Linear-Attention and SSM LLMs](2026-2610.15139-when-dynamic-scaling-fails-a-scale-state-feedback-governs-recurrent-stat.md)**  
   実装：[✓](https://avalon-s.github.io/dynamic-scaling-fails/) ・ リポジトリ内被引用：1  
   再帰状態の量子化が短い評価では安全に見えて長いデコードで崩れる現象を、曝露長という軸で測定し、動的スケーリングの破綻がスケールと状態のフィードバックであることを介入実験で示し、外れ値対策よりスケールの封じ込めが効くことを明らかにした分析研究。
@@ -275,10 +271,6 @@
 - **2026-10 · [ParaTTT: Parallelizing Test-Time Training Layers with Deep Memories](2026-2610.38255-parattt-parallelizing-test-time-training-layers-with-deep-memories.md)**  
   実装：[✓](https://github.com/ntumm120/paraTTT) ・ リポジトリ内被引用：1  
   深い非線形メモリの勾配軌跡を3つのチャンク並列パスで反復精緻化し、テスト時学習層を誤差を揃えて32倍速く評価できるようにした並列化アルゴリズム。
-
-- **2026-10 · [Multi-Token Prediction Done Right](2026-2610.38331-multi-token-prediction-done-right.md)**  
-  実装：[✓](https://github.com/JaydenTeoh/Soft-MTP) ・ リポジトリ内被引用：1  
-  複数トークン予測の交差エントロピー勾配を自己蒸留成分と低品質な残差へ厳密に分解し、勾配回収の工夫で残差だけを消す一行変更のSoft-MTPにより、全規模でパープレキシティ、投機的デコーディング、ゼロショット精度を無料で改善する学習法。
 
 - **2026-10 · [LowRank-SSM: Hardware-Software Co-Design for Rank-Reduced Mamba Acceleration on FPGA](2026-2608.02954-lowrank-ssm-hardware-software-co-design-for-rank-reduced-mamba-accelerat.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -598,18 +590,6 @@
   実装：✓ ・ リポジトリ内被引用：0  
   因果エンコーダ・デコーダ（CED）のデコーダ層を物理ブロックのインプレース反復（r回）へ統合して重みと待機メモリを削減しつつ、境界での単一グローバルKV射影共有と反復別正規化・ループ埋め込みによりKV容量増を防いで帯域律速デコードを改善するモデル構造。
 
-- **2026-11 · [Workload-Static Optical Circuit Switching For Scalable LLM Inference Decode](2026-2611.05104-workload-static-optical-circuit-switching-for-scalable-llm-inference-dec.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  デコードの通信構造がデプロイメントごとに固定であることを利用し、回線を設定しっぱなしにするワークロード静的光回線スイッチを、並列化とコレクティブスケジュールの共同設計とともに提案。エミュレーション評価で、EPSファブリック比で対話性を最大65%、エネルギー効率を最大119%改善した。
-
-- **2026-11 · [Specification-Guided Generation for Large Language Models](2026-2610.41511-specification-guided-generation-for-large-language-models.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  文法では表せない変数同士の論理の制約を、各割当ての前に可能な領域を計算して文法へ変換することで生成の構成により保証し、模型の呼び出しを却下標本化より大幅に減らし、後戻りで促しに合わない割当てを九十八件中九十二件から十三件へ減らしたと報告した。
-
-- **2026-11 · [SPARE: State-Aware Recurrent Memory Compression for Efficient Hybrid Language Models](2026-2611.07552-spare-state-aware-recurrent-memory-compression-for-efficient-hybrid-lang.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  線形注意・SSMハイブリッドLLMの再帰状態行列に対し、実状態の二次モーメントを分解する訓練不要State PCAと射影後のネイティブ再帰実行（SPARE-H/U）を提案し、4倍状態圧縮で精度を維持・微増させつつ最大バッチ3.64倍・デコード最大約2.00倍（1.995倍）を達成した。
-
 - **2026-11 · [Let2Gain: Efficient LLM Inference on 2.5D Chiplet Architecture using 2T Gain-Cell Memory](2026-2611.40538-let2gain-efficient-llm-inference-on-2-5d-chiplet-architecture-using-2t-g.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   2Tゲインセルを2.5Dチップレット型LLMアクセラレータの汎用オンチップキャッシュとして評価する枠組み。データ寿命の解析的プロファイリングと温度連成シミュレーションにより、標準容量ではリフレッシュ負担が1%未満に収まることを示し、純GC置換でエネルギー最大2.15倍・効率最大2.83倍改善、ハイブリッド構成では等実行時間で最大2.2倍の効率を達成した。
@@ -633,10 +613,6 @@
 - **2026-11 · [Concise-9B: Removing the Slack from a Reasoning Model's Thinking](2026-2611.02278-concise-9b-removing-the-slack-from-a-reasoning-model-s-thinking.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   答えが固まった後の思考であるスラックを強制読み出しで測り、最短の正解サンプルで自己学習して除去する研究。未見8983問でトークンを0.66倍にし、正解率は同等範囲を維持する。
-
-- **2026-11 · [CHARM+: Cross-Hardware Attention with Re-Merge Multistream Mechanism](2026-2611.05906-charm-cross-hardware-attention-with-re-merge-multistream-mechanism.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  Ring-注意機構の逐次通信を対数段のマージ型通信へ組み替え、クエリとKVの通信の並列化と、ハードウェアをまたぐ通信の分離で、隠せない通信時間を削る分散注意。NVLinkの複数ノード構成で逆方向最大4.3倍。
 
 - **2026-10 · [YANchor-4B: Effective Long-Horizon Reasoning in O(N) Time with O(1) Memory](2026-2610.10118-yanchor-4b-effective-long-horizon-reasoning-in-o-n-time-with-o-1-memory.md)**  
   実装：[✓](https://github.com/RocoreMatrix/YANchor) ・ リポジトリ内被引用：0  
@@ -685,10 +661,6 @@
 - **2026-10 · [PAIR: Memory-Efficient and Fast Inference with Reading–Reasoning Fusion](2026-2610.16003-pair-memory-efficient-and-fast-inference-with-reading-reasoning-fusion.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   小さいReaderに全文脈を読ませ大きいReasonerには文脈を見せず、両者のロジットを固定重みで融合することで、大規模モデルの精度の89〜96%をKVメモリ約4分の1で保つ非対称な2モデル推論。
-
-- **2026-10 · [PACE: Periodic and Channel-Aligned Encoding of Four-Bit Recurrent States](2026-2610.29545-pace-periodic-and-channel-aligned-encoding-of-four-bit-recurrent-states.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  再帰状態の4ビット量子化で、丸めを毎トークンから8トークンに1回へ減らし、スケールグループを大きな成分が集まる列方向へそろえ、誤差を長く保つヘッドだけ8ビットにすることで、8ビット手法に約3分の2のメモリで迫る精度を出す方式。
 
 - **2026-10 · [Orthros: Phase-Aware Heterogeneous Attention for Efficient Transformers](2026-2610.13735-orthros-phase-aware-heterogeneous-attention-for-efficient-transformers.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -746,10 +718,6 @@
   実装：✓ ・ リポジトリ内被引用：0  
   生徒の現在の順位を教師に教師強制で評価させ、残り候補への条件付き選好で先頭トークンスコアを直接直す項目空間オン方策蒸留により、小さい決断モデルが27B教師を超える順位品質と24.5倍の高速化を両立した。
 
-- **2026-10 · [DConstrain: Compiling Context-Parameterized Transitions for Diffusion Language Model Constrained Decoding](2026-2610.30920-dconstrain-compiling-context-parameterized-transitions-for-diffusion-lan.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  拡散言語モデルの制約付きデコードで、スタックとフィールド履歴を実行時パラメータとして残す遷移プログラムへスキーマをコンパイルし、プロパティの任意順序でも厳密な同時推論を可能にしてBFCL遅延を最大46.26倍削減する方式。
-
 - **2026-10 · [Continue or Restart? The Limits of Early Failure Prediction in Coding Agents](2026-2610.35971-continue-or-restart-the-limits-of-early-failure-prediction-in-coding-age.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   147,002件の軌跡で、早期接頭辞は同一課題の試行を偶然並みにしか分けられないこと、学習型再起動の利得は試行選択ではなく課題間配分から来ること、予算内では継続が再起動を支配することを示した。
@@ -778,10 +746,6 @@
   実装：✓ ・ リポジトリ内被引用：0  
   2ビット量子化でスカラー方式が崩壊する条件を系統的に調べ、ベクトルコードブック表現、タスク整合キャリブレーション、コードブックのみの蒸留回復を組み合わせることで、量子化認識学習の約半分の計算で精度を回復させる実践レシピを提示した研究。
 
-- **2026-10 · [Balanced State Subspaces with Spectral Rank Allocation for Mamba-2 State Compression](2026-2610.36617-balanced-state-subspaces-with-spectral-rank-allocation-for-mamba-2-state.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  Mamba-2の再帰状態を座標ではなくバランス部分空間で切り詰め、ランク予算をハンケルスペクトルで層ごとに配り直すことで、状態半減でもパープレキシティ増加0.3ポイントと検索性能の97パーセント保持を両立させた学習後圧縮。
-
 - **2026-10 · [Balanced and efficient federated inference of large language models](2026-526ccdb6161c-balanced-and-efficient-federated-inference-of-large-language-models.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   代表的な定量結果として、Wikitextデータセットと4サイロ、各サイロ400トークン生成という条件で、BEFIは通信オーバーヘッドをベースライン比で19.9〜96.0%削減し（最大はFalcon-7B）、パープレキシティはラプラス機構のもとでLlama-2-7Bが52.2と、TokenShareの171.8…
@@ -789,10 +753,6 @@
 - **2026-10 · [Augment the Cache, Replace the Activation: A 2x2 Study of Internal-State Sharing](2026-2610.22026-augment-the-cache-replace-the-activation-a-2x2-study-of-internal-state-s.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   エージェント間の内部状態共有は担い手と融合方法の組み合わせで決まり、KVキャッシュは増強、活性値は置換が正解という非対称な規則を、同一対照階段の2×2実験で示した研究。
-
-- **2026-10 · [Accordion: Elastic-Depth Inference via Fixed-Prefix Layer Looping](2026-2610.32492-accordion-elastic-depth-inference-via-fixed-prefix-layer-looping.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  中間の層の窓の先頭側を繰り返す固定した5通りの深さを1組の重みで提供し、予算に応じて推論の計算量と品質を選べるようにした専門家の混合モデル。学習の各段階を通して深さの選択肢を保持する進め方まで含めて検証している。
 
 - **2026-09 · [You Cannot Pick a Provider From the Price List: Market-Aware Routing for Open-Weight LLM Inference](2026-2609.37902-you-cannot-pick-a-provider-from-the-price-list-market-aware-routing-for-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

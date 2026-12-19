@@ -16,7 +16,7 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 方向は異なるが、いずれも**KV cacheがdecode時のmemory容量やmemory bandwidthのボトルネックになることを直接緩和する**研究として扱う。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（844本）
+## 自動生成の論文一覧（848本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/07-kv-cache-optimization-compression/)
 
@@ -729,6 +729,10 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
   実装：✓ ・ リポジトリ内被引用：1  
   マルチターン推論のルーティングとKVキャッシュ保持を流体近似で一体に定式化し、シャドウプライスによる受付・配置と再利用価値による保持インデックスを持つPARKで、16台のH200の実エージェント負荷で最強の比較対象比24.2〜40.0%高い出力スループットを出した。
 
+- **2026-11 · [Quantizing Recurrent Language Models Is Easier Than You Think](2026-2611.01864-quantizing-recurrent-language-models-is-easier-than-you-think.md)**  
+  実装：[✓](https://github.com/camail-official/LoReS) ・ リポジトリ内被引用：1  
+  リカレント言語モデルの量子化を状態外と状態内へ分け、減衰型リカレンスは外れ値が弱く量子化しやすいことと、バリュー軸グルーピング・減衰ベース混合精度・確率的丸めからなるLoReSで状態を8ビット化しても大規模ハイブリッドの精度がほぼ保たれることを示す研究。
+
 - **2026-11 · [Perceive Once, Escalate on Demand: Handing Off Visual KV Memory from Small to Large VLMs](2026-2611.26902-perceive-once-escalate-on-demand-handing-off-visual-kv-memory-from-small.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   小さい視覚言語モデルのKVキャッシュを大きいモデルへ渡すとき、相手のキャッシュへの忠実な回帰ではなく相手自身の回答から写像を蒸留することで、履歴の再エンコードなしに大きいモデルの判断を引き出せることを示した、カスケードの受け渡し経路の研究。
@@ -1419,6 +1423,10 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
   実装：✓ ・ リポジトリ内被引用：0  
   次のステップが現在の状態だけで決まるマルコフ的推論に特化し、十分状態だけをステップ間で受け渡す3領域キャッシュ、遷移単位の事前学習、重み共有の二重ループTransformerで、KVキャッシュを推論ステップ数から切り離す設計パラダイムの提案。既存モデルでのプローブでは128ステップでKVが約97%減った。
 
+- **2026-11 · [SPARE: State-Aware Recurrent Memory Compression for Efficient Hybrid Language Models](2026-2611.07552-spare-state-aware-recurrent-memory-compression-for-efficient-hybrid-lang.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  線形注意・SSMハイブリッドLLMの再帰状態行列に対し、実状態の二次モーメントを分解する訓練不要State PCAと射影後のネイティブ再帰実行（SPARE-H/U）を提案し、4倍状態圧縮で精度を維持・微増させつつ最大バッチ3.64倍・デコード最大約2.00倍（1.995倍）を達成した。
+
 - **2026-11 · [Runway Characters: Serving a 57B Video Diffusion Transformer for Real-Time Conversation](2026-2611.05642-runway-characters-serving-a-57b-video-diffusion-transformer-for-real-tim.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   57Bの映像拡散トランスフォーマをバッチサイズ1で実時間サービングする本番報告。読み取りのたびに繰り返していたキャッシュ維持を書き込み時へ移し、オールリデュースをFP8 GEMMへ融合することで、拡散ステップを240.9ミリ秒から159.3ミリ秒（融合時147.4ミリ秒）へ短縮し、セッションあたりのGPUをローンチ時の半分にした。
@@ -1695,6 +1703,10 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
   実装：[✓](https://github.com/bruce12-glitch/PageEntro-KV) ・ リポジトリ内被引用：0  
   GQAの物理KV共有に起因するヘッド独立選択の和集合膨張（最大5.1倍）と平均プールの検索ヘッド希釈を解消するため、シンク分離Rényi-2衝突エントロピーによるグループ重み付けプールとPagedAttentionページ単位max集約でエビクションし、UOR=1.000と検索信号保持を両立した。
 
+- **2026-10 · [PACE: Periodic and Channel-Aligned Encoding of Four-Bit Recurrent States](2026-2610.29545-pace-periodic-and-channel-aligned-encoding-of-four-bit-recurrent-states.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  再帰状態の4ビット量子化で、丸めを毎トークンから8トークンに1回へ減らし、スケールグループを大きな成分が集まる列方向へそろえ、誤差を長く保つヘッドだけ8ビットにすることで、8ビット手法に約3分の2のメモリで迫る精度を出す方式。
+
 - **2026-10 · [MultiAlloc: Budget-Aware Precision Allocation for KV Cache Quantization](2026-2610.18642-multialloc-budget-aware-precision-allocation-for-kv-cache-quantization.md)**  
   実装：[✓](https://github.com/RL-MIND/MultiAlloc) ・ リポジトリ内被引用：0  
   固定KVメモリ予算を層ごとのビット幅向上とトークンごとの高精度保持へ、オフラインプロファイルで測った需要に基づいて配分し、推論時は探索なしで静的方針を適用するKVキャッシュ量子化の配分枠組み。
@@ -1850,6 +1862,10 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 - **2026-10 · [Beyond Hotness: High-Resolution Memory Characterization of Cloud and LLM Workloads for Tiered Memory with ARM SPE](2026-2610.32711-beyond-hotness-high-resolution-memory-characterization-of-cloud-and-llm-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   プロセッサのサンプリング拡張でLLM推論を含む8ワークロードのメモリ挙動を細かく測り、遅延の集中とアイドル期間で階層メモリへの適性を判定した計測研究。
+
+- **2026-10 · [Balanced State Subspaces with Spectral Rank Allocation for Mamba-2 State Compression](2026-2610.36617-balanced-state-subspaces-with-spectral-rank-allocation-for-mamba-2-state.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  Mamba-2の再帰状態を座標ではなくバランス部分空間で切り詰め、ランク予算をハンケルスペクトルで層ごとに配り直すことで、状態半減でもパープレキシティ増加0.3ポイントと検索性能の97パーセント保持を両立させた学習後圧縮。
 
 - **2026-10 · [AvoKV-E: Payload-Aware KV Cache Eviction for Long Reasoning](2026-2610.03007-avokv-e-payload-aware-kv-cache-eviction-for-long-reasoning.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -2995,7 +3011,7 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 
 - **2025-04 · [SubKV: Quantizing Long Context KV Cache for Sub-billion Parameter Language Models on Edge Devices](2025-cf4ae1fdc15a-subkv-quantizing-long-context-kv-cache-for-sub-billion-parameter-languag.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
-  10億パラメータ前後の小型言語モデルは重み容量が比較的小さいが、生成が長くなると過去トークンの鍵・値（KV）キャッシュが増え、端末側のメモリを圧迫する。ZengらのSubKVは、鍵をチャネル別、値をトークン別に量子化する非対称な粒度を採用し、直近の重要なトークンと先頭の注意集中領域を高精度で残す。
+  重みが10億パラメータ前後しかない小型言語モデルでも、文脈が長くなれば過去トークンの鍵と値（KVキャッシュ）が増え続け、やがて重みそのものより大きなメモリを占める。SubKVはこのKVキャッシュを4ビットまたは2ビットへ量子化する方式で、鍵と値で量子化の単位を変える点が核である。
 
 - **2025-04 · [EdgePrompt: A Distributed Key-Value Inference Framework for LLMs in 6G Networks](2025-2504.11729-edgeprompt-a-distributed-key-value-inference-framework-for-llms-in-6g-ne.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -3088,7 +3104,7 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
   ZipCacheは、長文脈推論で肥大化する鍵・値キャッシュ（KV キャッシュ）を、重要トークンの識別と混合精度量子化によって圧縮する手法である。そこでZipCacheは最近5%とランダム5%のプローブトークンの注意スコアだけを求め、残りのトークンは高速注意経路を維持する。
 
 - **2024-07 · [PQCache: Product Quantization-based KVCache for Long Context LLM Inference](2024-2407.12820-pqcache-product-quantization-based-kvcache-for-long-context-llm-inferenc.md)**  
-  実装：[✓](https://github.com/HugoZHL/PQCache) ・ リポジトリ内被引用：81  
+  実装：[✓](https://github.com/HugoZHL/PQCache) ・ リポジトリ内被引用：82  
   文脈が長くなるほどKVキャッシュは大きくなり、GPUメモリへ収まらない場合にはCPUメモリへの退避と転送が必要になる。Llama-3.1-8Bの128K文脈を用いたInfiniteBenchでは、過去トークンの1/10だけを選択する条件で平均スコア46.80を報告し、比較方式に対する改善は+4.60%である。
 
 - **2024-02 · [No Token Left Behind: Reliable KV Cache Compression via Importance-Aware Mixed Precision Quantization](2024-2402.18096-no-token-left-behind-reliable-kv-cache-compression-via-importance-aware-.md)**  
@@ -3293,7 +3309,7 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 
 - **2024-09 · [KVPruner: Structural Pruning for Faster and Memory-Efficient Large Language Models](2024-2409.11057-kvpruner-structural-pruning-for-faster-and-memory-efficient-large-langua.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
-  KVPrunerは、長い入力や複数の同時要求で増大する鍵・値キャッシュを、事前にモデルの注意チャネルを削除することで小さくする手法である。原著のLLaMA-7B実験では、鍵・値チャネルを50%削減した構成で鍵・値保存量が8GBから4GB、モデルパラメータ数が7Bから5.5Bになる。
+  本手法は、生成のたびに過去トークンの鍵と値を保持するキャッシュを、実行時の追放や量子化ではなく、モデルの注意チャネルそのものを事前に取り除くことで細くする構造化枝刈りである。70億パラメータのモデルで鍵・値チャネルを50%削る条件では、パラメータ数は55億、鍵・値の保存量は8ギガバイトから4ギガバイトになる。
 
 - **2024-09 · [CSKV: Training-Efficient Channel Shrinking for KV Cache in Long-Context Scenarios](2024-2409.10593-cskv-training-efficient-channel-shrinking-for-kv-cache-in-long-context-s.md)**  
   実装：[✓](https://github.com/wln20/CSKV) ・ リポジトリ内被引用：2  

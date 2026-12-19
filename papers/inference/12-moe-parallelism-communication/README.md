@@ -24,7 +24,7 @@ MoEの専門家並列、テンソル並列との混成、all-to-all通信、専�
 - [02-adaptive-expert-computation-compression](../02-adaptive-expert-computation-compression/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（103本）
+## 自動生成の論文一覧（104本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/12-moe-parallelism-communication/)
 
@@ -170,6 +170,10 @@ MoEの専門家並列、テンソル並列との混成、all-to-all通信、専�
 - **2026-12 · [A Roofline Analysis of Communication in Distributed LLM Inference](2026-2612.26201-a-roofline-analysis-of-communication-in-distributed-llm-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   分散LLM推論の通信をルーフライン分析へ組み込み、テンソル分割・トークンの宛先・バッファ所有・ステージ順序から方向別ポート負荷を導出して、局所最適化の上限が集合通信に吸収される条件と、転送共有やバリアでボトルネックが移る条件を、既発表実測値の再解析とルーティングトレース再生で明らかにした分析論文。
+
+- **2026-11 · [Workload-Static Optical Circuit Switching For Scalable LLM Inference Decode](2026-2611.05104-workload-static-optical-circuit-switching-for-scalable-llm-inference-dec.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  デコードの通信構造がデプロイメントごとに固定であることを利用し、回線を設定しっぱなしにするワークロード静的光回線スイッチを、並列化とコレクティブスケジュールの共同設計とともに提案。エミュレーション評価で、EPSファブリック比で対話性を最大65%、エネルギー効率を最大119%改善した。
 
 - **2026-11 · [RankCast: Phase-Aware Rank Balancing in MoE Serving](2026-2611.33542-rankcast-phase-aware-rank-balancing-in-moe-serving.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
