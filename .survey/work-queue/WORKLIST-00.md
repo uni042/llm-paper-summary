@@ -1,7 +1,7 @@
 # Scheduled worker :00 worklist
 
 Worker: `scheduled-chat-00`  
-Generated: `2026-12-19T22:36:49+00:00`
+Generated: `2026-12-19T22:45:07+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -13,23 +13,22 @@ Generated: `2026-12-19T22:36:49+00:00`
 
 ## 未処理 Research / Audit
 
-ready総数: **24** / 未claim総数: **24** / このworker向け: **8**
+ready総数: **21** / 未claim総数: **21** / このworker向け: **7**
 
 | # | score | 種別 | identity | title | source | 想定配置先 |
 |---:|---:|---|---|---|---|---|
-| 1 | 101 | research | arXiv:2611.17621 | AscendGYM: A Cost-Aware Kernel Optimization Benchmark for Real-World Workloads on Ascend NPUs | [primary](https://arxiv.org/abs/2611.17621) | `papers/inference/99-other-inference-systems/2026-2611.17621-ascendgym-a-cost-aware-kernel-optimization-benchmark-for-real-world-workloads-on-ascend-npus.md` |
-| 2 | 92 | research | arXiv:2001.02312 | Stochastic Weight Averaging in Parallel: Large-Batch Training that Generalizes Well | [primary](https://arxiv.org/abs/2001.02312) | `papers/inference/99-other-inference-systems/2020-2001.02312-stochastic-weight-averaging-in-parallel-large-batch-training-that-generalizes-well.md` |
-| 3 | 31 | research | arXiv:2408.04167 | mbrs: A Library for Minimum Bayes Risk Decoding | [primary](https://arxiv.org/abs/2408.04167) | `papers/inference/99-other-inference-systems/2024-2408.04167-mbrs-a-library-for-minimum-bayes-risk-decoding.md` |
-| 4 | 10 | research | DOI:10.1109/ACSOS69738.2026.00041 | Hero: Hybrid Edge Routing for In-Browser Small Language Models | [primary](https://doi.org/10.1109/ACSOS69738.2026.00041) | `papers/inference/99-other-inference-systems/2026-13e5172fe0f3-hero-hybrid-edge-routing-for-in-browser-small-language-models.md` |
-| 5 | 6 | research | DOI:10.1109/FCCM62733.2025.00079 | FPGA-Based Approximate Multiplier for FP8 | [primary](https://doi.org/10.1109/FCCM62733.2025.00079) | `papers/inference/99-other-inference-systems/2025-3d7ad00a2a83-fpga-based-approximate-multiplier-for-fp8.md` |
-| 6 | 4 | research | DOI:10.1109/ISPASS64960.2025.00025 | COCOSSim: A Cycle-Accurate Simulator for Heterogeneous Systolic Array Architectures | [primary](https://doi.org/10.1109/ISPASS64960.2025.00025) | `papers/inference/99-other-inference-systems/2025-3c08b55c0267-cocossim-a-cycle-accurate-simulator-for-heterogeneous-systolic-array-architectures.md` |
-| 7 | 0 | research | DOI:10.1109/HPCC67675.2025.00062 | Green-Aware MAPPO: Energy-Efficient Task Scheduling for Multimodal Large Language Models in Multilayer Computing Power Networks | [primary](https://doi.org/10.1109/HPCC67675.2025.00062) | `papers/inference/99-other-inference-systems/2025-b24f99d83a30-green-aware-mappo-energy-efficient-task-scheduling-for-multimodal-large-language-models-in-multilayer-computing-power-ne.md` |
-| 8 | 0 | research | DOI:10.1109/FPL64840.2024.00053 | LORA: A Latency-Oriented Recurrent Architecture for GPT Model on Multi-FPGA Platform with Communication Optimization | [primary](https://doi.org/10.1109/FPL64840.2024.00053) | `papers/inference/99-other-inference-systems/2024-2c32db9512ee-lora-a-latency-oriented-recurrent-architecture-for-gpt-model-on-multi-fpga-platform-with-communication-optimization.md` |
+| 1 | 101 | research | arXiv:2604.16502 | Topology-Aware Layer Pruning for Large Vision-Language Models | [primary](https://arxiv.org/abs/2604.16502) | `papers/inference/99-other-inference-systems/2026-2604.16502-topology-aware-layer-pruning-for-large-vision-language-models.md` |
+| 2 | 72 | audit | arXiv:2504.03775 | FlowKV: A Disaggregated Inference Framework with Low-Latency KV Cache Transfer and Load-Aware Scheduling | [primary](https://arxiv.org/abs/2504.03775) | `papers/inference/11-llm-serving-scheduling-disaggregation/2025-2504.03775-flowkv-low-latency-transfer-load-aware.md` |
+| 3 | 10 | research | DOI:10.1109/ACSOS69738.2026.00041 | Hero: Hybrid Edge Routing for In-Browser Small Language Models | [primary](https://doi.org/10.1109/ACSOS69738.2026.00041) | `papers/inference/99-other-inference-systems/2026-13e5172fe0f3-hero-hybrid-edge-routing-for-in-browser-small-language-models.md` |
+| 4 | 6 | research | DOI:10.1109/FCCM62733.2025.00079 | FPGA-Based Approximate Multiplier for FP8 | [primary](https://doi.org/10.1109/FCCM62733.2025.00079) | `papers/inference/99-other-inference-systems/2025-3d7ad00a2a83-fpga-based-approximate-multiplier-for-fp8.md` |
+| 5 | 4 | research | DOI:10.1109/ISPASS64960.2025.00025 | COCOSSim: A Cycle-Accurate Simulator for Heterogeneous Systolic Array Architectures | [primary](https://doi.org/10.1109/ISPASS64960.2025.00025) | `papers/inference/99-other-inference-systems/2025-3c08b55c0267-cocossim-a-cycle-accurate-simulator-for-heterogeneous-systolic-array-architectures.md` |
+| 6 | 0 | research | DOI:10.1109/HPCC67675.2025.00062 | Green-Aware MAPPO: Energy-Efficient Task Scheduling for Multimodal Large Language Models in Multilayer Computing Power Networks | [primary](https://doi.org/10.1109/HPCC67675.2025.00062) | `papers/inference/99-other-inference-systems/2025-b24f99d83a30-green-aware-mappo-energy-efficient-task-scheduling-for-multimodal-large-language-models-in-multilayer-computing-power-ne.md` |
+| 7 | 0 | research | DOI:10.1109/FPL64840.2024.00053 | LORA: A Latency-Oriented Recurrent Architecture for GPT Model on Multi-FPGA Platform with Communication Optimization | [primary](https://doi.org/10.1109/FPL64840.2024.00053) | `papers/inference/99-other-inference-systems/2024-2c32db9512ee-lora-a-latency-oriented-recurrent-architecture-for-gpt-model-on-multi-fpga-platform-with-communication-optimization.md` |
 
 ## リスト入り判定待ち Discovery候補
 
-未判定総数: **97435** / このworker向け: **500**
-事前選別: **quarantine** / 暫定隔離 **27139** / 監査再投入 **0** / 機械規則適用後 **93728** / 選抜率 **75.0%** （候補の正本は保持。隔離はunrelated判定ではない）
+未判定総数: **97436** / このworker向け: **500**
+事前選別: **quarantine** / 暫定隔離 **27139** / 監査再投入 **0** / 機械規則適用後 **93729** / 選抜率 **75.0%** （候補の正本は保持。隔離はunrelated判定ではない）
 
 | # | priority | 系統内引用最多 | 系統内引用合計 | identity | title | published | venue | 全被引用 | 参照関係 | 系統候補 | source |
 |---:|---:|---:|---:|---|---|---|---|---:|---:|---|---|
