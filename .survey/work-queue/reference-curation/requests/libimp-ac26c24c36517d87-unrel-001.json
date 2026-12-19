@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "request_id": "libimp-ac26c24c36517d87-unrel-001",
+  "operation": "mark_unrelated",
+  "canonical_id": "arXiv:2001.02312",
+  "reason": "全文読解の結果、本論文の貢献は深層ニューラルネットワークの学習高速化に限定される。機構は、大バッチで近似解を素早く求める第1段階、複数ワーカーが小バッチで独立に精緻化する第2段階、得られた重みを平均してバッチ正規化統計を再計算する第3段階からなる並列重み平均であり、評価はCIFAR10・CIFAR100・ImageNetの画像分類で、学習時間の短縮（ImageNetで小バッチ235.29分から156.55分）と汎化性能の回復（Top1 76.14%から76.19%）を示すものである。対象モデルは画像分類用の畳み込みネットワークであり、LLMのサービング・デコード・KVキャッシュ・実行時メモリや入出力・推論スケジューリングへの機構、評価、具体的適用は全文にない。推論効率化を最終目的とする記述もなく、学習単独の高速化（凍結範囲）であるため unrelated と判定した。なお候補名のSWAは、正式題名では並列版を指すSWAP（Stochastic Weight Averaging in Parallel）である。",
+  "title": "Stochastic Weight Averaging in Parallel: Large-Batch Training that Generalizes Well",
+  "identity_tokens": [
+    "arXiv:2001.02312",
+    "https://arxiv.org/abs/2001.02312"
+  ],
+  "linked_from": [
+    "worker-worklist research_audit (20261220 newly loaded)"
+  ],
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ac26c24c3651",
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false
+}
