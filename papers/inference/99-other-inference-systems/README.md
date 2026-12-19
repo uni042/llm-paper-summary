@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（884本）
+## 自動生成の論文一覧（885本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -3117,6 +3117,10 @@
 - **2024-08 · [Writing in the Margins: Better Inference Pattern for Long Context Retrieval](2024-2408.14906-writing-in-the-margins-better-inference-pattern-for-long-context-retriev.md)**  
   実装：[✓](https://github.com/writer/writing-in-the-margins) ・ リポジトリ内被引用：0  
   チャンク化プリフィルの各区間で質問関連部分を欄外メモとして抽出・分類し、残したメモだけを文脈末尾へ集約して再提示することで、中盤忘却を抑えて長文脈の多段推論と集約を改善するKVキャッシュ対応の推論パターン。
+
+- **2024-08 · [mbrs: A Library for Minimum Bayes Risk Decoding](2024-2408.04167-mbrs-a-library-for-minimum-bayes-risk-decoding.md)**  
+  実装：[✓](https://github.com/naist-nlp/mbrs) ・ リポジトリ内被引用：0  
+  候補と疑似参照の全ペア評価を要する最小ベイズリスクデコードについて、指標・推定法・高速化変種を組み合わせ可能にし、プロファイラとメタデータで速度と品質を系統比較できるようにしたライブラリの研究。
 
 - **2024-07 · [PromptIntern: Saving Inference Costs by Internalizing Recurrent Prompt during Large Language Model Fine-tuning](2024-2407.02211-promptintern-saving-inference-costs-by-internalizing-recurrent-prompt-du.md)**  
   実装：[✓](https://github.com/microsoft/PromptIntern) ・ リポジトリ内被引用：0  

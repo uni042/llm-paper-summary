@@ -48,13 +48,13 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：[✓](https://github.com/camail-official/LinearAttentionPruning) ・ リポジトリ内被引用：10  
   線形注意（linear 注意機構）は、通常のソフトマックス注意と異なり、過去のトークンを固定サイズの行列型状態へ逐次圧縮できる。Gated DeltaNet 1.3Bでは、状態次元を50%削減し回復用微調整を行った場合、WikiText-2困惑度は元モデル16.8に対しDRRQRで16.3、ゼロショット平均精度は59.4から58.0となった。
 
+- **2026-01 · [FlashInfer-Bench: Building the Virtuous Cycle for AI-driven LLM Systems](2026-2601.00227-flashinfer-bench-ai-driven-kernel-deployment.md)**  
+  実装：✓ ・ リポジトリ内被引用：10  
+  実LLM serving由来のGPUカーネル課題を統一トレースで検証し、エージェント生成カーネルをSGLang/vLLMへ低オーバーヘッドで動的適用する閉ループ基盤。
+
 - **2026-09 · [LeapQuant: Efficient Linear Attention with Accurate Recurrent State Quantization](2026-2609.38166-leapquant-efficient-linear-attention-with-accurate-recurrent-state-quant.md)**  
   実装：[✓](https://github.com/leapquant/LeapQuant) ・ リポジトリ内被引用：9  
   線形注意の再帰状態を窓ごとに1回だけ量子化し、外れ値を高精度の補償トークンへ逃がす学習不要の方式で、8ビットでも精度をほぼ保ちながら状態転送を3.4倍減らしデコードを高速化した。
-
-- **2026-01 · [FlashInfer-Bench: Building the Virtuous Cycle for AI-driven LLM Systems](2026-2601.00227-flashinfer-bench-ai-driven-kernel-deployment.md)**  
-  実装：✓ ・ リポジトリ内被引用：9  
-  実LLM serving由来のGPUカーネル課題を統一トレースで検証し、エージェント生成カーネルをSGLang/vLLMへ低オーバーヘッドで動的適用する閉ループ基盤。
 
 - **2026-09 · [Taming Bitwise Behavior in GPU Kernels with Tensor Core: Black-Box Reconstruction, Compiler Enforcement, and Static Verification](2026-2609.11356-taming-bitwise-behavior-gpu-tensor-core-kernels.md)**  
   実装：✓ ・ リポジトリ内被引用：6  
@@ -483,6 +483,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2026-01 · [LatencyPrism: Online Non-intrusive Latency Sculpting for SLO-Guaranteed LLM Inference](2026-2601.09258-latencyprism-online-non-intrusive-latency-sculpting-for-slo-guaranteed-l.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   LatencyPrismは、本番の大規模言語モデル（LLM）推論で、ユーザーの体感品質に影響する遅延の一時的な増大を、サービスを止めずに検知し、原因の切り分けに必要な実行情報を取得するシステムである。
+
+- **2026-01 · [AscendKernelGen: A Systematic Study of LLM-Based Kernel Generation for Neural Processing Units](2026-2601.07160-ascendkernelgen-a-systematic-study-of-llm-based-kernel-generation-for-ne.md)**  
+  実装：[✓](https://github.com/weich97/NPUKernelBench) ・ リポジトリ内被引用：1  
+  実在カーネルの推論過程を教師データ化し、実行失敗を訂正教師へ戻す2段学習で、汎用モデルでは実行成功率ほぼ0%だったAscend NPU向けカーネル生成を、レベル2でコンパイル95.5%・実行64.3%（Pass@10）まで引き上げた生成・評価一体の研究。
 
 ### 直近12か月・未被引用（2026-01〜2026-12）
 
@@ -1245,10 +1249,6 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2026-01 · [Magellan: Autonomous Discovery of Novel Compiler Optimization Heuristics with AlphaEvolve](2026-2601.21096-magellan-autonomous-discovery-of-novel-compiler-optimization-heuristics-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   MagellanはLLMのコード生成エージェント、進化的探索、外部のハイパーパラメータ調整器を閉ループで結び、LLVMやXLAのコンパイラ最適化パスに組み込めるC++の判断規則を自動発見する。生成したポリシーを実際のコンパイラへ挿入して再ビルドし、アプリケーションの最終バイナリサイズや実行時間を報酬にして改善する。
-
-- **2026-01 · [AscendKernelGen: A Systematic Study of LLM-Based Kernel Generation for Neural Processing Units](2026-2601.07160-ascendkernelgen-a-systematic-study-of-llm-based-kernel-generation-for-ne.md)**  
-  実装：[✓](https://github.com/weich97/NPUKernelBench) ・ リポジトリ内被引用：0  
-  実在カーネルの推論過程を教師データ化し、実行失敗を訂正教師へ戻す2段学習で、汎用モデルでは実行成功率ほぼ0%だったAscend NPU向けカーネル生成を、レベル2でコンパイル95.5%・実行64.3%（Pass@10）まで引き上げた生成・評価一体の研究。
 
 - **2026-01 · [A Survey of Quantization in LLM: Unlocking Potential Hardware Efficiency](2026-740889701e27-a-survey-of-quantization-in-llm-unlocking-potential-hardware-efficiency.md)**  
   実装：[✓](https://github.com/Qcompiler/llm_bench) ・ リポジトリ内被引用：0  

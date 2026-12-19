@@ -1,5 +1,5 @@
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（414本）
+## 自動生成の論文一覧（415本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/19-inference-evaluation-benchmarking/)
 
@@ -449,6 +449,10 @@
 - **2026-11 · [AutoEMatic: Runtime-Adaptive Mixed-Precision LLM Inference via Automatic Exponent-Mantissa Refinement](2026-2611.10165-autoematic-runtime-adaptive-mixed-precision-llm-inference-via-automatic-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   次トークンの不確かさと層の更新量を実行時に観測して層ごとの精度を2、4、6ビットから選び、単一のNVFP4表現から全精度を導く形式とカーネルで、精度と速度を両立させる実行時適応型の混合精度推論。
+
+- **2026-11 · [AscendGYM: A Cost-Aware Kernel Optimization Benchmark for Real-World Workloads on Ascend NPUs](2026-2611.17621-ascendgym-a-cost-aware-kernel-optimization-benchmark-for-real-world-work.md)**  
+  実装：[✓](https://github.com/SLAI-AITP/AscendGYM) ・ リポジトリ内被引用：0  
+  特にAscend NPUでは、実ワークロードで支配的なカーネルの実装を改善することが、システム効率を上げる実務的な一歩になる。最適化の実作業は、白紙からカーネルを書くことよりも、既に正しく動く実装を出発点として、対象の入力構成とハードウェア特性のもとでボトルネックを分析し、修正と実行を繰り返して改善を検証することである。
 
 - **2026-11 · [Adaptive Entropy-Sparing for Efficient Reasoning](2026-2611.11901-adaptive-entropy-sparing-for-efficient-reasoning.md)**  
   実装：[✓](https://github.com/MobiusDai/AES) ・ リポジトリ内被引用：0  
