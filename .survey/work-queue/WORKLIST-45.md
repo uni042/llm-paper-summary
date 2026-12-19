@@ -1,7 +1,7 @@
 # Scheduled worker :45 worklist
 
 Worker: `scheduled-chat-45`  
-Generated: `2026-12-19T22:28:27+00:00`
+Generated: `2026-12-19T22:36:49+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -13,24 +13,23 @@ Generated: `2026-12-19T22:28:27+00:00`
 
 ## 未処理 Research / Audit
 
-ready総数: **27** / 未claim総数: **27** / このworker向け: **9**
+ready総数: **24** / 未claim総数: **24** / このworker向け: **8**
 
 | # | score | 種別 | identity | title | source | 想定配置先 |
 |---:|---:|---|---|---|---|---|
-| 1 | 101 | research | arXiv:2604.16502 | Topology-Aware Layer Pruning for Large Vision-Language Models | [primary](https://arxiv.org/abs/2604.16502) | `papers/inference/99-other-inference-systems/2026-2604.16502-topology-aware-layer-pruning-for-large-vision-language-models.md` |
-| 2 | 92 | research | arXiv:2001.02312 | Stochastic Weight Averaging in Parallel: Large-Batch Training that Generalizes Well | [primary](https://arxiv.org/abs/2001.02312) | `papers/inference/99-other-inference-systems/2020-2001.02312-stochastic-weight-averaging-in-parallel-large-batch-training-that-generalizes-well.md` |
-| 3 | 32 | research | arXiv:2207.00257 | High-Performance GPU-to-CPU Transpilation and Optimization via High-Level Parallel Constructs | [primary](https://arxiv.org/abs/2207.00257) | `papers/inference/99-other-inference-systems/2022-2207.00257-high-performance-gpu-to-cpu-transpilation-and-optimization-via-high-level-parallel-constructs.md` |
-| 4 | 13 | research | DOI:10.1145/3516807.3516820 | EOP: efficient operator partition for deep learning inference over edge servers | [primary](https://doi.org/10.1145/3516807.3516820) | `papers/inference/99-other-inference-systems/2022-97434e0aa18b-eop-efficient-operator-partition-for-deep-learning-inference-over-edge-servers.md` |
-| 5 | 10 | research | DOI:10.1109/FCCM68464.2026.00065 | TileFuse: Fused Mixed-Precision Kernels for Quantized LLM Inference on AMD XDNA2 NPUs | [primary](https://doi.org/10.1109/FCCM68464.2026.00065) | `papers/inference/99-other-inference-systems/2026-9cab9345b8ea-tilefuse-fused-mixed-precision-kernels-for-quantized-llm-inference-on-amd-xdna2-npus.md` |
-| 6 | 4 | research | DOI:10.1109/ICCD65941.2025.00047 | Taming Sparse Giants: Deploying Mixture-of-Experts on 3D Heterogeneous Compute-in-Memory Systems | [primary](https://doi.org/10.1109/ICCD65941.2025.00047) | `papers/inference/99-other-inference-systems/2025-d60c237110f2-taming-sparse-giants-deploying-mixture-of-experts-on-3d-heterogeneous-compute-in-memory-systems.md` |
-| 7 | 1 | research | DOI:10.1109/HiPCW66559.2025.00021 | Evaluating CXL Memory Pooling for Scalable LLM Inference | [primary](https://doi.org/10.1109/HiPCW66559.2025.00021) | `papers/inference/99-other-inference-systems/2025-0fcbeb51bdc1-evaluating-cxl-memory-pooling-for-scalable-llm-inference.md` |
-| 8 | 0 | research | DOI:10.1109/IPDPS64566.2025.00018 | Adapt-S: Effective DNN Pruning via Unified Accuracy and Performance Tuning | [primary](https://doi.org/10.1109/IPDPS64566.2025.00018) | `papers/inference/99-other-inference-systems/2025-d8631d30f4e4-adapt-s-effective-dnn-pruning-via-unified-accuracy-and-performance-tuning.md` |
-| 9 | 0 | research | DOI:10.1109/icassp43922.2022.9746285 | Quantized Winograd Acceleration for CONV1D Equipped ASR Models on Mobile Devices | [primary](https://doi.org/10.1109/icassp43922.2022.9746285) | `papers/inference/99-other-inference-systems/2022-a3205bacbe88-quantized-winograd-acceleration-for-conv1d-equipped-asr-models-on-mobile-devices.md` |
+| 1 | 101 | research | DOI:10.1145/3774904.3792337 | Energy-Efficient and Dequantization-Free Quantization of LLMs: A Spiking Neural Network Approach to Salient Value Mitigation | [primary](https://doi.org/10.1145/3774904.3792337) | `papers/inference/99-other-inference-systems/2026-93feb35fa88e-energy-efficient-and-dequantization-free-quantization-of-llms-a-spiking-neural-network-approach-to-salient-value-mitigat.md` |
+| 2 | 72 | audit | arXiv:2504.03775 | FlowKV: A Disaggregated Inference Framework with Low-Latency KV Cache Transfer and Load-Aware Scheduling | [primary](https://arxiv.org/abs/2504.03775) | `papers/inference/11-llm-serving-scheduling-disaggregation/2025-2504.03775-flowkv-low-latency-transfer-load-aware.md` |
+| 3 | 13 | research | DOI:10.1145/3516807.3516820 | EOP: efficient operator partition for deep learning inference over edge servers | [primary](https://doi.org/10.1145/3516807.3516820) | `papers/inference/99-other-inference-systems/2022-97434e0aa18b-eop-efficient-operator-partition-for-deep-learning-inference-over-edge-servers.md` |
+| 4 | 10 | research | DOI:10.1109/FCCM68464.2026.00065 | TileFuse: Fused Mixed-Precision Kernels for Quantized LLM Inference on AMD XDNA2 NPUs | [primary](https://doi.org/10.1109/FCCM68464.2026.00065) | `papers/inference/99-other-inference-systems/2026-9cab9345b8ea-tilefuse-fused-mixed-precision-kernels-for-quantized-llm-inference-on-amd-xdna2-npus.md` |
+| 5 | 4 | research | DOI:10.1109/ICCD65941.2025.00047 | Taming Sparse Giants: Deploying Mixture-of-Experts on 3D Heterogeneous Compute-in-Memory Systems | [primary](https://doi.org/10.1109/ICCD65941.2025.00047) | `papers/inference/99-other-inference-systems/2025-d60c237110f2-taming-sparse-giants-deploying-mixture-of-experts-on-3d-heterogeneous-compute-in-memory-systems.md` |
+| 6 | 1 | research | DOI:10.1109/HiPCW66559.2025.00021 | Evaluating CXL Memory Pooling for Scalable LLM Inference | [primary](https://doi.org/10.1109/HiPCW66559.2025.00021) | `papers/inference/99-other-inference-systems/2025-0fcbeb51bdc1-evaluating-cxl-memory-pooling-for-scalable-llm-inference.md` |
+| 7 | 0 | research | DOI:10.1109/IPDPS64566.2025.00018 | Adapt-S: Effective DNN Pruning via Unified Accuracy and Performance Tuning | [primary](https://doi.org/10.1109/IPDPS64566.2025.00018) | `papers/inference/99-other-inference-systems/2025-d8631d30f4e4-adapt-s-effective-dnn-pruning-via-unified-accuracy-and-performance-tuning.md` |
+| 8 | 0 | research | DOI:10.1109/icassp43922.2022.9746285 | Quantized Winograd Acceleration for CONV1D Equipped ASR Models on Mobile Devices | [primary](https://doi.org/10.1109/icassp43922.2022.9746285) | `papers/inference/99-other-inference-systems/2022-a3205bacbe88-quantized-winograd-acceleration-for-conv1d-equipped-asr-models-on-mobile-devices.md` |
 
 ## リスト入り判定待ち Discovery候補
 
-未判定総数: **97433** / このworker向け: **500**
-事前選別: **quarantine** / 暫定隔離 **27138** / 監査再投入 **0** / 機械規則適用後 **93726** / 選抜率 **75.0%** （候補の正本は保持。隔離はunrelated判定ではない）
+未判定総数: **97435** / このworker向け: **500**
+事前選別: **quarantine** / 暫定隔離 **27139** / 監査再投入 **0** / 機械規則適用後 **93728** / 選抜率 **75.0%** （候補の正本は保持。隔離はunrelated判定ではない）
 
 | # | priority | 系統内引用最多 | 系統内引用合計 | identity | title | published | venue | 全被引用 | 参照関係 | 系統候補 | source |
 |---:|---:|---:|---:|---|---|---|---|---:|---:|---|---|
