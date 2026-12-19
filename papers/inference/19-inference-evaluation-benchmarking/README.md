@@ -1,5 +1,5 @@
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（413本）
+## 自動生成の論文一覧（414本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/19-inference-evaluation-benchmarking/)
 
@@ -1021,6 +1021,10 @@
 - **2026-04 · [ID-Selection: Importance-Diversity Based Visual Token Selection for Efficient LVLM Inference](2026-2604.05601-id-selection-importance-diversity-based-visual-token-selection-for-effic.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   候補N個からT個を残す計算量は概ねO(NT)であり、TがNより十分小さい強い圧縮で実用的とされる。LLaVA-1.5-7Bでは576個の視覚トークンを16個へ削減しても、9課題の集計で元モデルの91.8%の性能を維持する。
+
+- **2026-04 · [HCP-MAD:Heterogeneous Consensus-Progressive Reasoning for Efficient Multi-Agent Debate](2026-2604.09679-hcp-mad-heterogeneous-consensus-progressive-reasoning-for-efficient-mult.md)**  
+  実装：[✓](https://github.com/fuyu66/HCP-MAD) ・ リポジトリ内被引用：0  
+  異種2エージェントの合意を早期終了の信号にし、未解決分だけペア討論、さらに未解決分だけ独立観測者とレビュアーの重み付き投票へ進めることで、討論のトークン費用を課題の難しさへ連動させる研究。
 
 - **2026-04 · [Efficient Multimodal Spatial Reasoning via Dynamic and Asymmetric Routing](2026-22e11514f14e-efficient-multimodal-spatial-reasoning-via-dynamic-and-asymmetric-routin.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

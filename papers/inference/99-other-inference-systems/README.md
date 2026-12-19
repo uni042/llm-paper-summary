@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（883本）
+## 自動生成の論文一覧（884本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -609,6 +609,10 @@
 - **2026-11 · [Concise-9B: Removing the Slack from a Reasoning Model's Thinking](2026-2611.02278-concise-9b-removing-the-slack-from-a-reasoning-model-s-thinking.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   答えが固まった後の思考であるスラックを強制読み出しで測り、最短の正解サンプルで自己学習して除去する研究。未見8983問でトークンを0.66倍にし、正解率は同等範囲を維持する。
+
+- **2026-11 · [CAR: Reducing Decoder Output Shift in Visual Token Pruning via Coverage Selection and Attention Reallocation](2026-2611.29489-car-reducing-decoder-output-shift-in-visual-token-pruning-via-coverage-s.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  したがって視覚トークンを減らすことは、プリフィルの遅延とメモリの両方へ直接効く。既存手法の多くは、どのトークンを残すかという選択の工夫に集中してきた。代表結果はQwen2.5-VL-7Bで視覚トークンを約90%削る条件である。
 
 - **2026-10 · [UNREAL: Unifying Retrieval and Long-Context with a Single Model](2026-2610.08463-unreal-unifying-retrieval-and-long-context-with-a-single-model.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

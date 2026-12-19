@@ -282,6 +282,10 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
   実装：✓ ・ リポジトリ内被引用：1  
   背景・質問との無関係さ・モデルの理解度という三つの手掛かりで文書の視覚トークンを段階的に落とす学習不要の方式で、処理速度を約3倍にしながら精度も上げた。
 
+- **2026-04 · [CLASP: Class-Adaptive Layer Fusion and Dual-Stage Pruning for Multimodal Large Language Models](2026-2604.12767-clasp-class-adaptive-layer-fusion-and-dual-stage-pruning-for-multimodal-.md)**  
+  実装：[✓](https://github.com/Yunkaidang/CLASP) ・ リポジトリ内被引用：1  
+  CLASP（Class-適応的 層 融合 and Dual-Stage Pruning）は、画像・動画を入力するマルチモーダルLLM（MLLM）の視覚トークンを、ユーザーの質問の種類に応じて削減する方式である。
+
 - **2026-03 · [SeGPruner: Semantic-Geometric Visual Token Pruner for 3D Question Answering](2026-2603.29437-segpruner-semantic-geometric-visual-token-pruner-for-3d-question-answeri.md)**  
   実装：[✓](https://github.com/intcomp/SegPruner) ・ リポジトリ内被引用：1  
   顕著性で物体の証拠を確保し、3次元幾何の多様性で空間の広がりを補う二段の視覚トークン削減で、トークン予算91パーセント削減と遅延86パーセント削減を3次元質問応答の精度を保ちながら達成した。
@@ -743,10 +747,6 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
 - **2026-04 · [DiffuMask: Diffusion Language Model for Token-level Prompt Pruning](2026-2604.06627-diffumask-diffusion-language-model-for-token-level-prompt-pruning.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   階層的枝刈りで作った教師データを拡散言語モデルへ学習させ、トークン保持マスクを並列に予測することで、逐次枝刈りに10時間以上かかるプロンプト圧縮を約1分で終え、プロンプト長を最大80パーセント削減しながら精度を維持・改善したプロンプト圧縮の研究。
-
-- **2026-04 · [CLASP: Class-Adaptive Layer Fusion and Dual-Stage Pruning for Multimodal Large Language Models](2026-2604.12767-clasp-class-adaptive-layer-fusion-and-dual-stage-pruning-for-multimodal-.md)**  
-  実装：[✓](https://github.com/Yunkaidang/CLASP) ・ リポジトリ内被引用：0  
-  CLASP（Class-適応的 層 融合 and Dual-Stage Pruning）は、画像・動画を入力するマルチモーダルLLM（MLLM）の視覚トークンを、ユーザーの質問の種類に応じて削減する方式である。
 
 - **2026-04 · [Beyond Attention Scores: SVD-Based Vision Token Pruning for Efficient Vision-Language Models](2026-2604.11530-beyond-attention-scores-svd-based-vision-token-pruning-for-efficient-vis.md)**  
   実装：[✓](https://github.com/anoncvlab/svdPrune) ・ リポジトリ内被引用：0  
