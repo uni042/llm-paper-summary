@@ -1,0 +1,374 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "antigravity-local",
+  "run_key": "antigravity-20261220-0238-r01::chunk-0001-of-0003",
+  "reference_main_sha": "7077c9be8fe5c5fc64086d61f47a9d52f8a45521",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.29121",
+      "identity_tokens": [
+        "id:arXiv:2612.29121",
+        "url:https://arxiv.org/abs/2612.29121"
+      ],
+      "title": "Beyond Training in Human Activity Recognition: Weight-Space Programming with LLMs",
+      "reason": "ウェアラブル行動認識向け1D-CNNの重みをLLMで直接生成する応用検証であり、LLM推論・学習基盤技術ではない。",
+      "source_url": "https://arxiv.org/abs/2612.29121",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-19T17:33:32+00:00",
+      "last_checked_at": "2026-12-19T17:33:32+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.27206",
+      "identity_tokens": [
+        "id:arXiv:2612.27206",
+        "url:https://arxiv.org/abs/2612.27206"
+      ],
+      "title": "LidarCity: LiDAR Simulation in a Procedurally Generated World",
+      "reason": "LLMエージェントを自動運転向けLiDARシミュレータ生成のオフライン調整に用いる応用研究であり、LLM推論システムではない。",
+      "source_url": "https://arxiv.org/abs/2612.27206",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-19T17:33:32+00:00",
+      "last_checked_at": "2026-12-19T17:33:32+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.26639",
+      "identity_tokens": [
+        "id:arXiv:2612.26639",
+        "url:https://arxiv.org/abs/2612.26639"
+      ],
+      "title": "Explicit Intelligence: Scaling Real-Time and Closed-Loop Code-as-Policies for Robot Deployments",
+      "reason": "ロボット操作用の事前コンパイル済み状態遷移コード方策に関する研究で、実行時LLM推論も用いない領域応用。",
+      "source_url": "https://arxiv.org/abs/2612.26639",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-19T17:33:32+00:00",
+      "last_checked_at": "2026-12-19T17:33:32+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2601.04566",
+      "identity_tokens": [
+        "id:arXiv:2601.04566",
+        "url:https://arxiv.org/abs/2601.04566"
+      ],
+      "title": "BackdoorAgent: A Unified Framework for Backdoor Attacks on LLM-based Agents",
+      "reason": "BackdoorAgentはLLMエージェントの計画・メモリ・ツール利用に対するバックドア攻撃ベンチマークであり、推論・学習効率化システムではない。",
+      "source_url": "https://arxiv.org/abs/2601.04566",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-19T17:33:32+00:00",
+      "last_checked_at": "2026-12-19T17:33:32+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2512.21309-a-plan-reuse-mechanism-for-llm-driven-agent.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.18445",
+      "identity_tokens": [
+        "id:arXiv:2605.18445",
+        "url:https://arxiv.org/abs/2605.18445"
+      ],
+      "title": "What's Holding Back Latent Visual Reasoning?",
+      "reason": "VLMの連続潜在トークン推論で訓練信号と推論時崩壊の因果を分析する研究だが、推論計算量やメモリ削減システムは扱わない。",
+      "source_url": "https://arxiv.org/abs/2605.18445",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-19T17:33:32+00:00",
+      "last_checked_at": "2026-12-19T17:33:32+00:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2026-2601.06803-forest-before-trees-latent-superposition-for-efficient-visual-reasoning.md",
+        "papers/inference/99-other-inference-systems/2025-2510.12603-reasoning-in-the-dark-interleaved-vision-text-reasoning-in-latent-space.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.10528",
+      "identity_tokens": [
+        "id:arXiv:2605.10528",
+        "url:https://arxiv.org/abs/2605.10528"
+      ],
+      "title": "Collective Alignment in LLM Multi-Agent Systems: Disentangling Bias from Cooperation via Statistical Physics",
+      "reason": "2次元格子上のLLMマルチエージェントにおける同調とバイアスを統計物理で解析する社会動態研究であり、計算基盤対象外。",
+      "source_url": "https://arxiv.org/abs/2605.10528",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-19T17:33:32+00:00",
+      "last_checked_at": "2026-12-19T17:33:32+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2512.20184-reaching-agreement-among-reasoning-llm-agents.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.08802",
+      "identity_tokens": [
+        "id:arXiv:2605.08802",
+        "url:https://arxiv.org/abs/2605.08802"
+      ],
+      "title": "CoLVR: Enhancing Exploratory Latent Visual Reasoning via Contrastive Optimization",
+      "reason": "CoLVRは離散CoT復号の代わりに連続隠れ状態を用いる視覚推論の対照RL学習法であり、推論基盤ではなく表現学習中心。",
+      "source_url": "https://arxiv.org/abs/2605.08802",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-19T17:33:32+00:00",
+      "last_checked_at": "2026-12-19T17:33:32+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2025-2508.18265-internvl3-5-advancing-open-source-multimodal-models-in-versatility-reaso.md",
+        "papers/inference/19-inference-evaluation-benchmarking/2026-2601.06803-forest-before-trees-latent-superposition-for-efficient-visual-reasoning.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2608.02178",
+      "identity_tokens": [
+        "id:arXiv:2608.02178",
+        "url:https://arxiv.org/abs/2608.02178"
+      ],
+      "title": "Microscopic dynamics of consensus formation in multi-agent LLM Naming Games",
+      "reason": "マルチエージェントLLMのNaming Game合意形成を平均場理論で解析する研究であり、LLM推論・学習システムではない。",
+      "source_url": "https://arxiv.org/abs/2608.02178",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-19T17:33:32+00:00",
+      "last_checked_at": "2026-12-19T17:33:32+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2512.20184-reaching-agreement-among-reasoning-llm-agents.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.12007",
+      "identity_tokens": [
+        "id:arXiv:2610.12007",
+        "url:https://arxiv.org/abs/2610.12007"
+      ],
+      "title": "REACT: Rolling Denoising and Dual Decoupling for Reactive Robot Control with VLA Models",
+      "reason": "REACTはVLAロボット制御向けにローリングデノイズとVLM/DiT分離パイプラインを提案するが、ロボット実機制御特化の応用研究。",
+      "source_url": "https://arxiv.org/abs/2610.12007",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-19T17:33:32+00:00",
+      "last_checked_at": "2026-12-19T17:33:32+00:00",
+      "linked_from": [
+        "papers/inference/08-edge-on-device-llm-systems/2025-2512.20276-actionflow-a-pipelined-action-acceleration-for-vision-language-models-on.md",
+        "papers/inference/21-static-structured-pruning/2025-2506.01844-smolvla-a-vision-language-action-model-for-affordable-and-efficient-robo.md",
+        "papers/inference/99-other-inference-systems/2025-2506.01844-smolvla-a-vision-language-action-model-for-affordable-and-efficient-robo.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2604.09679",
+      "identity_tokens": [
+        "id:arXiv:2604.09679",
+        "url:https://arxiv.org/abs/2604.09679"
+      ],
+      "title": "Heterogeneous Consensus-Progressive Reasoning for Efficient Multi-Agent Debate",
+      "reason": "HCP-MADは異種ペア検証と早期停止・段階的投票エスカレーションによりマルチエージェントLLM推論のトークンコストを大幅削減する。",
+      "source_url": "https://arxiv.org/abs/2604.09679",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-19T17:33:32+00:00",
+      "last_checked_at": "2026-12-19T17:33:32+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2512.20184-reaching-agreement-among-reasoning-llm-agents.md",
+        "papers/inference/19-inference-evaluation-benchmarking/2024-2401.10480-escape-sky-high-cost-early-stopping-self-consistency-for-multi-step-reas.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.17621",
+      "identity_tokens": [
+        "id:arXiv:2611.17621",
+        "url:https://arxiv.org/abs/2611.17621"
+      ],
+      "title": "AscendGYM: A Cost-Aware Kernel Optimization Benchmark for Real-World Workloads on Ascend NPUs",
+      "reason": "AscendGYMは実LLM学習・推論ワークロード由来の48カーネルをAscend NPU上で最適化評価し、トークン効率指標STSを提案する基盤ベンチマーク。",
+      "source_url": "https://arxiv.org/abs/2611.17621",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-19T17:33:32+00:00",
+      "last_checked_at": "2026-12-19T17:33:32+00:00",
+      "linked_from": [
+        "papers/inference/09-kernel-runtime-compilation/2026-2601.07160-ascendkernelgen-a-systematic-study-of-llm-based-kernel-generation-for-ne.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.29489",
+      "identity_tokens": [
+        "id:arXiv:2611.29489",
+        "url:https://arxiv.org/abs/2611.29489"
+      ],
+      "title": "CAR: Reducing Decoder Output Shift in Visual Token Pruning via Coverage Selection and Attention Reallocation",
+      "reason": "CARはMLLM視覚トークン枝刈り時のデコーダ出力ずれを閉形式で分解し、被覆選択とロジットバイアス再配分で90%削減下でも精度を維持する。",
+      "source_url": "https://arxiv.org/abs/2611.29489",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-19T17:33:32+00:00",
+      "last_checked_at": "2026-12-19T17:33:32+00:00",
+      "linked_from": [
+        "papers/inference/04-conditional-computation/2025-2512.19443-d2pruner-debiased-importance-and-structural-diversity-for-mllm-token-pru.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.02335",
+      "identity_tokens": [
+        "id:arXiv:2605.02335",
+        "url:https://arxiv.org/abs/2605.02335"
+      ],
+      "title": "LLM-enabled Social Agents",
+      "reason": "LLMソーシャルエージェントのペルソナ接地に関する概念整理論文であり、推論・学習システム機構を含まない。",
+      "source_url": "https://arxiv.org/abs/2605.02335",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-19T17:33:32+00:00",
+      "last_checked_at": "2026-12-19T17:33:32+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2512.21309-a-plan-reuse-mechanism-for-llm-driven-agent.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2001.02312",
+      "identity_tokens": [
+        "id:arXiv:2001.02312",
+        "url:https://arxiv.org/abs/2001.02312"
+      ],
+      "title": "Stochastic Weight Averaging in Parallel: Large-Batch Training that Generalizes Well",
+      "reason": "SWAPは大規模ミニバッチ学習と並列独立モデルの重み平均を組み合わせて分散DNN学習時間を短縮する最適化手法。",
+      "source_url": "https://arxiv.org/abs/2001.02312",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-19T17:33:32+00:00",
+      "last_checked_at": "2026-12-19T17:33:32+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2018-1802.05799-horovod-fast-and-easy-distributed-deep-learning-in-tensorflow.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2109.04145",
+      "identity_tokens": [
+        "id:arXiv:2109.04145",
+        "url:https://arxiv.org/abs/2109.04145"
+      ],
+      "title": "PIMNet: A Parallel, Iterative and Mimicking Network for Scene Text Recognition",
+      "reason": "PIMNetは情景文字認識（OCR）特化の並列・反復型ネットワーク設計であり、LLM推論・学習基盤の対象外。",
+      "source_url": "https://arxiv.org/abs/2109.04145",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-19T17:33:32+00:00",
+      "last_checked_at": "2026-12-19T17:33:32+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-0bc18ef37a7d-mask-predict-parallel-decoding-of-conditional-masked-language-models.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2204.01725",
+      "identity_tokens": [
+        "id:arXiv:2204.01725",
+        "url:https://arxiv.org/abs/2204.01725"
+      ],
+      "title": "Distinguishing Homophenes Using Multi-Head Visual-Audio Memory for Lip Reading",
+      "reason": "読唇術の同音異形語識別のための視聴覚メモリモデルであり、音声・画像認識の領域特化研究。",
+      "source_url": "https://arxiv.org/abs/2204.01725",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-19T17:33:32+00:00",
+      "last_checked_at": "2026-12-19T17:33:32+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1907.05242-large-memory-layers-with-product-keys.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:1911.11899",
+      "identity_tokens": [
+        "id:arXiv:1911.11899",
+        "url:https://arxiv.org/abs/1911.11899"
+      ],
+      "title": "Self-Attention Enhanced Selective Gate with Entity-Aware Embedding for Distantly Supervised Relation Extraction",
+      "reason": "遠隔教師あり関係抽出タスク向けの軽量CNN+自己注意ゲートモデルであり、推論・学習システム研究ではない。",
+      "source_url": "https://arxiv.org/abs/1911.11899",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-19T17:33:32+00:00",
+      "last_checked_at": "2026-12-19T17:33:32+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2019-1901.10430-pay-less-attention-with-lightweight-and-dynamic-convolutions.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2103.14574",
+      "identity_tokens": [
+        "id:arXiv:2103.14574",
+        "url:https://arxiv.org/abs/2103.14574"
+      ],
+      "title": "Parallel Tacotron 2: A Non-Autoregressive Neural TTS Model with Differentiable Duration Modeling",
+      "reason": "Parallel Tacotron 2は音声合成（TTS）における非自己回帰持続時間モデリング研究であり、LLMシステム対象外。",
+      "source_url": "https://arxiv.org/abs/2103.14574",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-19T17:33:32+00:00",
+      "last_checked_at": "2026-12-19T17:33:32+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2019-1901.10430-pay-less-attention-with-lightweight-and-dynamic-convolutions.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.15810",
+      "identity_tokens": [
+        "id:arXiv:2505.15810",
+        "url:https://arxiv.org/abs/2505.15810"
+      ],
+      "title": "GUI-G1: Understanding R1-Zero-Like Training for Visual Grounding in GUI Agents",
+      "reason": "GUI-G1はGUIエージェントのRL訓練で長大CoTが精度を悪化させる現象を分析しFast Thinking Templateを導入するが、GUIグラウンディング特化。",
+      "source_url": "https://arxiv.org/abs/2505.15810",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-19T17:33:32+00:00",
+      "last_checked_at": "2026-12-19T17:33:32+00:00",
+      "linked_from": [
+        "papers/inference/04-conditional-computation/2024-2411.17465-showui-one-vision-language-action-model-for-gui-visual-agent.md",
+        "papers/inference/99-other-inference-systems/2024-2411.17465-showui-one-vision-language-action-model-for-gui-visual-agent.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2506.18123",
+      "identity_tokens": [
+        "id:arXiv:2506.18123",
+        "url:https://arxiv.org/abs/2506.18123"
+      ],
+      "title": "RoboArena: Distributed Real-World Evaluation of Generalist Robot Policies",
+      "reason": "RoboArenaは実機ロボット方策のクラウドソース分散評価ネットワークに関する研究で、LLMシステムではない。",
+      "source_url": "https://arxiv.org/abs/2506.18123",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-19T17:33:32+00:00",
+      "last_checked_at": "2026-12-19T17:33:32+00:00",
+      "linked_from": [
+        "papers/inference/15-inference-simulation-emulation/2024-2409.12514-tinyvla-towards-fast-data-efficient-vision-language-action-models-for-ro.md"
+      ],
+      "origin": "worklist_discovery_review"
+    }
+  ],
+  "parent_run_key": "antigravity-20261220-0238-r01",
+  "chunk_index": 1,
+  "chunk_count": 3,
+  "source_record_count": 48
+}
