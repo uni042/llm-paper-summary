@@ -1,6 +1,6 @@
 # LLM論文サーベイ 稼働状況
 
-> 自動生成: **2026-12-20 02:39:56 JST**
+> 自動生成: **2026-12-20 02:53:40 JST**
 
 このページは **耐久保存された直接証拠だけ** から毎回ゼロベースで生成します。
 `run-ledger.json`、`next-jobs.json`、`discovery-state.json`、旧 `STATUS.md` の値は判定に使いません。
@@ -13,7 +13,7 @@
 |---|---:|
 | 収録候補論文数 | **2174** |
 | 未claim Research job | **2174** |
-| 直近24hのResearch処理完了 | **42** |
+| 直近24hのResearch処理完了 | **28** |
 | 最終Research処理完了 | **12-19 21:10:18 JST** |
 | 最終Discovery探索完了 | **12-20 02:33:32 JST** |
 | 整合性異常 | **0** |
@@ -116,7 +116,7 @@
 | 指標 | 現在値 |
 |---|---:|
 | maintenance pending | **false** |
-| 最終maintenance完了 | **12-19 11:38:14 JST（15時間1分前）** |
+| 最終maintenance完了 | **12-19 11:38:14 JST（15時間15分前）** |
 | 最終maintenance status | **passed** |
 | consistency | **passed** |
 | health | **passed** |
