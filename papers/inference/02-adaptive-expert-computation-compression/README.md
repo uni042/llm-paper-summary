@@ -100,7 +100,7 @@ MoEで毎回同じ数のexpertを実行するのではなく、**token・layer�
 
 - **2026-06 · [Sticky Routing: Training MoE Models for Memory-Efficient Inference](2026-2607.08780-sticky-routing-memory-efficient-inference.md)**  
   実装：[✓](https://github.com/alikayyam/sticky_moe) ・ リポジトリ内被引用：3  
-  混合専門家モデルの隣接トークンで専門家が頻繁に切り替わる問題を、学習時の経路一貫性損失で直接抑え、最大59%の切替削減と最大3.92倍のキャッシュミス削減を示した研究である。
+  隣接トークンのルータ分布の差へ学習時に罰則をかけ、専門家表現ごと経路の時間局所性を身につけさせることで、推論時の重み入れ替えを減らす混合専門家モデルの学習法。
 
 - **2026-05 · [Post-Trained MoE Can Skip Half Experts via Self-Distillation](2026-2605.18643-zeda-post-trained-dynamic-expert-skipping.md)**  
   実装：[✓](https://github.com/TsinghuaC3I/ZEDA) ・ リポジトリ内被引用：3  
