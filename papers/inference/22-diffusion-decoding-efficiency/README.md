@@ -29,7 +29,7 @@ Include inference-time methods whose primary mechanism schedules, selects, branc
 この系統は複数論文からなる明確な近傍クラスタとしてDiscoveryの昇格ゲートを通過した。単一論文だけを理由に細分化せず、上記の分類境界を維持する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（63本）
+## 自動生成の論文一覧（64本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/22-diffusion-decoding-efficiency/)
 
@@ -135,6 +135,10 @@ Include inference-time methods whose primary mechanism schedules, selects, branc
 - **2026-11 · [Test-Time Scaling for Diffusion Language Models with Frequency-Aware Remasking](2026-2611.10486-test-time-scaling-for-diffusion-language-models-with-frequency-aware-rem.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   拡散言語モデルのテスト時スケーリングをサンプル数とデコード戦略への適応配分として定式化し、難問にだけ頻度認識リマスキングを適用する2段方式。
+
+- **2026-11 · [One Schedule Does Not Fit All: Adaptive Inference Schedules for Diffusion Language Models](2026-2611.25895-one-schedule-does-not-fit-all-adaptive-inference-schedules-for-diffusion.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  固定のノイズ除去スケジュールが最適でないことを示し、ペア校正と同時ブートストラップ限界で効用と退化ガードレールを一緒に認証して最安の候補だけを配備し、駄目なら完全スケジュールへ戻る配備ルールで、デノイザ評価回数をタスクにより1.33倍から8.0倍まで減らすことを認証した研究。
 
 - **2026-11 · [DUET: Dual-Sparse Inference for Block Diffusion Language Models](2026-2611.09239-duet-dual-sparse-inference-for-block-diffusion-language-models.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

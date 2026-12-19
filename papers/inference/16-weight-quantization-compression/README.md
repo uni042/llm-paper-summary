@@ -25,7 +25,7 @@
 - [08-edge-on-device-llm-systems](../08-edge-on-device-llm-systems/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（460本）
+## 自動生成の論文一覧（466本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/16-weight-quantization-compression/)
 
@@ -388,6 +388,14 @@
   実装：✓ ・ リポジトリ内被引用：0  
   可変長キャリブレーション時の cuDNN SDPA 非決定性が GPTQ 量子化重みの 221/224 テンソルを分岐させ PPL 盲点下で 130K 長文脈正答率を 0.20〜0.80 へ大きく揺らすことを診断し、Flash 決定論化とバックエンド記述必須プロトコルおよび役割別 RRF-GPTQ を提示した。
 
+- **2026-12 · [Scale-Weighted Lloyd-Max Activation Codebooks for Low-Bit LLM Quantization](2026-2612.18502-scale-weighted-lloyd-max-activation-codebooks-for-low-bit-llm-quantizati.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  大規模言語モデルの推論コストを下げる学習後量子化では、重みだけでなく活性値も低ビット化すると行列積を低ビット整数演算で実行でき、入力処理（プリフィル）の高速化まで得られる。
+
+- **2026-12 · [Round the Sink, Not the Basis: Learned Sink Rounding for Low-Bit LLM Quantization](2026-2612.21533-round-the-sink-not-the-basis-learned-sink-rounding-for-low-bit-llm-quant.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  重み・活性値・KVキャッシュをまとめて低ビット化する学習後量子化では、外れ値を分散させる回転が要になる。固定回転のモデルと学習型回転のモデルの間で、量子化する部分集合だけを入れ替える介入を行うと、注意入力のうち位置0、すなわち注意シンクのトークンだけを学習側の座標で量子化することで、固定回転と学習型回転のパープレキシティ差の90%から94%が回復した。
+
 - **2026-12 · [Page Parcels: Reducing Memory Storage and Traffic Requirements for Lossless LLM Inference](2026-2612.21497-page-parcels-reducing-memory-storage-and-traffic-requirements-for-lossle.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   固定幅指数符号と外れ値ストリームによる無損失圧縮データを、仮想ページ単位の独立復元可能な可変長チャンク（Chunk Vector索引）および物理フレーム跨ぎのPage Parcelとして格納・メモリ経路上で復元する組織を提案し、4LLMのBF16容量を70.9〜71.2%・2層DRAM転送を24.7〜28.7%削減した。
@@ -416,13 +424,29 @@
   実装：✓ ・ リポジトリ内被引用：0  
   重みを直交混合して符号だけで表し、残差を多段に重ねることで、コードブックもCDFも学習もなしに保存量と忠実度を段階的に選べるようにしたTransformer重みの学習不要な圧縮方式で、5段でパープレキシティが全精度の近くまで回復することを2モデルで示した。
 
+- **2026-11 · [NestMSQ: Nested Multi-State Quantization for Fast and Accurate LLM Prefill and Decoding](2026-2611.39201-nestmsq-nested-multi-state-quantization-for-fast-and-accurate-llm-prefil.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  1つの8ビットチェックポイントから重みと活性化の4モードを読み分け、相や負荷で精度を切り替える入れ子量子化。モードごとにキャリブレーションの流れと作業状態を分けることで補償の衝突を避け、専用モデルから平均精度1.3ポイント以内を保つ。
+
+- **2026-11 · [MXFP4 for LLM Inference: Complementary Post-Training Quantization Techniques and Their Interactions](2026-2611.32873-mxfp4-for-llm-inference-complementary-post-training-quantization-techniq.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  6モデルと3つのマイクロスケーリング形式で回転、PTQ、スケール選択の組合せを系統的に振り、効くレシピが形式依存であること（MXFP4は回転とGPTQで約3ポイント回復、NVFP4は回転で悪化しがち）を示し、較正不要のスケール選択Midmaxを提案した量子化レシピの研究。
+
 - **2026-11 · [MINE: Entropy-coded Memory-efficient Inference for Large Language Models](2026-2611.09424-mine-entropy-coded-memory-efficient-inference-for-large-language-models.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   量子化済み重みの統計的偏りを無損失エントロピー符号化で詰め、復号と行列ベクトル積を融合したカーネルで読みながら使うvLLMプラグイン。パラメータをテンソルとGPUごとに自動調整してメモリ予算内で最速の符号化を選び、EntQuant 2.1ビット版で最速ベースライン比2.52倍（RTX 4060 Ti）の単一ストリームデコードを達成した。
 
+- **2026-11 · [HiCal: Offline Calibration for Hierarchical Scale Encoding in Accurate HiF4 Quantization](2026-2611.32624-hical-offline-calibration-for-hierarchical-scale-encoding-in-accurate-hi.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  HiF4の3階層スケール符号化の丸めバイアスと2つの拡張しきい値だけをオフライン校正で実分布に合わせ、ブロックごとの候補探索なしに量子化誤差を9.91〜23.50パーセント減らし、下流精度の平均も改善した軽量な量子化校正。
+
 - **2026-11 · [HADVQ: Hessian Aware Directional Vector Quantization](2026-2611.22721-hadvq-hessian-aware-directional-vector-quantization.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   極低ビットの重み量子化で、ランダム前処理、大きさと方向の分離、E8格子による方向コードブック、代理ヘッセ行列による上位1パーセントのチャネル保持を組み合わせる学習不要のベクトル量子化。保持の追加費用は0.16ビットのみ。
+
+- **2026-11 · [Closed-Form Fisher-Guided Compression-Rate Allocation for Large Language Models](2026-2611.35589-closed-form-fisher-guided-compression-rate-allocation-for-large-language.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  経験的Fisher情報から層別圧縮率を1回の逆伝播で閉形式に決める配分法DIFW Fair／DTFMW。低ランク・スパース化・量子化の3基底圧縮器に載せて一様配分や探索型Bolacoをほぼ全設定で上回り、崩壊していたLLaMA-3の3ビット量子化をパープレキシティ401.6から19.3へ救済した。
 
 - **2026-11 · [Calibration of Large Model Quantization based on HiFloat4 Format](2026-2610.41112-calibration-of-large-model-quantization-based-on-hifloat4-format.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -642,7 +666,7 @@
 
 - **2026-08 · [SandwichQuant: Which Parameters Matter Before and After Quantization?](2026-2608.24173-sandwichquant-which-parameters-matter-before-and-after-quantization.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
-  事後量子化（Post-学習 量子化; PTQ）の品質を回復する研究では、重み、量子化尺度、丸め、局所再構成などを調整する。Llama2-7B、Llama3-8B、Qwen3-8Bなどの強い量子化条件で一貫して改善し、Llama2-7BのW2A4KV4条件では比較構成の平均6タスク精度48.9を55.1へ改善する一方、推論時の追加演算子は増やさない。
+  事後量子化（Post-学習 量子化; PTQ）の品質を回復する研究では、重み、量子化スケール、丸め方、局所再構成などを調整することが多い。
 
 - **2026-08 · [Reservoir of Importance: Learning Semi-Structured Sparsity with Differentiable Subset Sampling](2026-2608.23048-reservoir-of-importance-learning-semi-structured-sparsity-with-different.md)**  
   実装：[✓](https://github.com/havisdino/roi) ・ リポジトリ内被引用：0  

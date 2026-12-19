@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（925本）
+## 自動生成の論文一覧（906本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -67,10 +67,6 @@
 - **2026-01 · [SimpleMem: Efficient Lifelong Memory for LLM Agents](2026-2601.02553-simplemem-efficient-lifelong-memory-for-llm-agents.md)**  
   実装：[✓](https://github.com/aiming-lab/SimpleMem) ・ リポジトリ内被引用：4  
   SimpleMemは、書き込み時に記憶を整理して、質問時に必要な情報だけを引き出すことで、この二種類の費用を同時に抑えようとする方式である。原著のLoCoMo評価では、GPT-4.1-miniを基盤としたSimpleMemの平均F1が43.24、Mem0が34.20で、相対26.4%の改善となる。
-
-- **2026-11 · [MOAI: Module-Optimizing Architecture for non-interactive secure transformer Inference](2026-2611.13641-moai-module-optimizing-architecture-for-non-interactive-secure-transform.md)**  
-  実装：[✓](https://github.com/dtc2025ag/MOAI) ・ リポジトリ内被引用：3  
-  準同型暗号による非対話型の安全なトランスフォーマー推論で、パッキング統一と回転なしの非線形評価とインターリーブバッチングにより回転を大幅に減らし、評価時間を52.8パーセント削減した研究。
 
 - **2026-10 · [SEIS: Self-Evolving Inference Systems](2026-2610.04646-seis-self-evolving-inference-systems.md)**  
   実装：[✓](https://github.com/smth-fun/self-evolving-inference-system) ・ リポジトリ内被引用：3  
@@ -267,10 +263,6 @@
 - **2026-11 · [Quantizing Recurrent Language Models Is Easier Than You Think](2026-2611.01864-quantizing-recurrent-language-models-is-easier-than-you-think.md)**  
   実装：[✓](https://github.com/camail-official/LoReS) ・ リポジトリ内被引用：1  
   リカレント言語モデルの量子化を状態外と状態内へ分け、減衰型リカレンスは外れ値が弱く量子化しやすいことと、バリュー軸グルーピング・減衰ベース混合精度・確率的丸めからなるLoReSで状態を8ビット化しても大規模ハイブリッドの精度がほぼ保たれることを示す研究。
-
-- **2026-11 · [Perceive Once, Escalate on Demand: Handing Off Visual KV Memory from Small to Large VLMs](2026-2611.26902-perceive-once-escalate-on-demand-handing-off-visual-kv-memory-from-small.md)**  
-  実装：✓ ・ リポジトリ内被引用：1  
-  小さい視覚言語モデルのKVキャッシュを大きいモデルへ渡すとき、相手のキャッシュへの忠実な回帰ではなく相手自身の回答から写像を蒸留することで、履歴の再エンコードなしに大きいモデルの判断を引き出せることを示した、カスケードの受け渡し経路の研究。
 
 - **2026-10 · [When Dynamic Scaling Fails: A Scale-State Feedback Governs Recurrent-State Quantization in Linear-Attention and SSM LLMs](2026-2610.15139-when-dynamic-scaling-fails-a-scale-state-feedback-governs-recurrent-stat.md)**  
   実装：[✓](https://avalon-s.github.io/dynamic-scaling-fails/) ・ リポジトリ内被引用：1  
@@ -594,14 +586,6 @@
   実装：✓ ・ リポジトリ内被引用：0  
   LLM推論の最適化選択を人手の静的設定から外すため、トークン列・KV状態・モデル束縛の論理状態と論理制約で生成を表し、コストモデルで物理プランを選び、状態変化に応じて物理・論理の再計画を行う適応型最適化器のビジョンを提示し、H100とA100の2つのケーススタディで物理実現間の最大1.9倍のスループット差と配置予測の有効性を示した。
 
-- **2026-12 · [Scale-Weighted Lloyd-Max Activation Codebooks for Low-Bit LLM Quantization](2026-2612.18502-scale-weighted-lloyd-max-activation-codebooks-for-low-bit-llm-quantizati.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  大規模言語モデルの推論コストを下げる学習後量子化では、重みだけでなく活性値も低ビット化すると行列積を低ビット整数演算で実行でき、入力処理（プリフィル）の高速化まで得られる。
-
-- **2026-12 · [Round the Sink, Not the Basis: Learned Sink Rounding for Low-Bit LLM Quantization](2026-2612.21533-round-the-sink-not-the-basis-learned-sink-rounding-for-low-bit-llm-quant.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  重み・活性値・KVキャッシュをまとめて低ビット化する学習後量子化では、外れ値を分散させる回転が要になる。固定回転のモデルと学習型回転のモデルの間で、量子化する部分集合だけを入れ替える介入を行うと、注意入力のうち位置0、すなわち注意シンクのトークンだけを学習側の座標で量子化することで、固定回転と学習型回転のパープレキシティ差の90%から94%が回復した。
-
 - **2026-12 · [MLP Cache: A Post-Hoc Memory-Compute Trade-off for Transformer Inference](2026-2612.02874-mlp-cache-a-post-hoc-memory-compute-trade-off-for-transformer-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   凍結したMLPの繰り返し現れる入力領域を小さな局所予測器として事後に保存する近似キャッシュを提案し、グラフスペクトル座標による領域階層と木の動的計画法による予算配分で、Qwen3.5-9BのMLP呼び出しの24から28パーセントを置換してバッチ1デコードで最大1.38倍を実測し、利得が成り立つ条件をヒット率と固定費の損益規則として定量化した。
@@ -610,21 +594,9 @@
   実装：✓ ・ リポジトリ内被引用：0  
   長尺動画強化学習の圧縮スパース注意とコンテキスト並列に対応した分散共有プレフィックス学習（DST）、ロールアウト・学習間の視覚特徴再利用（ViTreuse）、プロンプト親和性ルーティングを統合した EVidRL により…
 
-- **2026-12 · [DIC: Decoupling GPU-Initiated Communication from RNIC Control Interfaces](2026-2612.28874-dic-decoupling-gpu-initiated-communication-from-rnic-control-interfaces.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  混合エキスパート推論の細粒度転送で、GPU側はメモリハンドル・オフセット・長さ・同期動作だけを64バイト記述子へ書いて公開し、RNIC内の実行器が事前設置された文脈から作業キュー要素を生成して既存エンジンへ渡すことで、ホストプロキシのコア占有とベンダー固有形式のGPU側への埋め込みを同時に避ける方式を、FPGA製カードとDeepEP評価で示した論文。
-
-- **2026-12 · [CrossReplay: Prefix Caching Across Hybrid Language Models](2026-2612.10955-crossreplay-prefix-caching-across-hybrid-language-models.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  マルチエージェントのワークフローでは、あるモデルが処理した文脈を別のモデルが引き継ぐ場面が増えている。テキストで渡すと受信側は同じ文脈を再びプリフィルしなければならず、送信側が既に払った計算を繰り返す。内部状態を直接渡せばこの無駄は消えるが、ハイブリッドモデルでは事情が違う。
-
 - **2026-12 · [CED-Loop: Depth Looping for Memory-Bound Decoder Inference](2026-2612.07005-ced-loop-depth-looping-for-memory-bound-decoder-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   因果エンコーダ・デコーダ（CED）のデコーダ層を物理ブロックのインプレース反復（r回）へ統合して重みと待機メモリを削減しつつ、境界での単一グローバルKV射影共有と反復別正規化・ループ埋め込みによりKV容量増を防いで帯域律速デコードを改善するモデル構造。
-
-- **2026-12 · [A Tile-Based Sparse Grouped-Query Attention Accelerator for Long-Context LLMs](2026-2612.12722-a-tile-based-sparse-grouped-query-attention-accelerator-for-long-context.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  グループ化クエリアテンション（Grouped-Query 注意機構; GQA）は、複数のクエリヘッドが1つのKVヘッドを共有することでKVキャッシュの容量と帯域を減らす仕組みである。
 
 - **2026-11 · [Workload-Static Optical Circuit Switching For Scalable LLM Inference Decode](2026-2611.05104-workload-static-optical-circuit-switching-for-scalable-llm-inference-dec.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -638,49 +610,17 @@
   実装：✓ ・ リポジトリ内被引用：0  
   線形注意・SSMハイブリッドLLMの再帰状態行列に対し、実状態の二次モーメントを分解する訓練不要State PCAと射影後のネイティブ再帰実行（SPARE-H/U）を提案し、4倍状態圧縮で精度を維持・微増させつつ最大バッチ3.64倍・デコード最大約2.00倍（1.995倍）を達成した。
 
-- **2026-11 · [Scaling Engram Inference with Tiered CXL Memory and Cross-Block Execution](2026-2611.37738-scaling-engram-inference-with-tiered-cxl-memory-and-cross-block-executio.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  Engramの埋め込みをブロック別にCXL-DRAMとCXL-PCMへ階層配置し、ゲートと畳み込みを先行実行で重ねることで、デコードスループットをVanillaEngram比3.15%改善し、Engramを8個まで増やしても追加あたりの低下を0.24%に抑えた研究。
-
-- **2026-11 · [One Schedule Does Not Fit All: Adaptive Inference Schedules for Diffusion Language Models](2026-2611.25895-one-schedule-does-not-fit-all-adaptive-inference-schedules-for-diffusion.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  固定のノイズ除去スケジュールが最適でないことを示し、ペア校正と同時ブートストラップ限界で効用と退化ガードレールを一緒に認証して最安の候補だけを配備し、駄目なら完全スケジュールへ戻る配備ルールで、デノイザ評価回数をタスクにより1.33倍から8.0倍まで減らすことを認証した研究。
-
-- **2026-11 · [NestMSQ: Nested Multi-State Quantization for Fast and Accurate LLM Prefill and Decoding](2026-2611.39201-nestmsq-nested-multi-state-quantization-for-fast-and-accurate-llm-prefil.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  1つの8ビットチェックポイントから重みと活性化の4モードを読み分け、相や負荷で精度を切り替える入れ子量子化。モードごとにキャリブレーションの流れと作業状態を分けることで補償の衝突を避け、専用モデルから平均精度1.3ポイント以内を保つ。
-
-- **2026-11 · [Native Compressed Attention: Trainable Attention with Non-Uniform KV Compression](2026-2612.00550-native-compressed-attention-trainable-attention-with-non-uniform-kv-comp.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  既存モデルへ短い微調整で組み込む学習可能なKV圧縮注意。重要なトークンをアンカーとして残し残りをサマリーへ統合する非一様圧縮と、ヘッドごとの予算配分により、プリフィルとデコードを通して4〜8倍圧縮で未圧縮並みの精度を保つ。
-
-- **2026-11 · [MXFP4 for LLM Inference: Complementary Post-Training Quantization Techniques and Their Interactions](2026-2611.32873-mxfp4-for-llm-inference-complementary-post-training-quantization-techniq.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  6モデルと3つのマイクロスケーリング形式で回転、PTQ、スケール選択の組合せを系統的に振り、効くレシピが形式依存であること（MXFP4は回転とGPTQで約3ポイント回復、NVFP4は回転で悪化しがち）を示し、較正不要のスケール選択Midmaxを提案した量子化レシピの研究。
-
 - **2026-11 · [Let2Gain: Efficient LLM Inference on 2.5D Chiplet Architecture using 2T Gain-Cell Memory](2026-2611.40538-let2gain-efficient-llm-inference-on-2-5d-chiplet-architecture-using-2t-g.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   2Tゲインセルを2.5Dチップレット型LLMアクセラレータの汎用オンチップキャッシュとして評価する枠組み。データ寿命の解析的プロファイリングと温度連成シミュレーションにより、標準容量ではリフレッシュ負担が1%未満に収まることを示し、純GC置換でエネルギー最大2.15倍・効率最大2.83倍改善、ハイブリッド構成では等実行時間で最大2.2倍の効率を達成した。
-
-- **2026-11 · [Isonomy: Isolating Every Request from Timing Side Channels at Nearly Full-Sharing Throughput in Multi-Instance LLM Prefill](2026-2611.27596-isonomy-isolating-every-request-from-timing-side-channels-at-nearly-full.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  接頭辞キャッシュのヒットが最初のトークンの到着時刻から漏れる問題に対し、キャッシュ自体は全体で共有したまま、共有グループ外のヒットだけを予測ゲートと仮想リクエスト実行の2方式で隠し、リクエスト単位の隔離でも無防備な共有の0.98のスループットを保つプリフィル防御。
 
 - **2026-11 · [HiSA: Sparsifying the Hidden Dimension of RoPE Attention in LLMs](2026-2611.26363-hisa-sparsifying-the-hidden-dimension-of-rope-attention-in-llms.md)**  
   実装：[✓](https://github.com/ambroise-b/hisa) ・ リポジトリ内被引用：0  
   回転位置埋め込みの速い周波数ペアは遠距離で不要だという仮説から、角度予算を超えたペアのスコア部分だけを位置だけで静的に落とす隠れ次元疎化を提案し、内積の約3割の計算で検証損失を密な注意より下げ、KVキャッシュ削減とデコード高速化まで示した研究。
 
-- **2026-11 · [HiCal: Offline Calibration for Hierarchical Scale Encoding in Accurate HiF4 Quantization](2026-2611.32624-hical-offline-calibration-for-hierarchical-scale-encoding-in-accurate-hi.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  HiF4の3階層スケール符号化の丸めバイアスと2つの拡張しきい値だけをオフライン校正で実分布に合わせ、ブロックごとの候補探索なしに量子化誤差を9.91〜23.50パーセント減らし、下流精度の平均も改善した軽量な量子化校正。
-
 - **2026-11 · [GreenDynaMix: Thermal-Aware Dynamic Mixed-Precision MoE LLM Inference Systems](2026-2611.31737-greendynamix-thermal-aware-dynamic-mixed-precision-moe-llm-inference-sys.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   DVFSのPID制御でGPU温度と老化を抑え、失うスループットをMoEエキスパートの動的混合精度で補い、高精度配分をルータ重みで決めることで、3種のプラットフォームで老化率を25〜33%下げつつスループット維持とPPL悪化0.9〜1.6%を両立した。
-
-- **2026-11 · [From Grammar Deltas to Token Masks: Incremental Constrained Decoding under Runtime Grammar Evolution](2026-2611.32807-from-grammar-deltas-to-token-masks-incremental-constrained-decoding-unde.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  追加のみの実行時文法更新に対し、確定接頭辞の解析状態を保持して新しい規則の影響だけを伝播させ、再コンパイルなしの因数分解射影で正確なトークンマスクを作る増分制約付きデコード方式。全再構成と等価な結果を保ち、更新遅延の中央値を10.7〜11.5倍、追加の生成時間上乗せを53.1〜81.9%削減した。
 
 - **2026-11 · [flash-comm: Self-Synchronizing Collective Communication for LLM Decoding](2026-2611.06634-flash-comm-self-synchronizing-collective-communication-for-llm-decoding.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -690,29 +630,13 @@
   実装：✓ ・ リポジトリ内被引用：0  
   MXFP4とBF16の両方の積を1つのDSP配列で実行する統一ドット積ユニットをFPGAへ実装し、別置き構成よりDSP23パーセントとLUT36パーセントを削減しながら、MXFP4重みによるデコード1.15から1.87倍を実機で示すハードウェア研究。
 
-- **2026-11 · [Cost-Aware cHBM-Array Accelerator for LLM Decoding](2026-2611.40808-cost-aware-chbm-array-accelerator-for-llm-decoding.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  演算付き特注HBMチップレットの配列だけでMoEモデルのデコードを実行し、演算・帯域・容量を必要量まで削って標準パッケージと低製造費を両立させ、並列方式の使い分けで高いスループットとエネルギー効率を出すメモリ中心アクセラレータの設計研究。
-
 - **2026-11 · [Concise-9B: Removing the Slack from a Reasoning Model's Thinking](2026-2611.02278-concise-9b-removing-the-slack-from-a-reasoning-model-s-thinking.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   答えが固まった後の思考であるスラックを強制読み出しで測り、最短の正解サンプルで自己学習して除去する研究。未見8983問でトークンを0.66倍にし、正解率は同等範囲を維持する。
 
-- **2026-11 · [Closed-Form Fisher-Guided Compression-Rate Allocation for Large Language Models](2026-2611.35589-closed-form-fisher-guided-compression-rate-allocation-for-large-language.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  経験的Fisher情報から層別圧縮率を1回の逆伝播で閉形式に決める配分法DIFW Fair／DTFMW。低ランク・スパース化・量子化の3基底圧縮器に載せて一様配分や探索型Bolacoをほぼ全設定で上回り、崩壊していたLLaMA-3の3ビット量子化をパープレキシティ401.6から19.3へ救済した。
-
 - **2026-11 · [CHARM+: Cross-Hardware Attention with Re-Merge Multistream Mechanism](2026-2611.05906-charm-cross-hardware-attention-with-re-merge-multistream-mechanism.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   Ring-注意機構の逐次通信を対数段のマージ型通信へ組み替え、クエリとKVの通信の並列化と、ハードウェアをまたぐ通信の分離で、隠せない通信時間を削る分散注意。NVLinkの複数ノード構成で逆方向最大4.3倍。
-
-- **2026-11 · [Beyond Query Similarity: Safety-Conditioned Cache Routing for LLM Response Reuse](2026-2611.10418-beyond-query-similarity-safety-conditioned-cache-routing-for-llm-respons.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  意味的応答キャッシュの再利用可否を、クエリ類似度ではなく応答側の安全性条件の充足で決めるSafeCache。条件単位の不一致リスク、明示的矛盾の独立ガード、照合不確実性を使い、直接再利用・選択的検証・再生成へ振り分ける較正済みルーティングで、誤ヒット率0.417%と安全ヒット率40.854%を両立し、攻撃ストレスでも危険な再利用は0%だった。
-
-- **2026-11 · [AdaAlloc: Adaptive Visual Token Allocation for Long-Video Question Answering](2026-2611.09092-adaalloc-adaptive-visual-token-allocation-for-long-video-question-answer.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  長尺動画QAをフレーム選択ではなく固定視覚トークン予算の配分問題として解くAdaAlloc。全体概要から配分ポリシーを計画し、時間的グラウンディングと時間メモリの精緻化で局所証拠の置き場所を決め、同一予算の一様サンプリングを最大10.5ポイント上回った。学習不要で既存モデルへ後付けできる一方、実行時間は2.3〜2.5倍になる。
 
 - **2026-10 · [YANchor-4B: Effective Long-Horizon Reasoning in O(N) Time with O(1) Memory](2026-2610.10118-yanchor-4b-effective-long-horizon-reasoning-in-o-n-time-with-o-1-memory.md)**  
   実装：[✓](https://github.com/RocoreMatrix/YANchor) ・ リポジトリ内被引用：0  

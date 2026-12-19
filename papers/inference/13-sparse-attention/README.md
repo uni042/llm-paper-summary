@@ -23,7 +23,7 @@
 - [11-llm-serving-scheduling-disaggregation](../11-llm-serving-scheduling-disaggregation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（292本）
+## 自動生成の論文一覧（293本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/13-sparse-attention/)
 
@@ -425,6 +425,10 @@
 - **2026-12 · [Dual-Band Attention: Efficient LLM Inference With Lightweight Block Sparsity Estimation](2026-2612.01823-dual-band-attention-efficient-llm-inference-with-lightweight-block-spars.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   二重バンドサンプリングとテンソルフォールディングでブロック重要度を安く推定し、CSR形式のコンパクトなマスクで疎カーネルを駆動する、学習不要の動的ブロック疎注意。128Kトークンのプリフィル全体でFlashAttention 2比2.07倍（A100）を達成し、RULER・LongBenchの品質低下は0.5ポイント以内に収まる。
+
+- **2026-12 · [A Tile-Based Sparse Grouped-Query Attention Accelerator for Long-Context LLMs](2026-2612.12722-a-tile-based-sparse-grouped-query-attention-accelerator-for-long-context.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  グループ化クエリアテンション（Grouped-Query 注意機構; GQA）は、複数のクエリヘッドが1つのKVヘッドを共有することでKVキャッシュの容量と帯域を減らす仕組みである。
 
 - **2026-11 · [Subquadratic Attention with a Hierarchical Tree-Structured Indexer](2026-2610.42112-subquadratic-attention-with-a-hierarchical-tree-structured-indexer.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

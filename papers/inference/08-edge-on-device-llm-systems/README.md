@@ -706,7 +706,7 @@
 
 - **2025-09 · [Context-Driven Performance Modeling for Causal Inference Operators on Neural Processing Units](2025-2509.25155-context-driven-performance-modeling-for-causal-inference-operators-on-ne.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
-  本論文は、長い文脈を扱う言語モデルの演算を小型端末の神経処理装置（NPU）へ移したとき、理論計算量が小さい方式ほど速いとは限らない問題を検証する。論文の表VIでは長文条件の標準因果注意が停止率96.7%、キャッシュ効率7.7%であるのに対し、Toeplitzは別の長さ条件で停止率36.4%、キャッシュ効率87.9%を示す。
+  これを避けるために、減衰や帯状の構造を持つ注意、固定サイズの状態へ過去を圧縮する状態空間モデル、一次元畳み込みなどが提案されてきたが、理論上の計算量が小さい方式が、端末向けの神経処理装置（以下、エヌピーユー）でも速いとは限らない。
 
 - **2025-09 · [CIFLEX: Contextual Instruction Flow for Sub-task Execution in Multi-Turn Interactions with a Single On-Device LLM](2025-2510.01239-ciflex-contextual-instruction-flow-for-sub-task-execution-in-multi-turn-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

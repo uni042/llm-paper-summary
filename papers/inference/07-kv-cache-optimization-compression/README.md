@@ -16,7 +16,7 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 方向は異なるが、いずれも**KV cacheがdecode時のmemory容量やmemory bandwidthのボトルネックになることを直接緩和する**研究として扱う。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（841本）
+## 自動生成の論文一覧（844本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/07-kv-cache-optimization-compression/)
 
@@ -430,8 +430,8 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
   ReasonAllocは、長い思考過程を逐次生成する推論モデルにおいて、復号中に増え続ける鍵・値キャッシュ（KVキャッシュ）の保持予算をどの層・どの注意頭へ割り当てるかを最適化する手法である。まずモデルごとに少数の入力を使って、各層が注意重みの93%を保持するのに必要な履歴トークン数を測り、層別の予算比率を事前校正する。
 
 - **2026-06 · [RaBitQCache: Rotated Binary Quantization for KVCache in Long Context LLM Inference](2026-2606.31519-rabitqcache.md)**  
-  実装：✓ ・ リポジトリ内被引用：3  
-  長文脈大規模言語モデルでは、復号の各ステップで巨大なKVキャッシュから注意計算用データを読むことがメモリ帯域のボトルネックになる。RaBitQCacheはランダム回転と二値量子化で小型索引を作り、不偏な注意スコア推定から累積確率に応じて必要量を変える上位確率検索（Top-p）を行う。
+  実装：[✓](https://github.com/Sakuraaa0/RaBitQCache) ・ リポジトリ内被引用：3  
+  文脈が数万トークンへ伸びると、計算そのものより、全KVキャッシュを高帯域メモリから毎ステップ読み直す転送量が支配的になる。デコード時はクエリも同じ回転をかけて4ビット整数へ量子化し、二値索引との内積から元の注意スコアを推定する。7BモデルではKVの17.33%だけを読む条件で注意再現率89.8%・平均36.21を出し、全注意35.78を上回った。
 
 - **2026-06 · [Information-Aware KV Cache Compression for Long Reasoning](2026-2606.26875-information-aware-kv-cache-compression-for-long-reasoning.md)**  
   実装：✓ ・ リポジトリ内被引用：3  
@@ -728,6 +728,10 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 - **2026-11 · [Routing and Cache Retention for Multi-Turn LLM Inference: Theory and Implementation](2026-2611.34584-routing-and-cache-retention-for-multi-turn-llm-inference-theory-and-impl.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   マルチターン推論のルーティングとKVキャッシュ保持を流体近似で一体に定式化し、シャドウプライスによる受付・配置と再利用価値による保持インデックスを持つPARKで、16台のH200の実エージェント負荷で最強の比較対象比24.2〜40.0%高い出力スループットを出した。
+
+- **2026-11 · [Perceive Once, Escalate on Demand: Handing Off Visual KV Memory from Small to Large VLMs](2026-2611.26902-perceive-once-escalate-on-demand-handing-off-visual-kv-memory-from-small.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  小さい視覚言語モデルのKVキャッシュを大きいモデルへ渡すとき、相手のキャッシュへの忠実な回帰ではなく相手自身の回答から写像を蒸留することで、履歴の再エンコードなしに大きいモデルの判断を引き出せることを示した、カスケードの受け渡し経路の研究。
 
 - **2026-11 · [Mayfly: Lifecycle-Aware High-Bandwidth Flash for Recursive Self-Improvement](2026-2611.32264-mayfly-lifecycle-aware-high-bandwidth-flash-for-recursive-self-improveme.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -1335,6 +1339,10 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
   実装：[✓](https://github.com/Shyanko/DefectQuant) ・ リポジトリ内被引用：0  
   1要素あたりのビット数を下げる量子化は有力な対策だが、従来の低ビットKV手法には2つのずれがあった。
 
+- **2026-12 · [CrossReplay: Prefix Caching Across Hybrid Language Models](2026-2612.10955-crossreplay-prefix-caching-across-hybrid-language-models.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  マルチエージェントのワークフローでは、あるモデルが処理した文脈を別のモデルが引き継ぐ場面が増えている。テキストで渡すと受信側は同じ文脈を再びプリフィルしなければならず、送信側が既に払った計算を繰り返す。内部状態を直接渡せばこの無駄は消えるが、ハイブリッドモデルでは事情が違う。
+
 - **2026-12 · [Contention-Aware On-Device LLM Inference with Quality-Predicted KV Cache Compression](2026-2612.27983-contention-aware-on-device-llm-inference-with-quality-predicted-kv-cache.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   本論文の枠組み本枠組みは、圧迫に応じてモデルのGPU使用量とKVキャッシュ使用量を動的に調整し、同時実行アプリの応答性を守りながら推論品質の崩壊を防ぐ。
@@ -1446,6 +1454,10 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 - **2026-11 · [Nebula: Distributed Position-Independent Caching for LLM Serving](2026-2611.09474-nebula-distributed-position-independent-caching-for-llm-serving.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   位置に依存しないキャッシュのセグメントをクラスタ全体の一級対象として遠隔再利用と並列プリフィルを可能にし、ビュー同期・容量自己調整・完了時刻モデルによる配置の3機構で、中央値TTFTを最強比較対象比で平均61.4%削減した分散LLMサービング基盤。
+
+- **2026-11 · [Native Compressed Attention: Trainable Attention with Non-Uniform KV Compression](2026-2612.00550-native-compressed-attention-trainable-attention-with-non-uniform-kv-comp.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  既存モデルへ短い微調整で組み込む学習可能なKV圧縮注意。重要なトークンをアンカーとして残し残りをサマリーへ統合する非一様圧縮と、ヘッドごとの予算配分により、プリフィルとデコードを通して4〜8倍圧縮で未圧縮並みの精度を保つ。
 
 - **2026-11 · [Native Block-Quantized Matrix Multiplication and Explicit K/V Residency with Dual-View Access for LLM Inference on RISC-V Vector Processors](2026-2611.31937-native-block-quantized-matrix-multiplication-and-explicit-k-v-residency-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -3172,8 +3184,8 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
   DroidSpeakは、同じ基盤モデルを微調整して得た異なるLLMが、同じ会話履歴や文書を別々に処理する際の重複プリフィルを減らす分散推論システムである。著者らは8種類のモデル対で層別の感度を測定し、KV差異に敏感な層は平均約11%と報告した。
 
 - **2024-06 · [Attention Score is not All You Need for Token Importance Indicator in KV Cache Reduction: Value Also Matters](2024-2406.12335-attention-score-is-not-all-you-need-for-token-importance-indicator-in-kv.md)**  
-  実装：✓ ・ リポジトリ内被引用：40  
-  注意スコアに値ベクトルのL1ノルムを組み込み、実際の注意出力寄与に近い重要度でKVトークンを削減する後付け型キャッシュ枝刈り。
+  実装：[✓](https://github.com/guozhiyu/vatp) ・ リポジトリ内被引用：40  
+  注意重みだけでなく値ベクトルの大きさまで見て残すKVトークンを選ぶ指標改善で、既存の枝刈り方式へ差し込むだけで同じ予算の長文脈精度が上がる。
 
 - **2024-10 · [LoRC: Low-Rank Compression for LLMs KV Cache with a Progressive Compression Strategy](2024-2410.03111-lorc-low-rank-compression-for-llms-kv-cache-with-a-progressive-compression-strategy.md)**  
   実装：✓ ・ リポジトリ内被引用：39  

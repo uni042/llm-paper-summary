@@ -5,7 +5,7 @@
 MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり、この系統では主にTransformer本体の実行深度や処理対象tokenを動的に変える。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（354本）
+## 自動生成の論文一覧（355本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/04-conditional-computation/)
 
@@ -351,6 +351,10 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
 - **2026-11 · [DiFiT: Distribution-Fidelity-guided Visual Token Pruning for Multimodal Large Language Models](2026-2611.15069-difit-distribution-fidelity-guided-visual-token-pruning-for-multimodal-l.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   枝刈りで答えが変わらなくても応答確率がずれる予測ドリフトを定量化し、全トークン版の応答分布に合わせる蒸留と複数予算のマスク学習で選択器だけを学習することで、視覚トークン10パーセント保持でも平均性能89.36パーセント保持とサンプリング反転の30.3パーセント削減を示した視覚トークン枝刈り。
+
+- **2026-11 · [AdaAlloc: Adaptive Visual Token Allocation for Long-Video Question Answering](2026-2611.09092-adaalloc-adaptive-visual-token-allocation-for-long-video-question-answer.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  長尺動画QAをフレーム選択ではなく固定視覚トークン予算の配分問題として解くAdaAlloc。全体概要から配分ポリシーを計画し、時間的グラウンディングと時間メモリの精緻化で局所証拠の置き場所を決め、同一予算の一様サンプリングを最大10.5ポイント上回った。学習不要で既存モデルへ後付けできる一方、実行時間は2.3〜2.5倍になる。
 
 - **2026-10 · [zip2zip++: Towards Inference-Time Token Compression with Minimal Quality Loss](2026-2610.13605-zip2zip-towards-inference-time-token-compression-with-minimal-quality-lo.md)**  
   実装：[✓](https://github.com/epfl-dlab/zip2zip-plus-plus) ・ リポジトリ内被引用：0  

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "b2a6ef65f8efeb445c23dc1da9f326338bbbe5ff",
+  "base_commit": "daa87e41fce15ddef768dda0de02b2e01f691197",
   "last_full_scan_at": "2026-12-18T04:42:49+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -194,6 +194,7 @@
     "2023-2306.13835-computron-serving-distributed-deep-learning-models-with-model-parallel-swapping.json",
     "2023-2306.16601-an-efficient-sparse-inference-software-accelerator-for-transformer-based-language-models-on-cpus.json",
     "2023-2307.03712-int-fp-qsim-mixed-precision-and-formats-for-large-language-models-and-vision-transformers.json",
+    "2023-2307.03738-qigen-generating-efficient-kernels-for-quantized-inference-on-large-lang.json",
     "2023-2308.07470-symphony-optimized-dnn-model-serving-using-deferred-batch-scheduling.json",
     "2023-2308.16475-sp3-enhancing-structured-pruning-via-pca-projection.json",
     "2023-2309.00964-edkm-an-efficient-and-accurate-train-time-weight-clustering-for-large-language-models.json",
@@ -288,6 +289,7 @@
     "2024-2406.09041-me-switch-a-memory-efficient-expert-switching-framework-for-large-language-models.json",
     "2024-2406.11477-how-can-we-effectively-expand-the-vocabulary-of-llms-with-0-01gb-of-target-language-text.json",
     "2024-2406.12018-citrus-chunked-instruction-aware-state-eviction-for-long-sequence-modeling.json",
+    "2024-2406.12335-attention-score-is-not-all-you-need-for-token-importance-indicator-in-kv.json",
     "2024-2406.12385-fast-graph-vector-search-via-hardware-acceleration-and-delayed-synchronization-traversal.json",
     "2024-2406.13399-velo-a-vector-database-assisted-cloud-edge-collaborative-llm-qos-optimization-framework.json",
     "2024-2406.15471-improving-large-models-with-small-models-lower-costs-and-better-performance.json",
@@ -373,6 +375,7 @@
     "2024-2411.14733-flare-fp-less-ptq-and-low-enob-adc-based-ams-pim-for-error-resilient-fast-and-efficient-transformer-acceleration.json",
     "2024-2411.15100-xgrammar-flexible-and-efficient-structured-generation-engine-for-large.json",
     "2024-2411.15785-a-method-for-building-large-language-models-with-predefined-kv-cache-capacity.json",
+    "2024-2411.17089-kvpr-efficient-llm-inference-with-io-aware-kv-cache-partial-recomputation.json",
     "2024-2411.17773-efficient-multi-modal-large-language-models-via-visual-token-grouping.json",
     "2024-2411.17847-softmap-software-hardware-co-design-for-integer-only-softmax-on-associative-processors.json",
     "2024-2411.18148-a-runtime-adaptive-transformer-neural-network-accelerator-on-fpgas.json",
@@ -665,6 +668,7 @@
     "2025-2509.24257-verillm-a-lightweight-framework-for-publicly-verifiable-decentralized-inference.json",
     "2025-2509.24711-stop-before-you-fail-operational-capability-boundaries-for-mitigating-unproductive.json",
     "2025-2509.25035-ultra-fast-language-generation-via-discrete-diffusion-divergence-instruct.json",
+    "2025-2509.25155-context-driven-performance-modeling-for-causal-inference-operators-on-ne.json",
     "2025-2509.25919-accelerating-llm-inference-with-precomputed-query-storage.json",
     "2025-2509.26124-vocabulary-customization-for-efficient-domain-specific-llm-deployment.json",
     "2025-2510.00841-llm-routing-with-dueling-feedback.json",
@@ -1486,6 +1490,7 @@
     "2026-2606.30005-llm-agents-are-latent-context-managers.json",
     "2026-2606.30553-cosm-a-cooperative-scheduling-framework-for-concurrent-pim-and-cpu-execution-on-mobile-devices.json",
     "2026-2606.30709-hierarchical-global-attention-hga.json",
+    "2026-2606.31519-rabitqcache.json",
     "2026-2606.31580-laser-load-aware-serving-with-early-exit-for-reasoning-llms-at-the-edge.json",
     "2026-2606.31903-attend-transform-or-silence-operator-level-visual-skipping-for-efficient.json",
     "2026-2607.01127-logbquant-quantizing-language-models-in-logarithmic-space.json",
@@ -1717,6 +1722,7 @@
     "2026-2608.23463-proxyformer-a-dual-stream-proxy-architecture-for-ultra-long-context-and-high-resolution-generation.json",
     "2026-2608.23921-hap-head-adaptive-visual-token-pruning-via-cross-modal-alignment.json",
     "2026-2608.24004-agentspec-speculative-decoding-for-batch-inference-of-llm-agents.json",
+    "2026-2608.24173-sandwichquant-which-parameters-matter-before-and-after-quantization.json",
     "2026-2608.24590-is-discrete-difficulty-sufficient-leveraging-continuous-difficulty-for-efficient-self-consistency-in-llms.json",
     "2026-2608.24658-parason-revealing-subtask-and-trial-parallelism-in-llm-reasoning.json",
     "2026-2608.25068-shift-llm-distribution-shift-correction-in-depth-pruned-llms.json",
@@ -37411,8 +37417,8 @@
     },
     "arXiv:2509.25155": {
       "order": [
-        "2026-11-07T05:49:44+00:00",
-        "file_0000000070c48206b18d002cfee076fe--2025-2509.25155-npu-causal-operators-under16kb-reaudit-20261107-1130-scheduled-chat-30-r01.json"
+        "2026-12-19T04:11:21+00:00",
+        "2025-2509.25155-context-driven-performance-modeling-for-causal-inference-operators-on-ne.json"
       ],
       "status": "imported",
       "result": null,
@@ -38914,8 +38920,8 @@
     },
     "arXiv:2411.17089": {
       "order": [
-        "2026-10-08T06:08:28+00:00",
-        "interactive-20261008-bottom-up-reaudit-r3-kvpr-2411.17089.json"
+        "2026-12-19T04:11:17+00:00",
+        "2024-2411.17089-kvpr-efficient-llm-inference-with-io-aware-kv-cache-partial-recomputation.json"
       ],
       "status": "imported",
       "result": null,
@@ -38995,8 +39001,8 @@
     },
     "arXiv:2606.31519": {
       "order": [
-        "2026-10-08T06:20:17+00:00",
-        "interactive-20261008-bottom-up-reaudit-r3-rabitqcache-2606.31519.json"
+        "2026-12-19T04:11:25+00:00",
+        "2026-2606.31519-rabitqcache.json"
       ],
       "status": "imported",
       "result": null,
@@ -39022,8 +39028,8 @@
     },
     "arXiv:2608.24173": {
       "order": [
-        "2026-10-08T06:31:46+00:00",
-        "interactive-20261008-bottom-up-reaudit-r3-sandwichquant-2608.24173.json"
+        "2026-12-19T04:11:29+00:00",
+        "2026-2608.24173-sandwichquant-which-parameters-matter-before-and-after-quantization.json"
       ],
       "status": "imported",
       "result": null,
@@ -39094,8 +39100,8 @@
     },
     "arXiv:2406.12335": {
       "order": [
-        "2026-10-08T07:04:00+00:00",
-        "interactive-20261008-bottom-up-reaudit-r3-vatp-2406.12335.json"
+        "2026-12-19T04:11:14+00:00",
+        "2024-2406.12335-attention-score-is-not-all-you-need-for-token-importance-indicator-in-kv.json"
       ],
       "status": "imported",
       "result": null,
@@ -47277,8 +47283,8 @@
     },
     "arXiv:2307.03738": {
       "order": [
-        "2026-10-28T22:51:02+00:00",
-        "libfile_fb5a963bafdc8191830df65695e2ca35--2023-2307.03738-qigen-under16kb-semantic-reaudit-20261029-0730-scheduled-chat-30-r01.json"
+        "2026-12-19T04:11:10+00:00",
+        "2023-2307.03738-qigen-generating-efficient-kernels-for-quantized-inference-on-large-lang.json"
       ],
       "status": "imported",
       "result": null,
@@ -76408,6 +76414,7 @@
     ],
     "arxiv:2509.25155": [
       "papers/inference/08-edge-on-device-llm-systems/2025-2509.25155-context-driven-performance-modeling-for-causal-inference-operators-on-ne.md",
+      "papers/inference/08-edge-on-device-llm-systems/2025-2509.25155-context-driven-performance-modeling-for-causal-inference-operators-on-ne.md",
       "papers/inference/08-edge-on-device-llm-systems/2025-2509.25155-context-driven-performance-modeling-for-causal-inference-operators-on-ne.md"
     ],
     "arxiv:2405.17233": [
@@ -76807,6 +76814,7 @@
       "papers/inference/10-kv-cache-offload-recomputation/2025-2501.01792-throughput-oriented-llm-inference-via-kv-activation-hybrid-caching-with-a-single-gpu.md"
     ],
     "arxiv:2411.17089": [
+      "papers/inference/10-kv-cache-offload-recomputation/2024-2411.17089-kvpr-efficient-llm-inference-with-io-aware-kv-cache-partial-recomputation.md",
       "papers/inference/10-kv-cache-offload-recomputation/2024-2411.17089-kvpr-efficient-llm-inference-with-io-aware-kv-cache-partial-recomputation.md"
     ],
     "doi:10.1109/ccgrid68966.2026.00023": [
@@ -76838,6 +76846,7 @@
       "papers/inference/18-pipeline-native-cpu-inference/2026-2608.23841-pipeline-native-transformers.md"
     ],
     "arxiv:2606.31519": [
+      "papers/inference/07-kv-cache-optimization-compression/2026-2606.31519-rabitqcache.md",
       "papers/inference/07-kv-cache-optimization-compression/2026-2606.31519-rabitqcache.md"
     ],
     "arxiv:2606.06256": [
@@ -76847,6 +76856,7 @@
       "papers/inference/99-other-inference-systems/2026-2608.24411-resispec-enhancing-multi-candidate-speculative-sampling-via-residual-distribution-shaping.md"
     ],
     "arxiv:2608.24173": [
+      "papers/inference/16-weight-quantization-compression/2026-2608.24173-sandwichquant-which-parameters-matter-before-and-after-quantization.md",
       "papers/inference/16-weight-quantization-compression/2026-2608.24173-sandwichquant-which-parameters-matter-before-and-after-quantization.md"
     ],
     "arxiv:2603.27138": [
@@ -76871,6 +76881,7 @@
       "papers/inference/04-conditional-computation/2024-2406.05955-turbo-sparse-achieving-llm-sota-performance-with-minimal-activated-parameters.md"
     ],
     "arxiv:2406.12335": [
+      "papers/inference/07-kv-cache-optimization-compression/2024-2406.12335-attention-score-is-not-all-you-need-for-token-importance-indicator-in-kv.md",
       "papers/inference/07-kv-cache-optimization-compression/2024-2406.12335-attention-score-is-not-all-you-need-for-token-importance-indicator-in-kv.md",
       "papers/inference/07-kv-cache-optimization-compression/2024-2406.12335-attention-score-is-not-all-you-need-for-token-importance-indicator-in-kv.md"
     ],
@@ -78793,6 +78804,7 @@
       "papers/inference/99-other-inference-systems/2025-2507.02909-fine-grained-token-allocation-via-operation-pruning-for-efficient-mllms.md"
     ],
     "arxiv:2307.03738": [
+      "papers/inference/09-kernel-runtime-compilation/2023-2307.03738-qigen-generating-efficient-kernels-for-quantized-inference-on-large-lang.md",
       "papers/inference/09-kernel-runtime-compilation/2023-2307.03738-qigen-generating-efficient-kernels-for-quantized-inference-on-large-lang.md",
       "papers/inference/09-kernel-runtime-compilation/2023-2307.03738-qigen-generating-efficient-kernels-for-quantized-inference-on-large-lang.md"
     ],

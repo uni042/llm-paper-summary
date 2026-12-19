@@ -24,7 +24,7 @@ MoEの専門家並列、テンソル並列との混成、all-to-all通信、専�
 - [02-adaptive-expert-computation-compression](../02-adaptive-expert-computation-compression/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（102本）
+## 自動生成の論文一覧（103本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/12-moe-parallelism-communication/)
 
@@ -162,6 +162,10 @@ MoEの専門家並列、テンソル並列との混成、all-to-all通信、専�
 - **2026-12 · [Dual-Column Tensor Parallelism for MoE Inference](2026-2612.16928-dual-column-tensor-parallelism-for-moe-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   MoE層の2つの射影（FC1とFC2）の双方を出力（列）次元に沿って分割し、ダウン射影の縮約次元 $I$ を削らず高効率GEMMを保ちつつ主要な全集約通信をFC1・FC2計算の狭間へ逃がして完全重複させる「二重列テンソル並列（DualCol TP）」を提案し、8基のNVIDIA Blackwell上でMoE層をEP比1.4倍・従来TP比2.0倍…
+
+- **2026-12 · [DIC: Decoupling GPU-Initiated Communication from RNIC Control Interfaces](2026-2612.28874-dic-decoupling-gpu-initiated-communication-from-rnic-control-interfaces.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  混合エキスパート推論の細粒度転送で、GPU側はメモリハンドル・オフセット・長さ・同期動作だけを64バイト記述子へ書いて公開し、RNIC内の実行器が事前設置された文脈から作業キュー要素を生成して既存エンジンへ渡すことで、ホストプロキシのコア占有とベンダー固有形式のGPU側への埋め込みを同時に避ける方式を、FPGA製カードとDeepEP評価で示した論文。
 
 - **2026-12 · [A Roofline Analysis of Communication in Distributed LLM Inference](2026-2612.26201-a-roofline-analysis-of-communication-in-distributed-llm-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

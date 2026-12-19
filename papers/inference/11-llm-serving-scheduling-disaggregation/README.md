@@ -3,7 +3,7 @@
 複数requestを複数GPU / nodeで処理するLLM servingについて、request順、batch、prefill / decodeのGPU配分、KV再利用・転送、request移動などを調整し、latencyとresource効率を改善する研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（827本）
+## 自動生成の論文一覧（829本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/11-llm-serving-scheduling-disaggregation/)
 
@@ -1154,6 +1154,10 @@
   実装：[✓](https://github.com/IST-DASLab/keep-engine) ・ リポジトリ内被引用：0  
   プリフィルのルーティングから線形予測器でデコード用エキスパート集合をリクエストごとに選び、GPU／ホスト／ディスク階層へ配置する動的スパース化KEEP。静的剪定が崩れる50%の壁を超え、75%スパース化でも精度の90〜97%を保持し、デコードスループットは最大3倍。
 
+- **2026-11 · [Isonomy: Isolating Every Request from Timing Side Channels at Nearly Full-Sharing Throughput in Multi-Instance LLM Prefill](2026-2611.27596-isonomy-isolating-every-request-from-timing-side-channels-at-nearly-full.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  接頭辞キャッシュのヒットが最初のトークンの到着時刻から漏れる問題に対し、キャッシュ自体は全体で共有したまま、共有グループ外のヒットだけを予測ゲートと仮想リクエスト実行の2方式で隠し、リクエスト単位の隔離でも無防備な共有の0.98のスループットを保つプリフィル防御。
+
 - **2026-11 · [Intent-Aware Caching for Efficient LLM Serving](2026-2611.09715-intent-aware-caching-for-efficient-llm-serving.md)**  
   実装：[✓](https://github.com/hasanar1f/intent-aware-caching) ・ リポジトリ内被引用：0  
   会話の意図とターンごとに再利用統計（継続確率とターン間遅延の分布）を直近ログから推定し、サイズ考慮型オラクルの優先順位をオンラインで模倣する接頭辞キャッシュの追い出し方針。ShareChatでヒット率34.6%（LRU 12.2%、LPC 18.8%）、TTFTを最大46%削減した。
@@ -1169,6 +1173,10 @@
 - **2026-11 · [Cap-and-Track: Optimizing LLM Inference Request Dispatch Across Shifting Capacity](2026-2611.24891-cap-and-track-optimizing-llm-inference-request-dispatch-across-shifting-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   飽和点での速やかな拒否（Cap）と拒否率だけを頼りにレートを追随させる制御（Track）、実行系の外の耐久性優先度キューを組み合わせ、固定レートの再調整なしに変動容量へ追随して分類器を43パーセント少ないH100で処理したMetaの大規模非同期LLM推論の設計。
+
+- **2026-11 · [Beyond Query Similarity: Safety-Conditioned Cache Routing for LLM Response Reuse](2026-2611.10418-beyond-query-similarity-safety-conditioned-cache-routing-for-llm-respons.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  意味的応答キャッシュの再利用可否を、クエリ類似度ではなく応答側の安全性条件の充足で決めるSafeCache。条件単位の不一致リスク、明示的矛盾の独立ガード、照合不確実性を使い、直接再利用・選択的検証・再生成へ振り分ける較正済みルーティングで、誤ヒット率0.417%と安全ヒット率40.854%を両立し、攻撃ストレスでも危険な再利用は0%だった。
 
 - **2026-11 · [Barter: Trading KV Retention for Workflow Progress in Tool-Interleaved LLM Serving](2026-2611.36233-barter-trading-kv-retention-for-workflow-progress-in-tool-interleaved-ll.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

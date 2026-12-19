@@ -3,7 +3,7 @@
 GPUメモリに収まらないLLMを動かすため、主に**model weightやMoE expert**をCPU memory、peer GPU HBM、SSD / Flashなどへ置き、必要な部分だけGPUへ移す、CPU/GPUで分担して計算する、storage側で計算する研究をまとめる。KV cache固有のoffloadは [KV Cache Offload / Recomputation](../10-kv-cache-offload-recomputation/) に分離する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（167本）
+## 自動生成の論文一覧（168本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/01-offload-hierarchical-memory/)
 
@@ -257,6 +257,10 @@ GPUメモリに収まらないLLMを動かすため、主に**model weightやMoE
 - **2026-11 · [StrataFlux: Memory-Hierarchy-Native Low-Bit LLM Inference](2026-2611.08363-strataflux-memory-hierarchy-native-low-bit-llm-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   低ビット量子化した重みとKVキャッシュをGPUに常駐させ、効くチャネルとトークンだけ追加の精度ビットをホストメモリやSSDから取り寄せ、取得と適用をずらして計算と重ねることで、2ビット重みで困惑度を9.46から8.40へ下げ、2ビット重みとKVのQwen3-8BでAIME正解率を11.0パーセントから47.1パーセントへ戻したと報告した。
+
+- **2026-11 · [Scaling Engram Inference with Tiered CXL Memory and Cross-Block Execution](2026-2611.37738-scaling-engram-inference-with-tiered-cxl-memory-and-cross-block-executio.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  Engramの埋め込みをブロック別にCXL-DRAMとCXL-PCMへ階層配置し、ゲートと畳み込みを先行実行で重ねることで、デコードスループットをVanillaEngram比3.15%改善し、Engramを8個まで増やしても追加あたりの低下を0.24%に抑えた研究。
 
 - **2026-11 · [Fewer Expert Transfers Without Changing Routing: Expert Eviction for MoE Offloading](2026-2611.15842-fewer-expert-transfers-without-changing-routing-expert-eviction-for-moe-.md)**  
   実装：[✓](https://github.com/carbonforgeAI/moe-expert-eviction) ・ リポジトリ内被引用：0  
