@@ -84,6 +84,10 @@
   実装：[✓](https://github.com/MhDang/gelatwo) ・ リポジトリ内被引用：3  
   本論文は有限オートマトンをテンソル化し、残りトークン予算内に受理状態へ到達可能な語だけを許すGCDと、蒸留HMMで将来の有効な完了の確率を推定するP-GCDを提案。
 
+- **2026-06 · [Improving Visual Token Reduction via Rectifying Distortions for Efficient Multimodal LLM Inference](2026-2606.01711-improving-visual-token-reduction-via-rectifying-distortions-for-efficien.md)**  
+  実装：✓ ・ リポジトリ内被引用：3  
+  視覚トークン削減（Visual Token Reduction; VTR）は不要なパッチを削除したり、似た特徴を統合したりして系列を短くする。LLaVA-1.5-7Bの8種類の画像理解課題で、視覚トークンを576個から64個へ減らすHoloVの平均保持率は92.2%だが、RESTOREを加えると96.5%になる。
+
 - **2026-06 · [Extreme Low-Bit Inference in Reasoning Models: Failure Modes and Targeted Recovery](2026-2606.02011-extreme-low-bit-inference-in-reasoning-models-failure-modes-and-targeted.md)**  
   実装：[✓](https://github.com/brain-lab-research/quantized-reasoning) ・ リポジトリ内被引用：3  
   2ビット推論の失敗を推論過程の崩れとして診断し、半精度の計画と繰り返し救済を崩れた領域だけへ入れることで、MATH-500の正解率を8Bで17.2から74.2パーセントへ、32Bで65.0から87.2パーセントへ回復させた。
@@ -159,10 +163,6 @@
 - **2026-06 · [Memory is Reconstructed, Not Retrieved: Graph Memory for LLM Agents](2026-2606.06036-memory-is-reconstructed-not-retrieved-graph-memory-for-llm-agents.md)**  
   実装：[✓](https://github.com/Ji-shuo/MRAgent) ・ リポジトリ内被引用：2  
   MRAgent（メモリ Reasoning 構成 for LLM Agents）は、対話記憶を「手掛かり（Cue）・関連タグ（Tag）・記憶内容（Content）」の三者関係として整理し、LLMが現在までに得た証拠に応じて次の検索操作を選ぶ能動的な記憶再構成を提案する。
-
-- **2026-06 · [Improving Visual Token Reduction via Rectifying Distortions for Efficient Multimodal LLM Inference](2026-2606.01711-improving-visual-token-reduction-via-rectifying-distortions-for-efficien.md)**  
-  実装：✓ ・ リポジトリ内被引用：2  
-  視覚トークン削減（Visual Token Reduction; VTR）は不要なパッチを削除したり、似た特徴を統合したりして系列を短くする。LLaVA-1.5-7Bの8種類の画像理解課題で、視覚トークンを576個から64個へ減らすHoloVの平均保持率は92.2%だが、RESTOREを加えると96.5%になる。
 
 - **2026-06 · [Do Transformers Need Three Projections? Systematic Study of QKV Variants](2026-2606.04032-do-transformers-need-three-projections-systematic-study-of-qkv-variants.md)**  
   実装：[✓](https://github.com/anushamadan02/Do-Transformers-Need-3-Projections) ・ リポジトリ内被引用：2  
@@ -3010,6 +3010,10 @@
   実装：✓ ・ リポジトリ内被引用：1  
   整数のビット幅を小さくすると、重みと活性を低精度で表現でき、メモリや演算資源を節約できる可能性がある。しかし通常の対称一様量子化では、一部の極端に大きい活性値に量子化の最大範囲を合わせると、同じビット数で表現する刻み幅が粗くなる。
 
+- **2024-02 · [Linear-time Minimum Bayes Risk Decoding with Reference Aggregation](2024-2402.04251-linear-time-minimum-bayes-risk-decoding-with-reference-aggregation.md)**  
+  実装：[✓](https://github.com/ZurichNLP/mbr) ・ リポジトリ内被引用：1  
+  MBR復号の全ペア指標計算を、参照群を平均化できる表現で1つに集約して各仮説と1回だけ比べる形へ変え、効用推定を二乗時間から線形時間にしてChrFで82.0%、COMETで95〜99%の時間削減を得る方式。
+
 - **2024-12 · [Sparse Checkpointing for Fast and Reliable MoE Training](2024-2412.15411-sparse-checkpointing-for-fast-and-reliable-moe-training.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   これらの最大値は比較方式・モデル・障害条件が異なるため、同一条件で「4×31×8倍」を掛け合わせられるわけではない。
@@ -3189,10 +3193,6 @@
 - **2024-02 · [Masked Matrix Multiplication for Emergent Sparsity](2024-2402.14118-masked-matrix-multiplication-for-emergent-sparsity.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   密格納のまま実行時スパース性を活かす行列積。Bのゼロベクトル列をパターン化して専用コードへの関数ポインタで分岐なしに引き、Aは非ゼロ要素だけを走査することで、両側に60から95パーセントのゼロがあるTransformer型の計算でMKL比最大2倍の高速化と命令数4分の1を実現する。
-
-- **2024-02 · [Linear-time Minimum Bayes Risk Decoding with Reference Aggregation](2024-2402.04251-linear-time-minimum-bayes-risk-decoding-with-reference-aggregation.md)**  
-  実装：[✓](https://github.com/ZurichNLP/mbr) ・ リポジトリ内被引用：0  
-  MBR復号の全ペア指標計算を、参照群を平均化できる表現で1つに集約して各仮説と1回だけ比べる形へ変え、効用推定を二乗時間から線形時間にしてChrFで82.0%、COMETで95〜99%の時間削減を得る方式。
 
 - **2024-02 · [Institutional Platform for Secure Self-Service Large Language Model Exploration](2024-2402.00913-institutional-platform-for-secure-self-service-large-language-model-expl.md)**  
   実装：[✓](https://github.com/innovationcore/llmfactory) ・ リポジトリ内被引用：0  
