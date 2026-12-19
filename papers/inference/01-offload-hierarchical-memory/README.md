@@ -3,7 +3,7 @@
 GPUメモリに収まらないLLMを動かすため、主に**model weightやMoE expert**をCPU memory、peer GPU HBM、SSD / Flashなどへ置き、必要な部分だけGPUへ移す、CPU/GPUで分担して計算する、storage側で計算する研究をまとめる。KV cache固有のoffloadは [KV Cache Offload / Recomputation](../10-kv-cache-offload-recomputation/) に分離する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（168本）
+## 自動生成の論文一覧（169本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/01-offload-hierarchical-memory/)
 
@@ -20,6 +20,10 @@ GPUメモリに収まらないLLMを動かすため、主に**model weightやMoE
   実装：[✓](https://github.com/pku-lemonade/TokenSim) ・ リポジトリ内被引用：12  
   SSD型KV退避の保存先だけをHBFへ置換すると、近接メモリ減少・書込主体化・熱／耐久制約が利点を上回り、遅延が2〜5.5倍悪化することを本番トレースで示す。
 
+- **2026-05 · [CRAFT: Fine-Grained Cost-Aware Expert Replication For Efficient Mixture-of-Experts Serving](2026-2603.28768-craft-cost-aware-expert-replication.md)**  
+  実装：✓ ・ リポジトリ内被引用：8  
+  MoE各層の専門家負荷偏りから複製1個当たりの均衡改善を推定し、限られたGPUメモリを効果の高い層へ集中配分して、過剰複製によるKV容量減少を避ける。
+
 - **2026-04 · [FluxMoE: Decoupling Expert Residency for High-Performance MoE Serving](2026-2604.02715-fluxmoe-decoupling-expert-residency.md)**  
   実装：✓ ・ リポジトリ内被引用：8  
   FluxMoEは層の実行直前だけ必要な専門家重みをGPUへ実体化し、直後に解放するPagedTensorと帯域比例のストリーミングで、KVキャッシュを圧迫する常駐重みを減らす。
@@ -31,10 +35,6 @@ GPUメモリに収まらないLLMを動かすため、主に**model weightやMoE
 - **2026-08 · [DASH: Beyond Capacity: Scalable MoE LLM Inference via High-Bandwidth Flash with Direct GPU and HBM Paths](2026-2608.14333-dash-beyond-capacity-scalable-moe-llm-inference-via-high-bandwidth-flash-with-di.md)**  
   実装：✓ ・ リポジトリ内被引用：7  
   DASHは将来型High-Bandwidth FlashをGPU/HBM近傍へ接続し、専門家重みをGPUへ直送する経路とHBM経由経路を並行利用して、大容量MoEのフラッシュ転送待ちを減らす。
-
-- **2026-05 · [CRAFT: Fine-Grained Cost-Aware Expert Replication For Efficient Mixture-of-Experts Serving](2026-2603.28768-craft-cost-aware-expert-replication.md)**  
-  実装：✓ ・ リポジトリ内被引用：7  
-  MoE各層の専門家負荷偏りから複製1個当たりの均衡改善を推定し、限られたGPUメモリを効果の高い層へ集中配分して、過剰複製によるKV容量減少を避ける。
 
 - **2026-04 · [SpecMoE: A Fast and Efficient Mixture-of-Experts Inference via Self-Assisted Speculative Decoding](2026-2604.10152-specmoe-self-assisted-speculative-decoding.md)**  
   実装：✓ ・ リポジトリ内被引用：7  
@@ -71,6 +71,10 @@ GPUメモリに収まらないLLMを動かすため、主に**model weightやMoE
 - **2026-01 · [FlashMoE: Reducing SSD I/O Bottlenecks via ML-Based Cache Replacement for Mixture-of-Experts Inference on Edge Devices](2026-2601.17063-flashmoe-ssd-io-cache-replacement.md)**  
   実装：✓ ・ リポジトリ内被引用：5  
   FlashMoEはMoEの専門家重みをNVMe SSDへ置き、VRAMには必要なものだけを読み込む。最近度と利用頻度から次回利用の遠さを予測してキャッシュを置換し、SSD読み出し待ちを減らす。
+
+- **2026-09 · [Dynamic HBM Repartitioning for Multi-Turn MoE Serving](2026-2609.13537-dynamic-hbm-repartitioning.md)**  
+  実装：✓ ・ リポジトリ内被引用：4  
+  専門家重みとKVキャッシュ間のHBM境界をCUDA VMMで動的再分割し、マルチターンMoEのprefix-キャッシュ cliffを緩和する。
 
 - **2026-08 · [DoMoE: Domain-Aware Semantic Expert Prediction for Efficient MoE Inference Under Expert Offloading](2026-c2bfd86b96f6-domoe-domain-aware-semantic-expert-prediction-for-efficient-moe-inferenc.md)**  
   実装：✓ ・ リポジトリ内被引用：4  
@@ -112,10 +116,6 @@ GPUメモリに収まらないLLMを動かすため、主に**model weightやMoE
   実装：✓ ・ リポジトリ内被引用：3  
   エキスパート単位のSSD直接読出し、SSD・RAM・VRAM三階層キャッシュ、CPU・GPU実行分担を統合し、巨大MoEを一般消費者向けPCで高速に実行する。
 
-- **2026-09 · [Dynamic HBM Repartitioning for Multi-Turn MoE Serving](2026-2609.13537-dynamic-hbm-repartitioning.md)**  
-  実装：✓ ・ リポジトリ内被引用：3  
-  専門家重みとKVキャッシュ間のHBM境界をCUDA VMMで動的再分割し、マルチターンMoEのprefix-キャッシュ cliffを緩和する。
-
 - **2026-09 · [Building py-kvcache: A Performance Characterization of External KV Caching for vLLM with NVMe SSDs](2026-2609.11744-building-py-kvcache-a-performance-characterization-of-external-kv-caching-for-vllm-with-nvme-ssds.md)**  
   実装：[✓](https://github.com/atlarge-research/py-kvcache) ・ リポジトリ内被引用：3  
   GPU・CPU・NVMe間のKV再利用を実測し、非同期直接I/O、固定容量ステージング、待機列先読み、再計算との損益分岐判定を組み合わせたvLLM外部KVキャッシュを実装・評価する。
@@ -144,6 +144,10 @@ GPUメモリに収まらないLLMを動かすため、主に**model weightやMoE
   実装：[✓](https://github.com/deepshnv/pipeshard-mlsys26-ae) ・ リポジトリ内被引用：3  
   大きなLLMをVRAM容量が不足する単一GPUで動かすには、モデル重みの一部をシステムメモリ（システム RAM）へ置き、中央処理装置（CPU）で計算するか、必要な時点でグラフィックス処理装置（GPU）へ転送する必要がある。
 
+- **2026-02 · [DALI: A Workload-Aware Offloading Framework for Efficient MoE Inference on Local PCs](2026-2602.03495-dali-workload-aware-moe-offloading-local-pcs.md)**  
+  実装：✓ ・ リポジトリ内被引用：3  
+  DALIは入力ごとの専門家負荷を測ってCPU/GPU配置を各層で動的に変え、残差から次層を先読みし負荷履歴でGPUキャッシュを交換して、ローカルPCのPCIe待ちを減らす。
+
 - **2026-10 · [MoE-CORE: Coordinated Expert Offloading and Residency for Memory-Constrained MoE Inference](2026-2610.01950-moe-core-coordinated-expert-offloading-and-residency-for-memory-constrai.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
   総パラメータが数百B以上になると、単一NPUのメモリに全専門家を置けず、ホストメモリから必要な重みを転送する。MoE-COREは、プリフィルとデコードで必要な専門家の集合と遅延許容度が異なる点に着目し、異なる常駐・転送方式を一つのランタイムで管理する。
@@ -160,13 +164,17 @@ GPUメモリに収まらないLLMを動かすため、主に**model weightやMoE
   実装：✓ ・ リポジトリ内被引用：2  
   本研究は1兆パラメータ級の混合専門家モデルの重みを専用管理器でなくLinuxカーネルのページキャッシュに任せ、再利用性と先読み助言を比較してDRAM不足時の管理負担を減らす。
 
+- **2026-07 · [Decoding the Skew: Distribution-Aware MoE Inference with Adaptive Kernel Dispatch](2026-2607.23099-distribution-aware-moe-kernel-dispatch.md)**  
+  実装：✓ ・ リポジトリ内被引用：2  
+  MoEのルーティング偏りを実効エキスパート数でモデル化し、GPU上の実ヒストグラムから条件付きCUDAグラフで適切な融合MoEカーネルを選び、B200上のMoE遅延を短縮する。
+
 - **2026-05 · [MoE-Prefill: Zero Redundancy Overheads in MoE Prefill Serving](2026-2605.02960-moe-prefill-async-expert-weight-streaming.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
   プリフィル専用MoEで活性値AllToAllを次層専門家重みの非同期AllGatherへ置換し、CPUオフロードと接頭辞・実FLOPs対応スケジューリングで通信を計算へ隠す。
 
-- **2026-02 · [DALI: A Workload-Aware Offloading Framework for Efficient MoE Inference on Local PCs](2026-2602.03495-dali-workload-aware-moe-offloading-local-pcs.md)**  
-  実装：✓ ・ リポジトリ内被引用：2  
-  DALIは入力ごとの専門家負荷を測ってCPU/GPU配置を各層で動的に変え、残差から次層を先読みし負荷履歴でGPUキャッシュを交換して、ローカルPCのPCIe待ちを減らす。
+- **2026-12 · [Myla: Maximizing Yield on Lean Hardware for Resource-Constrained MoE Inference](2026-2612.13878-myla-maximizing-yield-on-lean-hardware-for-resource-constrained-moe-infe.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  旧世代GPU・PCIe環境の実測性能からエキスパート粒度配置とCPU-GPU重畳実行を最適化し、llama.cpp比1.35倍高速化と取得単価あたり最大3.2倍のMoE推論効率を引き出すランタイム。
 
 - **2026-11 · [Tideway: Phase-Aware Tiered Memory Management for MoE Inference on Consumer Devices](2026-2611.14848-tideway-phase-aware-tiered-memory-management-for-moe-inference-on-consum.md)**  
   実装：[✓](https://github.com/Afterglow231/Tideway) ・ リポジトリ内被引用：1  
@@ -175,6 +183,10 @@ GPUメモリに収まらないLLMを動かすため、主に**model weightやMoE
 - **2026-11 · [PagedMoE: Cross-Precision Expert Caching for Token-Level Dynamic Precision in SSD-Resident MoE Inference](2026-2611.03173-pagedmoe-cross-precision-expert-caching-for-token-level-dynamic-precisio.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   精度を別オブジェクトの版ではなく共有エキスパート状態の接頭辞の長さとして表し、不足するビットプレーンだけをSSDから読み足して接頭辞のままCPUで実行することで、動的精度のデータ削減とキャッシュ再利用を両立させ、24GiBキャッシュで一様4ビットの1.56倍のデコードスループットを実機で示したSSD常駐MoE推論系。
+
+- **2026-11 · [Activation-Aware Balancing of Fused CPU and GPU Expert Execution for Offline MoE Inference](2026-2611.40668-activation-aware-balancing-of-fused-cpu-and-gpu-expert-execution-for-off.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  融合CPU MoE呼び出しの屋根線コストモデルでCPUとGPU+PCIeのクリティカルパスを毎呼び出し均等化するHeteroMoEを提案し、DeepSeek-R1・Kimi-K2のオフライン推論スループットをH100で1.45〜4.40倍・A6000で1.16〜3.86倍へ高めた。
 
 - **2026-10 · [Activation Sparsity with Weight Approximation for Faster LLM Decoding on Offloaded Weights](2026-2610.02598-activation-sparsity-with-weight-approximation-for-faster-llm-decoding-on.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -216,10 +228,6 @@ GPUメモリに収まらないLLMを動かすため、主に**model weightやMoE
   実装：✓ ・ リポジトリ内被引用：1  
   巨大な言語モデルでは重みをVRAMにすべて置けない場合、llama.cppの層単位オフロードではCPU側の層計算が直列経路の律速になりやすい。RTX 3080 Ti 12GBとRTX 4090 24GBを用いた実機で、活性化疎性を持つ複数の7B～66B級モデルを評価した。
 
-- **2026-07 · [Decoding the Skew: Distribution-Aware MoE Inference with Adaptive Kernel Dispatch](2026-2607.23099-distribution-aware-moe-kernel-dispatch.md)**  
-  実装：✓ ・ リポジトリ内被引用：1  
-  MoEのルーティング偏りを実効エキスパート数でモデル化し、GPU上の実ヒストグラムから条件付きCUDAグラフで適切な融合MoEカーネルを選び、B200上のMoE遅延を短縮する。
-
 - **2026-07 · [Communication-Aware Placement and Pruning for Efficient Mixture-of-Experts Inference](2026-2607.05116-communication-aware-placement-pruning-moe.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   CAPはMoEの共活性から専門家を近接配置し、通信量と負荷均衡の配置スペクトルを機械別に選び、通信先を意識した動的枝刈りまで統合して全対全通信を削減する。
@@ -234,13 +242,13 @@ GPUメモリに収まらないLLMを動かすため、主に**model weightやMoE
 
 ### 直近12か月・未被引用（2026-01〜2026-12）
 
+- **2026-12 · [TwinCore: Native-Exact Heterogeneous CPU-GPU Serving for Memory-Constrained MoE Models](2026-2612.28716-twincore-native-exact-heterogeneous-cpu-gpu-serving-for-memory-constrain.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  TwinCoreは、縦型AVX2カーネルと活性化ルックアップ表によりCPU上のコールドエキスパート計算をGPUのテンソル Core演算および量子化・丸め順序とビット単位で一致させ、ホスト重みの単一レイアウト共有とVRAM上限内でのその場GPU復旧を組み合わせることで…
+
 - **2026-12 · [O-MoE: Oblivious Mixture-of-Experts in Confidential LLM Inference](2026-2612.25731-o-moe-oblivious-mixture-of-experts-in-confidential-llm-inference.md)**  
   実装：[✓](https://github.com/yuchengxj/Oblivious-Mixture-of-Experts) ・ リポジトリ内被引用：0  
   混合専門家モデルは、層ごとに多数のエキスパートを持ちながら、トークンごとにそのうち数個だけを有効化することで、総容量の大きさとトークンあたり計算量の小ささを両立させる。
-
-- **2026-12 · [Myla: Maximizing Yield on Lean Hardware for Resource-Constrained MoE Inference](2026-2612.13878-myla-maximizing-yield-on-lean-hardware-for-resource-constrained-moe-infe.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  旧世代GPU・PCIe環境の実測性能からエキスパート粒度配置とCPU-GPU重畳実行を最適化し、llama.cpp比1.35倍高速化と取得単価あたり最大3.2倍のMoE推論効率を引き出すランタイム。
 
 - **2026-12 · [Latency Tolerant Integration of High-Bandwidth Flash for Capacity-Intensive LLM Inference on a Single GPU](2026-2612.17137-latency-tolerant-integration-of-high-bandwidth-flash-for-capacity-intens.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -265,10 +273,6 @@ GPUメモリに収まらないLLMを動かすため、主に**model weightやMoE
 - **2026-11 · [Fewer Expert Transfers Without Changing Routing: Expert Eviction for MoE Offloading](2026-2611.15842-fewer-expert-transfers-without-changing-routing-expert-eviction-for-moe-.md)**  
   実装：[✓](https://github.com/carbonforgeAI/moe-expert-eviction) ・ リポジトリ内被引用：0  
   OLMoE-1B-7Bの実CPU-GPU転送ハーネスでMoEオフロードの品質・速度・転送量を直接計測し、集合固定型ルーティングが必ずNLLを悪化させる一方、ルーティング無変更の最遠将来エビクションが無損失で転送を2.1分の1（42.5 tok/s）へ減らせることを実証した。
-
-- **2026-11 · [Activation-Aware Balancing of Fused CPU and GPU Expert Execution for Offline MoE Inference](2026-2611.40668-activation-aware-balancing-of-fused-cpu-and-gpu-expert-execution-for-off.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  融合CPU MoE呼び出しの屋根線コストモデルでCPUとGPU+PCIeのクリティカルパスを毎呼び出し均等化するHeteroMoEを提案し、DeepSeek-R1・Kimi-K2のオフライン推論スループットをH100で1.45〜4.40倍・A6000で1.16〜3.86倍へ高めた。
 
 - **2026-11 · [Accelerating Offloading-Based MoE Inference by Interleaving Concurrent Requests](2026-2611.04794-accelerating-offloading-based-moe-inference-by-interleaving-concurrent-r.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -587,7 +591,7 @@ GPUメモリに収まらないLLMを動かすため、主に**model weightやMoE
 ### 3年前（2024-01〜2024-12）
 
 - **2024-01 · [MoE-Infinity: Efficient MoE Inference on Personal Machines with Sparsity-Aware Expert Cache](2024-2401.14361-moe-infinity-efficient-moe-inference-on-personal-machines-with-sparsity-aware-ex.md)**  
-  実装：[✓](https://github.com/EfficientMoE/MoE-Infinity) ・ リポジトリ内被引用：124  
+  実装：[✓](https://github.com/EfficientMoE/MoE-Infinity) ・ リポジトリ内被引用：125  
   MoE-Infinityは、混合専門家モデル（Mixture of エキスパート、MoE）の重みが単一GPUのメモリに収まらない場合に、ホスト主記憶から専門家重みを転送する時間を削減する推論システムである。
 
 - **2024-02 · [Fiddler: CPU-GPU Orchestration for Fast Inference of Mixture-of-Experts Models](2024-2402.07033-fiddler-cpu-gpu-orchestration-for-fast-inference-of-mixture-of-experts-models.md)**  
@@ -595,7 +599,7 @@ GPUメモリに収まらないLLMを動かすため、主に**model weightやMoE
   混合専門家モデル（Mixture-of-Experts; MoE）は、各トークンで選ばれる専門家が少ないため計算量は疎だが、モデル全体の専門家重みをGPUメモリに収めるのは難しい。Fiddlerは、この二つの実行経路の長所を入力トークン数に応じて使い分ける推論システムである。
 
 - **2024-09 · [HybridFlow: A Flexible and Efficient RLHF Framework](2024-2409.19256-hybridflow-a-flexible-and-efficient-rlhf-framework.md)**  
-  実装：[✓](https://github.com/volcengine/verl) ・ リポジトリ内被引用：71  
+  実装：[✓](https://github.com/volcengine/verl) ・ リポジトリ内被引用：72  
   HybridFlowは、人間フィードバックによる強化学習（Reinforcement Learning from Human Feedback: RLHF）を複数の大規模言語モデルからなる分散データフローとして扱い、その制御の柔軟性と学習処理率を両立するシステムである。
 
 - **2024-11 · [HOBBIT: A Mixed Precision Expert Offloading System for Fast MoE Inference](2024-2411.01433-hobbit.md)**  
@@ -669,7 +673,7 @@ GPUメモリに収まらないLLMを動かすため、主に**model weightやMoE
   LLM in a flashは、モデル重み全体を端末の主記憶（DRAM）へ保持できない場合に、フラッシュストレージを重みの大容量置き場として利用し、トークン生成ごとに必要な重みだけを読み込む推論方式である。
 
 - **2023-12 · [Fast Inference of Mixture-of-Experts Language Models with Offloading](2023-2312.17238-fast-inference-of-mixture-of-experts-language-models-with-offloading.md)**  
-  実装：[✓](https://github.com/dvmazur/mixtral-offloading) ・ リポジトリ内被引用：105  
+  実装：[✓](https://github.com/dvmazur/mixtral-offloading) ・ リポジトリ内被引用：106  
   Mixtralの専門家重みをCPUに置き、LRUキャッシュと投機的先読みで必要な専門家だけGPUへ移して、12〜16GB級VRAMでの転送待ちを減らす。
 
 - **2023-08 · [Improving Throughput-oriented Generative Inference with CPUs](2023-91c3a657429f-improving-throughput-oriented-generative-inference-with-cpus.md)**  

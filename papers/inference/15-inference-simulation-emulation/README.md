@@ -104,6 +104,10 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
   実装：[✓](https://github.com/ByteDance-Seed/Charon) ・ リポジトリ内被引用：3  
   PyTorchモデルを計算グラフ化し並列化をグラフ変換として適用するフロントエンドと、演算子ごとに実測・予測・解析エンジンを使い分けるバックエンドで、学習と推論を統一的に演算子粒度で模擬し、予測誤差5.35パーセント未満を達成する性能シミュレータ。
 
+- **2026-05 · [Bit-Exact AI Inference Verification Without Performance Tradeoffs](2026-2606.00279-bit-exact-ai-inference-verification-without-performance-tradeoffs.md)**  
+  実装：[✓](https://github.com/NaciCankaya/hardware_rounding_error_predictor) ・ リポジトリ内被引用：3  
+  GPUの浮動小数点演算が見かけ上非決定的に見えるため、AI推論監査では従来は近似一致しか許容できず、ステガノグラフィや無申告バッチ相乗り・推論ソフト改変の余地が残っていた。本研究はビット完全な事後検証の条件とCPUエミュレーションを確立した。
+
 - **2026-02 · [Harmonia: Algorithm-Hardware Co-Design for Memory- and Compute-Efficient BFP-based LLM Inference](2026-2602.04595-harmonia-algorithm-hardware-co-design-for-memory-and-compute-efficient-b.md)**  
   実装：✓ ・ リポジトリ内被引用：3  
   LLMの推論ではモデル重みだけでなく、各層で生じる活性化と、長い入力履歴を保持する鍵・値キャッシュ（KVキャッシュ）がメモリ容量・帯域・演算器の面積を消費する。重みだけを4ビット整数へ量子化しても、活性化がFP16のままでは浮動小数点と整数の混合積和演算を処理する回路が必要になる。
@@ -119,10 +123,6 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - **2026-05 · [EVA: Accelerating LLM Decoding via an Efficient Vector Quantization Architecture](2026-2605.24144-eva-accelerating-llm-decoding-via-an-efficient-vector-quantization-archi.md)**  
   実装：[✓](https://github.com/dbw6/Eva) ・ リポジトリ内被引用：2  
   ベクトル量子化は複数重みを一つの索引にまとめるため2ビット級の圧縮品質に優れる一方、従来の実装では重み索引から符号帳の値を不規則に読み出す。
-
-- **2026-05 · [Bit-Exact AI Inference Verification Without Performance Tradeoffs](2026-2606.00279-bit-exact-ai-inference-verification-without-performance-tradeoffs.md)**  
-  実装：[✓](https://github.com/NaciCankaya/hardware_rounding_error_predictor) ・ リポジトリ内被引用：2  
-  GPUの浮動小数点演算が見かけ上非決定的に見えるため、AI推論監査では従来は近似一致しか許容できず、ステガノグラフィや無申告バッチ相乗り・推論ソフト改変の余地が残っていた。本研究はビット完全な事後検証の条件とCPUエミュレーションを確立した。
 
 - **2026-05 · [BAGEN: Are LLM Agents Budget-Aware?](2026-2606.00198-bagen-are-llm-agents-budget-aware.md)**  
   実装：✓ ・ リポジトリ内被引用：2  

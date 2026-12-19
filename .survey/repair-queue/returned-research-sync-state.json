@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "2de9230a0c9dac6ccb30523f3d3162fc9ea049eb",
+  "base_commit": "e481a86867f825245573f1015f1c9d888c33a94b",
   "last_full_scan_at": "2026-12-18T04:42:49+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -2939,11 +2939,13 @@
     "2026-2612.25579-safeserve-securing-llm-agents-via-introspective-serving.json",
     "2026-2612.25599-do-loops-count-as-reasoning-steps-on-the-nature-of-recurrence-in-pretrai.json",
     "2026-2612.25731-o-moe-oblivious-mixture-of-experts-in-confidential-llm-inference.json",
+    "2026-2612.25800-which-vllm-baseline-identity-and-version-sensitivity-in-multi-lora-servi.json",
     "2026-2612.25827-recovering-tool-caches-from-mutable-contexts-via-projection-steering.json",
     "2026-2612.25909-dspruce-shortlist-restricted-serial-correction-for-parallel-block-specul.json",
     "2026-2612.25909-dspruce-shortlist-restricted-serial-correction-for-parallel-block-speculative-decoding.json",
     "2026-2612.25912-retroinferv2-a-faster-and-more-accurate-sparse-attention-engine-via-seco.json",
     "2026-2612.25912-retroinferv2-a-faster-and-more-accurate-sparse-attention-engine-via-second-order-estimation-and-gpu-centric-fused-execution.json",
+    "2026-2612.26032-blinkagent-rethinking-on-device-vlm-inference-for-low-latency-mobile-gui.json",
     "2026-2612.26034-retree-reusing-target-scored-branches-for-training-free-speculative-deco.json",
     "2026-2612.26034-retree-reusing-target-scored-branches-for-training-free-speculative-decoding-to-accelerate-llm-inference.json",
     "2026-2612.26085-evodp-capacity-and-prefix-aware-decode-rank-scheduling-for-disaggregated-llm-serving.json",
@@ -2954,6 +2956,7 @@
     "2026-2612.26162-ocyroe-learning-and-verifying-draft-trees-for-long-horizon-speculative-d.json",
     "2026-2612.26162-ocyroe-learning-and-verifying-draft-trees-for-long-horizon-speculative-decoding.json",
     "2026-2612.26201-a-roofline-analysis-of-communication-in-distributed-llm-inference.json",
+    "2026-2612.26243-multi-head-signed-palette-attention-o-t-k-decayed-linear-sequence-mixing.json",
     "2026-2612.26350-loopflash-multi-token-self-drafting-and-history-reuse-for-looped-languag.json",
     "2026-2612.26350-loopflash-multi-token-self-drafting-and-history-reuse-for-looped-language-models.json",
     "2026-2612.26372-online-context-distillation-learning-from-a-single-forward-pass.json",
@@ -2965,33 +2968,47 @@
     "2026-2612.26616-cp-kv-sharding-breaking-the-kv-capacity-wall-in-context-parallelism-for.json",
     "2026-2612.26616-cp-kv-sharding-breaking-the-kv-capacity-wall-in-context-parallelism.json",
     "2026-2612.26652-the-calibration-forward-is-part-of-the-artifact-build-nondeterminism-and.json",
+    "2026-2612.26706-filtered-gumbel-sampling-accelerating-reproducible-token-selection-in-la.json",
     "2026-2612.26952-not-all-dot-products-are-equal-the-hidden-mma-arithmetic-design-space-dr.json",
     "2026-2612.27039-expertfetch-an-autonomous-engine-for-predictive-prefetching-and-deterministic-caching-in-llms.json",
     "2026-2612.27311-evoserve-evolving-llm-inference-serving-systems-through-recursive-self-i.json",
     "2026-2612.27335-model-compression-and-inference-acceleration-for-large-language-models-a.json",
+    "2026-2612.27517-beyond-object-centric-explanations-a-mechanistic-view-of-spatial-reasoni.json",
     "2026-2612.27520-characterizing-communication-in-distributed-large-language-model-inference.json",
+    "2026-2612.27534-isoexec-eliminating-training-inference-mismatch-in-llm-reinforcement-lea.json",
     "2026-2612.27657-phase-moe-a-co-design-to-bound-the-expert-explosion-in-block-diffusion-language-models.json",
     "2026-2612.27681-nuxs-efficient-execution-of-adaptive-compute-moes.json",
     "2026-2612.27765-append-observational-distortion-for-kv-cache-compression.json",
     "2026-2612.27785-your-cache-leaves-a-trail-prompt-leakage-through-cpu-gpu-kv-cache-manage.json",
+    "2026-2612.27830-postsim-an-operator-level-simulation-framework-for-reinforcement-learnin.json",
     "2026-2612.27978-blocs-gdn-block-level-streaming-cooperative-scheduling-gated-deltanet.json",
     "2026-2612.27979-tracking-evolving-subspaces-online-low-rank-recurrent-state.json",
     "2026-2612.27983-contention-aware-on-device-llm-inference-quality-predicted-kv-cache.json",
     "2026-2612.27994-toolkv-turning-tool-waits-into-scheduling-opportunities.json",
     "2026-2612.28002-what-tokens-per-second-hides-load-energy-and-goodput-in-llm-serving-on-a-consumer-gpu.json",
+    "2026-2612.28004-harvest-early-cool-late-thermal-aware-llm-co-serving-for-tool-calling-ag.json",
+    "2026-2612.28013-streamdelta-computing-only-what-changes-in-streaming-video-llms.json",
     "2026-2612.28038-mark-now-sweep-later-scheduling-context-edits-under-prefix-caching-in-llm-agents.json",
+    "2026-2612.28051-saki-rl-kernel-independent-sampling-time-alignment-for-aggressive-reinfo.json",
     "2026-2612.28085-closed-book-thinking-cutting-the-decoding-cost-of-long-context-reasoning-with-notes.json",
     "2026-2612.28236-routesizer-sizing-wide-expert-parallelism-from-routing-statistics-in-mixture-of-experts-inference.json",
     "2026-2612.28261-leap-zone-aware-mcts-for-llm-self-speculative-decoding.json",
     "2026-2612.28329-hiding-the-moe-all-reduce-behind-the-cpu-experts-early-reduction-for-multi-gpu-tensor-parallel-hybrid-inference.json",
     "2026-2612.28330-faithkv-diagnosing-and-mitigating-faithfulness-collapse-in-heterogeneous-kv-cache-collaboration.json",
+    "2026-2612.28346-peektok-pre-encoder-nested-tokenization-for-high-resolution-transformers.json",
     "2026-2612.28368-adawhiten-adaptive-factor-selection-for-low-rank-moe-compression.json",
+    "2026-2612.28382-worldseek-embedding-mini-196-mb-multimodal-embeddings-via-grid-native-di.json",
+    "2026-2612.28503-on-the-bias-of-sparse-attention-prefilling-where-the-question-sits-decid.json",
     "2026-2612.28608-how-hybrid-language-models-use-attention-and-recurrent-state-for-in-cont.json",
     "2026-2612.28635-a-compiler-for-position-independent-kv-cache-reuse.json",
+    "2026-2612.28716-twincore-native-exact-heterogeneous-cpu-gpu-serving-for-memory-constrain.json",
     "2026-2612.28783-lossless-but-meaningless-a-diagnostic-for-latent-communication-in-multi.json",
     "2026-2612.28848-kwen-from-post-trained-qwen-to-fixed-state-recurrence.json",
     "2026-2612.28874-dic-decoupling-gpu-initiated-communication-from-rnic-control-interfaces.json",
     "2026-2612.28884-sievetok-stateless-exact-gpu-tokenization-for-batch-and-online-workloads.json",
+    "2026-2612.28906-how-flexible-is-mixture-of-experts-routing-feasibility-complexity-and-em.json",
+    "2026-2612.28972-cov-eplb-covariance-aware-expert-parallel-load-balancing.json",
+    "2026-2612.29041-when-one-sequence-stops-stopping-semantics-and-batched-expert-computatio.json",
     "2026-2612.29155-building-agentic-inference-platforms-the-case-for-storage.json",
     "2026-2612.29390-prefix-cache-thrashing-stability-limits-and-admission-control-in-llm-age.json",
     "2026-2612.29397-evidrl-efficient-long-video-reinforcement-learning-through-cross-stage-e.json",
@@ -67589,6 +67606,159 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2612.25800": {
+      "order": [
+        "2026-12-19T17:54:31+00:00",
+        "2026-2612.25800-which-vllm-baseline-identity-and-version-sensitivity-in-multi-lora-servi.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.26032": {
+      "order": [
+        "2026-12-19T17:54:34+00:00",
+        "2026-2612.26032-blinkagent-rethinking-on-device-vlm-inference-for-low-latency-mobile-gui.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.26243": {
+      "order": [
+        "2026-12-19T17:54:37+00:00",
+        "2026-2612.26243-multi-head-signed-palette-attention-o-t-k-decayed-linear-sequence-mixing.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.26706": {
+      "order": [
+        "2026-12-19T17:54:41+00:00",
+        "2026-2612.26706-filtered-gumbel-sampling-accelerating-reproducible-token-selection-in-la.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.27517": {
+      "order": [
+        "2026-12-19T17:54:44+00:00",
+        "2026-2612.27517-beyond-object-centric-explanations-a-mechanistic-view-of-spatial-reasoni.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.27534": {
+      "order": [
+        "2026-12-19T17:54:47+00:00",
+        "2026-2612.27534-isoexec-eliminating-training-inference-mismatch-in-llm-reinforcement-lea.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.27830": {
+      "order": [
+        "2026-12-19T17:54:50+00:00",
+        "2026-2612.27830-postsim-an-operator-level-simulation-framework-for-reinforcement-learnin.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.28004": {
+      "order": [
+        "2026-12-19T17:54:53+00:00",
+        "2026-2612.28004-harvest-early-cool-late-thermal-aware-llm-co-serving-for-tool-calling-ag.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.28013": {
+      "order": [
+        "2026-12-19T17:54:56+00:00",
+        "2026-2612.28013-streamdelta-computing-only-what-changes-in-streaming-video-llms.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.28051": {
+      "order": [
+        "2026-12-19T17:54:59+00:00",
+        "2026-2612.28051-saki-rl-kernel-independent-sampling-time-alignment-for-aggressive-reinfo.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.28346": {
+      "order": [
+        "2026-12-19T17:55:02+00:00",
+        "2026-2612.28346-peektok-pre-encoder-nested-tokenization-for-high-resolution-transformers.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.28382": {
+      "order": [
+        "2026-12-19T17:55:05+00:00",
+        "2026-2612.28382-worldseek-embedding-mini-196-mb-multimodal-embeddings-via-grid-native-di.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.28503": {
+      "order": [
+        "2026-12-19T17:55:08+00:00",
+        "2026-2612.28503-on-the-bias-of-sparse-attention-prefilling-where-the-question-sits-decid.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.28716": {
+      "order": [
+        "2026-12-19T17:55:11+00:00",
+        "2026-2612.28716-twincore-native-exact-heterogeneous-cpu-gpu-serving-for-memory-constrain.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.28906": {
+      "order": [
+        "2026-12-19T17:55:14+00:00",
+        "2026-2612.28906-how-flexible-is-mixture-of-experts-routing-feasibility-complexity-and-em.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.28972": {
+      "order": [
+        "2026-12-19T17:55:17+00:00",
+        "2026-2612.28972-cov-eplb-covariance-aware-expert-parallel-load-balancing.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.29041": {
+      "order": [
+        "2026-12-19T17:55:20+00:00",
+        "2026-2612.29041-when-one-sequence-stops-stopping-semantics-and-batched-expert-computatio.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -84932,6 +85102,57 @@
     "arxiv:2412.05496": [
       "papers/inference/09-kernel-runtime-compilation/2024-2412.05496-flexattention-a-programming-model-for-generating-optimized-attention-kernels.md",
       "papers/inference/09-kernel-runtime-compilation/2024-2412.05496-flexattention-a-programming-model-for-generating-optimized-attention-kernels.md"
+    ],
+    "arxiv:2612.25800": [
+      "papers/inference/19-inference-evaluation-benchmarking/2026-2612.25800-which-vllm-baseline-identity-and-version-sensitivity-in-multi-lora-servi.md"
+    ],
+    "arxiv:2612.26032": [
+      "papers/inference/08-edge-on-device-llm-systems/2026-2612.26032-blinkagent-rethinking-on-device-vlm-inference-for-low-latency-mobile-gui.md"
+    ],
+    "arxiv:2612.26243": [
+      "papers/inference/09-kernel-runtime-compilation/2026-2612.26243-multi-head-signed-palette-attention-o-t-k-decayed-linear-sequence-mixing.md"
+    ],
+    "arxiv:2612.26706": [
+      "papers/inference/09-kernel-runtime-compilation/2026-2612.26706-filtered-gumbel-sampling-accelerating-reproducible-token-selection-in-la.md"
+    ],
+    "arxiv:2612.27517": [
+      "papers/inference/07-kv-cache-optimization-compression/2026-2612.27517-beyond-object-centric-explanations-a-mechanistic-view-of-spatial-reasoni.md"
+    ],
+    "arxiv:2612.27534": [
+      "papers/inference/09-kernel-runtime-compilation/2026-2612.27534-isoexec-eliminating-training-inference-mismatch-in-llm-reinforcement-lea.md"
+    ],
+    "arxiv:2612.27830": [
+      "papers/inference/19-inference-evaluation-benchmarking/2026-2612.27830-postsim-an-operator-level-simulation-framework-for-reinforcement-learnin.md"
+    ],
+    "arxiv:2612.28004": [
+      "papers/inference/08-edge-on-device-llm-systems/2026-2612.28004-harvest-early-cool-late-thermal-aware-llm-co-serving-for-tool-calling-ag.md"
+    ],
+    "arxiv:2612.28013": [
+      "papers/inference/19-inference-evaluation-benchmarking/2026-2612.28013-streamdelta-computing-only-what-changes-in-streaming-video-llms.md"
+    ],
+    "arxiv:2612.28051": [
+      "papers/inference/09-kernel-runtime-compilation/2026-2612.28051-saki-rl-kernel-independent-sampling-time-alignment-for-aggressive-reinfo.md"
+    ],
+    "arxiv:2612.28346": [
+      "papers/inference/02-adaptive-expert-computation-compression/2026-2612.28346-peektok-pre-encoder-nested-tokenization-for-high-resolution-transformers.md"
+    ],
+    "arxiv:2612.28382": [
+      "papers/inference/99-other-inference-systems/2026-2612.28382-worldseek-embedding-mini-196-mb-multimodal-embeddings-via-grid-native-di.md"
+    ],
+    "arxiv:2612.28503": [
+      "papers/inference/13-sparse-attention/2026-2612.28503-on-the-bias-of-sparse-attention-prefilling-where-the-question-sits-decid.md"
+    ],
+    "arxiv:2612.28716": [
+      "papers/inference/01-offload-hierarchical-memory/2026-2612.28716-twincore-native-exact-heterogeneous-cpu-gpu-serving-for-memory-constrain.md"
+    ],
+    "arxiv:2612.28906": [
+      "papers/inference/02-adaptive-expert-computation-compression/2026-2612.28906-how-flexible-is-mixture-of-experts-routing-feasibility-complexity-and-em.md"
+    ],
+    "arxiv:2612.28972": [
+      "papers/inference/12-moe-parallelism-communication/2026-2612.28972-cov-eplb-covariance-aware-expert-parallel-load-balancing.md"
+    ],
+    "arxiv:2612.29041": [
+      "papers/inference/19-inference-evaluation-benchmarking/2026-2612.29041-when-one-sequence-stops-stopping-semantics-and-batched-expert-computatio.md"
     ]
   }
 }

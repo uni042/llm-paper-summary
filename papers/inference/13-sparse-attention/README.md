@@ -23,7 +23,7 @@
 - [11-llm-serving-scheduling-disaggregation](../11-llm-serving-scheduling-disaggregation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（293本）
+## 自動生成の論文一覧（294本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/13-sparse-attention/)
 
@@ -33,11 +33,11 @@
 ### 注目：直近12か月・リポジトリ内で被引用（2026-01〜2026-12）
 
 - **2026-04 · [DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence](2026-2606.19348-deepseek-v4-towards-highly-efficient-million-token-context-intelligence.md)**  
-  実装：[✓](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro/tree/main/inference) ・ リポジトリ内被引用：139  
+  実装：[✓](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro/tree/main/inference) ・ リポジトリ内被引用：140  
   長いコンテキストのデコードでは、各生成トークンが過去の大量のKey/Valueを参照するため、KVのメモリ占有量と注意演算が制約になる。DeepSeek-V4は一様な密注意を用いず、圧縮疎注意（Compressed Sparse 注意機構、CSA）と高圧縮注意（Heavily Compressed 注意機構、HCA）を交互に配置する。
 
 - **2026-02 · [GLM-5: from Vibe Coding to Agentic Engineering](2026-2602.15763-glm-5-from-vibe-coding-to-agentic-engineering.md)**  
-  実装：[✓](https://github.com/zai-org/GLM-5) ・ リポジトリ内被引用：104  
+  実装：[✓](https://github.com/zai-org/GLM-5) ・ リポジトリ内被引用：105  
   前世代GLM-4.5の3550億/320億活性と比較すると、総容量を増やしながら毎トークンの計算増加を限定する設計である。論文は長系列の注意計算で約1.5〜2倍の削減効果を述べるが、これは全システムの要求処理率が一律2倍になるという意味ではない。
 
 - **2026-03 · [IndexCache: Accelerating Sparse Attention via Cross-Layer Index Reuse](2026-2603.12201-indexcache-cross-layer-index-reuse.md)**  
@@ -164,6 +164,10 @@
   実装：[✓](https://github.com/scitix/UlaCache) ・ リポジトリ内被引用：2  
   GPUとCPUのメモリを1つの論理アドレス空間にまとめ、複製ではなく異なるKVを置くことで有効容量を増やすKV管理システム。テンソル並列の複製も排し、共有プールの置換を並列化したLRUで処理することで、同一予算でHiSparseの最大11.4倍のKV容量と高いデコードスループットを得る。
 
+- **2026-10 · [QUILT: Rethinking Sparse-Attention Prefill through Shared Query Execution](2026-2610.11134-quilt-rethinking-sparse-attention-prefill-through-shared-query-execution.md)**  
+  実装：✓ ・ リポジトリ内被引用：2  
+  隣接クエリが重なって選ぶKVを、集合分解SCSDとパイプライン実行、カスケード共有、タイル対応処理によって一度だけ読み込んで共有し、疎注意プリフィルの重複したデータ移動と逆量子化を取り除くカーネル実行方式。
+
 - **2026-10 · [Accelerating Cross-Model LLM Inference via Attention Map Reuse](2026-2610.14688-accelerating-cross-model-llm-inference-via-attention-map-reuse.md)**  
   実装：[✓](https://github.com/PKU-DAIR/MapFlow) ・ リポジトリ内被引用：2  
   異種モデル間でKV状態ではなく注意マップを再利用する提供基盤で、線形変換と部分再計算、疎圧縮と融合カーネルにより、品質を保ちながら初回トークン遅延を15から20パーセント減らしスループットを最大25パーセント高めた。
@@ -243,10 +247,6 @@
 - **2026-10 · [Spin: Shadow Predictive Indexer for Sparse Attention](2026-2610.09025-spin-shadow-predictive-indexer-for-sparse-attention.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   過去のインデクサスコアの指数移動平均で重要ブロックを予測し、探索と層別予算で鮮度と配分を保ちながら、スパース注意のインデクサ入力自体を疎にする学習不要の方式。
-
-- **2026-10 · [QUILT: Rethinking Sparse-Attention Prefill through Shared Query Execution](2026-2610.11134-quilt-rethinking-sparse-attention-prefill-through-shared-query-execution.md)**  
-  実装：✓ ・ リポジトリ内被引用：1  
-  隣接クエリが重なって選ぶKVを、集合分解SCSDとパイプライン実行、カスケード共有、タイル対応処理によって一度だけ読み込んで共有し、疎注意プリフィルの重複したデータ移動と逆量子化を取り除くカーネル実行方式。
 
 - **2026-10 · [PageWeaver: KV-Guided Query Unions for Sparse Attention](2026-2610.11201-pageweaver-kv-guided-query-unions-for-sparse-attention.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -409,6 +409,10 @@
 - **2026-12 · [PickPack: Scaling Context Extension To Millions Of Tokens With Sparse Attention](2026-2612.01902-pickpack-scaling-context-extension-to-millions-of-tokens-with-sparse-att.md)**  
   実装：[✓](https://github.com/skylight-org/PickPack) ・ リポジトリ内被引用：0  
   相対位置を学習窓へ写すPackと、写像下のスコアで遠方キーブロックをその場で飛ばすPickを1回の注意パスで合成する、学習不要の文脈拡張。疎化が注意のエントロピー上昇を抑えて拡張精度自体を上げることを示し、400万トークン（学習窓の16倍）でも公開レシピを11.6ポイント上回る精度と最大1.2倍の高速化を両立した。
+
+- **2026-12 · [On the Bias of Sparse Attention Prefilling: Where the Question Sits Decides the Score](2026-2612.28503-on-the-bias-of-sparse-attention-prefilling-where-the-question-sits-decid.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  既存の長文脈疎注意プリフィル手法（MInference・FlexPrefill・ProxyAttn等）の実装を精査し、質問の後ろに最大4kトークンが続く配置では末尾クエリ偏重ルールにより精度が22〜68%へ急落することを実証したうえで、前半層の質問・証拠行の選択精度だけを重視し位置事前分布を持たない4クエリ単位のtop-kセレクタPLACEを提案し…
 
 - **2026-12 · [Neighbors Share Challengers: Group Screening and Rent-or-Buy Anchors for Relayed Sparse Attention Routing](2026-2612.23940-neighbors-share-challengers-group-screening-and-rent-or-buy-anchors-for-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -785,7 +789,7 @@
   Native Sparse 注意機構（NSA）は、長文脈Transformerの注意演算を、圧縮した長距離文脈、入力依存で選んだ重要ブロック、直近の局所窓という三つの枝に分ける疎注意方式である。注意カーネルは64K文脈で順伝播最大9.0倍、逆伝播最大6.0倍の実測高速化を報告する。
 
 - **2025-02 · [MoBA: Mixture of Block Attention for Long-Context LLMs](2025-2502.13189-moba.md)**  
-  実装：[✓](https://github.com/MoonshotAI/MoBA) ・ リポジトリ内被引用：147  
+  実装：[✓](https://github.com/MoonshotAI/MoBA) ・ リポジトリ内被引用：148  
   MoBAは各問い合わせが関連KVブロックを動的選択するMoE型疎注意で、1M文脈の品質を完全注意に近く保ちつつ注意層前処理を最大6.5倍高速化する。
 
 - **2025-02 · [FlexPrefill: A Context-Aware Sparse Attention Mechanism for Efficient Long-Sequence Inference](2025-2502.20766-flexprefill-a-context-aware-sparse-attention-mechanism-for-efficient-long-context-inference.md)**  
@@ -829,7 +833,7 @@
   近似レバレッジスコアで質問非依存にKVを選別し、文脈別の圧縮耐性を校正してLongBenchで完全KV相当の性能を保ちながら平均68%のKVメモリを削減する。
 
 - **2025-12 · [Kascade: A Practical Sparse Attention Method for Long-Context LLM Inference](2025-2512.16391-kascade-a-practical-sparse-attention-method-for-long-context-inference.md)**  
-  実装：[✓](https://github.com/microsoft/kascade) ・ リポジトリ内被引用：12  
+  実装：[✓](https://github.com/microsoft/kascade) ・ リポジトリ内被引用：13  
   長文脈の注意を10%だけ計算すれば理論上は大きく速くなるが、「どの10%を残すか」を毎層正確に探す処理が高い。Kascadeは、高い注意重みを持つキー集合が近接層でかなり似るという性質を利用し、少数のアンカー層だけでTop-k探索をやり直す。残りの層ではそのインデックスを再利用するため、疎化の選択費用を層間で償却できる。
 
 - **2025-10 · [NOSA: Native and Offloadable Sparse Attention](2025-2510.13602-nosa-native-and-offloadable-sparse-attention.md)**  
@@ -852,6 +856,10 @@
   実装：[✓](https://github.com/DerrickYLJ/LessIsMore) ・ リポジトリ内被引用：7  
   推論時のトークン重要度がヘッドを越えて共有される性質を使い、全ヘッド統合の選択と直近窓の固定配分で、予算2Kでも全注意並みの精度を保つ学習不要のスパース注意。
 
+- **2025-07 · [Accelerating Prefilling via Decoding-time Contribution Sparsity](2025-2507.21526-accelerating-prefilling-via-decoding-time-contribution-sparsity.md)**  
+  実装：[✓](https://aka.ms/TriangleMix) ・ リポジトリ内被引用：6  
+  TriangleMixは、長文脈言語モデルのプリフィルを高速化するために、注意スコアが大きいことと、最終的なデコード予測へ大きく寄与することは同じではないという性質を利用する。従来の動的疎注意は、注意スコアが大きそうなブロックを入力から推定し、それらだけを計算する。その層だけを単純な三角形状の静的注意へ置き換え、他の層は密注意または動的疎注意を維持する。
+
 - **2025-04 · [Hardware-aligned Hierarchical Sparse Attention for Efficient Long-term Memory Access](2025-2504.16795-hardware-aligned-hierarchical-sparse-attention-for-efficient-long-term-m.md)**  
   実装：[✓](https://github.com/ant-research/long-context-modeling) ・ リポジトリ内被引用：6  
   再帰型ニューラルネットワーク（Recurrent Neural Network; RNN）や状態空間モデル（State Space モデル; SSM）は、過去を固定次元の状態に圧縮するため、文脈が伸びても注意機構のような二乗計算や増大するKVキャッシュを必要としない。
@@ -863,10 +871,6 @@
 - **2025-08 · [TinyServe: Query-Aware Cache Selection for Efficient LLM Serving](2025-2509.12211-tinyserve-query-aware-cache-selection.md)**  
   実装：✓ ・ リポジトリ内被引用：5  
   QueryごとにKVページの関連度を軽量メタデータで推定し、必要ページだけを融合CUDAカーネルで読むことで小型LLMサービングの復号とメモリ移動を削減する。
-
-- **2025-07 · [Accelerating Prefilling via Decoding-time Contribution Sparsity](2025-2507.21526-accelerating-prefilling-via-decoding-time-contribution-sparsity.md)**  
-  実装：[✓](https://aka.ms/TriangleMix) ・ リポジトリ内被引用：5  
-  TriangleMixは、長文脈言語モデルのプリフィルを高速化するために、注意スコアが大きいことと、最終的なデコード予測へ大きく寄与することは同じではないという性質を利用する。従来の動的疎注意は、注意スコアが大きそうなブロックを入力から推定し、それらだけを計算する。その層だけを単純な三角形状の静的注意へ置き換え、他の層は密注意または動的疎注意を維持する。
 
 - **2025-02 · [InfiniteHiP: Extending Language Model Context Up to 3 Million Tokens on a Single GPU](2025-2502.08910-infinitehip-extending-language-model-context-up-to-3-million-tokens-on-a.md)**  
   実装：✓ ・ リポジトリ内被引用：5  
@@ -1047,7 +1051,7 @@
   本方式はこの選択費用に注目し、同一デコードステップの連続する層では注意スコア上位のトークン位置が大きく重なるという空間的一貫性を利用する。
 
 - **2024-06 · [SampleAttention: Near-Lossless Acceleration of Long Context LLM Inference with Adaptive Structured Sparse Attention](2024-2406.15486-sampleattention-near-lossless-acceleration-of-long-context-llm-inference.md)**  
-  実装：✓ ・ リポジトリ内被引用：26  
+  実装：✓ ・ リポジトリ内被引用：27  
   SampleAttentionは、長い入力文脈を持つ大規模言語モデル（Large Language モデル、LLM）の事前計算（プリフィル）を高速化するため、注意（注意機構）行列の重要な位置だけを実行時に選ぶ構造化疎注意方式である。
 
 - **2024-10 · [ZipVL: Accelerating Vision-Language Models Through Dynamic Token Sparsity](2024-2410.08584-zipvl-accelerating-vision-language-models-through-dynamic-token-sparsity.md)**  

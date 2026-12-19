@@ -24,7 +24,7 @@ MoEの専門家並列、テンソル並列との混成、all-to-all通信、専�
 - [02-adaptive-expert-computation-compression](../02-adaptive-expert-computation-compression/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（104本）
+## 自動生成の論文一覧（105本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/12-moe-parallelism-communication/)
 
@@ -53,6 +53,14 @@ MoEの専門家並列、テンソル並列との混成、all-to-all通信、専�
   実装：✓ ・ リポジトリ内被引用：4  
   注意とMoE-FFNの演算・通信を別GPU群へ分離する価値を、負荷・モデル・SLO・ネットワークを横断して設計空間探索する。
 
+- **2026-11 · [One-Sided Expert-Parallel All-to-All for Mixture-of-Experts Inference over NVLink](2026-2611.13188-one-sided-expert-parallel-all-to-all-for-mixture-of-experts-inference-ov.md)**  
+  実装：[✓](https://docs.flashinfer.ai/generated/flashinfer.moe_ep.NVLinkOneSidedAlltoAll.html) ・ リポジトリ内被引用：3  
+  メタデータ交換なしにトークンを送信先のランク-majorバッファへ直接書き込む一方向EP 全対全。DeepEP比で通信1.2〜3.0倍、MoE層で最大2.4倍速く、融合型MegaMoEにもデコード規模のバッチでは勝つ。同期は小バッチ向けSentinelと大バッチ向けFenceの2方式。
+
+- **2026-08 · [TEMPO: Makespan-Aware Expert-Parallel Load Balancing Across Memory- and Compute-Bound Regimes](2026-2608.13057-tempo-makespan-aware-expert-parallel-load-balancing-across-memory-and-co.md)**  
+  実装：✓ ・ リポジトリ内被引用：3  
+  エキスパートの時間が平坦領域と線形領域の最大値で決まることを実測し、トークン数でも起動数でもなく最遅装置の時間そのものを最小化する配送で、混合領域の無駄な分割と偏りを同時に避けた負荷分散方式。
+
 - **2026-07 · [Mixture-of-Experts Serving](2026-2607.17880-mixture-of-experts-serving-online-algorithms.md)**  
   実装：✓ ・ リポジトリ内被引用：3  
   本研究は時間変動する専門家需要へのGPU割当をサービス遅延と再構成費のオンライン最適化として定式化し、分数解の丸め・貪欲更新で再配置コストを抑える理論保証を示す。
@@ -61,21 +69,29 @@ MoEの専門家並列、テンソル並列との混成、all-to-all通信、専�
   実装：[✓](https://github.com/kvcache-ai/Mooncake) ・ リポジトリ内被引用：3  
   専門家並列の部分ランク障害を、通信相手・専門家被覆・CUDAグラフ可視経路の個別修復で全体再起動なしに復旧するEEPを提案する。
 
-- **2026-11 · [One-Sided Expert-Parallel All-to-All for Mixture-of-Experts Inference over NVLink](2026-2611.13188-one-sided-expert-parallel-all-to-all-for-mixture-of-experts-inference-ov.md)**  
-  実装：[✓](https://docs.flashinfer.ai/generated/flashinfer.moe_ep.NVLinkOneSidedAlltoAll.html) ・ リポジトリ内被引用：2  
-  メタデータ交換なしにトークンを送信先のランク-majorバッファへ直接書き込む一方向EP 全対全。DeepEP比で通信1.2〜3.0倍、MoE層で最大2.4倍速く、融合型MegaMoEにもデコード規模のバッチでは勝つ。同期は小バッチ向けSentinelと大バッチ向けFenceの2方式。
+- **2026-12 · [Alcor: CPU-Assisted Hot-Expert Load Balancing for Distributed MoE Inference](2026-2612.16088-alcor-cpu-assisted-hot-expert-load-balancing-for-distributed-moe-inferen.md)**  
+  実装：✓ ・ リポジトリ内被引用：2  
+  分散MoEデコードにおいてEPディスパッチ前に過負荷なホットエキスパート分岐をノード内CPUへ迂回させ、グラフ再実行を維持した並列実行で32 GPU時の最混雑ランク負荷を最大20.3%減らしスループットを最大13.7%向上させたAlcorを提案した。
+
+- **2026-11 · [A Per-Step Load-Balancing Engine for Expert-Parallel MoE Serving](2026-2611.11402-a-per-step-load-balancing-engine-for-expert-parallel-moe-serving.md)**  
+  実装：✓ ・ リポジトリ内被引用：2  
+  MoEのエキスパート並列提供でステップごとに変わる負荷偏りを、線形計画ではなく負荷差の半分を整数で移す双方向緩和を数パス回して毎ステップ追い直すことで、厳密解法が起動できない64GPU規模でも最適分割の99.5%前後の実効利用率を保ち、静的配置から最大37.3ポイント回復した。
 
 - **2026-10 · [GPU-Initiated Communication: Dissecting Down to the Bone](2026-2610.01380-gpu-initiated-communication-dissecting-down-to-the-bone.md)**  
   実装：[✓](https://github.com/ParCoreLab/Dissecting-GPU-Communication-Experiments) ・ リポジトリ内被引用：2  
   GPU起動RDMAとCPUプロキシの最小実装 mini-gda / mini-proxy を導入してNVSHMEMやNCCL GIN、DeepEP等をH100/H200/B200/GB200上で機構分解し、発行遅延（最小0.70µs vs ライブラリ最大5.31µs）、キュー共有による桁違いの遅延悪化、ブロック常駐率低下…
 
+- **2026-09 · [MegaFlux: Skew-Resilient MoE Megakernels via Pipelined Expert Replication](2026-2610.00671-megaflux-skew-resilient-moe-megakernels-via-pipelined-expert-replication.md)**  
+  実装：✓ ・ リポジトリ内被引用：2  
+  ルーティングの偏りで生じるGPUの足引っ張りを、専門家の複製配置とトークンブロック割当てを実行時に計画し、複製の重み転送と勾配集約をメガカーネル内部で計算と重ねることで解消し、固定配置比で順方向1.45倍、逆方向1.28倍の幾何平均高速化を得た。
+
 - **2026-09 · [Efficient Expert-Parallel Communication on PCIe-Connected Consumer GPUs](2026-2609.40093-efficient-expert-parallel-communication-on-pcie-connected-consumer-gpus.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
   PCIe接続のコンシューマGPU向けに、中継を消す一段階の集合通信とDMA転送と軽い同期で専門家並列通信を再設計し、送出でNCCL比平均2.00倍、エンドツーエンドで最大1.66倍を達成する手法。
 
-- **2026-08 · [TEMPO: Makespan-Aware Expert-Parallel Load Balancing Across Memory- and Compute-Bound Regimes](2026-2608.13057-tempo-makespan-aware-expert-parallel-load-balancing-across-memory-and-co.md)**  
-  実装：✓ ・ リポジトリ内被引用：2  
-  エキスパートの時間が平坦領域と線形領域の最大値で決まることを実測し、トークン数でも起動数でもなく最遅装置の時間そのものを最小化する配送で、混合領域の無駄な分割と偏りを同時に避けた負荷分散方式。
+- **2026-08 · [EasyBalance: Cross-Layer Load Balancing in Distributed MoE Inference](2026-2608.07964-easybalance-cross-layer-load-balancing-in-distributed-moe-inference.md)**  
+  実装：[✓](https://github.com/yize-wu/EasyInfra) ・ リポジトリ内被引用：2  
+  EasyBalanceが対象とするのは、混合専門家モデル（Mixture-of-Experts; MoE）の専門家並列（専門家 parallelism; EP）推論で、GPU間に配った専門家の処理量が入力ごとに偏る問題である。各バッチ内の層順序は保持するため、専門家選択やモデルの数値演算を近似する方式ではない。
 
 - **2026-07 · [OrderMoE: An expert similarity driven distributed edge MoE inference](2026-2607.17154-ordermoe-expert-similarity-distributed-edge.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
@@ -89,33 +105,33 @@ MoEの専門家並列、テンソル並列との混成、all-to-all通信、専�
   実装：✓ ・ リポジトリ内被引用：2  
   プリフィル時の専門家活性から似た要求を小バッチ化し、要求群で共発火する専門家を同じノードへ置くことで、マルチノードMoEの全対全通信を削減する。
 
+- **2026-04 · [ReaLB: Real-Time Load Balancing for Multimodal MoE Inference](2026-2604.19503-realb-real-time-load-balancing-for-multimodal-moe-inference.md)**  
+  実装：✓ ・ リポジトリ内被引用：2  
+  予測で専門家を動かす代わりに、現在の経路で過負荷かつ視覚偏重なランクの計算だけをその場で低精度化し、変換費用を通信へ隠すことで、多モダルMoEの遅延を1.10倍から1.32倍速くした実時間負荷調整方式。
+
 - **2026-04 · [DWDP: Distributed Weight Data Parallelism for High-Performance LLM Inference on NVL72](2026-2604.01621-dwdp-distributed-weight-data-parallelism.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
   DWDPは注意重みを各GPUへ複製し、MoE専門家重みだけをNVLinkドメイン内で分散する。必要重みを非同期先読みして全対全通信とGPU間同期を減らす。
 
-- **2026-12 · [Alcor: CPU-Assisted Hot-Expert Load Balancing for Distributed MoE Inference](2026-2612.16088-alcor-cpu-assisted-hot-expert-load-balancing-for-distributed-moe-inferen.md)**  
+- **2026-12 · [Dual-Column Tensor Parallelism for MoE Inference](2026-2612.16928-dual-column-tensor-parallelism-for-moe-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
-  分散MoEデコードにおいてEPディスパッチ前に過負荷なホットエキスパート分岐をノード内CPUへ迂回させ、グラフ再実行を維持した並列実行で32 GPU時の最混雑ランク負荷を最大20.3%減らしスループットを最大13.7%向上させたAlcorを提案した。
+  MoE層の2つの射影（FC1とFC2）の双方を出力（列）次元に沿って分割し、ダウン射影の縮約次元 $I$ を削らず高効率GEMMを保ちつつ主要な全集約通信をFC1・FC2計算の狭間へ逃がして完全重複させる「二重列テンソル並列（DualCol TP）」を提案し、8基のNVIDIA Blackwell上でMoE層をEP比1.4倍・従来TP比2.0倍…
 
 - **2026-11 · [vExpert: Virtualizing Expert Storage for Adaptive Load Balancing in Distributed MoE Inference](2026-2611.06057-vexpert-virtualizing-expert-storage-for-adaptive-load-balancing-in-distr.md)**  
   実装：[✓](https://github.com/Flying-Cloud/vExpert) ・ リポジトリ内被引用：1  
   ホストDRAMに全エキスパートを冗長配置し、性能モデルに基づく割当てで仮想エキスパートをGPUへ先読みすることで、DeepSeek-V3.1の負荷バランス比を0.49から0.76へ改善しスループットを最大28.4%高めた分散MoE推論の研究。
 
+- **2026-11 · [RankCast: Phase-Aware Rank Balancing in MoE Serving](2026-2611.33542-rankcast-phase-aware-rank-balancing-in-moe-serving.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  プリフィルではランク価格でトークン割り当てを寄せ、デコードでは忙しいランクのエキスパートを閉じることで、フェーズごとに違うMoEのランク負荷ピークを上位エキスパート保護の統一制約で下げ、プリフィル最大19パーセント高速化とデコード最大10パーセント短縮を品質低下1ポイント未満で実機示したMoEサービング方式。
+
 - **2026-11 · [OverlapAdvisor: Modeling and Adapting Computation-Communication Overlap for Distributed MoE Serving](2026-2611.11857-overlapadvisor-modeling-and-adapting-computation-communication-overlap-f.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   2粒度重畳モデルとべき乗則効率fittingで多様なMoE EP戦略を統一予測するOverlapAdvisorを提案し、SGLang/vLLM上で起動時66 μs・プロファイル不要の最速戦略選択（カーネル最大1.59倍・E2E最大31.72%向上）と既存手法の粒度改良を実現した。
 
-- **2026-11 · [A Per-Step Load-Balancing Engine for Expert-Parallel MoE Serving](2026-2611.11402-a-per-step-load-balancing-engine-for-expert-parallel-moe-serving.md)**  
+- **2026-10 · [INC-MoE: Overlapping In-Network Collectives and Expert Computation for Expert-Parallel Mixture-of-Experts Inference](2026-2610.36339-inc-moe-overlapping-in-network-collectives-and-expert-computation-for-ex.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
-  MoEのエキスパート並列提供でステップごとに変わる負荷偏りを、線形計画ではなく負荷差の半分を整数で移す双方向緩和を数パス回して毎ステップ追い直すことで、厳密解法が起動できない64GPU規模でも最適分割の99.5%前後の実効利用率を保ち、静的配置から最大37.3ポイント回復した。
-
-- **2026-09 · [MegaFlux: Skew-Resilient MoE Megakernels via Pipelined Expert Replication](2026-2610.00671-megaflux-skew-resilient-moe-megakernels-via-pipelined-expert-replication.md)**  
-  実装：✓ ・ リポジトリ内被引用：1  
-  ルーティングの偏りで生じるGPUの足引っ張りを、専門家の複製配置とトークンブロック割当てを実行時に計画し、複製の重み転送と勾配集約をメガカーネル内部で計算と重ねることで解消し、固定配置比で順方向1.45倍、逆方向1.28倍の幾何平均高速化を得た。
-
-- **2026-08 · [EasyBalance: Cross-Layer Load Balancing in Distributed MoE Inference](2026-2608.07964-easybalance-cross-layer-load-balancing-in-distributed-moe-inference.md)**  
-  実装：[✓](https://github.com/yize-wu/EasyInfra) ・ リポジトリ内被引用：1  
-  EasyBalanceが対象とするのは、混合専門家モデル（Mixture-of-Experts; MoE）の専門家並列（専門家 parallelism; EP）推論で、GPU間に配った専門家の処理量が入力ごとに偏る問題である。各バッチ内の層順序は保持するため、専門家選択やモデルの数値演算を近似する方式ではない。
+  MoEのディスパッチとコンバインをスイッチ内の集合通信へ移し、トークンのバンド単位で二つの集合通信と専門家計算を1カーネル内で重ねることで、ノード間エキスパート並列の通信律速を解く推論方式。
 
 - **2026-06 · [Director: Accelerating Distributed MoE Serving via Online Proactive Expert Placement](2026-2607.08782-director-online-proactive-expert-placement.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -137,10 +153,6 @@ MoEの専門家並列、テンソル並列との混成、all-to-all通信、専�
   実装：✓ ・ リポジトリ内被引用：1  
   MoE推論の通信・計算・重畳・総所有コストを横断モデル化し、高価なスケールアップ網より3Dフルメッシュ等のスイッチレス網と適度な帯域の方が単位費用当たり性能で優れる条件を体系化した研究。
 
-- **2026-04 · [ReaLB: Real-Time Load Balancing for Multimodal MoE Inference](2026-2604.19503-realb-real-time-load-balancing-for-multimodal-moe-inference.md)**  
-  実装：✓ ・ リポジトリ内被引用：1  
-  予測で専門家を動かす代わりに、現在の経路で過負荷かつ視覚偏重なランクの計算だけをその場で低精度化し、変換費用を通信へ隠すことで、多モダルMoEの遅延を1.10倍から1.32倍速くした実時間負荷調整方式。
-
 - **2026-03 · [Expert Streaming: Accelerating Low-Batch MoE Inference via Multi-chiplet Architecture and Dynamic Expert Trajectory Scheduling](2026-2603.27624-expert-streaming-multichiplet-dynamic-trajectories.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   エキスパートストリーミングは専門家重みをチップレット間の細粒度マイクロスライスへ分け、高負荷・低負荷専門家を組み合わせてDDR読込、チップレット転送、計算を重ね、オンチップ容量不足を緩和する。
@@ -159,13 +171,13 @@ MoEの専門家並列、テンソル並列との混成、all-to-all通信、専�
   実装：[✓](https://github.com/weidotwisc/moe_inference_verify_microbench) ・ リポジトリ内被引用：0  
   人間設計の9個のマイクロベンチマーク（C1–C9）とVerus契約・構成定理によってAI生成コードの信頼性を担保し、nano-vLLM上のQwen3-30B-A3B推論において完全性・非重複・データ競合／デッドロック不在を機械検証しつつ…
 
-- **2026-12 · [Dual-Column Tensor Parallelism for MoE Inference](2026-2612.16928-dual-column-tensor-parallelism-for-moe-inference.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  MoE層の2つの射影（FC1とFC2）の双方を出力（列）次元に沿って分割し、ダウン射影の縮約次元 $I$ を削らず高効率GEMMを保ちつつ主要な全集約通信をFC1・FC2計算の狭間へ逃がして完全重複させる「二重列テンソル並列（DualCol TP）」を提案し、8基のNVIDIA Blackwell上でMoE層をEP比1.4倍・従来TP比2.0倍…
-
 - **2026-12 · [DIC: Decoupling GPU-Initiated Communication from RNIC Control Interfaces](2026-2612.28874-dic-decoupling-gpu-initiated-communication-from-rnic-control-interfaces.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   混合エキスパート推論の細粒度転送で、GPU側はメモリハンドル・オフセット・長さ・同期動作だけを64バイト記述子へ書いて公開し、RNIC内の実行器が事前設置された文脈から作業キュー要素を生成して既存エンジンへ渡すことで、ホストプロキシのコア占有とベンダー固有形式のGPU側への埋め込みを同時に避ける方式を、FPGA製カードとDeepEP評価で示した論文。
+
+- **2026-12 · [Cov-EPLB: Covariance-Aware Expert Parallel Load Balancing](2026-2612.28972-cov-eplb-covariance-aware-expert-parallel-load-balancing.md)**  
+  実装：[✓](https://github.com/vllm-project/vllm/pull/71797) ・ リポジトリ内被引用：0  
+  Cov-EPLBは、MoEのエキスパート並列で同期遅延を生む2次的なステップ間共活性化分散を抑えるため、ロード時に全層ルーター重みの共通部分空間から共活性化相関を予測してエキスパートを別GPUへ分散配置し、実行時にはタイルコストに基づくO(E^2)グラム行列と雑音閾値付きペア交換で動的再均衡することで…
 
 - **2026-12 · [A Roofline Analysis of Communication in Distributed LLM Inference](2026-2612.26201-a-roofline-analysis-of-communication-in-distributed-llm-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -174,10 +186,6 @@ MoEの専門家並列、テンソル並列との混成、all-to-all通信、専�
 - **2026-11 · [Workload-Static Optical Circuit Switching For Scalable LLM Inference Decode](2026-2611.05104-workload-static-optical-circuit-switching-for-scalable-llm-inference-dec.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   デコードの通信構造がデプロイメントごとに固定であることを利用し、回線を設定しっぱなしにするワークロード静的光回線スイッチを、並列化とコレクティブスケジュールの共同設計とともに提案。エミュレーション評価で、EPSファブリック比で対話性を最大65%、エネルギー効率を最大119%改善した。
-
-- **2026-11 · [RankCast: Phase-Aware Rank Balancing in MoE Serving](2026-2611.33542-rankcast-phase-aware-rank-balancing-in-moe-serving.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  プリフィルではランク価格でトークン割り当てを寄せ、デコードでは忙しいランクのエキスパートを閉じることで、フェーズごとに違うMoEのランク負荷ピークを上位エキスパート保護の統一制約で下げ、プリフィル最大19パーセント高速化とデコード最大10パーセント短縮を品質低下1ポイント未満で実機示したMoEサービング方式。
 
 - **2026-11 · [Inference-Aware Congestion Control for Distributed MoE Inference](2026-2611.32083-inference-aware-congestion-control-for-distributed-moe-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -198,10 +206,6 @@ MoEの専門家並列、テンソル並列との混成、all-to-all通信、専�
 - **2026-10 · [RankLane: Efficient MoE Prefill on Accelerators with Ranked Expert Capacities](2026-2611.00421-ranklane-efficient-moe-prefill-on-accelerators-with-ranked-expert-capaci.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   静的計画型アクセラレータにおいて各専門家の現チャンク負荷ランクに応じて固定容量レーンを動的に割り当て、デバイス・コア局所集約と超過時再実行を組み合わせてMoEプリフィルのパディングと通信を削る。
-
-- **2026-10 · [INC-MoE: Overlapping In-Network Collectives and Expert Computation for Expert-Parallel Mixture-of-Experts Inference](2026-2610.36339-inc-moe-overlapping-in-network-collectives-and-expert-computation-for-ex.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  MoEのディスパッチとコンバインをスイッチ内の集合通信へ移し、トークンのバンド単位で二つの集合通信と専門家計算を1カーネル内で重ねることで、ノード間エキスパート並列の通信律速を解く推論方式。
 
 - **2026-10 · [FastEEP: Fast Intra-Instance Elastic Scaling for Expert-Parallel MoE Serving](2026-2610.18451-fasteep-fast-intra-instance-elastic-scaling-for-expert-parallel-moe-serv.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -322,7 +326,7 @@ MoEの専門家並列、テンソル並列との混成、all-to-all通信、専�
   NCCL 2.28へGPUカーネルからRDMAを直接起動できるGINを追加し、直接GPU→NICとCPU代理を同一APIで切替。DeepEPのMoE通信をNVSHMEM相当の性能でNCCLへ統合する。
 
 - **2025-03 · [Capacity-Aware Inference: Mitigating the Straggler Effect in Mixture of Experts](2025-2503.05066-capacity-aware-inference-mitigating-the-straggler-effect-in-mixture-of-experts.md)**  
-  実装：[✓](https://github.com/CASE-Lab-UMD/Capacity-Aware-MoE) ・ リポジトリ内被引用：12  
+  実装：[✓](https://github.com/CASE-Lab-UMD/Capacity-Aware-MoE) ・ リポジトリ内被引用：13  
   専門家並列（専門家 Parallelism; EP）では、平均トークン数が同じでも一部専門家に負荷が集中すると、その専門家を担当するGPUが同期点を支配する。Capacity-Aware Inferenceは各専門家へ容量上限を設け、低ゲートスコアの超過トークンを落とすか、同一GPU上の追加候補専門家へ逃がすことでこのストラグラー効果を抑える。
 
 - **2025-09 · [GRACE-MoE: Grouping and Replication with Locality-Aware Routing for Efficient Distributed MoE Inference](2025-2509.25041-grace-moe-grouping-and-replication-with-locality-aware-routing-for-efficient-distributed-moe-inference.md)**  
@@ -330,7 +334,7 @@ MoEの専門家並列、テンソル並列との混成、all-to-all通信、専�
   共活性に基づく階層専門家配置、動的複製、局所性・負荷認識ルーティング、階層疎通信を組み合わせ、分散MoE推論を最大4.66倍高速化するGRACE-MoE。
 
 - **2025-12 · [Efficient MoE Serving in the Memory-Bound Regime: Balance Activated Experts, Not Tokens](2025-2512.09277-efficient-moe-serving-in-the-memory-bound-regime-balance-activated-exper.md)**  
-  実装：✓ ・ リポジトリ内被引用：9  
+  実装：✓ ・ リポジトリ内被引用：10  
   混合専門家モデル（Mixture-of-Experts; MoE）を複数GPUへ載せる専門家並列（専門家 Parallelism; EP）では、人気専門家の複製を作り、各GPUへ配置し、同じ専門家を選んだトークンを複製間へ振り分ける。
 
 - **2025-10 · [Collective Communication for 100k+ GPUs](2025-2510.20171-collective-communication-for-100k-gpus.md)**  
@@ -381,13 +385,13 @@ MoEの専門家並列、テンソル並列との混成、all-to-all通信、専�
   実装：✓ ・ リポジトリ内被引用：2  
   集合通信のデータを任意ビット幅で量子化して送る通信方式。ビット分割で不規則なビット幅を扱い、スパイク保存で外れ値を残して2ビット化の崩壊を防ぐ。PCIeノードでは階層通信のパイプライン化も併用する。
 
+- **2025-12 · [RepetitionCurse: Measuring and Understanding Router Imbalance in Mixture-of-Experts LLMs under DoS Stress](2025-2512.23995-repetitioncurse-measuring-and-understanding-router-imbalance-in-mixture-.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  本研究の貢献は、新しいMoEルータを学習することではなく、既存の推論実装における負荷集中の発生条件、サービス品質への波及、専門家配置の防御効果の限界を測ることである。
+
 - **2025-11 · [DMA-Latte: Expanding the Reach of DMA Offloads to Latency-bound ML Communication](2025-2511.06605-dma-latte-expanding-the-reach-of-dma-offloads-to-latency-bound-ml-commun.md)**  
   実装：[✓](https://github.com/AMDResearch/AMD-DMA-Latte) ・ リポジトリ内被引用：1  
   DMA-Latteは、AMD Instinct MI300Xの既存DMAハードウェアに備わる放送（broadcast）、交換（swap）、同一エンジンでの連続コピー（back-to-back copy）、依存条件付き事前発行（prelaunch）を組み合わせ、小粒度転送の非データ移動費用を削減する方式である。
-
-- **2025-12 · [RepetitionCurse: Measuring and Understanding Router Imbalance in Mixture-of-Experts LLMs under DoS Stress](2025-2512.23995-repetitioncurse-measuring-and-understanding-router-imbalance-in-mixture-.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  本研究の貢献は、新しいMoEルータを学習することではなく、既存の推論実装における負荷集中の発生条件、サービス品質への波及、専門家配置の防御効果の限界を測ることである。
 
 - **2025-11 · [PipeDiT: Accelerating Diffusion Transformers in Video Generation with Task Pipelining and Model Decoupling](2025-2511.12056-pipedit-accelerating-diffusion-transformers-in-video-generation-with-tas.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

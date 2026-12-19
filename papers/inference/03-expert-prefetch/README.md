@@ -50,6 +50,10 @@ MoEで次に使われるexpertを**routing結果が確定する前に予測し�
   実装：✓ ・ リポジトリ内被引用：2  
   FIRM-MoEは、専門家混合（Mixture-of-Experts、MoE）型の大規模言語モデルをGPUメモリの小さい端末で推論するとき、CPUからGPUへ専門家重みを運ぶ待ち時間を削減する仕組みである。従来の専門家先読みは、将来選択される専門家を予測して重み全体を先に転送する。
 
+- **2026-10 · [PDScope: Breaking the Prefill-Decode Seesaw for Memory-Bound MoE Inference](2026-2610.39216-pdscope-breaking-the-prefill-decode-seesaw-for-memory-bound-moe-inferenc.md)**  
+  実装：[✓](https://github.com/nezha-Anonymous/PDScope) ・ リポジトリ内被引用：1  
+  専門家の転送をめぐる入力処理と生成の板挟みを、段階別の予測・層をまたぐ計画・静的な実行の三層で解き、主流モデルで入力処理を最大十・三倍、生成を最大六・一倍速くし、次層予測の当たり率も九割超を示した。
+
 - **2026-10 · [DeepInfer-Mac: Running a 750B-Class MoE on a 24 GB Laptop](2026-2610.36564-deepinfer-mac-running-a-750b-class-moe-on-a-24-gb-laptop.md)**  
   実装：[✓](https://github.com/haoruilee/DeepInfer-Mac) ・ リポジトリ内被引用：1  
   750B級MoEの作業集合だけを24GBメモリに置き、専門家をSSDからGPUバッファへ直接読む実行系で、毎秒0.21から0.72トークンの生成と先行読みによる21.0パーセントの改善を実測した事例研究。
@@ -63,10 +67,6 @@ MoEで次に使われるexpertを**routing結果が確定する前に予測し�
 - **2026-12 · [PACER: Accelerating Mixture-of-Experts LLM Inference on High Bandwidth Flash Memory via Resource-Aware Expert Prefetching and Caching](2026-2612.02987-pacer-accelerating-mixture-of-experts-llm-inference-on-high-bandwidth-fl.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   HBF搭載GPUでのMoE推論に向け、空きHBM帯域・KV残余容量・節約リード数に応じた資源認識プリフェッチとヒント保護キャッシュ置換をハード・ソフト協調実装し、FLINT比1.46倍高速化と3.54倍長寿命化を実現。
-
-- **2026-10 · [PDScope: Breaking the Prefill-Decode Seesaw for Memory-Bound MoE Inference](2026-2610.39216-pdscope-breaking-the-prefill-decode-seesaw-for-memory-bound-moe-inferenc.md)**  
-  実装：[✓](https://github.com/nezha-Anonymous/PDScope) ・ リポジトリ内被引用：0  
-  専門家の転送をめぐる入力処理と生成の板挟みを、段階別の予測・層をまたぐ計画・静的な実行の三層で解き、主流モデルで入力処理を最大十・三倍、生成を最大六・一倍速くし、次層予測の当たり率も九割超を示した。
 
 ### 2年前（2025-01〜2025-12）
 
@@ -93,7 +93,7 @@ MoEで次に使われるexpertを**routing結果が確定する前に予測し�
 ### 3年前（2024-01〜2024-12）
 
 - **2024-10 · [ProMoE: Fast MoE-based LLM Serving using Proactive Caching](2024-2410.22134-promoe-fast-moe-based-llm-serving-using-proactive-caching.md)**  
-  実装：[✓](https://github.com/promoe-opensource/promoe) ・ リポジトリ内被引用：58  
+  実装：[✓](https://github.com/promoe-opensource/promoe) ・ リポジトリ内被引用：59  
   ProMoEは数層先のルーティングから必要な専門家を予測し、CPUからGPUへ分割転送する。誤予測を止め、到着済みから実行して、重み転送待ちを計算の裏に隠す。
 
 - **2024-12 · [DAOP: Data-Aware Offloading and Predictive Pre-Calculation for Efficient MoE Inference](2024-2501.10375-daop-data-aware-offloading-and-predictive-pre-calculation-for-efficient-moe-infe.md)**  

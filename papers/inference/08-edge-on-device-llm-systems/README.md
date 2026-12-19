@@ -3,7 +3,7 @@
 スマートフォン、個人PC、edge deviceなど、**VRAM・RAM・memory bandwidth・電力に厳しい制約がある環境でLLMを実行する**ためのsystem研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（213本）
+## 自動生成の論文一覧（215本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/08-edge-on-device-llm-systems/)
 
@@ -64,6 +64,10 @@
   実装：✓ ・ リポジトリ内被引用：2  
   投機的復号の複数トークン窓でエキスパート再利用・フラッシュ連続読出し・NPU計算との移動重畳を行い、30B級MoEのスマホ推論を平均4.83倍高速化する。
 
+- **2026-06 · [EnerInfer: Energy-Aware On-Device LLM Inference](2026-2606.23001-enerinfer-energy-aware-on-device-llm-inference.md)**  
+  実装：✓ ・ リポジトリ内被引用：2  
+  NPU・DDR周波数をモデル構造予測と熱制御で動的調整し、生成速度のQoEを守りながら端末内LLMの復号エネルギー効率を最大65%改善。
+
 - **2026-06 · [Efficient On-Device Diffusion LLM Inference with Mobile NPU](2026-2606.13740-llada-cpp-mobile-npu-diffusion-llm-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
   スマートフォンNPU向けに多ブロック投機復号、CPU側の疎な改訂、NPU可視メモリの交換最適化を統合し、LLaDA-8Bを接頭辞KV再利用付きCPU基準比17～42倍高速化する。
@@ -75,6 +79,10 @@
 - **2026-10 · [BitLLM: Efficient Low-Bit, Conversion-Hiding LLM Decoding on Mobile GPUs](2026-2611.00547-bitllm-efficient-low-bit-conversion-hiding-llm-decoding-on-mobile-gpus.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   モバイルGPU特有の2次元テクスチャメモリと低ビットALU制約に対し、レイアウト効率代理指標に基づくKVキャッシュの追記型セグメント切替、RGBAレーン整合パッキング、および逆量子化を後段へ隠蔽する整数パイプラインを統合し、既存エンジン比最大1.78倍の高速化と長文脈時の階段状遅延スパイク解消を実証した。
+
+- **2026-09 · [ThermE: Predictive Management of Shared Thermal Headroom for Sustained LLM Inference on Thermally Constrained Edge SoCs](2026-2610.00267-therme-predictive-management-of-shared-thermal-headroom-for-sustained-ll.md)**  
+  実装：[✓](https://anonymous.4open.science/r/ThermE-codebase-D37B/) ・ リポジトリ内被引用：1  
+  候補操作の発熱を事前に見積もり、熱余裕を予測して周波数設定とトークン上限を不確実さ込みで選ぶことで、共有冷却のエッジSoC上でvLLM比で最初のトークンまでの時間を40.55パーセント減らし、品質目標違反率を5.70パーセントまで下げた実行系の研究。
 
 - **2026-09 · [PELM: Power Efficient On-Device LLM Inference with Speculative Decoding and Dynamic Voltage Frequency Scaling](2026-2609.09662-pelm-speculative-decoding-dvfs.md)**  
   実装：[✓](https://github.com/imec-nu/PELM) ・ リポジトリ内被引用：1  
@@ -111,10 +119,6 @@
 - **2026-06 · [Multi-Objective Structured Pruning of LLMs for Latency and Model Size Optimization](2026-2607.22583-multi-objective-structured-pruning-of-llms-for-latency-and-model-size-op.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   層単位の除去を性能損失と実測遅延の多目的進化探索で決め、残りの刈り込み予算を並列ベイズ最適化で層ごとに配分する2段階の構造化枝刈りで、同率の既存手法より精度を保ちながらA100とJetson Nanoの両方で最速の遅延を出した研究。
-
-- **2026-06 · [EnerInfer: Energy-Aware On-Device LLM Inference](2026-2606.23001-enerinfer-energy-aware-on-device-llm-inference.md)**  
-  実装：✓ ・ リポジトリ内被引用：1  
-  NPU・DDR周波数をモデル構造予測と熱制御で動的調整し、生成速度のQoEを守りながら端末内LLMの復号エネルギー効率を最大65%改善。
 
 - **2026-06 · [E2LLM: Towards Efficient LLM Serving in Heterogeneous Edge/Fog Environments](2026-2606.03770-e2llm-heterogeneous-edge-fog-serving.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -161,6 +165,14 @@
 - **2026-12 · [LOON: Efficient Self-Speculative Decoding for Looped Language Models on Mobile NPUs](2026-2612.05572-loon-efficient-self-speculative-decoding-for-looped-language-models-on-m.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   モバイルNPU上のループ型言語モデル向け自己投機デコーディングに対し、ステップ単位の重みパイプライン（StepPack）・ラウンド単位ネイティブKV配置（RoundKV）・タイル余剰行による早期修復（TileCheck）で最大3.94倍高速化する学習不要システム。
+
+- **2026-12 · [Harvest Early, Cool Late: Thermal-Aware LLM Co-Serving for Tool-Calling Agents on Fanless Devices](2026-2612.28004-harvest-early-cool-late-thermal-aware-llm-co-serving-for-tool-calling-ag.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  ファンレスノートPC（Apple M4 MacBook Air）でツール待ち中のバックグラウンド推論全埋めがDVFS熱低下（1470→933 MHz）で復帰後TTFTを41.5%悪化（うち72%がGPU返却後）させ、かつ待機序盤の冷却が再開で92%以上打ち消される現象を解明し…
+
+- **2026-12 · [BlinkAgent: Rethinking On-Device VLM Inference for Low-Latency Mobile GUI Agents](2026-2612.26032-blinkagent-rethinking-on-device-vlm-inference-for-low-latency-mobile-gui.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  Galaxy S26 Ultra等のスマホNPU上で動くGUIエージェントが1タスク26〜95秒も要する要因を実機プロファイリングした結果、推論時間が79.6%以上を占め、特にプリフィルの過剰な視覚トークン（65〜88%）とNPUでも1.14倍しか速くならない自己回帰デコード（中央値35〜98回）が律速であると特定した。
 
 - **2026-12 · [BASIL: Breaking the Autoregressive Bandwidth Limit with Co-Designed Speculative Inference on Edge FPGAs](2026-2612.19859-basil-breaking-the-autoregressive-bandwidth-limit-with-co-designed-specu.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -245,10 +257,6 @@
 - **2026-09 · [TierKV: Long-Context On-Device LLMs via Predictive Multi-Tier KV Caching](2026-2609.21172-tierkv-long-context-on-device-llms-via-predictive-multi-tier-kv-caching.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   サーバーGPUと異なりスマートフォンはOSや他アプリとDRAMを共有し、メモリ上限を超えるとプロセスが強制終了される場合がある。TierKVは、キャッシュを正確なFP16形式の階層0、低ランク圧縮したDRAM内の階層1、フラッシュへ退避した階層2に分ける。
-
-- **2026-09 · [ThermE: Predictive Management of Shared Thermal Headroom for Sustained LLM Inference on Thermally Constrained Edge SoCs](2026-2610.00267-therme-predictive-management-of-shared-thermal-headroom-for-sustained-ll.md)**  
-  実装：[✓](https://anonymous.4open.science/r/ThermE-codebase-D37B/) ・ リポジトリ内被引用：0  
-  候補操作の発熱を事前に見積もり、熱余裕を予測して周波数設定とトークン上限を不確実さ込みで選ぶことで、共有冷却のエッジSoC上でvLLM比で最初のトークンまでの時間を40.55パーセント減らし、品質目標違反率を5.70パーセントまで下げた実行系の研究。
 
 - **2026-09 · [SymbolicLight V2: Hybrid Neuromorphic Architecture and Sparse Execution for Low-Energy Language Inference](2026-2609.09772-symboliclight-v2-hybrid-neuromorphic-architecture-and-sparse-execution-f.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

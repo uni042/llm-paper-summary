@@ -1,5 +1,5 @@
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（409本）
+## 自動生成の論文一覧（413本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/19-inference-evaluation-benchmarking/)
 
@@ -192,6 +192,10 @@
   実装：[✓](https://github.com/ulab-uiuc/LLMRouter) ・ リポジトリ内被引用：1  
   LLMルーティングを5部品の逐次意思決定として統一し、18モデルを全クエリへ流して教師を作る評価基盤xRouteBenchと16種以上のルータ実装で、固定モデルより相対14.6パーセント良いルーティングと予算による順位逆転を示す基盤論文。
 
+- **2026-08 · [Launch-Bound and Substitutable: Why Three Inference Optimizations Fail to Pay Off in Mixture-of-Experts Models](2026-2608.26612-launch-bound-and-substitutable-moe-inference-optimizations.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  MoEの融合カーネル・4/8ビット量子化・グラフコンパイルを単体とE2Eで測定し、局所高速化が起動律速や品質へどう波及するかを分解して、置換可能な最適化の限界を明らかにする研究。
+
 - **2026-08 · [Dependency-Aware Revocable Decoding for Efficient Diffusion Large Language Model Inference](2026-2608.26574-dependency-aware-revocable-decoding-for-efficient-diffusion-large-langua.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   復号済みトークンを候補と確定へ分け、候補を信頼度の高い文脈だけで検証して検証文脈の汚染を断つ取消可能復号で、Saber比2.71倍の高速化と品質改善を両立した。
@@ -286,9 +290,21 @@
 
 ### 直近12か月・未被引用（2026-01〜2026-12）
 
+- **2026-12 · [Which vLLM? Baseline Identity and Version Sensitivity in Multi-LoRA Serving Evaluations](2026-2612.25800-which-vllm-baseline-identity-and-version-sensitivity-in-multi-lora-servi.md)**  
+  実装：[✓](https://github.com/kliukovkin/multi-lora-bench) ・ リポジトリ内被引用：0  
+  Multi-LoRAサービングの代表論文3件の公開成果物を実機実行・精査し、「vLLM」表記の裏にある素のベースモデル代用、vLLM 0.2.4→0.2.5のメモリ計測変更による空応答誤計上、非ストリーミング計測によるSLO達成率の5.3〜9.7倍過小表示を特定したうえで…
+
+- **2026-12 · [When One Sequence Stops: Stopping Semantics and Batched Expert Computation in Diffusion Language Model Serving](2026-2612.29041-when-one-sequence-stops-stopping-semantics-and-batched-expert-computatio.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  連続バッチング環境で1リクエストが停止した際の処理（凍結か継続更新か、共有終了か個別解放か）と隣接プロンプトの差が、MoEエキスパートGEMMの入力行数変動を通じて同一バッチ内他リクエストの回答を変えること（DiffusionGemma 256問中16問変化・41問停止ステップ変化…
+
 - **2026-12 · [Tracking Evolving Subspaces: Online Low-Rank Recurrent State Compression for Hybrid LLMs](2026-2612.27979-tracking-evolving-subspaces-online-low-rank-recurrent-state-compression-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   重みはバッチ内で再利用できるのに対し、再帰状態のトラフィックはバッチサイズに比例して増えるため、大きなバッチでは帯域の支配要因になる。本論文の提案方式は、再帰状態を低ランク因子の形で保持し、支配的な部分空間が生成中にずれていくのに合わせて基底を毎トークン追従させる、学習不要の圧縮方式である。
+
+- **2026-12 · [StreamDelta: Computing Only What Changes in Streaming Video LLMs](2026-2612.28013-streamdelta-computing-only-what-changes-in-streaming-video-llms.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  常時稼働の監視カメラ等の映像ストリームでは1秒クリップ間の変化領域が中央値6%程度に留まる点に着目し、ピクセル差分による変更領域のみをキャッシュKV参照型ViTで再符号化し、元の3次元M-RoPE座標を保ったままLLMへ追記する訓練不要システムStreamDeltaを提案した。
 
 - **2026-12 · [StandIn: Restoring Position and Attention Mass in Training-Free Visual Token Pruning](2026-2612.00844-standin-restoring-position-and-attention-mass-in-training-free-visual-to.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -297,6 +313,10 @@
 - **2026-12 · [Qwen4-35B-A3B on One H100: A Deployment-Centric Analysis of a Hybrid Linear/Sparse-Attention Mixture-of-Experts Model](2026-2612.17856-qwen4-35b-a3b-on-one-h100-a-deployment-centric-analysis-of-a-hybrid-line.md)**  
   実装：[✓](https://github.com/divakar-yadav/qwen4-h100-serving) ・ リポジトリ内被引用：0  
   Gated DeltaNet＋疎注意＋256エキスパートMoE＋ホスト常駐20.5 GB n-gram表＋内蔵MTPを持つQwen4-35B-A3Bを単一H100 NVL上でvLLM・SGLang・TokenSpeed・llama.cppで比較実測し、vLLMの単一利用者355 tok/s・64同時4,050 tok/s（27 Wh/1Mトークン）と…
+
+- **2026-12 · [PostSim: An Operator-Level Simulation Framework for Reinforcement Learning Post-Training](2026-2612.27830-postsim-an-operator-level-simulation-framework-for-reinforcement-learnin.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  LLM・VLM・世界モデル計画を含む同期型RL後学習の構成探索を実機試行なしで高精度に行うため、生成・採点・更新・重み配信の全役割を演算子レベルDAGとして展開し、重み再配置通信や複数役割に跨がるメモリ生存期間を統合管理するPostSimを提案した。
 
 - **2026-12 · [MAB-Sparse: Accelerating MLLM Prefill via Modality-Aware Balanced N:M Activation Sparsity](2026-2612.03406-mab-sparse-accelerating-mllm-prefill-via-modality-aware-balanced-n-m-act.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -729,10 +749,6 @@
 - **2026-08 · [LowRankArena: A Standardized Evaluation Platform for SVD-Based LLM Compression](2026-2608.26389-lowrankarena-a-standardized-evaluation-platform-for-svd-based-llm-compre.md)**  
   実装：[✓](https://github.com/Zishan-Shao/lowrankarena) ・ リポジトリ内被引用：0  
   特異値分解（Singular Value Decomposition; SVD）を使う低ランク圧縮は、重み行列を二つの小さな行列の積に分解し、保存するパラメータと演算量を減らす。
-
-- **2026-08 · [Launch-Bound and Substitutable: Why Three Inference Optimizations Fail to Pay Off in Mixture-of-Experts Models](2026-2608.26612-launch-bound-and-substitutable-moe-inference-optimizations.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  MoEの融合カーネル・4/8ビット量子化・グラフコンパイルを単体とE2Eで測定し、局所高速化が起動律速や品質へどう波及するかを分解して、置換可能な最適化の限界を明らかにする研究。
 
 - **2026-08 · [Inference Perf: A Benchmarking Tool for GenAI Inference](2026-9bfab6778a82-inference-perf-a-benchmarking-tool-for-genai-inference.md)**  
   実装：[✓](https://github.com/kubernetes-sigs/inference-perf) ・ リポジトリ内被引用：0  
@@ -1507,7 +1523,7 @@
   本論文は、新しい量子化器を提案するものではなく、既存の量子化方式をモデル能力、指示追従・整合性、推論効率という異なる観点で測り直す比較実験である。論文のSpQR実装は低ビットの値域を模擬しながら高精度形式で重みを保持しており、品質の比較には使えても実メモリ削減を実証しない。
 
 - **2024-11 · [Lynx: Enabling Efficient MoE Inference through Dynamic Batch-Aware Expert Selection](2024-2411.08982-lynx-enabling-efficient-moe-inference-through-dynamic-batch-aware-expert.md)**  
-  実装：✓ ・ リポジトリ内被引用：22  
+  実装：✓ ・ リポジトリ内被引用：23  
   演算の疎性が、専門家重みを高帯域メモリから読み出す量の削減につながらなくなる。Lynxはこの矛盾を、モデルの重みを恒久的に枝刈りするのでなく、現在のバッチのルーター出力を再配置することで緩和する。通常の同居配置で出力トークン間隔の中央値を1.09～1.30倍短縮し、精度変化を概ね1ポイント以内に抑える。
 
 - **2024-12 · [Don't Do RAG: When Cache-Augmented Generation is All You Need for Knowledge Tasks](2024-2412.15605-don-t-do-rag-when-cache-augmented-generation-is-all-you-need-for-knowled.md)**  
