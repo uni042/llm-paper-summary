@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-18T22:52:23+00:00",
-  "record_count": 16532,
+  "updated_at": "2026-12-19T17:35:15+00:00",
+  "record_count": 16543,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -261130,6 +261130,198 @@
       ],
       "borderline_recheck_count": 0,
       "title": "Memory Depth, Not Memory Access: Selective Parametric Consolidation for Long-Running Language Agents"
+    },
+    "arXiv:1911.09849": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:1911.09849",
+      "identity_tokens": [
+        "arXiv:1911.09849",
+        "id:arXiv:1911.09849",
+        "url:https://arxiv.org/abs/1911.09849"
+      ],
+      "reason": "ArchipelagoはDAG単位の締切制御と事前サンドボックス確保でサーバーレス基盤の遅延を最大36倍削減するが、汎用FaaS基盤でありLLM特化ではない。",
+      "first_checked_at": "2026-12-19T17:35:11+00:00",
+      "last_checked_at": "2026-12-19T17:35:11+00:00",
+      "linked_from": [
+        "papers/inference/15-inference-simulation-emulation/2017-1712.05889-ray-a-distributed-framework-for-emerging-ai-applications.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Archipelago: A Scalable Low-Latency Serverless Platform"
+    },
+    "arXiv:2503.16188": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2503.16188",
+      "identity_tokens": [
+        "arXiv:2503.16188",
+        "id:arXiv:2503.16188",
+        "url:https://arxiv.org/abs/2503.16188"
+      ],
+      "reason": "MLLMの視覚RL微調整で明示的思考の必要性を検証しAdaptive-Thinkingを提案するが、推論速度やシステム効率の評価は限定的。",
+      "first_checked_at": "2026-12-19T17:35:11+00:00",
+      "last_checked_at": "2026-12-19T17:35:11+00:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2025-2503.16419-stop-overthinking-a-survey-on-efficient-reasoning-for-large-language-mod.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Think or Not Think: A Study of Explicit Thinking inRule-Based Visual Reinforcement Fine-Tuning"
+    },
+    "arXiv:2207.00787": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2207.00787",
+      "identity_tokens": [
+        "arXiv:2207.00787",
+        "id:arXiv:2207.00787",
+        "url:https://arxiv.org/abs/2207.00787"
+      ],
+      "reason": "陰関数定理により反復精緻化層の逆伝播を定数空間・時間計算量で行う手法だが、Slot Attentionによる物体表現学習が対象。",
+      "first_checked_at": "2026-12-19T17:35:12+00:00",
+      "last_checked_at": "2026-12-19T17:35:12+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2112.06749-step-unrolled-denoising-autoencoders-for-text-generation.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Object Representations as Fixed Points: Training Iterative Refinement Algorithms with Implicit Differentiation"
+    },
+    "arXiv:2211.07634": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2211.07634",
+      "identity_tokens": [
+        "arXiv:2211.07634",
+        "id:arXiv:2211.07634",
+        "url:https://arxiv.org/abs/2211.07634"
+      ],
+      "reason": "ベイズリスク最小化によるCrowd Samplingデコードを提案し生成品質と多様性を両立するが、システム実装や推論負荷最適化は主眼でない。",
+      "first_checked_at": "2026-12-19T17:35:12+00:00",
+      "last_checked_at": "2026-12-19T17:35:12+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2203.07814-competition-level-code-generation-with-alphacode.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Follow the Wisdom of the Crowd: Effective Text Generation via Minimum Bayes Risk Decoding"
+    },
+    "arXiv:2304.05216": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2304.05216",
+      "identity_tokens": [
+        "arXiv:2304.05216",
+        "id:arXiv:2304.05216",
+        "url:https://arxiv.org/abs/2304.05216"
+      ],
+      "reason": "CodeBERTの層別表現解析に基づき下位・中間層凍結（Telly）で微調整コストを削減するが、小規模コードモデル主体でLLMシステム性は限定的。",
+      "first_checked_at": "2026-12-19T17:35:12+00:00",
+      "last_checked_at": "2026-12-19T17:35:12+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2005.08025-intellicode-compose-code-generation-using-transformer.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Towards Efficient Fine-Tuning of Pre-trained Code Models: An Experimental Study and Beyond"
+    },
+    "arXiv:2001.00577": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2001.00577",
+      "identity_tokens": [
+        "arXiv:2001.00577",
+        "id:arXiv:2001.00577",
+        "url:https://arxiv.org/abs/2001.00577"
+      ],
+      "reason": "低ランク近似と8-bit量子化でオンデバイス音声認識モデルを39MB未満へ圧縮するが、MoChAベースのASRシステム特化。",
+      "first_checked_at": "2026-12-19T17:35:12+00:00",
+      "last_checked_at": "2026-12-19T17:35:12+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2018-1802.05799-horovod-fast-and-easy-distributed-deep-learning-in-tensorflow.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Attention Based On-Device Streaming Speech Recognition with Large Speech Corpus"
+    },
+    "arXiv:2402.02242": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2402.02242",
+      "identity_tokens": [
+        "arXiv:2402.02242",
+        "id:arXiv:2402.02242",
+        "url:https://arxiv.org/abs/2402.02242"
+      ],
+      "reason": "視覚事前学習モデル向けPEFT手法のサーベイとV-PEFT Benchだが、対象はビジョンモデル中心でLLM推論・学習基盤からはやや外れる。",
+      "first_checked_at": "2026-12-19T17:35:13+00:00",
+      "last_checked_at": "2026-12-19T17:35:13+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2511.03245-decoupled-multi-predictor-optimization-for-inference-efficient-model-tun.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Parameter-Efficient Fine-Tuning for Pre-Trained Vision Models: A Survey and Benchmark"
+    },
+    "arXiv:2605.18445": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.18445",
+      "identity_tokens": [
+        "arXiv:2605.18445",
+        "id:arXiv:2605.18445",
+        "url:https://arxiv.org/abs/2605.18445"
+      ],
+      "reason": "VLMの連続潜在トークン推論で訓練信号と推論時崩壊の因果を分析する研究だが、推論計算量やメモリ削減システムは扱わない。",
+      "first_checked_at": "2026-12-19T17:35:13+00:00",
+      "last_checked_at": "2026-12-19T17:35:13+00:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2026-2601.06803-forest-before-trees-latent-superposition-for-efficient-visual-reasoning.md",
+        "papers/inference/99-other-inference-systems/2025-2510.12603-reasoning-in-the-dark-interleaved-vision-text-reasoning-in-latent-space.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "What's Holding Back Latent Visual Reasoning?"
+    },
+    "arXiv:2605.08802": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.08802",
+      "identity_tokens": [
+        "arXiv:2605.08802",
+        "id:arXiv:2605.08802",
+        "url:https://arxiv.org/abs/2605.08802"
+      ],
+      "reason": "CoLVRは離散CoT復号の代わりに連続隠れ状態を用いる視覚推論の対照RL学習法であり、推論基盤ではなく表現学習中心。",
+      "first_checked_at": "2026-12-19T17:35:13+00:00",
+      "last_checked_at": "2026-12-19T17:35:13+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2025-2508.18265-internvl3-5-advancing-open-source-multimodal-models-in-versatility-reaso.md",
+        "papers/inference/19-inference-evaluation-benchmarking/2026-2601.06803-forest-before-trees-latent-superposition-for-efficient-visual-reasoning.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "CoLVR: Enhancing Exploratory Latent Visual Reasoning via Contrastive Optimization"
+    },
+    "arXiv:2610.12007": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.12007",
+      "identity_tokens": [
+        "arXiv:2610.12007",
+        "id:arXiv:2610.12007",
+        "url:https://arxiv.org/abs/2610.12007"
+      ],
+      "reason": "REACTはVLAロボット制御向けにローリングデノイズとVLM/DiT分離パイプラインを提案するが、ロボット実機制御特化の応用研究。",
+      "first_checked_at": "2026-12-19T17:35:13+00:00",
+      "last_checked_at": "2026-12-19T17:35:13+00:00",
+      "linked_from": [
+        "papers/inference/08-edge-on-device-llm-systems/2025-2512.20276-actionflow-a-pipelined-action-acceleration-for-vision-language-models-on.md",
+        "papers/inference/21-static-structured-pruning/2025-2506.01844-smolvla-a-vision-language-action-model-for-affordable-and-efficient-robo.md",
+        "papers/inference/99-other-inference-systems/2025-2506.01844-smolvla-a-vision-language-action-model-for-affordable-and-efficient-robo.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "REACT: Rolling Denoising and Dual Decoupling for Reactive Robot Control with VLA Models"
+    },
+    "arXiv:2505.15810": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.15810",
+      "identity_tokens": [
+        "arXiv:2505.15810",
+        "id:arXiv:2505.15810",
+        "url:https://arxiv.org/abs/2505.15810"
+      ],
+      "reason": "GUI-G1はGUIエージェントのRL訓練で長大CoTが精度を悪化させる現象を分析しFast Thinking Templateを導入するが、GUIグラウンディング特化。",
+      "first_checked_at": "2026-12-19T17:35:13+00:00",
+      "last_checked_at": "2026-12-19T17:35:13+00:00",
+      "linked_from": [
+        "papers/inference/04-conditional-computation/2024-2411.17465-showui-one-vision-language-action-model-for-gui-visual-agent.md",
+        "papers/inference/99-other-inference-systems/2024-2411.17465-showui-one-vision-language-action-model-for-gui-visual-agent.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "GUI-G1: Understanding R1-Zero-Like Training for Visual Grounding in GUI Agents"
     }
   }
 }

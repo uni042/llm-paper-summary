@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9c7df37fb930012e-border-013",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2001.00577",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2001.00577",
+    "identity_tokens": [
+      "arXiv:2001.00577",
+      "id:arXiv:2001.00577",
+      "url:https://arxiv.org/abs/2001.00577"
+    ],
+    "reason": "低ランク近似と8-bit量子化でオンデバイス音声認識モデルを39MB未満へ圧縮するが、MoChAベースのASRシステム特化。",
+    "first_checked_at": "2026-12-19T17:35:12+00:00",
+    "last_checked_at": "2026-12-19T17:35:12+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2018-1802.05799-horovod-fast-and-easy-distributed-deep-learning-in-tensorflow.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Attention Based On-Device Streaming Speech Recognition with Large Speech Corpus"
+  },
+  "processed_at": "2026-12-19T17:35:13+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9c7df37fb930",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9c7df37fb930012e-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2207.00787",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2207.00787",
+    "identity_tokens": [
+      "arXiv:2207.00787",
+      "id:arXiv:2207.00787",
+      "url:https://arxiv.org/abs/2207.00787"
+    ],
+    "reason": "陰関数定理により反復精緻化層の逆伝播を定数空間・時間計算量で行う手法だが、Slot Attentionによる物体表現学習が対象。",
+    "first_checked_at": "2026-12-19T17:35:12+00:00",
+    "last_checked_at": "2026-12-19T17:35:12+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2022-2112.06749-step-unrolled-denoising-autoencoders-for-text-generation.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Object Representations as Fixed Points: Training Iterative Refinement Algorithms with Implicit Differentiation"
+  },
+  "processed_at": "2026-12-19T17:35:12+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9c7df37fb930",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c7c6733de5828962-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2605.08802",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2605.08802",
+    "identity_tokens": [
+      "arXiv:2605.08802",
+      "id:arXiv:2605.08802",
+      "url:https://arxiv.org/abs/2605.08802"
+    ],
+    "reason": "CoLVRは離散CoT復号の代わりに連続隠れ状態を用いる視覚推論の対照RL学習法であり、推論基盤ではなく表現学習中心。",
+    "first_checked_at": "2026-12-19T17:35:13+00:00",
+    "last_checked_at": "2026-12-19T17:35:13+00:00",
+    "linked_from": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2025-2508.18265-internvl3-5-advancing-open-source-multimodal-models-in-versatility-reaso.md",
+      "papers/inference/19-inference-evaluation-benchmarking/2026-2601.06803-forest-before-trees-latent-superposition-for-efficient-visual-reasoning.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "CoLVR: Enhancing Exploratory Latent Visual Reasoning via Contrastive Optimization"
+  },
+  "processed_at": "2026-12-19T17:35:13+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c7c6733de582",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

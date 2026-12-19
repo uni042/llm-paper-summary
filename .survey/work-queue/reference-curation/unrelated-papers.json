@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "unrelated",
   "purpose": "Durable exclusions for papers judged unrelated during structured-reference Discovery curation.",
-  "updated_at": "2026-12-18T22:52:23+00:00",
-  "record_count": 41230,
+  "updated_at": "2026-12-19T17:35:15+00:00",
+  "record_count": 41255,
   "records": {
     "arXiv:2303.08774": {
       "classification": "unrelated",
@@ -600378,9 +600378,9 @@
         "id:arXiv:2612.27206",
         "url:https://arxiv.org/abs/2612.27206"
       ],
-      "reason": "LidarCity は LLM エージェントで自動運転向け手続き型 3D シーン・LiDAR レイキャスティング生成器を調整する研究であり、LLM 推論・学習システム領域外。",
+      "reason": "LLMエージェントを自動運転向けLiDARシミュレータ生成のオフライン調整に用いる応用研究であり、LLM推論システムではない。",
       "first_checked_at": "2026-12-17T17:56:15+00:00",
-      "last_checked_at": "2026-12-18T17:53:51+00:00",
+      "last_checked_at": "2026-12-19T17:35:13+00:00",
       "linked_from": [],
       "title": "LidarCity: LiDAR Simulation in a Procedurally Generated World"
     },
@@ -600392,9 +600392,9 @@
         "id:arXiv:2612.26639",
         "url:https://arxiv.org/abs/2612.26639"
       ],
-      "reason": "Explicit Intelligence はロボット制御用ステートチャート事前コンパイルと real2sim2real デジタルツイン検証を扱う実機ロボティクス研究であり、LLM サービング領域外。",
+      "reason": "ロボット操作用の事前コンパイル済み状態遷移コード方策に関する研究で、実行時LLM推論も用いない領域応用。",
       "first_checked_at": "2026-12-17T17:56:15+00:00",
-      "last_checked_at": "2026-12-18T17:53:51+00:00",
+      "last_checked_at": "2026-12-19T17:35:13+00:00",
       "linked_from": [],
       "title": "Explicit Intelligence: Scaling Real-Time and Closed-Loop Code-as-Policies for Robot Deployments"
     },
@@ -600913,11 +600913,13 @@
       "classification": "unrelated",
       "canonical_id": "arXiv:2612.29121",
       "identity_tokens": [
-        "arXiv:2612.29121"
+        "arXiv:2612.29121",
+        "id:arXiv:2612.29121",
+        "url:https://arxiv.org/abs/2612.29121"
       ],
-      "reason": "ウェアラブル人間活動認識（HAR）のCNN重みをLLMが直接書くWeight-Space Programmingの実証であり、LLM推論は重み生成の手段にすぎず推論システムへの直接貢献がないためunrelatedとした。",
+      "reason": "ウェアラブル行動認識向け1D-CNNの重みをLLMで直接生成する応用検証であり、LLM推論・学習基盤技術ではない。",
       "first_checked_at": "2026-12-18T22:39:48+00:00",
-      "last_checked_at": "2026-12-18T22:39:48+00:00",
+      "last_checked_at": "2026-12-19T17:35:13+00:00",
       "linked_from": [],
       "title": "Beyond Training in Human Activity Recognition: Weight-Space Programming with LLMs"
     },
@@ -600960,6 +600962,406 @@
         "worker-worklist research_audit (20261219 Gemini accept)"
       ],
       "title": "EnvPool: A Highly Parallel Reinforcement Learning Environment Execution Engine"
+    },
+    "arXiv:2404.06037": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2404.06037",
+      "identity_tokens": [
+        "arXiv:2404.06037",
+        "id:arXiv:2404.06037",
+        "url:https://arxiv.org/abs/2404.06037"
+      ],
+      "reason": "大規模グラフ上の分散グラフアルゴリズムにおける並列性・負荷分散のサーベイであり、LLM学習・推論システム対象外。",
+      "first_checked_at": "2026-12-19T17:35:11+00:00",
+      "last_checked_at": "2026-12-19T17:35:11+00:00",
+      "linked_from": [
+        "papers/inference/15-inference-simulation-emulation/2017-1712.05889-ray-a-distributed-framework-for-emerging-ai-applications.md"
+      ],
+      "title": "A Survey of Distributed Graph Algorithms on Massive Graphs"
+    },
+    "arXiv:2106.15813": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2106.15813",
+      "identity_tokens": [
+        "arXiv:2106.15813",
+        "id:arXiv:2106.15813",
+        "url:https://arxiv.org/abs/2106.15813"
+      ],
+      "reason": "DF-Conformerは線形複雑度自己注意を音声強調タスクへ適用した音響信号処理モデル。",
+      "first_checked_at": "2026-12-19T17:35:11+00:00",
+      "last_checked_at": "2026-12-19T17:35:11+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2009.14794-rethinking-attention-with-performers.md"
+      ],
+      "title": "DF-Conformer: Integrated Architecture of Conv-Tasnet and Conformer Using Linear Complexity Self-Attention for Speech Enhancement"
+    },
+    "arXiv:2210.08464": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2210.08464",
+      "identity_tokens": [
+        "arXiv:2210.08464",
+        "id:arXiv:2210.08464",
+        "url:https://arxiv.org/abs/2210.08464"
+      ],
+      "reason": "医療施設間のプライバシー保護連合学習向けアンサンブル注意蒸留であり、医療応用と連合学習の領域。",
+      "first_checked_at": "2026-12-19T17:35:11+00:00",
+      "last_checked_at": "2026-12-19T17:35:11+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2017-1701.06538-outrageously-large-neural-networks-the-sparsely-gated-mixture-of-experts.md"
+      ],
+      "title": "Federated Learning With Privacy-Preserving Ensemble Attention Distillation"
+    },
+    "arXiv:2503.11650": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2503.11650",
+      "identity_tokens": [
+        "arXiv:2503.11650",
+        "id:arXiv:2503.11650",
+        "url:https://arxiv.org/abs/2503.11650"
+      ],
+      "reason": "Centaurは自動運転プランナのテスト時不確実性最小化に関する研究であり、LLMシステム対象外。",
+      "first_checked_at": "2026-12-19T17:35:11+00:00",
+      "last_checked_at": "2026-12-19T17:35:11+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2407.04620-learning-to-learn-at-test-time-rnns-with-expressive-hidden-states.md"
+      ],
+      "title": "Centaur: Robust End-to-End Autonomous Driving with Test-Time Training"
+    },
+    "arXiv:2308.13422": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2308.13422",
+      "identity_tokens": [
+        "arXiv:2308.13422",
+        "id:arXiv:2308.13422",
+        "url:https://arxiv.org/abs/2308.13422"
+      ],
+      "reason": "QKSANは量子カーネルと自己注意を組み合わせた量子機械学習モデルであり、LLM推論・学習システム対象外。",
+      "first_checked_at": "2026-12-19T17:35:13+00:00",
+      "last_checked_at": "2026-12-19T17:35:13+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2009.14794-rethinking-attention-with-performers.md"
+      ],
+      "title": "QKSAN: A Quantum Kernel Self-Attention Network"
+    },
+    "arXiv:2106.11250": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2106.11250",
+      "identity_tokens": [
+        "arXiv:2106.11250",
+        "id:arXiv:2106.11250",
+        "url:https://arxiv.org/abs/2106.11250"
+      ],
+      "reason": "VIMPACはビデオ理解向けのブロック単位マスク予測と対照事前学習であり、推論・学習システム最適化ではない。",
+      "first_checked_at": "2026-12-19T17:35:13+00:00",
+      "last_checked_at": "2026-12-19T17:35:13+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1904.10509-generating-long-sequences-with-sparse-transformers.md"
+      ],
+      "title": "VIMPAC: Video Pre-Training via Masked Token Prediction and Contrastive Learning"
+    },
+    "arXiv:2409.16578": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2409.16578",
+      "identity_tokens": [
+        "arXiv:2409.16578",
+        "id:arXiv:2409.16578",
+        "url:https://arxiv.org/abs/2409.16578"
+      ],
+      "reason": "FLaReはロボット方策向け大規模RLファインチューニングであり、ロボティクス応用領域の研究。",
+      "first_checked_at": "2026-12-19T17:35:13+00:00",
+      "last_checked_at": "2026-12-19T17:35:13+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2211.05102-efficiently-scaling-transformer-inference.md"
+      ],
+      "title": "FLaRe: Achieving Masterful and Adaptive Robot Policies with Large-Scale Reinforcement Learning Fine-Tuning"
+    },
+    "arXiv:1905.08500": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:1905.08500",
+      "identity_tokens": [
+        "arXiv:1905.08500",
+        "id:arXiv:1905.08500",
+        "url:https://arxiv.org/abs/1905.08500"
+      ],
+      "reason": "正規化フローを用いた可逆データ圧縮のLocal Bits-Back符号化であり、LLM推論・学習システムとは無関係。",
+      "first_checked_at": "2026-12-19T17:35:13+00:00",
+      "last_checked_at": "2026-12-19T17:35:13+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1904.10509-generating-long-sequences-with-sparse-transformers.md"
+      ],
+      "title": "Compression with Flows via Local Bits-Back Coding"
+    },
+    "arXiv:2402.01832": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2402.01832",
+      "identity_tokens": [
+        "arXiv:2402.01832",
+        "id:arXiv:2402.01832",
+        "url:https://arxiv.org/abs/2402.01832"
+      ],
+      "reason": "SynthCLIPは合成画像・キャプションによるCLIP学習データのスケーリング分析であり、システム最適化研究ではない。",
+      "first_checked_at": "2026-12-19T17:35:13+00:00",
+      "last_checked_at": "2026-12-19T17:35:13+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+      ],
+      "title": "SynthCLIP: Are We Ready for a Fully Synthetic CLIP Training?"
+    },
+    "arXiv:2301.11575": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2301.11575",
+      "identity_tokens": [
+        "arXiv:2301.11575",
+        "id:arXiv:2301.11575",
+        "url:https://arxiv.org/abs/2301.11575"
+      ],
+      "reason": "ARiADNEは移動ロボットの自律探索経路計画向け強化学習手法であり、LLMシステム対象外。",
+      "first_checked_at": "2026-12-19T17:35:13+00:00",
+      "last_checked_at": "2026-12-19T17:35:13+00:00",
+      "linked_from": [
+        "papers/inference/15-inference-simulation-emulation/2017-1712.05889-ray-a-distributed-framework-for-emerging-ai-applications.md"
+      ],
+      "title": "ARiADNE: A Reinforcement learning approach using Attention-based Deep Networks for Exploration"
+    },
+    "arXiv:2510.00406": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2510.00406",
+      "identity_tokens": [
+        "arXiv:2510.00406",
+        "id:arXiv:2510.00406",
+        "url:https://arxiv.org/abs/2510.00406"
+      ],
+      "reason": "VLA-RFTは世界モデルシミュレータを用いたロボットVLA方策の報酬付き強化学習であり、ロボティクス応用。",
+      "first_checked_at": "2026-12-19T17:35:13+00:00",
+      "last_checked_at": "2026-12-19T17:35:13+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2409.19256-hybridflow-a-flexible-and-efficient-rlhf-framework.md"
+      ],
+      "title": "VLA-RFT: Vision-Language-Action Reinforcement Fine-tuning with Verified Rewards in World Simulators"
+    },
+    "arXiv:2106.00376": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2106.00376",
+      "identity_tokens": [
+        "arXiv:2106.00376",
+        "id:arXiv:2106.00376",
+        "url:https://arxiv.org/abs/2106.00376"
+      ],
+      "reason": "DLA-Netは建築ファサード3D点群のセマンティックセグメンテーション研究であり、LLM基盤対象外。",
+      "first_checked_at": "2026-12-19T17:35:13+00:00",
+      "last_checked_at": "2026-12-19T17:35:13+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2019-1901.10430-pay-less-attention-with-lightweight-and-dynamic-convolutions.md"
+      ],
+      "title": "DLA-Net: Learning Dual Local Attention Features for Semantic Segmentation of Large-Scale Building Facade Point Clouds"
+    },
+    "arXiv:2011.10084": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2011.10084",
+      "identity_tokens": [
+        "arXiv:2011.10084",
+        "id:arXiv:2011.10084",
+        "url:https://arxiv.org/abs/2011.10084"
+      ],
+      "reason": "事前知識を注意層に組み込む画像シーングラフ分類の研究であり、コンピュータビジョン応用。",
+      "first_checked_at": "2026-12-19T17:35:13+00:00",
+      "last_checked_at": "2026-12-19T17:35:13+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2009.14794-rethinking-attention-with-performers.md"
+      ],
+      "title": "Classification by Attention: Scene Graph Classification with Prior Knowledge"
+    },
+    "arXiv:2201.10866": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2201.10866",
+      "identity_tokens": [
+        "arXiv:2201.10866",
+        "id:arXiv:2201.10866",
+        "url:https://arxiv.org/abs/2201.10866"
+      ],
+      "reason": "CodeRetrieverはコード検索向けの単一・双モーダル対照事前学習であり、推論・学習システム効率化ではない。",
+      "first_checked_at": "2026-12-19T17:35:13+00:00",
+      "last_checked_at": "2026-12-19T17:35:13+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2005.08025-intellicode-compose-code-generation-using-transformer.md"
+      ],
+      "title": "CodeRetriever: A Large Scale Contrastive Pre-Training Method for Code Search"
+    },
+    "arXiv:2303.05675": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2303.05675",
+      "identity_tokens": [
+        "arXiv:2303.05675",
+        "id:arXiv:2303.05675",
+        "url:https://arxiv.org/abs/2303.05675"
+      ],
+      "reason": "HumanBenchは人物中心ビジョン認識タスクのベンチマークと事前学習手法PATHの提案であり、LLM対象外。",
+      "first_checked_at": "2026-12-19T17:35:13+00:00",
+      "last_checked_at": "2026-12-19T17:35:13+00:00",
+      "linked_from": [
+        "papers/training/02-distributed-heterogeneous-moe-training/2020-2006.16668-gshard.md"
+      ],
+      "title": "HumanBench: Towards General Human-Centric Perception with Projector Assisted Pretraining"
+    },
+    "arXiv:2305.03598": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2305.03598",
+      "identity_tokens": [
+        "arXiv:2305.03598",
+        "id:arXiv:2305.03598",
+        "url:https://arxiv.org/abs/2305.03598"
+      ],
+      "reason": "NLI4CTは臨床試験レポート向けの自然言語推論データセット構築研究であり、システム研究ではない。",
+      "first_checked_at": "2026-12-19T17:35:13+00:00",
+      "last_checked_at": "2026-12-19T17:35:13+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1909.08053-megatron-lm-training-multi-billion-parameter-language-models-using-model.md"
+      ],
+      "title": "NLI4CT: Multi-Evidence Natural Language Inference for Clinical Trial Reports"
+    },
+    "arXiv:2601.04566": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2601.04566",
+      "identity_tokens": [
+        "arXiv:2601.04566",
+        "id:arXiv:2601.04566",
+        "url:https://arxiv.org/abs/2601.04566"
+      ],
+      "reason": "BackdoorAgentはLLMエージェントの計画・メモリ・ツール利用に対するバックドア攻撃ベンチマークであり、推論・学習効率化システムではない。",
+      "first_checked_at": "2026-12-19T17:35:13+00:00",
+      "last_checked_at": "2026-12-19T17:35:13+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2512.21309-a-plan-reuse-mechanism-for-llm-driven-agent.md"
+      ],
+      "title": "BackdoorAgent: A Unified Framework for Backdoor Attacks on LLM-based Agents"
+    },
+    "arXiv:2605.10528": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.10528",
+      "identity_tokens": [
+        "arXiv:2605.10528",
+        "id:arXiv:2605.10528",
+        "url:https://arxiv.org/abs/2605.10528"
+      ],
+      "reason": "2次元格子上のLLMマルチエージェントにおける同調とバイアスを統計物理で解析する社会動態研究であり、計算基盤対象外。",
+      "first_checked_at": "2026-12-19T17:35:13+00:00",
+      "last_checked_at": "2026-12-19T17:35:13+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2512.20184-reaching-agreement-among-reasoning-llm-agents.md"
+      ],
+      "title": "Collective Alignment in LLM Multi-Agent Systems: Disentangling Bias from Cooperation via Statistical Physics"
+    },
+    "arXiv:2608.02178": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2608.02178",
+      "identity_tokens": [
+        "arXiv:2608.02178",
+        "id:arXiv:2608.02178",
+        "url:https://arxiv.org/abs/2608.02178"
+      ],
+      "reason": "マルチエージェントLLMのNaming Game合意形成を平均場理論で解析する研究であり、LLM推論・学習システムではない。",
+      "first_checked_at": "2026-12-19T17:35:13+00:00",
+      "last_checked_at": "2026-12-19T17:35:13+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2512.20184-reaching-agreement-among-reasoning-llm-agents.md"
+      ],
+      "title": "Microscopic dynamics of consensus formation in multi-agent LLM Naming Games"
+    },
+    "arXiv:2605.02335": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.02335",
+      "identity_tokens": [
+        "arXiv:2605.02335",
+        "id:arXiv:2605.02335",
+        "url:https://arxiv.org/abs/2605.02335"
+      ],
+      "reason": "LLMソーシャルエージェントのペルソナ接地に関する概念整理論文であり、推論・学習システム機構を含まない。",
+      "first_checked_at": "2026-12-19T17:35:13+00:00",
+      "last_checked_at": "2026-12-19T17:35:13+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2512.21309-a-plan-reuse-mechanism-for-llm-driven-agent.md"
+      ],
+      "title": "LLM-enabled Social Agents"
+    },
+    "arXiv:2109.04145": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2109.04145",
+      "identity_tokens": [
+        "arXiv:2109.04145",
+        "id:arXiv:2109.04145",
+        "url:https://arxiv.org/abs/2109.04145"
+      ],
+      "reason": "PIMNetは情景文字認識（OCR）特化の並列・反復型ネットワーク設計であり、LLM推論・学習基盤の対象外。",
+      "first_checked_at": "2026-12-19T17:35:13+00:00",
+      "last_checked_at": "2026-12-19T17:35:13+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-0bc18ef37a7d-mask-predict-parallel-decoding-of-conditional-masked-language-models.md"
+      ],
+      "title": "PIMNet: A Parallel, Iterative and Mimicking Network for Scene Text Recognition"
+    },
+    "arXiv:2204.01725": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2204.01725",
+      "identity_tokens": [
+        "arXiv:2204.01725",
+        "id:arXiv:2204.01725",
+        "url:https://arxiv.org/abs/2204.01725"
+      ],
+      "reason": "読唇術の同音異形語識別のための視聴覚メモリモデルであり、音声・画像認識の領域特化研究。",
+      "first_checked_at": "2026-12-19T17:35:14+00:00",
+      "last_checked_at": "2026-12-19T17:35:14+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1907.05242-large-memory-layers-with-product-keys.md"
+      ],
+      "title": "Distinguishing Homophenes Using Multi-Head Visual-Audio Memory for Lip Reading"
+    },
+    "arXiv:1911.11899": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:1911.11899",
+      "identity_tokens": [
+        "arXiv:1911.11899",
+        "id:arXiv:1911.11899",
+        "url:https://arxiv.org/abs/1911.11899"
+      ],
+      "reason": "遠隔教師あり関係抽出タスク向けの軽量CNN+自己注意ゲートモデルであり、推論・学習システム研究ではない。",
+      "first_checked_at": "2026-12-19T17:35:14+00:00",
+      "last_checked_at": "2026-12-19T17:35:14+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2019-1901.10430-pay-less-attention-with-lightweight-and-dynamic-convolutions.md"
+      ],
+      "title": "Self-Attention Enhanced Selective Gate with Entity-Aware Embedding for Distantly Supervised Relation Extraction"
+    },
+    "arXiv:2103.14574": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2103.14574",
+      "identity_tokens": [
+        "arXiv:2103.14574",
+        "id:arXiv:2103.14574",
+        "url:https://arxiv.org/abs/2103.14574"
+      ],
+      "reason": "Parallel Tacotron 2は音声合成（TTS）における非自己回帰持続時間モデリング研究であり、LLMシステム対象外。",
+      "first_checked_at": "2026-12-19T17:35:14+00:00",
+      "last_checked_at": "2026-12-19T17:35:14+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2019-1901.10430-pay-less-attention-with-lightweight-and-dynamic-convolutions.md"
+      ],
+      "title": "Parallel Tacotron 2: A Non-Autoregressive Neural TTS Model with Differentiable Duration Modeling"
+    },
+    "arXiv:2506.18123": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2506.18123",
+      "identity_tokens": [
+        "arXiv:2506.18123",
+        "id:arXiv:2506.18123",
+        "url:https://arxiv.org/abs/2506.18123"
+      ],
+      "reason": "RoboArenaは実機ロボット方策のクラウドソース分散評価ネットワークに関する研究で、LLMシステムではない。",
+      "first_checked_at": "2026-12-19T17:35:14+00:00",
+      "last_checked_at": "2026-12-19T17:35:14+00:00",
+      "linked_from": [
+        "papers/inference/15-inference-simulation-emulation/2024-2409.12514-tinyvla-towards-fast-data-efficient-vision-language-action-models-for-ro.md"
+      ],
+      "title": "RoboArena: Distributed Real-World Evaluation of Generalist Robot Policies"
     }
   }
 }
