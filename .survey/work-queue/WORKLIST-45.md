@@ -1,7 +1,7 @@
 # Scheduled worker :45 worklist
 
 Worker: `scheduled-chat-45`  
-Generated: `2026-12-19T02:52:10+00:00`
+Generated: `2026-12-19T04:38:45+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -208,7 +208,7 @@ ready総数: **21** / 未claim総数: **21** / このworker向け: **7**
 | 174 | 29 | 1 | 1 | SemanticScholar:ccf84c100fa78c599d0e901a3754ff044aa6bd9e | Encoding Recurrence into Transformers | 2023 | International Conference on Learning Representations | 19 | 1 |  | [source](https://www.semanticscholar.org/paper/ccf84c100fa78c599d0e901a3754ff044aa6bd9e) |
 | 175 | 26 | 1 | 1 | SemanticScholar:cd5bcf7729dd0fdc715519e737aa712c49630f8c | OpenFact at CheckThat!-2023: Head-to-Head GPT vs. BERT - A Comparative Study of Transformers Language Models for the Detection of Check-worthy Claims | 2023 | Conference and Labs of the Evaluation Forum | 26 | 1 |  | [source](https://www.semanticscholar.org/paper/cd5bcf7729dd0fdc715519e737aa712c49630f8c) |
 | 176 | 23 | 1 | 1 | SemanticScholar:bd55dc24da4110ca58286f1ef59c88b0290c9cd9 | DictFormer: Tiny Transformer with Shared Dictionary | 2022 | International Conference on Learning Representations | 13 | 1 |  | [source](https://www.semanticscholar.org/paper/bd55dc24da4110ca58286f1ef59c88b0290c9cd9) |
-| 177 | 22 | 1 | 1 | SemanticScholar:bb3c188768fd4481bf83353caa94eb1f65f0d30a | Reject Before You Run: Small Assessors Anticipate Big Language Models | 2022 | EBeM@IJCAI | 22 | 1 |  | [source](https://www.semanticscholar.org/paper/bb3c188768fd4481bf83353caa94eb1f65f0d30a) |
+| 177 | 22 | 1 | 1 | SemanticScholar:85994a0e35cb194f333270dc26e2cf76a51226f1 | Dynamic Graph Representation Learning via Graph Transformer Networks | 2021 | arXiv.org | 22 | 1 |  | [source](https://www.semanticscholar.org/paper/85994a0e35cb194f333270dc26e2cf76a51226f1) |
 | 178 | 21 | 1 | 1 | DOI:10.1007/s12559-024-10383-0 | A Survey of Artificial Neural Network Computing Systems | 2024-11-22 | Cognitive Computation | 21 | 1 | inference-systems | [source](https://doi.org/10.1007/s12559-024-10383-0) |
 | 179 | 20 | 1 | 1 | arXiv:2610.35069 | Beyond Single-Attribute Auditing: A Configurable Multi-Attribute Benchmark for Intersectional Fairness in LLMs | 2026-10-26 | Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing | 0 | 1 |  | [source](https://arxiv.org/abs/2610.35069) |
 | 180 | 19 | 1 | 1 | SemanticScholar:60057b87157e6470d0e1e878832273cc0a9fe347 | StoryLLaVA: Enhancing Visual Storytelling with Multi-Modal Large Language Models | 2025 | International Conference on Computational Linguistics | 19 | 1 | Inference / Multimodal Long-Context Memory Compression | [source](https://www.semanticscholar.org/paper/60057b87157e6470d0e1e878832273cc0a9fe347) |
@@ -531,7 +531,7 @@ ready総数: **21** / 未claim総数: **21** / このworker向け: **7**
 | 497 | 22 | 1 | 1 | SemanticScholar:d7dd36d6110518fd759a396c4e3812d31280756b | ExtMem: Enabling Application-Aware Virtual Memory Management for Data-Intensive Applications | 2024 | USENIX Annual Technical Conference | 12 | 1 | Training Offload / Memory Systems | [source](https://www.semanticscholar.org/paper/d7dd36d6110518fd759a396c4e3812d31280756b) |
 | 498 | 22 | 1 | 1 | arXiv:2306.16688 | SRL: Scaling Distributed Reinforcement Learning to Over Ten Thousand Cores | 2023-06-29 | International Conference on Learning Representations | 12 | 1 |  | [source](https://arxiv.org/abs/2306.16688) |
 | 499 | 21 | 1 | 1 | DOI:10.1007/978-3-031-72751-1_6 | HPE-Li: WiFi-Enabled Lightweight Dual Selective Kernel Convolution for Human Pose Estimation | 2024 | European Conference on Computer Vision | 21 | 1 |  | [source](https://doi.org/10.1007/978-3-031-72751-1_6) |
-| 500 | 21 | 1 | 1 | SemanticScholar:6aa8ca81c755843bb814f01b4f2a25fc8f3b781d | EnergyNet: Energy-Efficient Dynamic Inference | 2018-10-20 |  | 21 | 1 |  | [source](https://www.semanticscholar.org/paper/6aa8ca81c755843bb814f01b4f2a25fc8f3b781d) |
+| 500 | 21 | 1 | 1 | DOI:10.1109/TPDS.2023.3276759 | CD-MSA: Cooperative and Deadline-Aware Scheduling for Efficient Multi-Tenancy on DNN Accelerators | 2023-07-01 | IEEE Transactions on Parallel and Distributed Systems | 21 | 1 |  | [source](https://doi.org/10.1109/TPDS.2023.3276759) |
 
 ## Machine-readable
 

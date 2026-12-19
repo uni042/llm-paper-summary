@@ -1,7 +1,7 @@
 # Scheduled worker :00 worklist
 
 Worker: `scheduled-chat-00`  
-Generated: `2026-12-19T02:52:10+00:00`
+Generated: `2026-12-19T04:38:44+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -196,7 +196,7 @@ ready総数: **21** / 未claim総数: **21** / このworker向け: **7**
 | 162 | 101 | 1 | 1 | DOI:10.1016/j.iot.2026.102091 | Neural Network Shuffling for Secure and Private Federated Learning | 2026-09-01 | Internet of Things | 1 | 1 |  | [source](https://doi.org/10.1016/j.iot.2026.102091) |
 | 163 | 101 | 1 | 1 | DOI:10.1016/j.neucom.2026.134838 | A lifecycle-oriented survey of LLM-based agents: Workflow, graph augmentation, and future directions | 2026-08-01 | Neurocomputing | 1 | 1 |  | [source](https://doi.org/10.1016/j.neucom.2026.134838) |
 | 164 | 101 | 1 | 1 | DOI:10.1145/3814573.3814948 | LakeAgents: An LLM-Based Multi-Agent Framework for Tabular Data Augmentation | 2026-05-30 | HILDA@SIGMOD | 1 | 1 |  | [source](https://doi.org/10.1145/3814573.3814948) |
-| 165 | 92 | 1 | 1 | DOI:10.1016/j.tifs.2024.104488 | Large language models in food science: Innovations, applications, and future | 2024-06-01 | Trends in Food Science &amp; Technology | 92 | 1 |  | [source](https://doi.org/10.1016/j.tifs.2024.104488) |
+| 165 | 95 | 1 | 1 | DOI:10.1016/j.tifs.2024.104488 | Large language models in food science: Innovations, applications, and future | 2024-06-01 | Trends in Food Science &amp; Technology | 95 | 1 |  | [source](https://doi.org/10.1016/j.tifs.2024.104488) |
 | 166 | 82 | 1 | 1 | DOI:10.1016/j.knosys.2022.109552 | Vision transformers for dense prediction: A survey | 2022-07-01 | Knowledge-Based Systems | 82 | 1 |  | [source](https://doi.org/10.1016/j.knosys.2022.109552) |
 | 167 | 74 | 1 | 1 | SemanticScholar:5dc62bdeb879e030a05d1d1bdab9a04de9d23b32 | Transformer-XL: Language Modeling with Longer-Term Dependency | 2018-09-27 |  | 74 | 1 |  | [source](https://www.semanticscholar.org/paper/5dc62bdeb879e030a05d1d1bdab9a04de9d23b32) |
 | 168 | 55 | 1 | 1 | SemanticScholar:942aec6e9dddcaa6700e14a2f6e1b77164a092cb | HyperGrid Transformers: Towards A Single Model for Multiple Tasks | 2021 | International Conference on Learning Representations | 45 | 1 |  | [source](https://www.semanticscholar.org/paper/942aec6e9dddcaa6700e14a2f6e1b77164a092cb) |
@@ -208,8 +208,8 @@ ready総数: **21** / 未claim総数: **21** / このworker向け: **7**
 | 174 | 29 | 1 | 1 | SemanticScholar:6bbaaee20e891e38a8a6fed489a277dc46c7134d | Shapeshifter: a Parameter-efficient Transformer using Factorized Reshaped Matrices | 2021 | Neural Information Processing Systems | 19 | 1 |  | [source](https://www.semanticscholar.org/paper/6bbaaee20e891e38a8a6fed489a277dc46c7134d) |
 | 175 | 27 | 1 | 1 | DOI:10.1016/j.engappai.2024.109491 | Multi-stage guided code generation for Large Language Models | 2025-01-01 | Engineering applications of artificial intelligence | 27 | 1 |  | [source](https://doi.org/10.1016/j.engappai.2024.109491) |
 | 176 | 25 | 1 | 1 | SemanticScholar:ce4aacbb954ee47308e0341265c8ff1765315b4a | Are CAPTCHAs Still Bot-hard? Generalized Visual CAPTCHA Solving with Agentic Vision Language Model | 2025 | USENIX Security Symposium | 25 | 2 |  | [source](https://www.semanticscholar.org/paper/ce4aacbb954ee47308e0341265c8ff1765315b4a) |
-| 177 | 22 | 1 | 1 | SemanticScholar:0284793f9c77991e16c330eb00070d7a509e8585 | From Heuristics to Language Models: A Journey Through the Universe of Semantic Table Interpretation with DAGOBAH | 2022 | SemTab@ISWC | 22 | 1 |  | [source](https://www.semanticscholar.org/paper/0284793f9c77991e16c330eb00070d7a509e8585) |
-| 178 | 21 | 1 | 1 | DOI:10.1007/s10515-024-00485-2 | BadCodePrompt: backdoor attacks against prompt engineering of large language models for code generation | 2025-01-28 | International Conference on Automated Software Engineering | 21 | 1 |  | [source](https://doi.org/10.1007/s10515-024-00485-2) |
+| 177 | 22 | 1 | 1 | DOI:10.1007/s10515-024-00485-2 | BadCodePrompt: backdoor attacks against prompt engineering of large language models for code generation | 2025-01-28 | International Conference on Automated Software Engineering | 22 | 1 |  | [source](https://doi.org/10.1007/s10515-024-00485-2) |
+| 178 | 22 | 1 | 1 | SemanticScholar:bb3c188768fd4481bf83353caa94eb1f65f0d30a | Reject Before You Run: Small Assessors Anticipate Big Language Models | 2022 | EBeM@IJCAI | 22 | 1 |  | [source](https://www.semanticscholar.org/paper/bb3c188768fd4481bf83353caa94eb1f65f0d30a) |
 | 179 | 21 | 1 | 1 | SemanticScholar:1b687d8c41212dbce876dc8abfaae99419744d4a | The ReﬁnedWeb Dataset for Falcon LLM: Outperforming Curated Corpora with Web Data Only |  |  | 21 | 1 | 注意カーネル最適化 / 入出力認識アルゴリズム / 長文脈 / GPUメモリ階層 | [source](https://www.semanticscholar.org/paper/1b687d8c41212dbce876dc8abfaae99419744d4a) |
 | 180 | 20 | 1 | 1 | arXiv:2612.00190 | Large Language and Vision-Language Models as World Models: A Survey | 2026-11-30 | Findings of the Association for Computational Linguistics: IJCNLP-AACL 2026 | 0 | 1 |  | [source](https://arxiv.org/abs/2612.00190) |
 | 181 | 18 | 1 | 1 | DOI:10.1016/j.knosys.2024.112404 | Enhancing performance of transformer-based models in natural language understanding through word importance embedding | 2024-08-01 | Knowledge-Based Systems | 18 | 1 |  | [source](https://doi.org/10.1016/j.knosys.2024.112404) |
@@ -531,7 +531,7 @@ ready総数: **21** / 未claim総数: **21** / このworker向け: **7**
 | 497 | 22 | 1 | 1 | SemanticScholar:26588ee8bd446bebc2038df9ce133ce6705320d5 | CipherGPT: Secure Two-Party GPT Inference | 2023 | IACR Cryptology ePrint Archive | 22 | 1 |  | [source](https://www.semanticscholar.org/paper/26588ee8bd446bebc2038df9ce133ce6705320d5) |
 | 498 | 22 | 1 | 1 | arXiv:2001.01871 | Attention over Parameters for Dialogue Systems | 2020-01-07 | arXiv.org | 22 | 1 |  | [source](https://arxiv.org/abs/2001.01871) |
 | 499 | 22 | 1 | 1 | arXiv:2411.03524 | Mitigating Metric Bias in Minimum Bayes Risk Decoding | 2024-11-05 | Conference on Machine Translation | 22 | 1 |  | [source](https://arxiv.org/abs/2411.03524) |
-| 500 | 21 | 1 | 1 | DOI:10.1109/TPDS.2023.3276759 | CD-MSA: Cooperative and Deadline-Aware Scheduling for Efficient Multi-Tenancy on DNN Accelerators | 2023-07-01 | IEEE Transactions on Parallel and Distributed Systems | 21 | 1 |  | [source](https://doi.org/10.1109/TPDS.2023.3276759) |
+| 500 | 21 | 1 | 1 | DOI:10.1007/s10489-025-06361-0 | Mixmamba-fewshot: mamba and attention mixer-based method with few-shot learning for bearing fault diagnosis | 2025-02-27 | Applied intelligence (Boston) | 21 | 1 | state space models / selective SSM / recurrent inference / hardware-aware sequence modeling | [source](https://doi.org/10.1007/s10489-025-06361-0) |
 
 ## Machine-readable
 

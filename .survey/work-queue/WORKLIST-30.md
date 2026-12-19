@@ -1,7 +1,7 @@
 # Scheduled worker :30 worklist
 
 Worker: `scheduled-chat-30`  
-Generated: `2026-12-19T02:52:10+00:00`
+Generated: `2026-12-19T04:38:44+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -182,7 +182,7 @@ ready総数: **21** / 未claim総数: **21** / このworker向け: **7**
 | 148 | 0 | 1 | 1 | DOI:10.1109/ICFPT67023.2025.00054 | An Efficient SRAM Architecture for Transposed and Non-Transposed Memory Access | 2025-12-02 | International Conference on Field-Programmable Technology | 0 | 1 | inference-systems | [source](https://doi.org/10.1109/ICFPT67023.2025.00054) |
 | 149 | 0 | 1 | 1 | arXiv:2204.08400 | Dynamic Network Adaptation at Inference | 2022-04-18 | arXiv.org | 0 | 1 |  | [source](https://arxiv.org/abs/2204.08400) |
 | 150 | 456 | 1 | 1 | DOI:10.1016/J.NEUCOM.2021.02.046 | A review of irregular time series data handling with gated recurrent neural networks | 2021-06-21 | Neurocomputing | 456 | 1 |  | [source](https://doi.org/10.1016/J.NEUCOM.2021.02.046) |
-| 151 | 183 | 1 | 1 | DOI:10.1016/j.inffus.2024.102721 | Interpretability research of deep learning: A literature survey | 2024-10-01 | Information Fusion | 183 | 1 | state space models / selective SSM / recurrent inference / hardware-aware sequence modeling | [source](https://doi.org/10.1016/j.inffus.2024.102721) |
+| 151 | 186 | 1 | 1 | DOI:10.1016/j.inffus.2024.102721 | Interpretability research of deep learning: A literature survey | 2024-10-01 | Information Fusion | 186 | 1 | state space models / selective SSM / recurrent inference / hardware-aware sequence modeling | [source](https://doi.org/10.1016/j.inffus.2024.102721) |
 | 152 | 116 | 1 | 1 | DOI:10.1016/j.ipm.2025.104477 | Transformer-based large language foundation models for text generation: A comprehensive literature review for different languages and application domains | 2026-03-01 | Information Processing & Management | 16 | 1 |  | [source](https://doi.org/10.1016/j.ipm.2025.104477) |
 | 153 | 107 | 1 | 1 | DOI:10.1016/j.knosys.2026.115382 | Exploring and enhancing the transfer of distribution in knowledge distillation for autoregressive language models | 2026-01-01 | Knowledge-Based Systems | 7 | 1 | 大規模モデル学習／分散学習メモリ最適化／DeepSpeed | [source](https://doi.org/10.1016/j.knosys.2026.115382) |
 | 154 | 105 | 1 | 1 | arXiv:2605.10528 | Collective Alignment in LLM Multi-Agent Systems: Disentangling Bias from Cooperation via Statistical Physics | 2026-05-11 | arXiv.org | 5 | 1 |  | [source](https://arxiv.org/abs/2605.10528) |
@@ -208,7 +208,7 @@ ready総数: **21** / 未claim総数: **21** / このworker向け: **7**
 | 174 | 29 | 1 | 1 | SemanticScholar:b8a4e778549f89da6352ae18208654f32621d0db | DynaTune: Dynamic Tensor Program Optimization in Deep Neural Network Compilation | 2021 | International Conference on Learning Representations | 19 | 1 |  | [source](https://www.semanticscholar.org/paper/b8a4e778549f89da6352ae18208654f32621d0db) |
 | 175 | 27 | 1 | 1 | SemanticScholar:8bbf0b6c928acfceb2ab4ded56d8cc7f3245fe42 | Improving Breadth-Wise Backpropagation in Graph Neural Networks Helps Learning Long-Range Dependencies | 2021 | International Conference on Machine Learning | 17 | 1 | sparse attention / long-context Transformer | [source](https://www.semanticscholar.org/paper/8bbf0b6c928acfceb2ab4ded56d8cc7f3245fe42) |
 | 176 | 23 | 1 | 1 | SemanticScholar:7913a039dae642d4b5dd1f894cd39d9aa01e8ccb | Implicit Graph Neural Networks: A Monotone Operator Viewpoint | 2023 | International Conference on Machine Learning | 13 | 1 |  | [source](https://www.semanticscholar.org/paper/7913a039dae642d4b5dd1f894cd39d9aa01e8ccb) |
-| 177 | 22 | 1 | 1 | SemanticScholar:85994a0e35cb194f333270dc26e2cf76a51226f1 | Dynamic Graph Representation Learning via Graph Transformer Networks | 2021 | arXiv.org | 22 | 1 |  | [source](https://www.semanticscholar.org/paper/85994a0e35cb194f333270dc26e2cf76a51226f1) |
+| 177 | 22 | 1 | 1 | SemanticScholar:0284793f9c77991e16c330eb00070d7a509e8585 | From Heuristics to Language Models: A Journey Through the Universe of Semantic Table Interpretation with DAGOBAH | 2022 | SemTab@ISWC | 22 | 1 |  | [source](https://www.semanticscholar.org/paper/0284793f9c77991e16c330eb00070d7a509e8585) |
 | 178 | 21 | 1 | 1 | DOI:10.1007/s11063-022-11133-9 | Dilated Transformer with Feature Aggregation Module for Action Segmentation | 2022-12-21 | Neural Processing Letters | 21 | 1 |  | [source](https://doi.org/10.1007/s11063-022-11133-9) |
 | 179 | 20 | 1 | 1 | SemanticScholar:e3b972059f20a7f7f9998301970e96399b9a1cfc | GaterNet: Dynamic Filter Selection in Convolutional Neural Network via a Dedicated Global Gating Network | 2018-11-27 | arXiv.org | 20 | 1 |  | [source](https://www.semanticscholar.org/paper/e3b972059f20a7f7f9998301970e96399b9a1cfc) |
 | 180 | 19 | 1 | 1 | DOI:10.1016/j.neucom.2025.129472 | Large language model augmented syntax-aware domain adaptation method for aspect-based sentiment analysis | 2025-04-01 | Neurocomputing | 19 | 1 |  | [source](https://doi.org/10.1016/j.neucom.2025.129472) |
@@ -531,7 +531,7 @@ ready総数: **21** / 未claim総数: **21** / このworker向け: **7**
 | 497 | 22 | 1 | 1 | SemanticScholar:9d3230e8fad598f646b718c82ecf41ffe36bad81 | Reshape and Adapt for Output Quantization (RAOQ): Quantization-aware Training for In-memory Computing Systems | 2024 | International Conference on Machine Learning | 12 | 1 |  | [source](https://www.semanticscholar.org/paper/9d3230e8fad598f646b718c82ecf41ffe36bad81) |
 | 498 | 22 | 1 | 1 | arXiv:2007.02066 | Weight-Dependent Gates for Network Pruning | 2020-07-04 | IEEE transactions on circuits and systems for video technology (Print) | 22 | 1 | 21-static-structured-pruning | [source](https://arxiv.org/abs/2007.02066) |
 | 499 | 22 | 1 | 1 | arXiv:2502.19230 | Two Heads Are Better Than One: Dual-Model Verbal Reflection at Inference-Time | 2025-02-26 | Conference on Empirical Methods in Natural Language Processing | 12 | 1 | LLM Serving / Scheduling / Disaggregation | [source](https://arxiv.org/abs/2502.19230) |
-| 500 | 21 | 1 | 1 | DOI:10.18653/v1/2024.emnlp-main.927 | Explicit Memory Learning with Expectation Maximization | 2024 | Conference on Empirical Methods in Natural Language Processing | 11 | 1 | inference-systems | [source](https://doi.org/10.18653/v1/2024.emnlp-main.927) |
+| 500 | 21 | 1 | 1 | DOI:10.1016/j.aquaculture.2024.742008 | DCA-MVIT: Fused DSGated convolution and CA attention for fish feeding behavior recognition in recirculating aquaculture systems | 2024-12-01 | Aquaculture | 21 | 1 | state space models / selective SSM / recurrent inference / hardware-aware sequence modeling | [source](https://doi.org/10.1016/j.aquaculture.2024.742008) |
 
 ## Machine-readable
 
