@@ -580,6 +580,10 @@
   実装：✓ ・ リポジトリ内被引用：1  
   ループ型Transformerのプリフィル深さとデコード深さを分離し、継続行だけを集めるコンパクト実行とキュー年齢による深さ制御をvLLMに実装して、HotpotQAでHuginnのスループットを同精度の均一設定比で19パーセント高め、負荷下でも完全一致を固定深さより0.92から1.35ポイント多く残したサービング方式。
 
+- **2026-11 · [LEAF: A Low-Latency Evaluation Architecture for Feedforward Block in Privacy-Preserving Transformer Inference](2026-3d4df1e5f969-leaf-a-low-latency-evaluation-architecture-for-feedforward-block-in-priv.md)**  
+  実装：[✓](https://github.com/zhanglr3/LEAF-HE) ・ リポジトリ内被引用：1  
+  秘匿Transformer推論のフィードフォワードブロックを、係数符号化の行列積と刷新込みの非多項式評価で再構成し、BERT-baseで5378秒から53.4秒へ約100倍高速化する完全準同型暗号の評価アーキテクチャ。
+
 - **2026-11 · [Introducing Cluster Efficiency to LLM Serving: Pooling Economical Accelerators over Fast Interconnects](2026-2611.02975-introducing-cluster-efficiency-to-llm-serving-pooling-economical-acceler.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   ドル当たりとジュール当たりのトークンで測るクラスタ効率を物差しに、安価なチップ三十二個を高速リンクで束ねたクラスタが、高性能装置八台のサーバーを全三十六条件で上回り、遅い通信の模擬では優位が全て消えることを示した。
@@ -1141,10 +1145,6 @@
 - **2026-11 · [Making Preemption Productive in Long-Output LLM Serving](2026-2611.20106-making-preemption-productive-in-long-output-llm-serving.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   長出力で追い出されたリクエストのKVをCPUへ正確な大きさで保存し、停止年齢で必ず復帰させて新規出力を保護することで、数分に及ぶ無界の停止を五十秒未満の有界な停止へ変え、尾の遅延と処理量を同時に改善する。
-
-- **2026-11 · [LEAF: A Low-Latency Evaluation Architecture for Feedforward Block in Privacy-Preserving Transformer Inference](2026-3d4df1e5f969-leaf-a-low-latency-evaluation-architecture-for-feedforward-block-in-priv.md)**  
-  実装：[✓](https://github.com/zhanglr3/LEAF-HE) ・ リポジトリ内被引用：0  
-  秘匿Transformer推論のフィードフォワードブロックを、係数符号化の行列積と刷新込みの非多項式評価で再構成し、BERT-baseで5378秒から53.4秒へ約100倍高速化する完全準同型暗号の評価アーキテクチャ。
 
 - **2026-11 · [KVGuard: A KV Cache Safety Checker for LLM Serving Systems](2026-2611.06138-kvguard-a-kv-cache-safety-checker-for-llm-serving-systems.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -3181,7 +3181,7 @@
   vLLMは、要求ごとに大きな連続領域を予約していたKVキャッシュを固定長ブロックへ分解し、論理的な並びとGPU上の物理配置を分離する。必要なブロックだけ動的に割り当て、同じ接頭辞のKVを共有することで、限られたGPUメモリへより多くの要求を同時に載せる。
 
 - **2023-12 · [SGLang: Efficient Execution of Structured Language Model Programs](2023-2312.07104-sglang-efficient-execution-structured-language-model-programs.md)**  
-  実装：[✓](https://github.com/sgl-project/sglang) ・ リポジトリ内被引用：1097  
+  実装：[✓](https://github.com/sgl-project/sglang) ・ リポジトリ内被引用：1098  
   複数のLLM呼び出しや条件分岐をランタイムが1つのプログラムとして理解し、共有接頭辞のKV再利用・並列実行・構造化出力生成をまとめて効率化する推論システム。
 
 - **2023-11 · [Splitwise: Efficient Generative LLM Inference Using Phase Splitting](2023-2311.18677-splitwise-efficient-generative-llm-inference-phase-splitting.md)**  
@@ -3283,7 +3283,7 @@
 ### 5年前（2022-01〜2022-12）
 
 - **2022-07 · [Orca: A Distributed Serving System for Transformer-Based Generative Models](2022-osdi22-orca-iteration-level-scheduling-selective-batching.md)**  
-  実装：✓ ・ リポジトリ内被引用：845  
+  実装：✓ ・ リポジトリ内被引用：846  
   出力トークンを1個生成するたびにスケジューラへ制御を戻し、終わった要求を外して新着要求を追加する。さらに、長さの違う要求を同じバッチで処理できるよう、注意機構だけを要求ごとに分け、それ以外の演算はトークン単位でまとめて実行する分散LLMサービングシステム。
 
 - **2022-11 · [Efficiently Scaling Transformer Inference](2022-2211.05102-efficiently-scaling-transformer-inference.md)**  
