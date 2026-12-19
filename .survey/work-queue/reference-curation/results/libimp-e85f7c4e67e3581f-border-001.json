@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e85f7c4e67e3581f-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2207.00257",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2207.00257",
+    "identity_tokens": [
+      "arXiv:2207.00257"
+    ],
+    "reason": "全文読解の結果、主題はPolygeist/MLIR上でCUDAプログラムをCPUスレッドへ自動変換する汎用コンパイラ技術であり、バリアのメモリ意味論、並列ループ分割・交換、MocCUDAによるPyTorch互換層が貢献の中心である。評価はRodiniaベンチマーク14件と、富岳上でのResNet-50の学習スループット（oneDNN比幾何平均2.7倍）であり、大規模言語モデルの推論・サービング・デコード・KVキャッシュ等への具体的適用や測定は確認できない。カーネル移植の基盤技術として関連はあるが、LLM推論システムへの直接の技術的貢献は薄く、境界として差し戻す。",
+    "first_checked_at": "2026-12-19T22:28:35+00:00",
+    "last_checked_at": "2026-12-19T22:28:35+00:00",
+    "linked_from": [
+      "worker-worklist research_audit (2026-12-20 morning run, research-b)"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "High-Performance GPU-to-CPU Transpilation and Optimization via High-Level Parallel Constructs"
+  },
+  "processed_at": "2026-12-19T22:28:35+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e85f7c4e67e3",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
