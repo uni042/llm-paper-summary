@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Heterogeneous Consensus-Progressive Reasoning for Efficient Multi-Agent Debate",
+      "source_url": "https://arxiv.org/abs/2604.09679",
+      "year": 2026,
+      "published": "2026-04-03",
+      "venue": "arXiv.org",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Multi-Agent Debate (MAD) is a collaborative framework in which multiple agents iteratively refine solutions through the generation of reasoning and alternating critique cycles. Current work primarily optimizes intra-round topologies and inter-round interactions separately, limiting the adaptation of token costs to task complexity. This work introduces Heterogeneous Consensus-Progressive Reasoning for Efficient Multi-Agent Debate (HCP-MAD), leveraging consensus as a dynamic signal to facilitate progressive reasoning. The core motivation is that a majority of straightforward tasks can be effectively resolved via lightweight pair-agent debates, while complex tasks require expanded collaboration. Firstly, Heterogeneous Consensus Verification conducts rapid consensus verification using a pair of heterogeneous agents for early stopping. Next, Heterogeneous Pair-Agent Debate applies an adaptive stopping criterion to terminate mutual critique of reasoning traces. Finally, the unresolved tasks are addressed through Escalated Collective Voting by aggregating diverse perspectives from additional agents. Experiments across six benchmarks show that HCP-MAD enhances accuracy while substantially reducing token costs. Code is https://github.com/fuyu66/HCP-MAD.",
+      "identifiers": [
+        "SemanticScholar:999794547d5ba55baabb277143a85869dee50c71"
+      ],
+      "semantic_scholar_id": "999794547d5ba55baabb277143a85869dee50c71",
+      "canonical_id": "arXiv:2604.09679",
+      "arxiv_id": "2604.09679",
+      "doi": "10.48550/arXiv.2604.09679",
+      "authors": [
+        "Yi-Qing Liu",
+        "Han-Tao Yao",
+        "Wu Liu",
+        "Allen He",
+        "Yong-Dong Zhang"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 260,
+        "matched_prestigious_venue": null
+      },
+      "reason": "HCP-MADは異種ペア検証と早期停止・段階的投票エスカレーションによりマルチエージェントLLM推論のトークンコストを大幅削減する。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "title": "AscendGYM: A Cost-Aware Kernel Optimization Benchmark for Real-World Workloads on Ascend NPUs",
+      "source_url": "https://arxiv.org/abs/2611.17621",
+      "year": 2026,
+      "published": "2026-11-13",
+      "venue": null,
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Kernel optimization is essential for efficient large language model (LLM) training and inference on Ascend NPUs. Existing Ascend kernel benchmarks primarily focus on kernel generation, with less emphasis on the ability of agents to optimize existing implementations under input configurations drawn from real workloads. To address this requirement, we introduce AscendGYM, a benchmark whose initial suite comprises 48 kernels across three difficulty levels. Each kernel is paired with test cases whose data types and tensor shapes are collected from real-world training and inference tasks. Consequently, performance improvements on AscendGYM map directly to the corresponding workloads. In terms of usability, two evaluation modes are supported in AscendGYM: model evaluation and model-harness evaluation. The kernel optimization capabilities of both trained models and custom agents are allowed to be measured. It provides a complete execution environment that closely reproduces how Ascend kernels are invoked in practical pipelines. For model evaluation, it additionally includes a built-in harness equipped with search orchestration and experience accumulation. Finally, we propose a new metric, the Speedup-Token Score (STS), which quantifies performance gains relative to token cost. By jointly considering speedup and cost, STS enables the assessment of practical kernel optimization capability of a model or harness under an acceptable budget. AscendGYM is available at https://github.com/SLAI-AITP/AscendGYM.",
+      "identifiers": [
+        "SemanticScholar:e2a28348a9330da387d5736d0e9b7e57f1bf3c59"
+      ],
+      "semantic_scholar_id": "e2a28348a9330da387d5736d0e9b7e57f1bf3c59",
+      "canonical_id": "arXiv:2611.17621",
+      "arxiv_id": "2611.17621",
+      "authors": [
+        "Slai AI Training Platform Team Bingwei Zhang",
+        "Jing Li",
+        "A. Abdullin",
+        "Si-Hang Chen",
+        "Xin Chen",
+        "Liang-Jun Feng",
+        "Yi Gao",
+        "Tao Guo",
+        "Jun-Jie Huang",
+        "Dongfang Li",
+        "Zhang-Lian Lin",
+        "Jia-Jun Liu",
+        "Ze-Kun Liu",
+        "Zheng-Xuan Lu",
+        "Xiao-Dong Luo",
+        "Jian Meng",
+        "I. Nosov",
+        "Lin-Yuan Qiu",
+        "Wei-Jian Sun",
+        "Wan-Rui Yan",
+        "Zhi-Cheng Zhou",
+        "Bao-Tian Hu",
+        "Min Zhang",
+        "Hai-Zhou Li",
+        "Zhi-Quan Luo"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 36,
+        "matched_prestigious_venue": null
+      },
+      "reason": "AscendGYMは実LLM学習・推論ワークロード由来の48カーネルをAscend NPU上で最適化評価し、トークン効率指標STSを提案する基盤ベンチマーク。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "title": "CAR: Reducing Decoder Output Shift in Visual Token Pruning via Coverage Selection and Attention Reallocation",
+      "source_url": "https://arxiv.org/abs/2611.29489",
+      "year": 2026,
+      "published": "2026-11-22",
+      "venue": null,
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Visual token pruning is an effective way to accelerate multimodal large language models (MLLMs). However, existing methods degrade substantially under aggressive pruning, especially on visual grounding (VG). We analyze the sources of this degradation from the perspective of the output shift that pruning causes in decoder layers, and decompose this shift in closed form into two terms, an image summary error and an attention allocation error. The summary error stems from the loss of visual information, and the allocation error from the drop in the share of attention assigned to visual tokens. To reduce both errors, we propose CAR (Coverage selection and Attention Reallocation), a token pruning framework that restores attention share while maintaining information. Specifically, to minimize the summary error, whose upper bound tightens as the retained tokens better cover all visual tokens, our coverage selection retains tokens that are both salient and non-redundant, with saliency from encoder heads chosen by a label-free probe. To minimize the allocation error, our attention reallocation reassigns the attention of the discarded tokens to the retained ones through a closed-form logit bias. On Qwen2.5-VL-7B with $90\\%$ of the visual tokens pruned, CAR retains $93.0\\%$ of the unpruned accuracy on visual question answering (VQA) and $77.9\\%$ on VG, against $26.5\\%$ for the best existing method on VG; the logit bias alone raises the VG accuracy of existing methods by up to $24$ points. Experiments on multiple MLLMs across VQA, VG and video understanding show that CAR generalizes well and consistently outperforms existing methods.",
+      "identifiers": [
+        "SemanticScholar:a1668ec8db8b87c707d263c4f79ecae231a40086"
+      ],
+      "semantic_scholar_id": "a1668ec8db8b87c707d263c4f79ecae231a40086",
+      "canonical_id": "arXiv:2611.29489",
+      "arxiv_id": "2611.29489",
+      "authors": [
+        "Xi-Xi Jiang",
+        "Ping-Cheng Dong",
+        "Chen Yang",
+        "Xin Yang",
+        "Kwang-Ting Cheng"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 27,
+        "matched_prestigious_venue": null
+      },
+      "reason": "CARはMLLM視覚トークン枝刈り時のデコーダ出力ずれを閉形式で分解し、被覆選択とロジットバイアス再配分で90%削減下でも精度を維持する。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "title": "Stochastic Weight Averaging in Parallel: Large-Batch Training that Generalizes Well",
+      "source_url": "https://arxiv.org/abs/2001.02312",
+      "year": 2020,
+      "published": "2020-01-07",
+      "venue": "International Conference on Learning Representations",
+      "citation_count": 82,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "We propose Stochastic Weight Averaging in Parallel (SWAP), an algorithm to accelerate DNN training. Our algorithm uses large mini-batches to compute an approximate solution quickly and then refines it by averaging the weights of multiple models computed independently and in parallel. The resulting models generalize equally well as those trained with small mini-batches but are produced in a substantially shorter time. We demonstrate the reduction in training time and the good generalization performance of the resulting models on the computer vision datasets CIFAR10, CIFAR100, and ImageNet.",
+      "identifiers": [
+        "SemanticScholar:8fc7b672ee6dd2ee08cb2315d64be07ff9779e22"
+      ],
+      "semantic_scholar_id": "8fc7b672ee6dd2ee08cb2315d64be07ff9779e22",
+      "canonical_id": "arXiv:2001.02312",
+      "arxiv_id": "2001.02312",
+      "doi": "10.48550/arXiv.2001.02312",
+      "authors": [
+        "Vipul Gupta",
+        "Santiago Akle Serrano",
+        "D. DeCoste"
+      ],
+      "priority": 92,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 10,
+        "citations": 82,
+        "citation_count": 82,
+        "total": 92,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 2538,
+        "matched_prestigious_venue": "International Conference on Learning Representations"
+      },
+      "reason": "SWAPは大規模ミニバッチ学習と並列独立モデルの重み平均を組み合わせて分散DNN学習時間を短縮する最適化手法。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "worklist_discovery_review"
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-c7c6733de582",
+    "round": "libimp-c7c6733de5828962-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 4,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-c7c6733de5828962-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-c7c6733de5828962-pre01.json",
+    "receipt": "sha256:22a642e7eeadd565d6eae8910b730054e028879330a4997d938ff1112d7370e8"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-c7c6733de582",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
