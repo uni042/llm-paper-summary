@@ -1,7 +1,7 @@
 # Scheduled worker :00 worklist
 
 Worker: `scheduled-chat-00`  
-Generated: `2026-12-19T04:38:44+00:00`
+Generated: `2026-12-19T06:22:41+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -415,7 +415,7 @@ ready総数: **21** / 未claim総数: **21** / このworker向け: **7**
 | 381 | 0 | 1 | 1 | SemanticScholar:ff764203deca11c2f8e6798742c4b8cf33e0109e | Improving Language Model Robustness in the Few-Shot Setting | 2022 |  | 0 | 1 |  | [source](https://www.semanticscholar.org/paper/ff764203deca11c2f8e6798742c4b8cf33e0109e) |
 | 382 | 190 | 1 | 1 | SemanticScholar:ad45b1291067120bf9e55ac7424eb627e0aab149 | Training RNNs as Fast as CNNs | 2017-09-08 | Conference on Empirical Methods in Natural Language Processing | 180 | 1 |  | [source](https://www.semanticscholar.org/paper/ad45b1291067120bf9e55ac7424eb627e0aab149) |
 | 383 | 126 | 1 | 1 | SemanticScholar:8f4e626c2783b0fada28d206c3584ed6674ba53f | Beware of Fragmentation: Scheduling GPU-Sharing Workloads with Fragmentation Gradient Descent | 2023 | USENIX Annual Technical Conference | 116 | 1 |  | [source](https://www.semanticscholar.org/paper/8f4e626c2783b0fada28d206c3584ed6674ba53f) |
-| 384 | 108 | 1 | 1 | DOI:10.1038/s41563-026-02600-y | Strategies of high-accuracy memristor-based analogue computing in memory for artificial intelligence | 2026-05-11 | Nature Materials | 8 | 1 |  | [source](https://doi.org/10.1038/s41563-026-02600-y) |
+| 384 | 109 | 1 | 1 | DOI:10.1007/s13042-026-03198-y | MWHAN: Mixed-weighted multi-head attention network for context-aware attribute-based session recommendation | 2026-06-26 | International Journal of Machine Learning and Cybernetics | 9 | 1 |  | [source](https://doi.org/10.1007/s13042-026-03198-y) |
 | 385 | 106 | 1 | 1 | DOI:10.1016/j.ast.2026.112040 | A Physics-Informed Graph Attention Network with Sparse Temporal Block Selection for Aircraft Hydraulic System Fault Diagnosis | 2026-02-01 | Aerospace Science and Technology | 6 | 1 | inference-systems | [source](https://doi.org/10.1016/j.ast.2026.112040) |
 | 386 | 105 | 1 | 1 | DOI:10.1109/IPDPS65963.2026.00022 | SLEEK: Compressing Memory Copies for Floating-Point Data on GPUs | 2026-05-25 | IEEE International Parallel and Distributed Processing Symposium | 5 | 1 | Training Offload / Memory Systems | [source](https://doi.org/10.1109/IPDPS65963.2026.00022) |
 | 387 | 104 | 1 | 1 | DOI:10.1016/j.inffus.2025.104116 | WDASR: A wavelet-based deformable attention network for cardiac cine MRI super-resolution with spatiotemporal motion modeling | 2026-01-01 | Information Fusion | 4 | 1 | state space models / selective SSM / recurrent inference / hardware-aware sequence modeling | [source](https://doi.org/10.1016/j.inffus.2025.104116) |
@@ -494,8 +494,8 @@ ready総数: **21** / 未claim総数: **21** / このworker向け: **7**
 | 460 | 34 | 1 | 1 | DOI:10.1145/3503222.3507721 | Astraea: towards QoS-aware and resource-efficient multi-stage GPU services | 2022-02-28 | International Conference on Architectural Support for Programming Languages and Operating Systems | 34 | 1 |  | [source](https://doi.org/10.1145/3503222.3507721) |
 | 461 | 34 | 1 | 1 | arXiv:2212.10449 | Socratic Pretraining: Question-Driven Pretraining for Controllable Summarization | 2022-12-20 | Annual Meeting of the Association for Computational Linguistics | 24 | 1 |  | [source](https://arxiv.org/abs/2212.10449) |
 | 462 | 33 | 1 | 1 | DOI:10.1038/s41592-024-02373-9 | Smart parallel automated cryo-electron tomography | 2024-08-08 | Nature Methods | 33 | 1 | PyTorch 2 torch.compileの設計と評価を報告する論文。 | [source](https://doi.org/10.1038/s41592-024-02373-9) |
-| 463 | 33 | 1 | 1 | arXiv:2106.00116 | Effect of pre-training scale on intra- and inter-domain, full and few-shot transfer learning for natural and X-Ray chest images | 2021-05-31 | IEEE International Joint Conference on Neural Network | 33 | 1 |  | [source](https://arxiv.org/abs/2106.00116) |
-| 464 | 33 | 1 | 1 | arXiv:2404.00836 | Rethinking Resource Management in Edge Learning: A Joint Pre-training and Fine-tuning Design Paradigm | 2024-04-01 | arXiv.org | 33 | 1 |  | [source](https://arxiv.org/abs/2404.00836) |
+| 463 | 33 | 1 | 1 | SemanticScholar:d931f84abfc4550c10ceb113b142c8eb3e07571e | Curriculum Learning: A Regularization Method for Efficient and Stable Billion-Scale GPT Model Pre-Training | 2021 | arXiv.org | 33 | 1 |  | [source](https://www.semanticscholar.org/paper/d931f84abfc4550c10ceb113b142c8eb3e07571e) |
+| 464 | 33 | 1 | 1 | arXiv:2312.06224 | Medical Vision Language Pretraining: A survey | 2023-12-11 | arXiv.org | 33 | 1 | weight-quantization-compression | [source](https://arxiv.org/abs/2312.06224) |
 | 465 | 32 | 1 | 1 | arXiv:2004.06030 | Compositional Visual Generation and Inference with Energy Based Models | 2020-04-13 | arXiv.org | 32 | 1 |  | [source](https://arxiv.org/abs/2004.06030) |
 | 466 | 32 | 1 | 1 | arXiv:2505.16761 | Mesh-RFT: Enhancing Mesh Generation via Fine-grained Reinforcement Fine-Tuning | 2025-05-22 | Neural Information Processing Systems | 22 | 1 | LLM Serving / Scheduling / Disaggregation | [source](https://arxiv.org/abs/2505.16761) |
 | 467 | 31 | 1 | 1 | DOI:10.52202/068431-2778 | Exposing and Exploiting Fine-Grained Block Structures for Fast and Accurate Sparse Training | 2022 | Neural Information Processing Systems | 21 | 1 |  | [source](https://doi.org/10.52202/068431-2778) |

@@ -1,7 +1,7 @@
 # Scheduled worker :30 worklist
 
 Worker: `scheduled-chat-30`  
-Generated: `2026-12-19T04:38:44+00:00`
+Generated: `2026-12-19T06:22:41+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -493,9 +493,9 @@ ready総数: **21** / 未claim総数: **21** / このworker向け: **7**
 | 459 | 35 | 1 | 1 | arXiv:2401.15559 | IntentTuner: An Interactive Framework for Integrating Human Intentions in Fine-tuning Text-to-Image Generative Models | 2024-01-28 | International Conference on Human Factors in Computing Systems | 35 | 1 | Training / Optimizer State Quantization and Memory Reduction | [source](https://arxiv.org/abs/2401.15559) |
 | 460 | 34 | 1 | 1 | SemanticScholar:f02194f924673bea4a9411116f2bae914df24ed4 | Dual Multi-head Co-attention for Multi-choice Reading Comprehension | 2020-01-26 | arXiv.org | 34 | 1 |  | [source](https://www.semanticscholar.org/paper/f02194f924673bea4a9411116f2bae914df24ed4) |
 | 461 | 34 | 1 | 1 | arXiv:2302.06058 | Bi-directional Masks for Efficient N: M Sparse Training | 2023-02-13 | International Conference on Machine Learning | 24 | 1 |  | [source](https://arxiv.org/abs/2302.06058) |
-| 462 | 33 | 1 | 1 | SemanticScholar:89eb2fd47d93dd15354c84c41df599669c68b829 | Chasing All-Round Graph Representation Robustness: Model, Training, and Optimization | 2023 | International Conference on Learning Representations | 23 | 1 |  | [source](https://www.semanticscholar.org/paper/89eb2fd47d93dd15354c84c41df599669c68b829) |
-| 463 | 33 | 1 | 1 | arXiv:2310.10699 | Reusing Pretrained Models by Multi-linear Operators for Efficient Training | 2023-10-16 | Neural Information Processing Systems | 23 | 1 |  | [source](https://arxiv.org/abs/2310.10699) |
-| 464 | 32 | 1 | 1 | DOI:10.1016/j.iswa.2023.200231 | Distributed artificial intelligence: Taxonomy, review, framework, and reference architecture | 2023-05-01 | Intelligent Systems with Applications | 32 | 1 |  | [source](https://doi.org/10.1016/j.iswa.2023.200231) |
+| 462 | 33 | 1 | 1 | DOI:10.1109/CICC60959.2024.10529018 | Silicon Photonics Chip I/O for Ultra High-Bandwidth and Energy-Efficient Die-to-Die Connectivity | 2024-04-21 | IEEE Custom Integrated Circuits Conference | 33 | 1 |  | [source](https://doi.org/10.1109/CICC60959.2024.10529018) |
+| 463 | 33 | 1 | 1 | arXiv:2106.00116 | Effect of pre-training scale on intra- and inter-domain, full and few-shot transfer learning for natural and X-Ray chest images | 2021-05-31 | IEEE International Joint Conference on Neural Network | 33 | 1 |  | [source](https://arxiv.org/abs/2106.00116) |
+| 464 | 33 | 1 | 1 | arXiv:2404.00836 | Rethinking Resource Management in Edge Learning: A Joint Pre-training and Fine-tuning Design Paradigm | 2024-04-01 | arXiv.org | 33 | 1 |  | [source](https://arxiv.org/abs/2404.00836) |
 | 465 | 32 | 1 | 1 | arXiv:2202.06009 | Maximizing Communication Efficiency for Large-scale Training via 0/1 Adam | 2022-02-12 | International Conference on Learning Representations | 22 | 1 |  | [source](https://arxiv.org/abs/2202.06009) |
 | 466 | 31 | 1 | 1 | DOI:10.1093/bioinformatics/btae631 | BIMSA: accelerating long sequence alignment using processing-in-memory | 2024-10-16 | bioRxiv | 31 | 1 |  | [source](https://doi.org/10.1093/bioinformatics/btae631) |
 | 467 | 31 | 1 | 1 | SemanticScholar:2a7023e7d1dbd6ea0d98efd09a1f18d8599fe78f | PRIMER: Pyramid-based Masked Sentence Pre-training for Multi-document Summarization | 2021 | arXiv.org | 31 | 1 |  | [source](https://www.semanticscholar.org/paper/2a7023e7d1dbd6ea0d98efd09a1f18d8599fe78f) |
