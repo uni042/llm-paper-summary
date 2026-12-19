@@ -23,7 +23,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - [06-moe-quantization-compression](../06-moe-quantization-compression/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（470本）
+## 自動生成の論文一覧（473本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/09-kernel-runtime-compilation/)
 
@@ -288,6 +288,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：✓ ・ リポジトリ内被引用：1  
   位置を問わない区画キャッシュの再利用へ適応したモデル自身で学習した選択器が、注意得点を使わずに再計算すべき区画を選ぶことで、予算百分の五で規則型二方式を全組で上回り完全な入力処理への相対低下を最大百分の八・三に抑え、初回トークン時間を最大十六・一倍、有効スループットを最大七・八倍にしたと報告した。
 
+- **2026-10 · [Static Bootstrap Placement for Encrypted Language Model Decoding](2026-2610.04912-static-bootstrap-placement-for-encrypted-language-model-decoding.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  一つの静的な配置規則で暗号化デコードのブートストラップ費用を文脈長の閉形式にし、トークン選択から書き戻しまで暗号の下でループ全体をサーバ側で回してクライアントをオフラインにする方式。
+
 - **2026-10 · [SparseDecoding: Decoding-Aware Pruning for Accurate and Efficient LLM Inference](2026-2610.12327-sparsedecoding-decoding-aware-pruning-for-accurate-and-efficient-llm-inf.md)**  
   実装：[✓](https://wang-qitong.github.io/SparseDecoding) ・ リポジトリ内被引用：1  
   枝刈りの較正を固定文からモデル自身の生成トークン（生成段階のみ）へ替えることで長文生成の品質劣化を抑え、ビットマスク走査の生成向け疎カーネルで最大1.48倍の復号高速化を得た。
@@ -295,6 +299,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2026-10 · [HiNa-MoE: High-Performance, Non-Intrusive MoE Inference on CPUs with Matrix Engines](2026-2610.05123-hina-moe-high-performance-non-intrusive-moe-inference-on-cpus-with-matri.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   エキスパート重みを標準レイアウトのまま残し、変換は小さい中間行列側へ融合し、ページのインターリーブ配置に合わせたタスク分割で遠隔参照を消すことで、フレームワーク無改変でCPU側の混合専門家計算を高速化する演算子ライブラリ。
+
+- **2026-10 · [Delta Tokenizer: Reference-Identical Tokenization of Session Deltas and Segment-Parallelism for Long Prompts on Multicore CPUs](2026-2610.19801-delta-tokenizer-reference-identical-tokenization-of-session-deltas-and-s.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  セッションの差分だけを安定境界で接続して参照と完全一致させる増分トークナイズと、安全な切断位置でのチャンク並列符号化、チャンク単位スケジューリングを備えたCPUトークナイズ基盤。ターンの符号化を約40倍短縮し、SGLangの中央値TTFTを59%削減、P99 TTFTを最大23倍改善。
 
 - **2026-10 · [Cleave: Scaling Tensor Program Optimization via Decoupled Algebraic Search and Operator Scheduling](2026-2610.07742-cleave-scaling-tensor-program-optimization-via-decoupled-algebraic-searc.md)**  
   実装：[✓](https://github.com/nyu-systems/cleave) ・ リポジトリ内被引用：1  
@@ -761,6 +769,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2026-10 · [CompileMask: Bridging the Gap Between Expressiveness and Efficiency in Attention Masking](2026-2610.13474-compilemask-bridging-the-gap-between-expressiveness-and-efficiency-in-at.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   注意マスクの利用者向け仕様をオフラインコンパイラで区間表現へ変換し、端点の事前計算によりカーネル内の可視判定を軽くすることで、表現力と実行効率を両立させる注意実行基盤。
+
+- **2026-10 · [Breaking the Space Barrier and its Application to Language Model Inference](2026-2610.09139-breaking-the-space-barrier-and-its-application-to-language-model-inferen.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  制約付き復号の経路一意性という理論結果から、強制テキストの無償化と表なしマスクと並列検証を持つ推論エンジンを構成し、ノートPCで構造化出力を高速化する研究。
 
 - **2026-10 · [Born Attention is Linear: Exact Sub-Quadratic Attention and Constant-State Inference from Quantum Measurement](2026-2612.02459-born-attention-is-linear-exact-sub-quadratic-attention-and-constant-stat.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

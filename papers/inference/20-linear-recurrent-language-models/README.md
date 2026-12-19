@@ -32,7 +32,7 @@
 この系統は複数論文からなる明確な近傍クラスタとしてDiscoveryの昇格ゲートを通過した。単一論文だけを理由に細分化せず、上記の分類境界を維持する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（80本）
+## 自動生成の論文一覧（81本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/20-linear-recurrent-language-models/)
 
@@ -106,6 +106,10 @@
 - **2026-12 · [BCA: Bidirectional Causal Attention](2026-2612.22625-bca-bidirectional-causal-attention.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   追記専用KVキャッシュを維持したまま過去キーへ右側文脈を動的に反映するBCA（セグメント線形アテンション＋注意機構 Folding）を提案し、3e18〜1e21 FLOPsの計算最適ラダーで全アテンション比1.15〜1.26倍の計算効率とRULER 128K +18.1 pt・値先行検索89.2%を達成した。
+
+- **2026-10 · [YANchor-4B: Effective Long-Horizon Reasoning in O(N) Time with O(1) Memory](2026-2610.10118-yanchor-4b-effective-long-horizon-reasoning-in-o-n-time-with-o-1-memory.md)**  
+  実装：[✓](https://github.com/RocoreMatrix/YANchor) ・ リポジトリ内被引用：0  
+  回帰圧縮と局所注意に、重要度で残す検索可能な記憶アンカーを加え、生成時間は長さに比例しメモリは一定のまま、AIME平均82.93パーセントの長距離推論を実現する4B級モデル。
 
 - **2026-10 · [LoopFold: Parallelizing Recurrent Depth in Looped Transformers](2026-2610.35556-loopfold-parallelizing-recurrent-depth-in-looped-transformers.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

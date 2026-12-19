@@ -2226,7 +2226,7 @@ MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexp
 
 - **2024-07 · [Inference acceleration for large language models using "stairs" assisted greedy generation](2024-2407.19947-inference-acceleration-for-large-language-models-using-stairs-assisted-g.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
-  補助モデルの予測の接頭辞を階段状にバッチ化して対象モデルへ一括検証させ、貪欲生成を無損失に保ちながら推論時間を最大で約十七パーセント削減した支援生成の実装研究。
+  補助モデルの予測の接頭辞を階段状にバッチ化して対象モデルへ一括検証させ、貪欲生成を無損失に保ちながら推論時間を最大で約17%削減した支援生成の実装研究。
 
 - **2024-06 · [Importance-Weighted Multi-Draft Speculative Sampling](2024-25dc8f5e1d17-importance-weighted-multi-draft-speculative-sampling.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

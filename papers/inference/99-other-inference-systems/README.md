@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（897本）
+## 自動生成の論文一覧（883本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -260,14 +260,6 @@
   実装：✓ ・ リポジトリ内被引用：1  
   ハイブリッドモデルの「深い記憶の書き込みは浅い層から出せる」「再帰状態はシンク＋低ランク」という二性質を使い、プリフィルの層数を最大63%まで削り再帰状態を2.0〜3.9倍小さくして、公式試験ほぼ無損失のままスループットを1.2〜1.4倍にするサービング手法SEED。
 
-- **2026-10 · [When Dynamic Scaling Fails: A Scale-State Feedback Governs Recurrent-State Quantization in Linear-Attention and SSM LLMs](2026-2610.15139-when-dynamic-scaling-fails-a-scale-state-feedback-governs-recurrent-stat.md)**  
-  実装：[✓](https://avalon-s.github.io/dynamic-scaling-fails/) ・ リポジトリ内被引用：1  
-  再帰状態の量子化が短い評価では安全に見えて長いデコードで崩れる現象を、曝露長という軸で測定し、動的スケーリングの破綻がスケールと状態のフィードバックであることを介入実験で示し、外れ値対策よりスケールの封じ込めが効くことを明らかにした分析研究。
-
-- **2026-10 · [Static Bootstrap Placement for Encrypted Language Model Decoding](2026-2610.04912-static-bootstrap-placement-for-encrypted-language-model-decoding.md)**  
-  実装：✓ ・ リポジトリ内被引用：1  
-  一つの静的な配置規則で暗号化デコードのブートストラップ費用を文脈長の閉形式にし、トークン選択から書き戻しまで暗号の下でループ全体をサーバ側で回してクライアントをオフラインにする方式。
-
 - **2026-10 · [ParaTTT: Parallelizing Test-Time Training Layers with Deep Memories](2026-2610.38255-parattt-parallelizing-test-time-training-layers-with-deep-memories.md)**  
   実装：[✓](https://github.com/ntumm120/paraTTT) ・ リポジトリ内被引用：1  
   深い非線形メモリの勾配軌跡を3つのチャンク並列パスで反復精緻化し、テスト時学習層を誤差を揃えて32倍速く評価できるようにした並列化アルゴリズム。
@@ -275,10 +267,6 @@
 - **2026-10 · [LowRank-SSM: Hardware-Software Co-Design for Rank-Reduced Mamba Acceleration on FPGA](2026-2608.02954-lowrank-ssm-hardware-software-co-design-for-rank-reduced-mamba-accelerat.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   Mamba-2の射影重みの転送がデコードを支配することに着目し、パープレキシティ上限の下で射影別にランクを割り当て、2段積を既存GEMVエンジンで実行し、重み供給をポート均等化する協調設計により、FPGA上で転送削減の93%を遅延削減へ変換して16.79トークン毎秒を達成した低ランク化アクセラレータ。
-
-- **2026-10 · [Delta Tokenizer: Reference-Identical Tokenization of Session Deltas and Segment-Parallelism for Long Prompts on Multicore CPUs](2026-2610.19801-delta-tokenizer-reference-identical-tokenization-of-session-deltas-and-s.md)**  
-  実装：✓ ・ リポジトリ内被引用：1  
-  セッションの差分だけを安定境界で接続して参照と完全一致させる増分トークナイズと、安全な切断位置でのチャンク並列符号化、チャンク単位スケジューリングを備えたCPUトークナイズ基盤。ターンの符号化を約40倍短縮し、SGLangの中央値TTFTを59%削減、P99 TTFTを最大23倍改善。
 
 - **2026-10 · [Clock Diffusion: Efficient Semi-Autoregressive Continuous Diffusion Language Models](2026-2610.00894-clock-diffusion-efficient-semi-autoregressive-continuous-diffusion-langu.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -622,25 +610,9 @@
   実装：✓ ・ リポジトリ内被引用：0  
   答えが固まった後の思考であるスラックを強制読み出しで測り、最短の正解サンプルで自己学習して除去する研究。未見8983問でトークンを0.66倍にし、正解率は同等範囲を維持する。
 
-- **2026-10 · [YANchor-4B: Effective Long-Horizon Reasoning in O(N) Time with O(1) Memory](2026-2610.10118-yanchor-4b-effective-long-horizon-reasoning-in-o-n-time-with-o-1-memory.md)**  
-  実装：[✓](https://github.com/RocoreMatrix/YANchor) ・ リポジトリ内被引用：0  
-  回帰圧縮と局所注意に、重要度で残す検索可能な記憶アンカーを加え、生成時間は長さに比例しメモリは一定のまま、AIME平均82.93パーセントの長距離推論を実現する4B級モデル。
-
-- **2026-10 · [Weighted State Souping for Efficient Long-Context Retrieval](2026-2610.25621-weighted-state-souping-for-efficient-long-context-retrieval.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  キャッシュしたチャンク状態をクエリ依存の重みで合成する方式で、混み合った長文脈でも選択的検索を保ち、上位N件だけ使うスパース版では符号化コストを文脈長ほぼ非依存にする。
-
 - **2026-10 · [UNREAL: Unifying Retrieval and Long-Context with a Single Model](2026-2610.08463-unreal-unifying-retrieval-and-long-context-with-a-single-model.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   凍結LLMの内部表現と学習した検索トークンだけで証拠チャンクを選び、外部検索モデルなしにコーパス検索と長文脈推論を一つの選択機構で統一する方式。
-
-- **2026-10 · [TR-PTQ: High-Accuracy Integer-Only Transformer Post Training Quantization via Taylor Region Reformulation](2026-2610.09969-tr-ptq-high-accuracy-integer-only-transformer-post-training-quantization.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  Transformer非線形層（SoftMax、GELU、LayerNorm）の劣化原因が数値精度不足ではなくLayerNormのγ外れ値とGELU二重近似にあると特定し、共有整数Taylor領域exp/ln演算と較正不要γ尺度最適化によりDeiT/SwinでFP32比0.40〜0.82 pp差の整数のみPTQを実現した。
-
-- **2026-10 · [Spectral-MoE: Heterogeneous Per-Layer Expert Utilization in Dense-to-MoE Conversion](2026-2610.19232-spectral-moe-heterogeneous-per-layer-expert-utilization-in-dense-to-moe-.md)**  
-  実装：[✓](https://github.com/ZacharyBroveak/Spectral-MoE) ・ リポジトリ内被引用：0  
-  密モデルから混合専門家モデルへの変換で、トークンあたり総予算を厳密に保ちながら層ごとのエキスパート使用数を静的またはトークン動的に学習して配分し直し、同じ使用率の一律配分より品質を改善する手法。
 
 - **2026-10 · [Sparse Text Diffusion under Dual Budgets: Context Connectivity and Expert Activation](2026-2610.41487-sparse-text-diffusion-under-dual-budgets-context-connectivity-and-expert.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -658,10 +630,6 @@
   実装：✓ ・ リポジトリ内被引用：0  
   疎化の上限を段階的に締め、各段階で小さな疎な差分だけを適応させて勾配を次の枝刈りへ使う方式で、六モデル・疎化率五〇から九〇パーセントの全条件で先行最良方式よりパープレキシティを下げ最大四二パーセント削減し、七十億の九割疎化を単一装置で保持状態五分の一・装置時間四九パーセント減で実行したと報告した。
 
-- **2026-10 · [PHBA: Prefix-State Hybrid Block Attention](2026-2610.08527-phba-prefix-state-hybrid-block-attention.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  長文脈で「遠くの証拠を正確に拾う」ことと「履歴全体を安く要約する」ことを、別々の機構へ分担させず1つの注意層へ統合する研究。ブロック単位で検索したトークン列に、そのブロックより前の文脈を圧縮した状態を必ず対にして付けることで、検索した証拠が文脈から切り離されて届く問題を解く。
-
 - **2026-10 · [Parse Before You Execute: Efficient Spatial Reasoning with Executable Primitives](2026-2610.41389-parse-before-you-execute-efficient-spatial-reasoning-with-executable-pri.md)**  
   実装：[✓](https://github.com/Xiwei-web/PEPS) ・ リポジトリ内被引用：0  
   質問を座標系・対象・状態・指標の基本要素へ実行前に確定させ必要な分だけ道具で計算し検証で局所修復する枠組みで、三課題すべてで最良の正解率と、反復型方式より料金十五から二十三点五パーセント減と遅延三十二点三から三十八点二パーセント減を報告した。
@@ -673,10 +641,6 @@
 - **2026-10 · [Orthros: Phase-Aware Heterogeneous Attention for Efficient Transformers](2026-2610.13735-orthros-phase-aware-heterogeneous-attention-for-efficient-transformers.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   アテンションの使い分けを層ではなくプリフィルとデコードのフェーズへ移し、全トークンはスライディングウィンドウ、予測位置だけフルアテンションで処理することで、100万トークンのプリフィルを21.9倍速くしながら128Kの針探し検索をほぼ完璧に保つ統合モジュール。
-
-- **2026-10 · [One Model, Multiple Compute Budgets: Multi-Ratio ConceptMoE for Flexible Compute Across Turns](2026-2610.14074-one-model-multiple-compute-budgets-multi-ratio-conceptmoe-for-flexible-c.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  マルチターン対話のターンごとに変わる計算需要へ、大きさの違うモデルを使い分けるのではなく、トークンを意味単位へ圧縮する比率を切り替えて1つのモデルで応える方式。共有バックボーンのまま圧縮率2・4・8を使い分けられるため、モデル切替時に必要だった履歴の作り直しが発生せず、混合比率の推論では精度を上げながら計算量を大きく減らせる。
 
 - **2026-10 · [Next-Concept Modeling: Fast, Parallel Coarse-to-Fine Text Generation](2026-2610.14162-next-concept-modeling-fast-parallel-coarse-to-fine-text-generation.md)**  
   実装：[✓](https://github.com/HazyResearch/ncm) ・ リポジトリ内被引用：0  
@@ -693,10 +657,6 @@
 - **2026-10 · [Hybrid Computer Use: A Unified Programmatic, Semantic, and Visual Interface for General Agents](2026-2610.41432-hybrid-computer-use-a-unified-programmatic-semantic-and-visual-interface.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   計算機を使う代理人の対話面を視覚と意味と手続きの三経路で統一し、圧縮した意味の観測と一括の動作と入力直前の照合で、OSWorld 2.0 の最高の部分点と完全達成率を出し、入力トークンを五十七パーセント減らし費用を五十五パーセント下げたと報告した。
-
-- **2026-10 · [FuseRAG: Fusing Structure and Evidence into Inference for Cost-Efficient Graph-based RAG](2026-2610.22818-fuserag-fusing-structure-and-evidence-into-inference-for-cost-efficient-.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  グラフ証拠の直列化順序最適化がNP困難であることを示し、証拠を再利用可能な潜在メモリとしてデコーダ注意へ注入し、テキストには少数の事実アンカーだけを残すことで、品質を上げながらTTFTを最大2.7倍高速化するグラフ型RAGの枠組みFuseRAG。
 
 - **2026-10 · [FIGFLEX: A Mixed-Precision FP-INT GEMM Accelerator Co-Designed with Low-Bit LLM Quantization](2026-2610.30480-figflex-a-mixed-precision-fp-int-gemm-accelerator-co-designed-with-low-b.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -734,33 +694,17 @@
   実装：✓ ・ リポジトリ内被引用：0  
   評価器ガイド推論の各ステップで信頼・フォールバック・拡張を選ぶ3行動コントローラを、行動別に較正した信頼度と計算コストの明示価格付けで運用し、幅拡張で固定方策比の効用を維持・改善しながらオンライン計算量を約30%、改訂拡張で約16%削減したテスト時計算配分の研究。
 
-- **2026-10 · [CacheLink: Functional KV Transport for Zero-Prefill Cross-Model Context Handoff](2026-2610.15509-cachelink-functional-kv-transport-for-zero-prefill-cross-model-context-h.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  KVキャッシュの再構成誤差ではなく受け手の注意と予測の振る舞いを学習信号にして、別モデルへプリフィルなしで文脈を引き継ぐCacheLinkを提案し、4モデルペア全てで最良の平均性能と32Kで最大7.27倍の引き継ぎ高速化を示す研究。
-
 - **2026-10 · [Building a Nested LADDER for LLM Unstructured Post-Training Pruning](2026-2610.28773-building-a-nested-ladder-for-llm-unstructured-post-training-pruning.md)**  
   実装：[✓](https://anonymous.4open.science/r/ladder/) ・ リポジトリ内被引用：0  
   非構造化枝刈りの層別スパース率配分を、現在のモデルで実測した限界ダメージの小さい層から少しずつ確定していく増分方式で決め、予算間で正確に入れ子になるマスク列と、70%以上の高スパース率での頑健性を得る配分プロトコル。
-
-- **2026-10 · [Breaking the Space Barrier and its Application to Language Model Inference](2026-2610.09139-breaking-the-space-barrier-and-its-application-to-language-model-inferen.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  制約付き復号の経路一意性という理論結果から、強制テキストの無償化と表なしマスクと並列検証を持つ推論エンジンを構成し、ノートPCで構造化出力を高速化する研究。
 
 - **2026-10 · [Breaking Diffusion: Parallel Reasoning with Draft Refinement](2026-2610.26542-breaking-diffusion-parallel-reasoning-with-draft-refinement.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   拡散の逆遷移を捨て、完全な下書きを並列に書き直し、トークン自身の証拠を割り引いたキャビティエネルギーで候補を採否する推論方式で、6MモデルがCountdown-5で44.4パーセント、Sudoku-Extremeで93.9パーセントを記録する。
 
-- **2026-10 · [Beyond 4 bits: Data-Centric Post-training Quantization and Recovery](2026-2610.28537-beyond-4-bits-data-centric-post-training-quantization-and-recovery.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  2ビット量子化でスカラー方式が崩壊する条件を系統的に調べ、ベクトルコードブック表現、タスク整合キャリブレーション、コードブックのみの蒸留回復を組み合わせることで、量子化認識学習の約半分の計算で精度を回復させる実践レシピを提示した研究。
-
 - **2026-10 · [Balanced and efficient federated inference of large language models](2026-526ccdb6161c-balanced-and-efficient-federated-inference-of-large-language-models.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   代表的な定量結果として、Wikitextデータセットと4サイロ、各サイロ400トークン生成という条件で、BEFIは通信オーバーヘッドをベースライン比で19.9〜96.0%削減し（最大はFalcon-7B）、パープレキシティはラプラス機構のもとでLlama-2-7Bが52.2と、TokenShareの171.8…
-
-- **2026-10 · [Augment the Cache, Replace the Activation: A 2x2 Study of Internal-State Sharing](2026-2610.22026-augment-the-cache-replace-the-activation-a-2x2-study-of-internal-state-s.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  エージェント間の内部状態共有は担い手と融合方法の組み合わせで決まり、KVキャッシュは増強、活性値は置換が正解という非対称な規則を、同一対照階段の2×2実験で示した研究。
 
 - **2026-09 · [You Cannot Pick a Provider From the Price List: Market-Aware Routing for Open-Weight LLM Inference](2026-2609.37902-you-cannot-pick-a-provider-from-the-price-list-market-aware-routing-for-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

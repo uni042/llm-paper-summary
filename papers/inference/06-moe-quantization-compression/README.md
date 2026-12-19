@@ -109,7 +109,7 @@ MoEの大部分を占めるexpert重みを**低bit化、pruning、precision切�
   MoEを専門家の集合体とみなし、正解ラベルなしで測る活性値エントロピーと最悪専門家を底上げするミニマックス配分で量子化後の専門家性能を揃え、低ビットでも性能と較正データへの安定性を保つMoE量子化。
 
 - **2026-08 · [Tied Trit-Planes: Constraining PTQTP to a Uniform Nine-Level Quantizer, with a Persistent Folded Format for Disk-Streamed Mixture-of-Experts Serving](2026-2608.08910-tied-trit-planes.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
+  実装：[✓](https://github.com/matteo-grella/fucina) ・ リポジトリ内被引用：0  
   GPUや主記憶へ全専門家を置けない端末では必要な専門家をSSDから読むため、量子化は容量だけでなくSSD読込み量、専門家キャッシュ容量、実行カーネル入力まで同時に決める。DeepSeek-V4-Flash-0731のルーティング専門家を公開MXFP4重みから一括量子化し、64GBノートPCでSSDストリーミングした。
 
 - **2026-08 · [Router Sensitivity Under Lightweight Fine-Tuning Identifies Prunable Experts in Mixture-of-Experts Models](2026-2608.07890-router-sensitivity-under-lightweight-fine-tuning-identifies-prunable-exp.md)**  

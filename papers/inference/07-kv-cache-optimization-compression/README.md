@@ -16,7 +16,7 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 方向は異なるが、いずれも**KV cacheがdecode時のmemory容量やmemory bandwidthのボトルネックになることを直接緩和する**研究として扱う。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（849本）
+## 自動生成の論文一覧（854本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/07-kv-cache-optimization-compression/)
 
@@ -772,6 +772,10 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 - **2026-10 · [When the KV Cache Is Slower Than the GPU: Scaling Remote KV Tiers for Context-Parallel Prefill](2026-2610.21500-when-the-kv-cache-is-slower-than-the-gpu-scaling-remote-kv-tiers-for-con.md)**  
   実装：[✓](https://github.com/LMCache/LMCache) ・ リポジトリ内被引用：1  
   遠隔KVティアが再計算より遅くなる条件を帯域下限と固定費の2項モデルで示し、MLA KVストアのランク間シャーディングと遠隔ティアのランク分割で帯域を6.3倍にして、ヒット過多時のp99を83.32秒から0.67秒へ戻した実運用の分析と対策。
+
+- **2026-10 · [When Dynamic Scaling Fails: A Scale-State Feedback Governs Recurrent-State Quantization in Linear-Attention and SSM LLMs](2026-2610.15139-when-dynamic-scaling-fails-a-scale-state-feedback-governs-recurrent-stat.md)**  
+  実装：[✓](https://avalon-s.github.io/dynamic-scaling-fails/) ・ リポジトリ内被引用：1  
+  再帰状態の量子化が短い評価では安全に見えて長いデコードで崩れる現象を、曝露長という軸で測定し、動的スケーリングの破綻がスケールと状態のフィードバックであることを介入実験で示し、外れ値対策よりスケールの封じ込めが効くことを明らかにした分析研究。
 
 - **2026-10 · [WAKMan: Workload Aware KVCache Manager](2026-2610.36355-wakman-workload-aware-kvcache-manager.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -1579,6 +1583,10 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
   実装：[✓](https://github.com/AmeenAli/WIRE) ・ リポジトリ内被引用：0  
   凍結した動画言語モデルの視覚入力を質問条件付き走査でキャリアトークンへ圧縮して列を物理的に短くし、圧縮で失われた情報をハイパーネットワーク生成の一時的な低ランク重み更新へ移すことで、プリフィルとKVキャッシュを削減する方式。
 
+- **2026-10 · [Weighted State Souping for Efficient Long-Context Retrieval](2026-2610.25621-weighted-state-souping-for-efficient-long-context-retrieval.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  キャッシュしたチャンク状態をクエリ依存の重みで合成する方式で、混み合った長文脈でも選択的検索を保ち、上位N件だけ使うスパース版では符号化コストを文脈長ほぼ非依存にする。
+
 - **2026-10 · [WakeKV: Reactive, Reversible KV Residency for Heads That Change Their Minds](2026-2610.02713-wakekv-reactive-reversible-kv-residency-for-heads-that-change-their-mind.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   ヘッド分類を固定せず、冷えたKVページをCPU側の貯留庫へ可逆に降格し、必要になった瞬間に正確な状態を取り戻す反応型の常駐方針で、変わり続けるヘッドの読み方へ追随する手法。
@@ -1779,6 +1787,10 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
   実装：✓ ・ リポジトリ内被引用：0  
   拡散言語モデルのブロック右側の難しさと境界の文脈不連続を、双方向累積エントロピーで測ってブロック両側へハローを適応的に足すことで緩和し、学習なしで正解率とスループットの両方を改善した研究。
 
+- **2026-10 · [FuseRAG: Fusing Structure and Evidence into Inference for Cost-Efficient Graph-based RAG](2026-2610.22818-fuserag-fusing-structure-and-evidence-into-inference-for-cost-efficient-.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  グラフ証拠の直列化順序最適化がNP困難であることを示し、証拠を再利用可能な潜在メモリとしてデコーダ注意へ注入し、テキストには少数の事実アンカーだけを残すことで、品質を上げながらTTFTを最大2.7倍高速化するグラフ型RAGの枠組みFuseRAG。
+
 - **2026-10 · [FORGE: Procedural Weight Generation for Sparse MoE Inference](2026-2610.16890-forge-procedural-weight-generation-for-sparse-moe-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   疎な混合専門家モデルのエキスパート重みを高帯域メモリから読む代わりに、ローターの種から専用回路でチップ上に再生成し、帯域律速の解消と容量の解放を精度との交換で得るハードウェア手法。
@@ -1851,6 +1863,10 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
   実装：✓ ・ リポジトリ内被引用：0  
   RAGのKV再利用で失われる文書片間注意の再計算を、ウォームアップ・プローブ・パッチの3相で構成可能にし、品質ゲート付きSLO到達率を最大化するようバッチごとに信号と被覆率を適応させるサービング方式。
 
+- **2026-10 · [CacheLink: Functional KV Transport for Zero-Prefill Cross-Model Context Handoff](2026-2610.15509-cachelink-functional-kv-transport-for-zero-prefill-cross-model-context-h.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  KVキャッシュの再構成誤差ではなく受け手の注意と予測の振る舞いを学習信号にして、別モデルへプリフィルなしで文脈を引き継ぐCacheLinkを提案し、4モデルペア全てで最良の平均性能と32Kで最大7.27倍の引き継ぎ高速化を示す研究。
+
 - **2026-10 · [Cache the Encoder Within:Compact, Reusable Memory across LLM Queries](2026-2610.10058-cache-the-encoder-within-compact-reusable-memory-across-llm-queries.md)**  
   実装：[✓](https://anonymous.4open.science/r/EncBank-1E15/) ・ リポジトリ内被引用：0  
   LLMの下位層を文書エンコーダーとして再利用し、分割境界の残差状態を低ビットで永続保存して適応済み上位層が読み直す方式を提案した研究。
@@ -1874,6 +1890,10 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 - **2026-10 · [AvoKV-E: Payload-Aware KV Cache Eviction for Long Reasoning](2026-2610.03007-avokv-e-payload-aware-kv-cache-eviction-for-long-reasoning.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   長推論向けKVエビクションで、最近の状態は判定を遅らせて守り、古い候補は読み圧・キー冗長性・バリュー量を候補内順位で正規化して残す学習不要の方針。最も小さい予算で既存方針との差が最大になる。
+
+- **2026-10 · [Augment the Cache, Replace the Activation: A 2x2 Study of Internal-State Sharing](2026-2610.22026-augment-the-cache-replace-the-activation-a-2x2-study-of-internal-state-s.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  エージェント間の内部状態共有は担い手と融合方法の組み合わせで決まり、KVキャッシュは増強、活性値は置換が正解という非対称な規則を、同一対照階段の2×2実験で示した研究。
 
 - **2026-10 · [AttSVD: Prompt-Adaptive Low-Rank KV Cache Compression via Attention-Guided SVD](2026-2610.06927-attsvd-prompt-adaptive-low-rank-kv-cache-compression-via-attention-guide.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

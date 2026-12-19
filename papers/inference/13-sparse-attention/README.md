@@ -23,7 +23,7 @@
 - [11-llm-serving-scheduling-disaggregation](../11-llm-serving-scheduling-disaggregation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（294本）
+## 自動生成の論文一覧（295本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/13-sparse-attention/)
 
@@ -545,6 +545,10 @@
 - **2026-10 · [Prefilling-dLLM v2: Learned Chunk Routing for Long-Context Diffusion Language Models](2026-2610.17868-prefilling-dllm-v2-learned-chunk-routing-for-long-context-diffusion-lang.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   拡散言語モデルの各チャンク末尾に本来のマスクトークンを置いて要約を作らせ、継続学習で遠隔チャンクの選択を学ばせるスパース注意を提案した研究。
+
+- **2026-10 · [PHBA: Prefix-State Hybrid Block Attention](2026-2610.08527-phba-prefix-state-hybrid-block-attention.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  長文脈で「遠くの証拠を正確に拾う」ことと「履歴全体を安く要約する」ことを、別々の機構へ分担させず1つの注意層へ統合する研究。ブロック単位で検索したトークン列に、そのブロックより前の文脈を圧縮した状態を必ず対にして付けることで、検索した証拠が文脈から切り離されて届く問題を解く。
 
 - **2026-10 · [OpenAttention: One Percent Is Enough with Tail Proxies](2026-2610.30951-openattention-one-percent-is-enough-with-tail-proxies.md)**  
   実装：[✓](https://github.com/hyunwoo137/OpenAttention) ・ リポジトリ内被引用：0  

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "298bb0fdca3eb3766b33433cfd9f80016ab25e0e",
+  "base_commit": "d847c20535afed1cb52de81bff62064f47a08ab7",
   "last_full_scan_at": "2026-12-18T04:42:49+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -224,6 +224,7 @@
     "2023-4587313dce71-poster-pipellm-pipeline-llm-inference-on-heterogeneous-devices-with-sequence-slicing.json",
     "2023-4ae69342b457-aspen-breaking-operator-barriers-for-efficient-parallelization-of-deep-neural-networks.json",
     "2023-575025139803-accelerating-transformers-with-fourier-based-attention-for-efficient-on-device-inference.json",
+    "2023-575025139803-accelerating-transformers-with-fourier-based-attention-for-efficient-on.json",
     "2023-91c3a657429f-improving-throughput-oriented-generative-inference-with-cpus.json",
     "2023-c61edccd1967-wattwiser-power-resource-efficient-scheduling-for-multi-model-multi-gpu-inference-servers.json",
     "2023-dfdf93e19be2-improving-computation-and-memory-efficiency-for-real-world-transformer-inference-on-gpus.json",
@@ -314,6 +315,7 @@
     "2024-2407.15131-token-picker-accelerating-attention-in-text-generation-with-minimized-memory-transfer-via-probability-estimation.json",
     "2024-2407.15866-smartquant-cxl-based-ai-model-store-in-support-of-runtime-configurable-weight-quantization.json",
     "2024-2407.19775-model-agnostic-hybrid-sharding-for-heterogeneous-distributed-inference.json",
+    "2024-2407.19947-inference-acceleration-for-large-language-models-using-stairs-assisted-g.json",
     "2024-2407.19947-inference-acceleration-for-large-language-models-using-stairs-assisted-greedy-generation.json",
     "2024-2407.20228-flexattention-for-efficient-high-resolution-vision-language-models.json",
     "2024-2408.00008-scalellm-a-resource-frugal-llm-serving-framework-by-optimizing-end-to-end-efficiency.json",
@@ -1684,6 +1686,7 @@
     "2026-2608.08630-vlzip-unified-visual-and-textual-compression-for-interleaved-long-context-modeling.json",
     "2026-2608.08652-legolm-structured-weight-sharing-for-large-language-models.json",
     "2026-2608.08730-dispatch-overhead-not-kernel-quality-the-performance-bottleneck-in-single-stream-webgpu-llm-inference.json",
+    "2026-2608.08910-tied-trit-planes.json",
     "2026-2608.09160-swiftqk-fast-and-communication-efficient-tensor-parallelism-for-query-ke.json",
     "2026-2608.09160-swiftqk-fast-and-communication-efficient-tensor-parallelism-for-query-key-normalization.json",
     "2026-2608.09176-not-all-visual-tokens-are-equally-safe-to-remove-consequence-sensitive-v.json",
@@ -11659,8 +11662,8 @@
     },
     "DOI:10.1109/ISOCC59558.2023.10396620": {
       "order": [
-        "2026-12-14T18:10:32+00:00",
-        "2023-575025139803-accelerating-transformers-with-fourier-based-attention-for-efficient-on-device-inference.json"
+        "2026-12-19T22:22:18+00:00",
+        "2023-575025139803-accelerating-transformers-with-fourier-based-attention-for-efficient-on.json"
       ],
       "status": "imported",
       "result": null,
@@ -12499,8 +12502,8 @@
     },
     "arXiv:2407.19947": {
       "order": [
-        "2026-11-29T22:43:26+00:00",
-        "2024-2407.19947-inference-acceleration-for-large-language-models-using-stairs-assisted-greedy-generation.json"
+        "2026-12-19T22:22:23+00:00",
+        "2024-2407.19947-inference-acceleration-for-large-language-models-using-stairs-assisted-g.json"
       ],
       "status": "imported",
       "result": null,
@@ -67759,6 +67762,15 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2608.08910": {
+      "order": [
+        "2026-12-19T22:22:29+00:00",
+        "2026-2608.08910-tied-trit-planes.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -68252,6 +68264,7 @@
       "papers/inference/11-llm-serving-scheduling-disaggregation/2023-4ae69342b457-aspen-breaking-operator-barriers-for-efficient-parallelization-of-deep-n.md"
     ],
     "doi:10.1109/isocc59558.2023.10396620": [
+      "papers/inference/08-edge-on-device-llm-systems/2023-575025139803-accelerating-transformers-with-fourier-based-attention-for-efficient-on-.md",
       "papers/inference/08-edge-on-device-llm-systems/2023-575025139803-accelerating-transformers-with-fourier-based-attention-for-efficient-on-.md"
     ],
     "doi:10.1145/3609510.3609815": [
@@ -68498,6 +68511,7 @@
       "papers/inference/99-other-inference-systems/2024-2407.19775-model-agnostic-hybrid-sharding-for-heterogeneous-distributed-inference.md"
     ],
     "arxiv:2407.19947": [
+      "papers/inference/05-speculative-decoding-moe/2024-2407.19947-inference-acceleration-for-large-language-models-using-stairs-assisted-g.md",
       "papers/inference/05-speculative-decoding-moe/2024-2407.19947-inference-acceleration-for-large-language-models-using-stairs-assisted-g.md"
     ],
     "arxiv:2407.20228": [
@@ -85170,6 +85184,9 @@
     "arxiv:2612.29041": [
       "papers/inference/19-inference-evaluation-benchmarking/2026-2612.29041-when-one-sequence-stops-stopping-semantics-and-batched-expert-computatio.md",
       "papers/inference/19-inference-evaluation-benchmarking/2026-2612.29041-when-one-sequence-stops-stopping-semantics-and-batched-expert-computatio.md"
+    ],
+    "arxiv:2608.08910": [
+      "papers/inference/06-moe-quantization-compression/2026-2608.08910-tied-trit-planes.md"
     ]
   }
 }

@@ -5,7 +5,7 @@ MoEで毎回同じ数のexpertを実行するのではなく、**token・layer�
 `Expert Prefetch` が「この先必要になるexpertを予測して早めにGPUへ用意する」ことを主眼とするのに対し、この系統は**そもそもどのexpertを何個実行するか、あるいはexpert構成そのものをどう小さくするか**が中心となる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（146本）
+## 自動生成の論文一覧（148本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/02-adaptive-expert-computation-compression/)
 
@@ -247,6 +247,14 @@ MoEで毎回同じ数のexpertを実行するのではなく、**token・layer�
 - **2026-11 · [Matching the Training-Time Weight Rule in Inference-Time Expert Deactivation](2026-2611.05804-matching-the-training-time-weight-rule-in-inference-time-expert-deactiva.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   同一の無効化集合でMoEの4つの無効化実装を比べ、最も有害な実装が学習時の重み規則で決まることを重み和モデルと5チェックポイントの実験で示し、規則を外すとパープレキシティが最大28,740倍まで悪化することを確認した分析。
+
+- **2026-10 · [Spectral-MoE: Heterogeneous Per-Layer Expert Utilization in Dense-to-MoE Conversion](2026-2610.19232-spectral-moe-heterogeneous-per-layer-expert-utilization-in-dense-to-moe-.md)**  
+  実装：[✓](https://github.com/ZacharyBroveak/Spectral-MoE) ・ リポジトリ内被引用：0  
+  密モデルから混合専門家モデルへの変換で、トークンあたり総予算を厳密に保ちながら層ごとのエキスパート使用数を静的またはトークン動的に学習して配分し直し、同じ使用率の一律配分より品質を改善する手法。
+
+- **2026-10 · [One Model, Multiple Compute Budgets: Multi-Ratio ConceptMoE for Flexible Compute Across Turns](2026-2610.14074-one-model-multiple-compute-budgets-multi-ratio-conceptmoe-for-flexible-c.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  マルチターン対話のターンごとに変わる計算需要へ、大きさの違うモデルを使い分けるのではなく、トークンを意味単位へ圧縮する比率を切り替えて1つのモデルで応える方式。共有バックボーンのまま圧縮率2・4・8を使い分けられるため、モデル切替時に必要だった履歴の作り直しが発生せず、混合比率の推論では精度を上げながら計算量を大きく減らせる。
 
 - **2026-10 · [CED-MoE: Reversible Service Tiers from Frozen Expert Routers](2026-2611.34983-ced-moe-reversible-service-tiers-from-frozen-expert-routers.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

@@ -25,7 +25,7 @@
 - [08-edge-on-device-llm-systems](../08-edge-on-device-llm-systems/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（466本）
+## 自動生成の論文一覧（468本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/16-weight-quantization-compression/)
 
@@ -456,6 +456,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   離散的な割当て行列を潜在重みとコードブックから決まる関数へ書き直し、直通推定で勾配を流す訓練可能なベクトル量子化で、2ビット量子化の品質を回復させ、Llama2-70B の質問応答では元のモデルとの差を 0.7% まで縮めた。
 
+- **2026-10 · [TR-PTQ: High-Accuracy Integer-Only Transformer Post Training Quantization via Taylor Region Reformulation](2026-2610.09969-tr-ptq-high-accuracy-integer-only-transformer-post-training-quantization.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  Transformer非線形層（SoftMax、GELU、LayerNorm）の劣化原因が数値精度不足ではなくLayerNormのγ外れ値とGELU二重近似にあると特定し、共有整数Taylor領域exp/ln演算と較正不要γ尺度最適化によりDeiT/SwinでFP32比0.40〜0.82 pp差の整数のみPTQを実現した。
+
 - **2026-10 · [ThinkBit: Search Codewords, Recalibrate Scales, Select by Reasoning](2026-2610.34886-thinkbit-search-codewords-recalibrate-scales-select-by-reasoning.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   ベクトルコードブックも回転も使わない厳密なスカラー2ビット量子化で、感度配分・コードワード探索・スケール再調整・量子化認識学習を積み重ね、最後は訓練問題の推論テストで選ぶことで、Qwen3-1.7Bを0.52GBまで小さくしながらMATH-500で73.0を保つ枠組み。
@@ -543,6 +547,10 @@
 - **2026-10 · [CoS-VQ: Coordinated Shared-Scale Vector Quantization for Large Language Models](2026-2610.37336-cos-vq-coordinated-shared-scale-vector-quantization-for-large-language-m.md)**  
   実装：[✓](https://github.com/xzktx003/Cos_VQ) ・ リポジトリ内被引用：0  
   低次元コードワードを保ち、共有スケールとハードインデックスを下側包絡の探索で協調最適化するベクトル量子化で、スケール単独調整では届かない量子化誤差の削減を約2ビット毎重みで実現し、Qwen3.8-27BでQTIPやLLVQを上回る。
+
+- **2026-10 · [Beyond 4 bits: Data-Centric Post-training Quantization and Recovery](2026-2610.28537-beyond-4-bits-data-centric-post-training-quantization-and-recovery.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  2ビット量子化でスカラー方式が崩壊する条件を系統的に調べ、ベクトルコードブック表現、タスク整合キャリブレーション、コードブックのみの蒸留回復を組み合わせることで、量子化認識学習の約半分の計算で精度を回復させる実践レシピを提示した研究。
 
 - **2026-10 · [BARQ: Balanced Codebook Refinement for Low-Bit LLM Quantization](2026-2610.04490-barq-balanced-codebook-refinement-for-low-bit-llm-quantization.md)**  
   実装：[✓](https://github.com/chenhangcuisg-code/BARQ) ・ リポジトリ内被引用：0  
