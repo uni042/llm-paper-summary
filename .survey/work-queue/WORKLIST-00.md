@@ -1,7 +1,7 @@
 # Scheduled worker :00 worklist
 
 Worker: `scheduled-chat-00`  
-Generated: `2026-12-18T23:13:56+00:00`
+Generated: `2026-12-19T00:43:41+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -61,11 +61,11 @@ ready総数: **21** / 未claim総数: **21** / このworker向け: **7**
 | 27 | 0 | 1 | 2 | SemanticScholar:87e9dcf0f567fb41663be59ab85ef0f76b25c121 | On the Design of Novel XOR-based A ! ention Mechanism for Enhanced E " iciency of Transformers |  |  | 0 | 2 |  | [source](https://www.semanticscholar.org/paper/87e9dcf0f567fb41663be59ab85ef0f76b25c121) |
 | 28 | 10 | 1 | 2 | arXiv:2610.26827 | KEEP-Bench: Evaluating Evidence Preservation in Context Compression | 2026-10-19 | arXiv.org | 0 | 2 | 07-kv-cache-optimization-compression | [source](https://arxiv.org/abs/2610.26827) |
 | 29 | 1 | 1 | 2 | DOI:10.1016/j.parco.2024.103114 | FastPTM: Fast weights loading of pre-trained models for parallel inference service provisioning | 2024-10-01 | Parallel Computing | 1 | 2 | LLM Serving / Scheduling / Disaggregation, Transformer inference runtime and variable-length request batching | [source](https://doi.org/10.1016/j.parco.2024.103114) |
-| 30 | 102 | 1 | 2 | arXiv:2605.08802 | CoLVR: Enhancing Exploratory Latent Visual Reasoning via Contrastive Optimization | 2026-05-09 | arXiv.org | 2 | 2 |  | [source](https://arxiv.org/abs/2605.08802) |
-| 31 | 101 | 1 | 2 | DOI:10.1117/12.3097560 | ADEPT: adaptive delegation of expert prompts to trained SLMs for agentic AI use cases | 2026-01-16 | International Conference on Artificial Intelligence, Automation, and Algorithms | 1 | 2 |  | [source](https://doi.org/10.1117/12.3097560) |
-| 32 | 10 | 1 | 2 | DOI:10.1016/j.eswa.2026.133857 | Reason-aware grounding verification with calibrated rejection thresholds for privacy-aware offline Arabic-English edge RAG voice assistants on NVIDIA Jetson | 2026-08-01 | Expert systems with applications | 0 | 2 | LLM Serving / Scheduling / Disaggregation, post-training quantization / second-order compression / weight-only LLM inference | [source](https://doi.org/10.1016/j.eswa.2026.133857) |
-| 33 | 10 | 1 | 2 | DOI:10.1609/aaai.v40i32.39922 | Efficient Plug-and-Play Weight Refinement for Sparse Large Models | 2026-03-14 | AAAI Conference on Artificial Intelligence | 0 | 2 |  | [source](https://doi.org/10.1609/aaai.v40i32.39922) |
-| 34 | 10 | 1 | 2 | arXiv:2610.02882 | DyRA: Dynamic Residual Approximation for Efficient Matrix Multiplication in DNNs | 2026-10-02 | arXiv.org | 0 | 2 | 16-weight-quantization-compression | [source](https://arxiv.org/abs/2610.02882) |
+| 30 | 104 | 1 | 2 | arXiv:2605.08802 | CoLVR: Enhancing Exploratory Latent Visual Reasoning via Contrastive Optimization | 2026-05-09 | arXiv.org | 4 | 2 |  | [source](https://arxiv.org/abs/2605.08802) |
+| 31 | 101 | 1 | 2 | DOI:10.1109/MECO70748.2026.11579082 | Riemannian Intent Manifolds for Session-Based Search: A Joint Embedding Predictive Architecture for Intent Forecasting | 2026-06-09 | Mediterranean Conference on Embedded Computing | 1 | 2 |  | [source](https://doi.org/10.1109/MECO70748.2026.11579082) |
+| 32 | 101 | 1 | 2 | arXiv:2604.09679 | Heterogeneous Consensus-Progressive Reasoning for Efficient Multi-Agent Debate | 2026-04-03 | arXiv.org | 1 | 2 |  | [source](https://arxiv.org/abs/2604.09679) |
+| 33 | 10 | 1 | 2 | DOI:10.1016/j.sysarc.2026.104056 | Anchor-NDP: An importance-based prefix KV management framework for CXL-enabled NDP | 2026-12-01 | Journal of systems architecture | 0 | 2 | cpu-offload | [source](https://doi.org/10.1016/j.sysarc.2026.104056) |
+| 34 | 10 | 1 | 2 | arXiv:2608.12822 | RealmEye: Virtual Machine Introspection for Arm CCA Realm VMs | 2026-08-13 | arXiv.org | 0 | 2 | 99-other-inference-systems, TEEによる秘匿実行とLoRAによる分離可能な適応を組み合わせ、保護の単位をモデル全体から提供者ごとのアダプタへ小さくすることで、分割実行を実用的な遅延に収めた推論システム研究。推論システムとの関連は、分割実行のスケジューリングと遅延評価が論文の中核の1つをなす点にある | [source](https://arxiv.org/abs/2608.12822) |
 | 35 | 7 | 1 | 2 | arXiv:2510.13016 | SVAG-Bench: A Large-Scale Benchmark for Multi-Instance Spatio-temporal Video Action Grounding | 2025-10-14 | arXiv.org | 7 | 2 |  | [source](https://arxiv.org/abs/2510.13016) |
 | 36 | 4 | 1 | 2 | SemanticScholar:c81d62646806b3f198c88153252f8f9e8f906667 | When the Student Becomes the Master: Learning Better and Smaller Monolingual Models from mBERT | 2022 | International Conference on Computational Linguistics | 4 | 2 |  | [source](https://www.semanticscholar.org/paper/c81d62646806b3f198c88153252f8f9e8f906667) |
 | 37 | 2 | 1 | 2 | arXiv:2506.18828 | MLLP-VRAIN UPV system for the IWSLT 2025 Simultaneous Speech Translation Translation task | 2025-06-23 | International Workshop on Spoken Language Translation | 2 | 2 | 07-kv-cache-optimization-compression, Training / Optimizer State Quantization and Memory Reduction | [source](https://arxiv.org/abs/2506.18828) |

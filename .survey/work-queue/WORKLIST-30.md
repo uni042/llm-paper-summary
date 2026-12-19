@@ -1,7 +1,7 @@
 # Scheduled worker :30 worklist
 
 Worker: `scheduled-chat-30`  
-Generated: `2026-12-18T23:13:56+00:00`
+Generated: `2026-12-19T00:43:41+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -61,11 +61,11 @@ ready総数: **21** / 未claim総数: **21** / このworker向け: **7**
 | 27 | 20 | 1 | 2 | arXiv:2601.22487 | Coordinating GPU Data Centers and Power Grid Regulation Service for Exogenous Carbon Benefits | 2026-01-30 | International Conference on Supercomputing | 0 | 2 |  | [source](https://arxiv.org/abs/2601.22487) |
 | 28 | 10 | 1 | 2 | arXiv:2611.01865 | A Compute Center Anyone Can Join: A Peer-to-Peer System for AI Inference | 2026-11-01 |  | 0 | 2 | 異種GPUサービング・分散推論・パイプライン並列・動的ルーティング | [source](https://arxiv.org/abs/2611.01865) |
 | 29 | 0 | 1 | 2 | DOI:10.2139/ssrn.4685416 | The MixGauss Attention | 2024 | Social Science Research Network | 0 | 2 | inference-systems | [source](https://doi.org/10.2139/ssrn.4685416) |
-| 30 | 101 | 1 | 2 | DOI:10.1016/j.eswa.2026.132390 | Depth-selective LoRA: Augmenting mixture-of-recursions with sparse low-rank adaptation | 2026-04-01 | Expert systems with applications | 1 | 2 |  | [source](https://doi.org/10.1016/j.eswa.2026.132390) |
-| 31 | 101 | 1 | 2 | arXiv:2604.09679 | Heterogeneous Consensus-Progressive Reasoning for Efficient Multi-Agent Debate | 2026-04-03 | arXiv.org | 1 | 2 |  | [source](https://arxiv.org/abs/2604.09679) |
-| 32 | 10 | 1 | 2 | DOI:10.1016/j.sysarc.2026.104056 | Anchor-NDP: An importance-based prefix KV management framework for CXL-enabled NDP | 2026-12-01 | Journal of systems architecture | 0 | 2 | cpu-offload | [source](https://doi.org/10.1016/j.sysarc.2026.104056) |
-| 33 | 10 | 1 | 2 | arXiv:2603.23989 | CoCR-RAG: Enhancing Retrieval-Augmented Generation in Web Q&A via Concept-oriented Context Reconstruction | 2026-03-25 | arXiv.org | 0 | 2 |  | [source](https://arxiv.org/abs/2603.23989) |
-| 34 | 10 | 1 | 2 | arXiv:2610.12007 | REACT: Rolling Denoising and Dual Decoupling for Reactive Robot Control with VLA Models | 2026-10-08 | arXiv.org | 0 | 3 | 小型VLA・視覚トークン削減・非同期ロボット推論 | [source](https://arxiv.org/abs/2610.12007) |
+| 30 | 102 | 1 | 2 | arXiv:2610.12007 | REACT: Rolling Denoising and Dual Decoupling for Reactive Robot Control with VLA Models | 2026-10-08 | arXiv.org | 2 | 3 | 小型VLA・視覚トークン削減・非同期ロボット推論 | [source](https://arxiv.org/abs/2610.12007) |
+| 31 | 101 | 1 | 2 | DOI:10.1117/12.3097560 | ADEPT: adaptive delegation of expert prompts to trained SLMs for agentic AI use cases | 2026-01-16 | International Conference on Artificial Intelligence, Automation, and Algorithms | 1 | 2 |  | [source](https://doi.org/10.1117/12.3097560) |
+| 32 | 10 | 1 | 2 | DOI:10.1007/s44163-026-02512-5 | A closed loop multimodal auditing framework for enhancing artificial intelligence reliability in medical emergency response | 2026-10-23 | Discover Artificial Intelligence | 0 | 2 |  | [source](https://doi.org/10.1007/s44163-026-02512-5) |
+| 33 | 10 | 1 | 2 | DOI:10.1609/aaai.v40i32.39922 | Efficient Plug-and-Play Weight Refinement for Sparse Large Models | 2026-03-14 | AAAI Conference on Artificial Intelligence | 0 | 2 |  | [source](https://doi.org/10.1609/aaai.v40i32.39922) |
+| 34 | 10 | 1 | 2 | arXiv:2610.02882 | DyRA: Dynamic Residual Approximation for Efficient Matrix Multiplication in DNNs | 2026-10-02 | arXiv.org | 0 | 2 | 16-weight-quantization-compression | [source](https://arxiv.org/abs/2610.02882) |
 | 35 | 4 | 1 | 2 | DOI:10.1117/12.3066474 | Integrated PCM-based DAC/ADC design for energy-efficient photonic computing | 2025-09-17 | NanoScience + Engineering | 4 | 2 |  | [source](https://doi.org/10.1117/12.3066474) |
 | 36 | 2 | 1 | 2 | SemanticScholar:0655f48f541cf416382af0fb65e1a4bcd9c01331 | Calibration Enhanced Decision Maker: Towards Trustworthy Sequential Decision-Making with Large Sequence Models | 2026 | Trans. Mach. Learn. Res. | 2 | 2 | state space models / selective SSM / recurrent inference / hardware-aware sequence modeling | [source](https://www.semanticscholar.org/paper/0655f48f541cf416382af0fb65e1a4bcd9c01331) |
 | 37 | 1 | 1 | 2 | DOI:10.1016/j.ipm.2026.105056 | Optimizing multi-agent workflows via heterogeneous graph learning |  | Information Processing & Management | 1 | 2 |  | [source](https://doi.org/10.1016/j.ipm.2026.105056) |

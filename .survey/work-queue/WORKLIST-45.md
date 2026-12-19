@@ -1,7 +1,7 @@
 # Scheduled worker :45 worklist
 
 Worker: `scheduled-chat-45`  
-Generated: `2026-12-18T23:13:56+00:00`
+Generated: `2026-12-19T00:43:41+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -60,11 +60,11 @@ ready総数: **21** / 未claim総数: **21** / このworker向け: **7**
 | 26 | 0 | 1 | 2 | SemanticScholar:69182d77e8306d3a1b54a31a04c3b299503139bd | Low-Width Approximations and Sparsification for Scaling Graph Transformers |  |  | 0 | 2 |  | [source](https://www.semanticscholar.org/paper/69182d77e8306d3a1b54a31a04c3b299503139bd) |
 | 27 | 10 | 1 | 2 | DOI:10.23919/DATE69613.2026.11539161 | FSR-GeMM: A Scalable FSR-Parallel Photonic Accelerator for Real-Valued GeMM Computing | 2026-04-20 | Design, Automation and Test in Europe | 0 | 2 | 光アクセラレータの系譜。著者らの先行研究であるTRON（Transformer用）とGHOST（GNN用）を1本にまとめた概要論文であり、シリコンフォトニクスの通信向け素子を計算へ転用する流れに位置づく | [source](https://doi.org/10.23919/DATE69613.2026.11539161) |
 | 28 | 3 | 1 | 2 | arXiv:2512.17589 | Torrent : A Distributed DMA for Efficient and Flexible Point-to-Multipoint Data Movement | 2025-12-19 | Design, Automation and Test in Europe | 3 | 2 | ニアメモリ計算とヘテロジニアスSoCの系譜。最終レベルキャッシュ近傍の計算（ChenらのIntel 4の先行チップ等）と、スパースML向け異種RISC-V SoCである先行チップRASoCのスパースアクセラレータ設計を受け継ぎ、密とスパースの両アクセラレータを同一チップへ統合した立場を取る | [source](https://arxiv.org/abs/2512.17589) |
-| 29 | 107 | 1 | 2 | arXiv:2605.18445 | What's Holding Back Latent Visual Reasoning? | 2026-05-18 | arXiv.org | 7 | 2 |  | [source](https://arxiv.org/abs/2605.18445) |
-| 30 | 101 | 1 | 2 | DOI:10.1109/MECO70748.2026.11579082 | Riemannian Intent Manifolds for Session-Based Search: A Joint Embedding Predictive Architecture for Intent Forecasting | 2026-06-09 | Mediterranean Conference on Embedded Computing | 1 | 2 |  | [source](https://doi.org/10.1109/MECO70748.2026.11579082) |
-| 31 | 10 | 1 | 2 | DOI:10.1007/s44163-026-02512-5 | A closed loop multimodal auditing framework for enhancing artificial intelligence reliability in medical emergency response | 2026-10-23 | Discover Artificial Intelligence | 0 | 2 |  | [source](https://doi.org/10.1007/s44163-026-02512-5) |
-| 32 | 10 | 1 | 2 | DOI:10.1186/s13677-026-00870-0 | Large model-driven edge-cloud collaboration for next-gen animation systems | 2026-03-02 | J. Cloud Comput. | 0 | 2 | 層単位の静的分割によるエッジ・クラウド協調推論に対し、ヘッド単位の細粒度分割と安定性保証付きの学習型動的制御を組み合わせた研究 | [source](https://doi.org/10.1186/s13677-026-00870-0) |
-| 33 | 10 | 1 | 2 | arXiv:2608.12822 | RealmEye: Virtual Machine Introspection for Arm CCA Realm VMs | 2026-08-13 | arXiv.org | 0 | 2 | 99-other-inference-systems, TEEによる秘匿実行とLoRAによる分離可能な適応を組み合わせ、保護の単位をモデル全体から提供者ごとのアダプタへ小さくすることで、分割実行を実用的な遅延に収めた推論システム研究。推論システムとの関連は、分割実行のスケジューリングと遅延評価が論文の中核の1つをなす点にある | [source](https://arxiv.org/abs/2608.12822) |
+| 29 | 112 | 1 | 2 | arXiv:2605.18445 | What's Holding Back Latent Visual Reasoning? | 2026-05-18 | arXiv.org | 12 | 2 |  | [source](https://arxiv.org/abs/2605.18445) |
+| 30 | 101 | 1 | 2 | DOI:10.1016/j.eswa.2026.132390 | Depth-selective LoRA: Augmenting mixture-of-recursions with sparse low-rank adaptation | 2026-04-01 | Expert systems with applications | 1 | 2 |  | [source](https://doi.org/10.1016/j.eswa.2026.132390) |
+| 31 | 101 | 1 | 2 | DOI:10.1186/s13677-026-00870-0 | Large model-driven edge-cloud collaboration for next-gen animation systems | 2026-03-02 | J. Cloud Comput. | 1 | 2 | 層単位の静的分割によるエッジ・クラウド協調推論に対し、ヘッド単位の細粒度分割と安定性保証付きの学習型動的制御を組み合わせた研究 | [source](https://doi.org/10.1186/s13677-026-00870-0) |
+| 32 | 10 | 1 | 2 | DOI:10.1016/j.eswa.2026.133857 | Reason-aware grounding verification with calibrated rejection thresholds for privacy-aware offline Arabic-English edge RAG voice assistants on NVIDIA Jetson | 2026-08-01 | Expert systems with applications | 0 | 2 | LLM Serving / Scheduling / Disaggregation, post-training quantization / second-order compression / weight-only LLM inference | [source](https://doi.org/10.1016/j.eswa.2026.133857) |
+| 33 | 10 | 1 | 2 | arXiv:2603.23989 | CoCR-RAG: Enhancing Retrieval-Augmented Generation in Web Q&A via Concept-oriented Context Reconstruction | 2026-03-25 | arXiv.org | 0 | 2 |  | [source](https://arxiv.org/abs/2603.23989) |
 | 34 | 10 | 1 | 2 | arXiv:2611.06501 | CRESiST: Self-Enhancing Explorative Policy Learning for Simultaneous Speech Translation | 2026-11-04 |  | 0 | 2 | 07-kv-cache-optimization-compression | [source](https://arxiv.org/abs/2611.06501) |
 | 35 | 4 | 1 | 2 | SemanticScholar:0f36f59d3abf07ab98ff8d95dfd2ecbec0dfa62e | Bulk Bitwise Accumulation in Commercial DRAM |  |  | 4 | 2 |  | [source](https://www.semanticscholar.org/paper/0f36f59d3abf07ab98ff8d95dfd2ecbec0dfa62e) |
 | 36 | 2 | 1 | 2 | SemanticScholar:8c2b7c643d38fe359edeb23c91a49ee714f1c7d0 | CloudButton Prototype of Abstractions , Fault-tolerance and Porting Tools | 2020 |  | 2 | 2 |  | [source](https://www.semanticscholar.org/paper/8c2b7c643d38fe359edeb23c91a49ee714f1c7d0) |
