@@ -1142,7 +1142,7 @@
 
 - **2025-02 · [Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach](2025-2502.05171-scaling-up-test-time-compute-with-latent-reasoning-a-recurrent-depth-app.md)**  
   実装：[✓](https://github.com/seal-rg/recurrent-pretraining) ・ リポジトリ内被引用：72  
-  この研究は、推論時の計算量を思考連鎖（chain-of-thought; CoT）の出力トークン数ではなく、モデル内部の反復深さで増やす。入力を処理するprelude、共有されるrecurrent core、出力を作るcodaにTransformerを分け、coreを推論時に何回でも反復する。
+  本論文は代わりに、保存パラメータを増やさず、共有された中核ブロックを潜在状態へ繰り返し適用することで深さ方向の計算量だけを推論時に可変化する。
 
 - **2025-05 · [ServeGen: Workload Characterization and Generation of Large Language Model Serving in Production](2026-2505.09999-servegen-workload-characterization-and-generation-of-large-language-mode.md)**  
   実装：[✓](https://github.com/alibaba/ServeGen) ・ リポジトリ内被引用：49  
@@ -1398,7 +1398,7 @@
 
 - **2025-09 · [EG-MLA: Embedding-Gated Multi-head Latent Attention for Scalable and Efficient LLMs](2025-2509.16686-eg-mla-embedding-gated-multi-head-latent-attention-for-scalable-and-effi.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
-  圧縮したKV潜在ベクトルへトークン埋め込みのゲートを掛けて表現力を補うEG-MLA。MHA比91.6%、MLA比でも最大59.9%のKVキャッシュ削減を、精度を保ったまま達成した。
+  圧縮した潜在ベクトルへトークン埋め込み由来のゲートを要素ごとに掛け、キャッシュへ入らない情報で表現力を補う潜在注意の拡張。基本構成でキャッシュ要素数を多頭注意比91.6%、潜在注意比59.9%減らしながら12課題平均精度を維持した。
 
 - **2025-09 · [Efficient Fine-Grained GPU Performance Modeling for Distributed Deep Learning of LLM](2025-2509.22832-efficient-fine-grained-gpu-performance-modeling-for-distributed-deep-lea.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

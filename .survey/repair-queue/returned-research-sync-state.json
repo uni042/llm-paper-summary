@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "329aaa8fd1b76734b4f6ad728118230f5efe5d2d",
+  "base_commit": "b6d9154329de720098fe94f4f7329fea846afb1a",
   "last_full_scan_at": "2026-12-18T04:42:49+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -300,6 +300,7 @@
     "2024-2406.17415-layer-wise-quantization-a-pragmatic-and-effective-method-for-quantizing-llms-beyond-integer-bit-levels.json",
     "2024-2406.18002-decoding-with-limited-teacher-supervision-requires-understanding-when-to-trust-the-teacher.json",
     "2024-2406.18173-uio-llms-unbiased-incremental-optimization-for-long-context-llms.json",
+    "2024-2407.00023-preble-efficient-distributed-prompt-scheduling.json",
     "2024-2407.00029-distributed-inference-performance-optimization-for-llms-on-cpus.json",
     "2024-2407.02211-promptintern-saving-inference-costs-by-internalizing-recurrent-prompt-during-large-language-model-fine-tuning.json",
     "2024-2407.02328-efficient-sparse-attention-needs-adaptive-token-release.json",
@@ -390,6 +391,7 @@
     "2024-2412.04317-flashsloth-lightning-multimodal-large-language-models-via-embedded-visual-compression.json",
     "2024-2412.04372-distributed-inference-with-minimal-off-chip-traffic-for-transformers-on-low-power-mcus.json",
     "2024-2412.05225-beexformer-a-fast-inferencing-binarized-transformer-with-early-exits.json",
+    "2024-2412.05496-flexattention-a-programming-model-for-generating-optimized-attention-kernels.json",
     "2024-2412.06106-efficient-context-propagating-perceiver-architectures-for-auto-regressive-language-modeling.json",
     "2024-2412.06458-pruning-all-rounder-rethinking-and-improving-inference-efficiency-for-large-vision-language-models.json",
     "2024-2412.08771-llava-zip-adaptive-visual-token-compression-with-intrinsic-image-information.json",
@@ -447,6 +449,7 @@
     "2025-2502.03589-hack-homomorphic-acceleration-via-compression-of-the-key-value-cache-for.json",
     "2025-2502.04348-prompt-based-depth-pruning-of-large-language-models.json",
     "2025-2502.04563-waferllm-large-language-model-inference-at-wafer-scale.json",
+    "2025-2502.05171-scaling-up-test-time-compute-with-latent-reasoning-a-recurrent-depth-app.json",
     "2025-2502.05798-streamdcim-a-tile-based-streaming-digital-cim-accelerator-with-mixed-stationary-cross-forwarding-dataflow-for-multimodal.json",
     "2025-2502.05947-acceleration-multiple-heads-decoding-for-llm-via-dynamic-tree-attention.json",
     "2025-2502.06844-exploring-model-invariance-with-discrete-search-for-ultra-low-bit-quantization.json",
@@ -635,6 +638,7 @@
     "2025-2508.15828-z-pruner-post-training-pruning-of-large-language-models-for-efficiency-without-retraining.json",
     "2025-2508.16151-hardwired-neurons-language-processing-units-as-general-purpose-cognitive-substrates.json",
     "2025-2508.16680-calr-corrective-adaptive-low-rank-decomposition-for-efficient-llm-layer-compression.json",
+    "2025-2508.16703-shadownpu-system-and-algorithm-co-design-for-npu-centric-on-device-llm-i.json",
     "2025-2508.17803-drqa-dynamic-reasoning-quota-allocation-for-controlling-overthinking-in-reasoning-large-language-models.json",
     "2025-2508.18227-gm-skip-metric-guided-transformer-block-skipping-for-efficient-vision-language-models.json",
     "2025-2508.19525-breaking-the-layer-barrier-remodeling-private-transformer-inference-with-hybrid-ckks-and-mpc.json",
@@ -653,6 +657,7 @@
     "2025-2509.14199-dense-video-understanding-with-gated-residual-tokenization.json",
     "2025-2509.15148-atts-asynchronous-test-time-scaling-via-conformal-prediction.json",
     "2025-2509.16443-lightcode-compiling-llm-inference-for-photonic-electronic-systems.json",
+    "2025-2509.16686-eg-mla-embedding-gated-multi-head-latent-attention-for-scalable-and-effi.json",
     "2025-2509.16686-eg-mla-embedding-gated-multi-head-latent-attention-for-scalable-and-efficient-llms.json",
     "2025-2509.17000-adaptive-overclocking-dynamic-control-of-thinking-path-length-via-real-time-reasoning-signals.json",
     "2025-2509.17072-snipsnap-a-joint-compression-format-and-dataflow-co-optimization-framework-for-e.json",
@@ -993,6 +998,7 @@
     "2026-2602.06527-hyper-bridging-exploration-and-exploitation-for-scalable-llm-reasoning-with-hypothesis-path-expansion-and-reduction.json",
     "2026-2602.06822-pop-online-structural-pruning-enables-efficient-inference-of-large-foundation-models.json",
     "2026-2602.07215-multi-agentic-ai-for-fairness-aware-and-accelerated-multi-modal-large-model-inference-in-real-world-mobile-edge-networks.json",
+    "2026-2602.07306-parallel-track-transformers-enabling-fast-gpu-inference-with-reduced-syn.json",
     "2026-2602.07306-parallel-track-transformers-enabling-fast-gpu-inference-with-reduced-synchronization.json",
     "2026-2602.07375-efficient-post-training-pruning-of-large-language-models-with-statistical-correction.json",
     "2026-2602.07465-on-the-importance-of-a-multi-scale-calibration-for-quantization.json",
@@ -15449,8 +15455,8 @@
     },
     "arXiv:2509.16686": {
       "order": [
-        "2026-12-08T11:32:35+00:00",
-        "2025-2509.16686-eg-mla-embedding-gated-multi-head-latent-attention-for-scalable-and-efficient-llms.json"
+        "2026-12-19T12:14:35+00:00",
+        "2025-2509.16686-eg-mla-embedding-gated-multi-head-latent-attention-for-scalable-and-effi.json"
       ],
       "status": "imported",
       "result": null,
@@ -18519,8 +18525,8 @@
     },
     "arXiv:2602.07306": {
       "order": [
-        "2026-11-24T04:50:18+00:00",
-        "2026-2602.07306-parallel-track-transformers-enabling-fast-gpu-inference-with-reduced-synchronization.json"
+        "2026-12-19T12:14:37+00:00",
+        "2026-2602.07306-parallel-track-transformers-enabling-fast-gpu-inference-with-reduced-syn.json"
       ],
       "status": "imported",
       "result": null,
@@ -42408,8 +42414,8 @@
     },
     "arXiv:2502.05171": {
       "order": [
-        "2026-10-05T21:26:24+00:00",
-        "libfile_10e0a1d5ac5c8191b6d79c4441b5a013--2502.05171-recurrent-depth.json"
+        "2026-12-19T12:14:31+00:00",
+        "2025-2502.05171-scaling-up-test-time-compute-with-latent-reasoning-a-recurrent-depth-app.json"
       ],
       "status": "imported",
       "result": null,
@@ -46138,8 +46144,8 @@
     },
     "arXiv:2508.16703": {
       "order": [
-        "2026-09-30T01:36:06+00:00",
-        "libfile_2b360df053248191bce9a53c61be1adf--2025-2508.16703-shadownpu.json"
+        "2026-12-19T12:14:33+00:00",
+        "2025-2508.16703-shadownpu-system-and-algorithm-co-design-for-npu-centric-on-device-llm-i.json"
       ],
       "status": "imported",
       "result": null,
@@ -67565,6 +67571,24 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2407.00023": {
+      "order": [
+        "2026-12-19T12:14:26+00:00",
+        "2024-2407.00023-preble-efficient-distributed-prompt-scheduling.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2412.05496": {
+      "order": [
+        "2026-12-19T12:14:29+00:00",
+        "2024-2412.05496-flexattention-a-programming-model-for-generating-optimized-attention-kernels.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -69241,6 +69265,7 @@
       "papers/inference/15-inference-simulation-emulation/2025-2509.16443-lightcode-compiling-llm-inference-for-photonic-electronic-systems.md"
     ],
     "arxiv:2509.16686": [
+      "papers/inference/19-inference-evaluation-benchmarking/2025-2509.16686-eg-mla-embedding-gated-multi-head-latent-attention-for-scalable-and-effi.md",
       "papers/inference/19-inference-evaluation-benchmarking/2025-2509.16686-eg-mla-embedding-gated-multi-head-latent-attention-for-scalable-and-effi.md"
     ],
     "arxiv:2509.17000": [
@@ -70217,6 +70242,7 @@
       "papers/inference/15-inference-simulation-emulation/2026-2602.07215-multi-agentic-ai-for-fairness-aware-and-accelerated-multi-modal-large-mo.md"
     ],
     "arxiv:2602.07306": [
+      "papers/inference/99-other-inference-systems/2026-2602.07306-parallel-track-transformers-enabling-fast-gpu-inference-with-reduced-syn.md",
       "papers/inference/99-other-inference-systems/2026-2602.07306-parallel-track-transformers-enabling-fast-gpu-inference-with-reduced-syn.md"
     ],
     "arxiv:2602.07375": [
@@ -77666,6 +77692,7 @@
       "papers/inference/13-sparse-attention/2026-2602.22575-s2o-early-stopping-for-sparse-attention-via-online-permutation.md"
     ],
     "arxiv:2502.05171": [
+      "papers/inference/19-inference-evaluation-benchmarking/2025-2502.05171-scaling-up-test-time-compute-with-latent-reasoning-a-recurrent-depth-app.md",
       "papers/inference/19-inference-evaluation-benchmarking/2025-2502.05171-scaling-up-test-time-compute-with-latent-reasoning-a-recurrent-depth-app.md"
     ],
     "arxiv:2602.03845": [
@@ -78549,6 +78576,7 @@
       "papers/inference/05-speculative-decoding-moe/2026-2609.36590-seed-self-speculative-decoding-via-implicit-encoder-decoder.md"
     ],
     "arxiv:2508.16703": [
+      "papers/inference/08-edge-on-device-llm-systems/2025-2508.16703-shadownpu-system-and-algorithm-co-design-for-npu-centric-on-device-llm-i.md",
       "papers/inference/08-edge-on-device-llm-systems/2025-2508.16703-shadownpu-system-and-algorithm-co-design-for-npu-centric-on-device-llm-i.md"
     ],
     "arxiv:2604.12358": [
@@ -84892,6 +84920,12 @@
     "arxiv:2610.32794": [
       "papers/inference/08-edge-on-device-llm-systems/2026-2610.32794-consomm-conditioned-token-merging-for-split-inference.md",
       "papers/inference/08-edge-on-device-llm-systems/2026-2610.32794-consomm-conditioned-token-merging-for-split-inference.md"
+    ],
+    "arxiv:2407.00023": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2407.00023-preble-efficient-distributed-prompt-scheduling.md"
+    ],
+    "arxiv:2412.05496": [
+      "papers/inference/09-kernel-runtime-compilation/2024-2412.05496-flexattention-a-programming-model-for-generating-optimized-attention-kernels.md"
     ]
   }
 }
