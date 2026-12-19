@@ -100,6 +100,19 @@ b11888からb11912までの差分を追加。すべてpre-release開発ビルド
 
 一次資料: https://github.com/ggml-org/llama.cpp/releases/tag/b11901 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11905 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11909 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11910 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11912
 
+## 2026-12-19 — llama.cpp b13489〜b13525（開発ビルド）
+
+b13468の続き。開発ビルドは b13525（2026-12-19）まで進んだ（この帯でrelease tagの存在を公式releases APIで確認したのは b13489・b13491・b13492・b13494・b13501・b13502・b13504〜b13525 の28件。いずれもpre-release。番号の範囲であって全番号にreleaseがある意味ではない。正式版はv1.2.0のまま）。重要変更だけを拾う。性能倍率は各release noteに公表されていないため記録しない。
+
+- **Muse Glimmer 1.5のvision / video対応（b13489、続いてb13509でvideo frame sampling修正、b13514でmtmd graphのBF16 accumulation）**: `muse-glimmer-1.5` projector typeを追加し、画像のrow-major ij位置encodingとvideo入力に対応した。
+- **Vulkan: fused MoE expert kernel（b13522）とcommand bufferのcapture・再利用（b13521）、BF16 activation/dstのMUL_MAT / MUL_MAT_ID・SET_ROWS対応（b13523）**: MoE decodeのgate+up・down+expert sumを融合し、記録済みcommand bufferを再利用する経路を追加。
+- **llama: flash attentionが無効に解決された場合にKV cacheを作り直す（b13516）**: transposed Vでmemoryを再作成する性能・layout bug修正。
+- **CUDA: MMQ向けにQ2_Kをload時にQ8_0へ再量子化（b13524）／few-row MMQのMXFP4対応（b13502）**。
+- **models: NemoChonkのrecurrent rollback有効化（b13518）**。投機的デコード等でrecurrent stateを巻き戻す経路。
+- その他はVulkan最適化・修正、SYCL BF16 GEMV対応（b13492）、serverのcontext_length報告（b13515）等の小規模な帯。
+
+一次資料: https://github.com/ggml-org/llama.cpp/releases/tag/b13489 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13516 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13518 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13521 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13522 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13523 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13524
+
 ## 2026-12-18 — llama.cpp b13465〜b13468（開発ビルド）
 
 b13435の続き。開発ビルドは b13468（2026-12-18）まで進んだ（この帯でrelease tagの存在を公式releases APIで確認したのは b13465・b13467・b13468 の3件。いずれもpre-release。番号の範囲であって全番号にreleaseがある意味ではない。正式版はv1.2.0のまま）。変更は小規模で、重要分のみ拾う。

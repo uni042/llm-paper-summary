@@ -28,6 +28,8 @@ modelを比較するときは「flagship」「frontier」のような宣伝上�
 
 | リリース日 | モデル | 系統 | 概要 | 詳細 |
 |---|---|---|---|---|
+| 2026-12-18 | Muse Glimmer 1.5 | Meta Muse | open-weightローカルモデル新版。総約29.6B dense、text / image / video入力、context 1M+ token。BF16＋QAD学習のINT4 / NVFP4＋DFlash-2 drafterをApache-2.0で公開し、`muse-inference` も同時公開。 | [Meta Muse系](meta-muse.md) |
+| 2026-12-18 | Nemotron-Labs Cascade-3-30B-A3B | NVIDIA Nemotron | agentic coding向けopen-weight MoE。総約31.6B / active約3B、最大1,048,576-token context、OpenMDW-1.1。Cascade RL＋multi-domain on-policy distillation、数値はNVIDIA報告値。 | [NVIDIA Nemotron系](nvidia.md) |
 | 2026-12-18 | Gemini Helium | Gemini | Gemini 4 Hydrogen後継の高速・高効率モデル。1M-token context、入力$1.50 / 出力$7.50でHydrogenと同額、minimal thinking levelを再導入。Gemini agentの既定モデル。 | [Gemini系](gemini.md) |
 | 2026-12-18 | GPT-Live-1.2 / Quip | OpenAI GPT | full-duplex音声にlive video・画面共有を追加。1.2は有料plan既定、QuipはFree / Go既定。APIでもvideo付きで提供し`speech_eagerness`を新設。 | [OpenAI GPT系](openai-gpt.md) |
 | 2026-12-17 | Muse Realtime Voice | Meta Muse | speech-to-speechモデルを開発者公開。`muse-realtime-voice-1.0`、Meta Model API / LiveKit / Pipecat、$0.02/分＋委譲token、200超voice・検証済み11言語。 | [Meta Muse系](meta-muse.md) |

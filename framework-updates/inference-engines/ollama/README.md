@@ -25,6 +25,15 @@ Ollamaの主要な機能・性能更新を継続的に記録する集約ペー�
 
 2026-06-03〜2026-09-03
 
+### 2026-12-19 — Ollama v0.40.25（正式版）
+
+2026-12-19 09:09 UTC公開。
+
+- **新規model対応**: NemoChonk（Mistral 5）のmlxrunner対応（quantized trunk import付き）と `muse-glimmer-1.5` の追加。
+- **mlxrunner**: 単独verificationの背後で次blockをdraftする投機的デコード経路の改善。control tokenに見えるmessage textをtextとしてtokenizeするよう修正。
+- 内蔵llama.cppをb13494へ更新。headless Linuxでsignin時にbrowserを開かないよう変更。
+- [公式release v0.40.25](https://github.com/ollama/ollama/releases/tag/v0.40.25)
+
 ### 2026-12-17 — Ollama v0.40.24（正式版）／v0.40.23・v0.40.22拾い上げ
 
 v0.40.24は2026-12-17 22:05 UTCに公開候補版（v0.40.24-rc0）として出たものが正式版化した（rc→formal化の正確な時刻はAPIからは判別できない）。あわせて本ページ未収録だったv0.40.23（2026-12-14公開、後に正式版化）とv0.40.22（2026-12-05公開）も今回まとめて記録する。

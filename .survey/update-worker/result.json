@@ -1,30 +1,24 @@
 {
- "schema_version": 1,
- "attempt_id": "muse-fwllm-20261219",
- "kind": "framework_llm_update",
- "ok": true,
- "updated_paths": [
-  "llm-releases/gemini.md",
-  "llm-releases/openai-gpt.md",
-  "llm-releases/meta-muse.md",
-  "llm-releases/README.md",
-  "framework-updates/inference-engines/ollama/README.md",
-  "framework-updates/inference-engines/mlx/README.md",
-  "framework-updates/inference-engines/tensorrt-edge-llm/README.md",
-  "framework-updates/inference-engines/llama-cpp/README.md",
-  "framework-updates/README.md"
- ],
- "created_paths": [],
- "updated_existing_paths": [
-  "llm-releases/gemini.md",
-  "llm-releases/openai-gpt.md",
-  "llm-releases/meta-muse.md",
-  "llm-releases/README.md",
-  "framework-updates/inference-engines/ollama/README.md",
-  "framework-updates/inference-engines/mlx/README.md",
-  "framework-updates/inference-engines/tensorrt-edge-llm/README.md",
-  "framework-updates/inference-engines/llama-cpp/README.md",
-  "framework-updates/README.md"
- ],
- "summary": "2026-12-18 morning to 2026-12-19 morning (JST): 3 LLM updates and 4 framework updates. LLM (1): Gemini Helium (announced 2026-12-18, official Google blog read first-hand). Successor to Gemini 4 Hydrogen as the fast/high-volume tier, dropping the generation number; default model for the Gemini agent; 1M-token context; $1.50/$7.50 per 1M input/output tokens, same as Hydrogen; minimal thinking level reintroduced in the API; rolling out in Gemini API, AI Studio, Antigravity, Gemini for business, Gemini app and Search AI Mode (Pro/Ultra). Over 40% fewer output tokens than Hydrogen at default thinking while matching its top intelligence score, and AA Intelligence Index v5.1 xhigh 55 vs Hydrogen 50, are Google-reported figures. LLM (2): GPT-Live-1.2 / GPT-Live-1.2 Quip (announced 2026-12-18, official OpenAI post read first-hand). Full-duplex voice extended to live video and phone screen sharing (listen/speak/see simultaneously); 1.2 is the default voice model for ChatGPT Plus/Pro/Business/Enterprise (live video on iOS/Android) and powers Codex and dot calls; audio-only Quip is default for Free/Go; 15 new ChatGPT voices (41 total, 11 languages), 10 new API voices (40 total); API availability with full-duplex video and new speech_eagerness parameter. Highest or tied on 4/5 video benchmarks and highest on 4/5 voice benchmarks are OpenAI-reported. LLM (3): Muse Realtime Voice (announced 2026-12-17, missed in the previous attempt and picked up here; official Meta blog URL cited, page fetch returned 403 so facts were cross-checked across multiple independent reports quoting Meta's launch post and pricing page). Speech-to-speech model muse-realtime-voice-1.0 opened to developers via Meta Model API (WebSocket, sessions up to 60 min) and LiveKit/Pipecat; asynchronous delegation to a Muse text model or the developer's own agent; 200+ preset voices, 11 verified languages (70+ in training), endpointing delay 200-1000ms; $0.02 per connected session minute metered per second plus delegation tokens; AA Speech-to-Speech Index 87 with Muse Ember 1.0 Max backend at $1.41/hour input audio is Meta-reported (private evaluation). Weights not released. Framework (1): Ollama v0.40.24 formal (rc published 2026-12-17T22:05:01Z, since promoted to formal; exact promotion time not visible via API) with MolmoWeb2 local support, Clef 2 on Windows/Linux, OpenAI-compatible tool-calling reliability; plus page-missing v0.40.23 (2026-12-14; Nemotron 3.5 Decision 8B, Clef 2, d3.1-nano local support, faster Qwen family on Apple silicon) and v0.40.22 (2026-12-05; MLX conversation paging to disk, DeepSeek V4.1 Flash on Apple hardware) picked up in the same entry. Framework (2): MLX v0.33.0 (formal, 2026-12-18T07:28:54Z; page previously stopped at v0.32.2, v0.32.3-v0.32.5 still unrecorded and noted). JIT compiler ops-fusion improvements and automatic checkpointing via MLX_COMPILE_RECOMPUTE=1, opt-in int8 NAX quantized matmul (MLX_ENABLE_INT8_QMM=1), nvfp4 global_scale in quantized_matmul, CUDA/Metal kernel improvements; prebuilt binaries for Ubuntu 22.04, macOS 14 and Python 3.10 removed. Framework (3): TensorRT Edge-LLM v0.12.2 (formal, 2026-12-17T23:03:38Z). Native Python workflows on RTX Spark (Windows on ARM64) with TensorRT-RTX (ONNX export, checkpoint-direct engine builds, Python server), TensorRT-RTX in the experimental checkpoint-direct builder, new World-Action Models category for experimental Cosmos3-Edge policy, datasets dependency removed from ONNX export, CuTe DSL 4.9.0 for TensorRT-RTX builds. Framework (4): llama.cpp dev builds b13465, b13467, b13468 (all prerelease, formal remains v1.2.0). Small band: ggml-hip embedded device-code compression on by default (GGML_HIP_OFFLOAD_COMPRESS, ~8x smaller bundles, fixes link relocation overflow), test-backend-ops split by op group, jinja dictsort returning list of tuples. Checked with no important update (official GitHub releases API via authenticated helper, HTTP 200 each): vLLM v0.35.0, vLLM-Omni v0.35.0rc1, SGLang v1.0.0, TensorRT-LLM formal v1.3.0 (v1.4.0rc7 RC only), LMDeploy v0.18.0, LightLLM v1.2.0, MLX-LM v0.32.2, ROCm rocm-7.14.0, DeepSpeed v0.20.3, Megatron-LM core_v0.21.0, torchtitan v0.4.0, HF Transformers v5.27.1, KTransformers v0.7.2, mistral.rs v0.9.5, ONNX Runtime GenAI v0.20.0, OpenVINO GenAI 2026.5.1.0, TGI v3.3.7, Accelerate v1.16.0, Modular MAX max/v26.8.0, ExLlamaV3 v1.7.4. LLM series checked with no other important update (HF API author spot checks - no models created after 2026-12-17T22:00Z - plus Dec 18 daily roundups/trackers): Qwen, DeepSeek, Gemma, Llama, Mistral, GLM, Kimi, MiniMax, Phi, Claude, Grok (4.8 is a next-week announcement only, not recorded), MiniCPM, StepFun, Liquid AI, Recursive, Microsoft MAI, NVIDIA Nemotron. Gemini Titanium remains approved-partner limited preview, not recorded. Thinking Machines Inkling Interaction (limited preview) noted as a new-series candidate without a page, not recorded. PENDING DECISIONS KEPT AS-IS: (a) MiniMax M4 recording, (b) NVIDIA SoloSpec adapter backfill, (c) Aleph Alpha Bienenelfe-Mini new page, (d) Perplexity Hydra 1 Flash new series. Edits prepared as single-occurrence anchor insertions against main blob SHAs: llm-releases/gemini.md 0a232aac6e749b9e9a733ea22d777ffff0e4f765, llm-releases/openai-gpt.md 662b78c5e1cf6a848f1f97fb5e128f196ac01b84, llm-releases/meta-muse.md fe040c2e779b67bf68e8cb038a3d1702670e4d28, llm-releases/README.md 372ef8e13b8903f4e3f33f1e10c888fe75464068, framework-updates/inference-engines/ollama/README.md cca54778a36813b17bf051e06f960e5927e0dc28, framework-updates/inference-engines/mlx/README.md a5bd78e77951f20a763b4375566d5fc556adf8f0, framework-updates/inference-engines/tensorrt-edge-llm/README.md e406a6a693506be3670cc7ef67e3356723f165a4, framework-updates/inference-engines/llama-cpp/README.md 49657369c3d6152dfa7f48a52611cc67f3cfddd2, framework-updates/README.md 003f2284e1fb43a61f6063fa8762a8fd481e17ac."
+  "schema_version": 1,
+  "attempt_id": "muse-fwllm-20261220",
+  "kind": "framework_llm_update",
+  "ok": true,
+  "updated_paths": [
+    "llm-releases/meta-muse.md",
+    "llm-releases/nvidia.md",
+    "llm-releases/README.md",
+    "framework-updates/inference-engines/ollama/README.md",
+    "framework-updates/inference-engines/llama-cpp/README.md",
+    "framework-updates/README.md"
+  ],
+  "created_paths": [],
+  "updated_existing_paths": [
+    "llm-releases/meta-muse.md",
+    "llm-releases/nvidia.md",
+    "llm-releases/README.md",
+    "framework-updates/inference-engines/ollama/README.md",
+    "framework-updates/inference-engines/llama-cpp/README.md",
+    "framework-updates/README.md"
+  ],
+  "summary": "2026-12-19 morning to 2026-12-20 morning (JST): 2 LLM updates and 2 framework updates. LLM (1) Muse Glimmer 1.5 (announced 2026-12-18, missed in previous check, picked up): ~29.6B dense open-weight local model, text/image/video input, 1M+ context, BF16 plus QAD-trained INT4/NVFP4 and DFlash-2 drafters under Apache-2.0, muse-inference released alongside. (2) NVIDIA Nemotron-Labs Cascade-3-30B-A3B (2026-12-18, missed in previous check, picked up): ~31.6B total / ~3B active open-weight MoE for agentic coding, 1,048,576-token context, OpenMDW-1.1, NVIDIA-reported benchmarks. Frameworks: Ollama v0.40.25 (NemoChonk mlxrunner, muse-glimmer-1.5, mlxrunner draft path, llama.cpp b13494) and llama.cpp dev builds b13489-b13525 (Glimmer 1.5 vision/video, Vulkan fused MoE kernels and command-buffer reuse, KV cache recreation when flash attention resolves disabled, CUDA MMQ Q2_K requantization). No other important updates in monitored series/frameworks; Grok 4.8 remains a teaser for the week of 2026-12-21. Held decisions (MiniMax M4, SoloSpec adapter, Bienenelfe-Mini page, Hydra 1 Flash series) unchanged, no new evidence."
 }
