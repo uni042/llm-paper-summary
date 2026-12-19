@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-19T17:35:15+00:00",
-  "record_count": 16543,
+  "updated_at": "2026-12-19T17:55:35+00:00",
+  "record_count": 16555,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -261322,6 +261322,210 @@
       ],
       "borderline_recheck_count": 0,
       "title": "GUI-G1: Understanding R1-Zero-Like Training for Visual Grounding in GUI Agents"
+    },
+    "arXiv:2407.07850": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2407.07850",
+      "identity_tokens": [
+        "arXiv:2407.07850",
+        "id:arXiv:2407.07850",
+        "url:https://arxiv.org/abs/2407.07850"
+      ],
+      "reason": "Grace Hopperの統合CPU-GPUメモリとNVLink-C2C特性評価で推論オフロード基盤に関連。",
+      "first_checked_at": "2026-12-19T17:55:29+00:00",
+      "last_checked_at": "2026-12-19T17:55:29+00:00",
+      "linked_from": [
+        "papers/inference/01-offload-hierarchical-memory/2021-2101.06840-zero-offload-democratizing-billion-scale-model-training.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Harnessing Integrated CPU-GPU System Memory for HPC: a first look into Grace Hopper"
+    },
+    "arXiv:2505.23734": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.23734",
+      "identity_tokens": [
+        "arXiv:2505.23734",
+        "id:arXiv:2505.23734",
+        "url:https://arxiv.org/abs/2505.23734"
+      ],
+      "reason": "3DGS多視点入力のボトルネック圧縮でGPUメモリ拡張を扱うがLLM対象外。",
+      "first_checked_at": "2026-12-19T17:55:29+00:00",
+      "last_checked_at": "2026-12-19T17:55:29+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2307.08691-flashattention-2.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "ZPressor: Bottleneck-Aware Compression for Scalable Feed-Forward 3DGS"
+    },
+    "arXiv:2505.22257": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.22257",
+      "identity_tokens": [
+        "arXiv:2505.22257",
+        "id:arXiv:2505.22257",
+        "url:https://arxiv.org/abs/2505.22257"
+      ],
+      "reason": "GRPOのオンポリシー/オフポリシー定式化研究でRL推論シスムの理論背景だが手法自体はアルゴリズム寄り。",
+      "first_checked_at": "2026-12-19T17:55:29+00:00",
+      "last_checked_at": "2026-12-19T17:55:29+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Revisiting Group Relative Policy Optimization: Insights into On-Policy and Off-Policy Training"
+    },
+    "arXiv:1902.08955": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:1902.08955",
+      "identity_tokens": [
+        "arXiv:1902.08955",
+        "id:arXiv:1902.08955",
+        "url:https://arxiv.org/abs/1902.08955"
+      ],
+      "reason": "同期双方向ビーム探索による系列生成推論だがTransformer LLM普及前のNMTモデル対象。",
+      "first_checked_at": "2026-12-19T17:55:29+00:00",
+      "last_checked_at": "2026-12-19T17:55:29+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2019-1901.10430-pay-less-attention-with-lightweight-and-dynamic-convolutions.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Synchronous Bidirectional Inference for Neural Sequence Generation"
+    },
+    "arXiv:2109.06382": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2109.06382",
+      "identity_tokens": [
+        "arXiv:2109.06382",
+        "id:arXiv:2109.06382",
+        "url:https://arxiv.org/abs/2109.06382"
+      ],
+      "reason": "異種SoCアクセラレータのキャッシュ一貫性制御でAI推論メモリ階層に間接関連。",
+      "first_checked_at": "2026-12-19T17:55:29+00:00",
+      "last_checked_at": "2026-12-19T17:55:29+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2011.14203-edgebert-sentence-level-energy-optimizations-for-latency-aware-multi-tas.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Cohmeleon: Learning-Based Orchestration of Accelerator Coherence in Heterogeneous SoCs"
+    },
+    "arXiv:2105.08164": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2105.08164",
+      "identity_tokens": [
+        "arXiv:2105.08164",
+        "id:arXiv:2105.08164",
+        "url:https://arxiv.org/abs/2105.08164"
+      ],
+      "reason": "ランジュバン動力学による自己回帰並列サンプリングだが音声・画像モデル対象。",
+      "first_checked_at": "2026-12-19T17:55:29+00:00",
+      "last_checked_at": "2026-12-19T17:55:29+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1904.10509-generating-long-sequences-with-sparse-transformers.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Parallel and Flexible Sampling from Autoregressive Models via Langevin Dynamics"
+    },
+    "arXiv:2103.02958": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2103.02958",
+      "identity_tokens": [
+        "arXiv:2103.02958",
+        "id:arXiv:2103.02958",
+        "url:https://arxiv.org/abs/2103.02958"
+      ],
+      "reason": "サーバーレス基盤上のモデルサービングコスト/遅延評価でLLM普及前の軽量モデル対象。",
+      "first_checked_at": "2026-12-19T17:55:30+00:00",
+      "last_checked_at": "2026-12-19T17:55:30+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2020-2006.02464-serving-dnns-like-clockwork-performance-predictability-from-the-bottom-u.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Serverless Data Science - Are We There Yet? A Case Study of Model Serving"
+    },
+    "arXiv:2111.14051": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2111.14051",
+      "identity_tokens": [
+        "arXiv:2111.14051",
+        "id:arXiv:2111.14051",
+        "url:https://arxiv.org/abs/2111.14051"
+      ],
+      "reason": "IoT環境向け省電力DNNアクセラレータと構造化剪定でLLM規模対象外。",
+      "first_checked_at": "2026-12-19T17:55:32+00:00",
+      "last_checked_at": "2026-12-19T17:55:32+00:00",
+      "linked_from": [
+        "papers/inference/08-edge-on-device-llm-systems/2018-1810.07751-intelligence-beyond-the-edge-inference-on-intermittent-embedded-systems.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Enabling Fast Deep Learning on Tiny Energy-Harvesting IoT Devices"
+    },
+    "arXiv:2302.06058": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2302.06058",
+      "identity_tokens": [
+        "arXiv:2302.06058",
+        "id:arXiv:2302.06058",
+        "url:https://arxiv.org/abs/2302.06058"
+      ],
+      "reason": "N:MスパースTensor Core向け双方向マスク学習で主に訓練効率化。",
+      "first_checked_at": "2026-12-19T17:55:32+00:00",
+      "last_checked_at": "2026-12-19T17:55:32+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2021-2102.08124-accelerated-sparse-neural-training-a-provable-and-efficient-method-to-fi.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Bi-directional Masks for Efficient N: M Sparse Training"
+    },
+    "arXiv:2405.18144": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2405.18144",
+      "identity_tokens": [
+        "arXiv:2405.18144",
+        "id:arXiv:2405.18144",
+        "url:https://arxiv.org/abs/2405.18144"
+      ],
+      "reason": "2次最適化器Shampoo状態の4ビット量子化で訓練メモリ削減が主目的。",
+      "first_checked_at": "2026-12-19T17:55:33+00:00",
+      "last_checked_at": "2026-12-19T17:55:33+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2021-2110.02861-8-bit-optimizers-via-block-wise-quantization.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "4-bit Shampoo for Memory-Efficient Network Training"
+    },
+    "arXiv:2503.05255": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2503.05255",
+      "identity_tokens": [
+        "arXiv:2503.05255",
+        "id:arXiv:2503.05255",
+        "url:https://arxiv.org/abs/2503.05255"
+      ],
+      "reason": "複数画像CoT向けの推論時メモリ拡張だが主に推論精度・データ構築研究。",
+      "first_checked_at": "2026-12-19T17:55:33+00:00",
+      "last_checked_at": "2026-12-19T17:55:33+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "CMMCoT: Enhancing Complex Multi-Image Comprehension via Multi-Modal Chain-of-Thought and Memory Augmentation"
+    },
+    "arXiv:2206.04662": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2206.04662",
+      "identity_tokens": [
+        "arXiv:2206.04662",
+        "id:arXiv:2206.04662",
+        "url:https://arxiv.org/abs/2206.04662"
+      ],
+      "reason": "マルチタスクモデルの構造化剪定でLLM推論システム主眼からは外れる。",
+      "first_checked_at": "2026-12-19T17:55:33+00:00",
+      "last_checked_at": "2026-12-19T17:55:33+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1905.10650-are-sixteen-heads-really-better-than-one.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "DiSparse: Disentangled Sparsification for Multitask Model Compression"
     }
   }
 }

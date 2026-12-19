@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b2605a2211ec93ac-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2404.00836",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2404.00836",
+    "identity_tokens": [
+      "arXiv:2404.00836",
+      "id:arXiv:2404.00836",
+      "url:https://arxiv.org/abs/2404.00836"
+    ],
+    "reason": "LLM/VLM推論システム・実行基盤・サービング最適化に直接該当しない一般MLまたは別ドメイン研究。",
+    "first_checked_at": "2026-12-19T17:55:33+00:00",
+    "last_checked_at": "2026-12-19T17:55:33+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2021-2104.04473-efficient-large-scale-language-model-training-on-gpu-clusters-using-mega.md"
+    ],
+    "title": "Rethinking Resource Management in Edge Learning: A Joint Pre-training and Fine-tuning Design Paradigm"
+  },
+  "processed_at": "2026-12-19T17:55:33+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b2605a2211ec",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b2605a2211ec93ac-unrel-012",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2202.06009",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2202.06009",
+    "identity_tokens": [
+      "arXiv:2202.06009",
+      "id:arXiv:2202.06009",
+      "url:https://arxiv.org/abs/2202.06009"
+    ],
+    "reason": "LLM/VLM推論システム・実行基盤・サービング最適化に直接該当しない一般MLまたは別ドメイン研究。",
+    "first_checked_at": "2026-12-19T17:55:33+00:00",
+    "last_checked_at": "2026-12-19T17:55:33+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2019-1909.08053-megatron-lm-training-multi-billion-parameter-language-models-using-model.md"
+    ],
+    "title": "Maximizing Communication Efficiency for Large-scale Training via 0/1 Adam"
+  },
+  "processed_at": "2026-12-19T17:55:33+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b2605a2211ec",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
