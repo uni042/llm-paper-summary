@@ -24,7 +24,7 @@
 - [10-kv-cache-offload-recomputation](../10-kv-cache-offload-recomputation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（160本）
+## 自動生成の論文一覧（162本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/14-agentic-inference-serving-runtime/)
 
@@ -463,6 +463,10 @@
   実装：[✓](https://github.com/oklen/Compute-Globally-Materialize-Locally) ・ リポジトリ内被引用：0  
   長い会話を続けるエージェントでは、過去の発話やツール結果を一度モデルに読み込ませ、各イベントのKV行を再利用する設計が考えられる。一方、意図的な値非明示の計算指示イベントを追加すると、同じモデルの追随回復率は6%から51%へ増えるが、二値以外の大きな値は保持しにくい。
 
+- **2026-07 · [Auto: The AGI Compiler](2026-2607.04542-auto-the-agi-compiler.md)**  
+  実装：[✓](https://github.com/RightNow-AI/auto) ・ リポジトリ内被引用：0  
+  エージェントの振る舞いを記録して決定的な部分を測り、検証済みプログラムや蒸留専門家へ抽出して能力を物理的に封じたWebAssembly成果物として出し、校正済みガードと参照エージェントへのフォールバックで再コンパイルを回すコンパイラを提案し、560スパンの87.1パーセントの決定性と、300件ストリームでの限界コスト59から2マイクロドルへの低下を実測した。
+
 - **2026-06 · [Toward Scalable LLM-Based Multi-Agent Collaboration: A Dynamic Task Graph Approach with Asynchronous Parallel Execution](2026-80a8722a219c-toward-scalable-llm-based-multi-agent-collaboration-a-dynamic-task-graph.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   意味選別型文脈管理（Semantic-Aware Context Management システム; SACMS）は受信者に関係する文脈のみを配送し、適応型ワークフロー管理器（適応的 Workflow Manager; AWM）が観測負荷を使って優先順位・割当を調整する。
@@ -474,6 +478,10 @@
 - **2026-06 · [Streaming Communication in Multi-Agent Reasoning](2026-2606.05158-streaming-communication-in-multi-agent-reasoning.md)**  
   実装：[✓](https://github.com/EnVision-Research/StreamMA) ・ リポジトリ内被引用：0  
   従来の逐次転送（Serial）は、各エージェントが全推論段階を終えた後に回答全文を渡すため、処理経路が深くなるほど待ち時間が積み上がる。全文を受け取る方式では後期の誤りまで強く条件付けられるが、段階別転送では下流が信頼できる初期部分から独自の推論を始められる。
+
+- **2026-06 · [Omni-Flow: A Unified Workflow Orchestration and Distributed KV Cache Sharing Framework for Multimodal Inference](2026-2606.31093-omni-flow-a-unified-workflow-orchestration-and-distributed-kv-cache-sharing-framework-for-multimodal-inference.md)**  
+  実装：[✓](https://github.com/meituan-longcat/omni-flow) ・ リポジトリ内被引用：0  
+  マルチモーダル推論を制御・データ・計算の3層へ分離し、Python DSL、GPU/CPU/SSD分散KV、SGLang互換実行を統合する。LongCat-NextやHunyuanImage-3を同じ配信抽象へ載せる基盤。
 
 - **2026-06 · [LLM Agents Are Latent Context Managers: Eliciting Self-Managed Context via State Proprioception](2026-2606.30005-llm-agents-are-latent-context-managers-eliciting-self-managed-context-vi.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

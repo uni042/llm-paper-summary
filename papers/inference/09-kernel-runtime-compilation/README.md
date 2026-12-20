@@ -23,7 +23,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - [06-moe-quantization-compression](../06-moe-quantization-compression/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（478本）
+## 自動生成の論文一覧（480本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/09-kernel-runtime-compilation/)
 
@@ -966,6 +966,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：[✓](https://github.com/AIDASLab/SPDP) ・ リポジトリ内被引用：0  
   静的枝刈りと動的枝刈りを一つのタイル化ビットマップ形式と段階別カーネルで統合し、同じパープレキシティで最大25パーセント高い疎率と静的専用基盤比で最大2.51倍の高速化を実現する疎推論基盤。
 
+- **2026-07 · [STEEL: Sparsity-Aware Fused Attention for Energy-Efficient Long-Sequence Inference on AMD's XDNA NPU](2026-2607.09385-steel-sparsity-aware-fused-attention-for-energy-efficient-long-sequence-.md)**  
+  実装：[✓](https://github.com/amd/iron) ・ リポジトリ内被引用：0  
+  FlashAttentionをデータフロー化して三段階パイプラインでニューラル処理装置へ載せ、因果マスクの疎性を意識した配置で負荷の偏りを均すSTEEL。CPU比でエネルギーを9.17分の1まで減らした。
+
 - **2026-07 · [SCVQ: Sparse-Compensated Vector Quantization for Large Language Models](2026-47d0d3b8c049-scvq-sparse-compensated-vector-quantization-for-large-language-models.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   顕著さ重み付きK平均と対称性制約でコードブックを縮め、外れ値と顕著な重みと残差を一つのスパース行列で補償するベクトル量子化SCVQを提案し、LLaMA-2-7Bの2ビットでパープレキシティ5.87とA100上でFP16比2.3倍のデコード処理量を達成した。
@@ -1081,6 +1085,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2026-06 · [Accelerating GPU Inference of Large Language Models with Moderately Unstructured Sparse Weight Matrices](2026-2607.08786-moderately-unstructured-sparse-gpu-inference.md)**  
   実装：[✓](https://github.com/moui0/cudac) ・ リポジトリ内被引用：0  
   約50%の非構造疎重みを2:4疎テンソルコア層・差分距離で再配置する補助層・微小残差層へ分解し、疎テンソルコアとCUDAコアを重ねて実行してSpInfer比最大1.64倍を達成する。
+
+- **2026-06 · [Above the Inner Loop: Exceeding Accelerate at LLM Prefill GEMM on the M1 AMX](2026-2606.25426-above-the-inner-loop-exceeding-accelerate-at-llm-prefill-gemm-on-the-m1-amx.md)**  
+  実装：[✓](https://github.com/dbhan08/inferc) ・ リポジトリ内被引用：0  
+  M1 AMXの内側ループがロード発行律速であることを切り分け、細粒度パネルで第2 AMXブロックを使い、重み事前パッキングを併用してllama.cppの128トークンfp32プリフィルを1.44倍高速化する。
 
 - **2026-05 · [XFP: Quality-Targeted Adaptive Codebook Quantization with Sparse Outlier Separation for LLM Inference](2026-2605.14844-xfp-quality-targeted-adaptive-codebook-quantization-with-sparse-outlier-.md)**  
   実装：[✓](https://github.com/flash7777/vllm/tree/multiquant) ・ リポジトリ内被引用：0  

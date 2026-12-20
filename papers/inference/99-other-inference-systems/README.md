@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（854本）
+## 自動生成の論文一覧（841本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -263,10 +263,6 @@
 - **2026-07 · [I/o for LLM inference: a survey of storage and memory bottlenecks](2026-5e022a2789e7-i-o-for-llm-inference-a-survey-of-storage-and-memory-bottlenecks.md)**  
   実装：[✓](https://github.com/rch0wdhury/llm-io-profiler) ・ リポジトリ内被引用：1  
   LLMデコードのデータ移動を重み・KVキャッシュ・活性の三I/O流へ分解し、量子化からSSD/CXL/統合メモリまでをルーフライン上で統一して、最適化を積むと支配ボトルネックが移動することを定量化したサーベイ。
-
-- **2026-07 · [Enabling Spatially Fine-Grained DVFS in Neural Processing Units for Energy-Efficient LLM Serving](2026-2607.16473-enpu-component-level-dvfs-npu-llm-serving.md)**  
-  実装：[✓](https://github.com/google-coral/coralnpu（ベースコア）。eNPUの改変実装・シミュレータの公開URLは一次資料に記載なし。) ・ リポジトリ内被引用：1  
-  eNPUは、演算器・SRAM・HBM・接続を別電圧周波数領域に分け、非同期転送と演算子別計画をSLO余裕で切替えて、NPUサービングの非ボトルネック電力を落とす。
 
 - **2026-07 · [Dual-Flow Transformers: Decoupling the Primary Prefill Path from Additional Decode Computation](2026-2608.12385-dual-flow-transformers-decoupling-the-primary-prefill-path-from-addition.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -798,10 +794,6 @@
   実装：✓ ・ リポジトリ内被引用：0  
   KVキャッシュ、入力プロンプト、固定長内部状態、エージェント記憶の圧縮を率歪み最適化で統一し、7軸分類とCOMPACT-Benchを提案するサーベイ。RTX 4060・Qwen2.5-1.5Bの参照実験では、KV保持予算約25%未満でneedle検索がほぼ失敗し、反復要約の事実再現率0.33〜0.56に対して検索可能な原文アーカイブは約0.95だった。
 
-- **2026-07 · [STEEL: Sparsity-Aware Fused Attention for Energy-Efficient Long-Sequence Inference on AMD's XDNA NPU](2026-2607.09385-steel-sparsity-aware-fused-attention-for-energy-efficient-long-sequence-.md)**  
-  実装：[✓](https://github.com/amd/iron) ・ リポジトリ内被引用：0  
-  FlashAttentionをデータフロー化して三段階パイプラインでニューラル処理装置へ載せ、因果マスクの疎性を意識した配置で負荷の偏りを均すSTEEL。CPU比でエネルギーを9.17分の1まで減らした。
-
 - **2026-07 · [ST-Veto: Spatio-Temporal Token Veto for Diffusion MLLMs via Taylor Prediction and Visual Grounding](2026-2607.17884-st-veto-spatio-temporal-token-veto-for-diffusion-mllms-via-taylor-predic.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   著者が提案する時空間トークン拒否（Spatio-Temporal Token Veto、ST-Veto）は、ある反復で確信度が高くても、その確信度の時間変化が不安定、あるいは画像への注意が弱い候補を一時的に拒否し、条件を満たす別の候補を先に確定させる。
@@ -822,10 +814,6 @@
   実装：[✓](https://anonymous.4open.science/r/RSCE-2E4C/) ・ リポジトリ内被引用：0  
   文書を残差ストリームの平均ベクトル1本へ圧縮して質問時に注入し、プリフィルを定数時間化する学習不要の方式で、99パーセント削減でも品質の6から8割を保つが、ベクトル単独では記憶想起を抑える干渉も見つけた。
 
-- **2026-07 · [Reflex: Real-Time VLA Control through Streaming Inference](2026-2607.14695-reflex-real-time-vla-control-through-streaming-inference.md)**  
-  実装：[✓](https://github.com/9yc/Reflex) ・ リポジトリ内被引用：0  
-  フローマッチング型行動モデルの文脈を3領域へ分ける分割注意で正しいキャッシュ再利用を可能にし、非同期実行と組み合わせて推論2.58倍高速化と反応遅延の最大54パーセント削減を達成する。
-
 - **2026-07 · [QuasiMoTTo: Quasi-Monte Carlo Test-Time Scaling](2026-2607.01179-quasimotto-quasi-monte-carlo-test-time-scaling.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   生成の土台となる一様乱数を準モンテカルロ法で均等に散らし、相関しつつも各試行はモデルの分布どおりという並列抽出を実現して、同等の合格率に要るサンプルを25〜47%減らし、強化学習の訓練ステップも半減させる。
@@ -845,10 +833,6 @@
 - **2026-07 · [LaCo: Layer-wise Compensation for Pruned Large Language Models](2026-00140e8efcf4-laco-layer-wise-compensation-for-pruned-large-language-models.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   LaCo（層-wise Compensation）は、枝刈りによって一部の重みや層内構造を削除したLLMの性能を、元モデルの各層の隠れ状態へ順次近づける局所回帰で回復する方法である。
-
-- **2026-07 · [HPD-Parsing: Hierarchical Parallel Document Parsing](2026-2607.18839-hpd-parsing-hierarchical-parallel-document-parsing.md)**  
-  実装：[✓](https://github.com/PaddlePaddle/PaddleOCR) ・ リポジトリ内被引用：0  
-  文書のレイアウト協調とブロック内容の局所性を使い、主分岐が内容分岐を動的に起こして共有プリフィックスKVを再利用する階層並列デコードと分岐内の複数トークン予測で、自己回帰の土台比3.06倍のスループットと統合型最高の解析精度を両立する文書解析モデル。
 
 - **2026-07 · [Hollow-LLM Attack: Computationally Trivial Weights in Zero-Knowledge Verification of LLM Inference](2026-2607.28884-hollow-llm-attack-computationally-trivial-weights-in-zero-knowledge-veri.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -882,18 +866,6 @@
   実装：[✓](https://github.com/odedsc/CLARO) ・ リポジトリ内被引用：0  
   思考連鎖の長さではなく、読みやすさ・数式密度・統語圧縮・低冗長さという言語構造の属性を正解条件付きの報酬で強化学習し、トークン予算内での精度を最大で相対63.6%改善する効率的推論方式CLAROと、その即効版である属性誘導プロンプト。
 
-- **2026-07 · [Auto: The AGI Compiler](2026-2607.04542-auto-the-agi-compiler.md)**  
-  実装：[✓](https://github.com/RightNow-AI/auto) ・ リポジトリ内被引用：0  
-  エージェントの振る舞いを記録して決定的な部分を測り、検証済みプログラムや蒸留専門家へ抽出して能力を物理的に封じたWebAssembly成果物として出し、校正済みガードと参照エージェントへのフォールバックで再コンパイルを回すコンパイラを提案し、560スパンの87.1パーセントの決定性と、300件ストリームでの限界コスト59から2マイクロドルへの低下を実測した。
-
-- **2026-07 · [An Efficient vLLM-Based Inference Pipeline for Unified Audio Understanding and Generation](2026-2607.02119-an-efficient-vllm-based-inference-pipeline-for-unified-audio-understandi.md)**  
-  実装：[✓](https://github.com/whr-a/vllm/tree/opuslm) ・ リポジトリ内被引用：0  
-  複数コードブックの音声トークン生成を主従分解でvLLMの単一ストリーム経路へ載せ、CFGの条件・無条件リクエストを対で同時スケジュールして、音声理解と生成を統合した高スループット推論パイプラインを実現する研究。
-
-- **2026-07 · [3DLS: A 3D Logic-Stacked Architecture for Disaggregated LLM Serving](2026-2607.01617-3dls-disaggregated-serving-interconnect.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  プリフィル→デコードのKV転送とデコード側テンソル並列AllReduceを同じ横方向リンクで競合させず、KVだけを3D縦リンクへ物理分離するチップレット構成。等帯域条件でも最大1.49倍のスループットと60.2%の遅延削減を示す。
-
 - **2026-06 · [Video-Rate Streaming Stylization on a Vision-Aware MLLM-Conditioned Edit Diffusion: Asymmetric Batched Inference on a Distilled UNet + MLLM Text Encoder](2026-2606.05981-video-rate-streaming-stylization-on-a-vision-aware-mllm-conditioned-edit.md)**  
   実装：[✓](https://github.com/otanl/dreamlite-stream) ・ リポジトリ内被引用：0  
   蒸留で軽くなった拡散デノイザではなく重いMLLMテキストエンコーダが律速になる反転したボトルネックに対し、CUDAストリーム分離とバッチ非対称性、コンパイル可能な時間アダプタ再定式化、条件の周期再利用で消費者GPU上に動画レートのストリーミング様式化を実現する推論システムの研究。
@@ -922,14 +894,6 @@
   実装：✓ ・ リポジトリ内被引用：0  
   故障注入で見つけた、出力へ効くのは1から2パーセントの外れ値だけという性質を使い、外れ値の計算だけを冗長に再計算して守る階層型アクセラレータで、同等の面積のまま耐えられるビット誤り率を従来方式の約10倍へ上げる。
 
-- **2026-06 · [Omni-Flow: A Unified Workflow Orchestration and Distributed KV Cache Sharing Framework for Multimodal Inference](2026-2606.31093-omni-flow-a-unified-workflow-orchestration-and-distributed-kv-cache-sharing-framework-for-multimodal-inference.md)**  
-  実装：[✓](https://github.com/meituan-longcat/omni-flow) ・ リポジトリ内被引用：0  
-  マルチモーダル推論を制御・データ・計算の3層へ分離し、Python DSL、GPU/CPU/SSD分散KV、SGLang互換実行を統合する。LongCat-NextやHunyuanImage-3を同じ配信抽象へ載せる基盤。
-
-- **2026-06 · [MS-Resampler: Multi-Scope Visual Resampling for Efficient Multimodal LLMs](2026-2606.31383-ms-resampler-multi-scope-visual-resampling-for-efficient-multimodal-llms.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  MS-Resamplerは、異なる空間窓を優先する複数の再標本化分枝を並列に配置し、局所・中域・大域の特徴を固定長のトークンへ融合する。LLaVA-1.5-7Bの576視覚トークンを144へ減らす条件では、原著Table 1の相対平均は未圧縮比101.15%である。
-
 - **2026-06 · [MorphoQuant: Modality-Aware Quantization for Omni-modal Large Language Models](2026-2606.04349-morphoquant-modality-aware-quantization-for-omni-modal-large-language-mo.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   MorphoQuantは、画像・動画・音声を同時に扱う大規模言語モデルの活性値を4ビットに圧縮するとき、モダリティごとに異なる分布の形状が原因で精度が低下する問題を扱う。
@@ -950,10 +914,6 @@
   実装：[✓](https://github.com/saga1214/AudioCAD) ・ リポジトリ内被引用：0  
   音声対話モデル内部の注意から鍵となる過去ラウンドを抽出し、その文脈がある場合とない場合の出力差を増幅するデコードで、履歴を忘れていないのに守れない失敗を、追加学習なしに改善する方式。
 
-- **2026-06 · [Execution-State Capsules: Graph-Bound Execution-State Checkpoint and Restore for Low-Latency, Small-Batch, On-Device Physical-AI Serving](2026-2606.20537-execution-state-capsules-graph-bound-execution-state-checkpoint-and-restore-for-low-latency-small-batch-on-device-physic.md)**  
-  実装：[✓](https://github.com/flashrt-project/FlashRT) ・ リポジトリ内被引用：0  
-  KVだけでなく再帰・畳み込み・複数トークン予測状態を丸ごと保存復元し、単一ストリーム再入場の初回応答を最大26.94倍高速化する実行状態カプセル。
-
 - **2026-06 · [Does the Same Token Mean the Same State? MoE Routing as Signal for Reasoning Control](2026-2606.22798-does-the-same-token-mean-the-same-state-moe-routing-as-signal-for-reason.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   同一トークンIDでもMoEルータが選ぶエキスパート状態が問題文脈や解答ベースンを分離する性質を用い、解答文字列を読まずに境界・デリミタ窓のルーティングK近傍密度で複数ロールアウトを選択するRADを提案し、数学で多数決並み・コードやエージェントパッチ選択で優位な選択を達成した。
@@ -961,10 +921,6 @@
 - **2026-06 · [CRePE: Convolution-aware Relative Importance in Post-training Pruning with Efficient Search](2026-2606.01544-crepe-convolution-aware-relative-importance-in-post-training-pruning-wit.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   相対重要度へ二次元近傍の項と適応係数を加えた学習後枝刈り。係数探索はジニ係数の代理指標で約11時間から約20分へ短縮し、多モデルで従来スコアより低いパープレキシティを一貫して示した。
-
-- **2026-06 · [ConCise: Training-Free Conclusion-Chain State Compression for Cost-Efficient Multi-Step RAG Services](2026-2606.28361-concise-training-free-conclusion-chain-state-compression-for-cost-effici.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  多段階RAGで生テキストの蓄積を構造化結論の追加専用チェーンへ置き換え、融合生成と合わせて累積トークンの伸びを二乗から線形へ落とし、平均64.63%のトークン削減を得る学習不要の状態管理方式。
 
 - **2026-06 · [Communication-Efficient Verifiable Attention for LLM Inference](2026-2606.16352-communication-efficient-verifiable-attention-for-llm-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -981,14 +937,6 @@
 - **2026-06 · [CHERRY: Compressed Hierarchical Experts with Recurrent Representational Yield](2026-2606.31796-cherry-compressed-hierarchical-experts-with-recurrent-representational-y.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   学習済みモデルの隣接層を平均してパラメータを圧縮し、同じ層を複数回使う再帰的深さ変換（Recurrent Depth Transformation; RDT）で有効深さを回復する。1B級の韓国語モデルで、重要トークン比率は平均15.3%。
-
-- **2026-06 · [BitNet Text Embeddings](2026-2606.25674-bitnet-text-embeddings.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  従来の量子化研究はモデル本体の低ビット化に偏りがちで、ベクトルの保存精度を下げると検索の類似度構造が崩れることもある。
-
-- **2026-06 · [Above the Inner Loop: Exceeding Accelerate at LLM Prefill GEMM on the M1 AMX](2026-2606.25426-above-the-inner-loop-exceeding-accelerate-at-llm-prefill-gemm-on-the-m1-amx.md)**  
-  実装：[✓](https://github.com/dbhan08/inferc) ・ リポジトリ内被引用：0  
-  M1 AMXの内側ループがロード発行律速であることを切り分け、細粒度パネルで第2 AMXブロックを使い、重み事前パッキングを併用してllama.cppの128トークンfp32プリフィルを1.44倍高速化する。
 
 - **2026-05 · [When Less is Enough: Efficient Inference via Collaborative Reasoning](2026-2605.01111-when-less-is-enough-efficient-inference-via-collaborative-reasoning.md)**  
   実装：[✓](https://github.com/fairytale9/llm_bottleneck) ・ リポジトリ内被引用：0  

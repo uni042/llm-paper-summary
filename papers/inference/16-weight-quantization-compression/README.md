@@ -25,7 +25,7 @@
 - [08-edge-on-device-llm-systems](../08-edge-on-device-llm-systems/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（474本）
+## 自動生成の論文一覧（475本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/16-weight-quantization-compression/)
 
@@ -851,6 +851,10 @@
 - **2026-06 · [EPTS: Elastic Post-Training Sparsity for Efficient Large Language Model Compression](2026-2606.25285-epts-elastic-post-training-sparsity-for-efficient-large-language-model-c.md)**  
   実装：[✓](https://github.com/xuke225/EPTS) ・ リポジトリ内被引用：0  
   1回の再構成で低〜高スパース率を弾力的に切り替えられるよう、累積継承型階層LoRA（MS-HiLoRA）とスパース間特徴融合（MSFM）を統合し70%スパース時も低劣化と2.96倍高速デコードを示すEPTS。
+
+- **2026-06 · [BitNet Text Embeddings](2026-2606.25674-bitnet-text-embeddings.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  従来の量子化研究はモデル本体の低ビット化に偏りがちで、ベクトルの保存精度を下げると検索の類似度構造が崩れることもある。
 
 - **2026-06 · [Activation- and Influence-Aware Ranks (AIR): Function-Preserving SVD Compression for LLMs](2026-2606.19993-activation-and-influence-aware-ranks-air-function-preserving-svd-compres.md)**  
   実装：[✓](https://github.com/NicodeHarder/air) ・ リポジトリ内被引用：0  

@@ -1,56 +1,57 @@
 ---
 canonical_id: DOI:10.1109/IPDPS64566.2025.00018
 doi: 10.1109/ipdps64566.2025.00018
-title: "Adapt-S: Effective DNN Pruning via Unified Accuracy and Performance Tuning"
-summary: "トランスフォーマーの線形層を半構造化枝刈りするとき、枝刈りパターン・圧縮フォーマット・GPUカーネル設定を層ごとに一括して選ぶ自動チューニング管理機構AdAPT-Sの研究。CVWとVENOM（V:N:M）の枝刈り候補を大きさ保存率で、カーネル候補を実測時間でラベル付けし、対数正規化したコストモデルと層感度クラスタで精度寄りから性能寄りまでの設定窓を各層へ割り当てる。BERTbaseでは固定128:2:7と同程度の線形層テンソル時間約2.6倍（対cuBLAS）を67%対71%の低い疎性で達成し、目標損失到達までの反復を10,022回から8,600回へ減らした。SQuAD・MNLIでも同程度の高速化で固定VENOMより精度が高かった。"
-list_summary: "枝刈り形式と疎行列カーネル設定を層感度に応じて同時最適化し、BERTbaseで線形層約2.6〜4.0倍の高速化と固定形式より高い精度を両立させる自動チューニング機構。"
+title: 'Adapt-S: Effective DNN Pruning via Unified Accuracy and Performance Tuning'
+summary: トランスフォーマーの線形層を半構造化枝刈りするとき、枝刈りパターン・圧縮フォーマット・GPUカーネル設定を層ごとに一括して選ぶ自動チューニング管理機構AdAPT-Sの研究。CVWとVENOM（V:N:M）の枝刈り候補を大きさ保存率で、カーネル候補を実測時間でラベル付けし、対数正規化したコストモデルと層感度クラスタで精度寄りから性能寄りまでの設定窓を各層へ割り当てる。BERTbaseでは固定128:2:7と同程度の線形層テンソル時間約2.6倍（対cuBLAS）を67%対71%の低い疎性で達成し、目標損失到達までの反復を10,022回から8,600回へ減らした。SQuAD・MNLIでも同程度の高速化で固定VENOMより精度が高かった。
+list_summary: 枝刈り形式と疎行列カーネル設定を層感度に応じて同時最適化し、BERTbaseで線形層約2.6〜4.0倍の高速化と固定形式より高い精度を両立させる自動チューニング機構。
 authors:
-  - Roberto L. Castro
-  - Diego Andrade
-  - Basilio B. Fraguela
-authors_affiliations: "CITIC, Universidade da Coruña, A Coruña, Spain"
+- Roberto L. Castro
+- Diego Andrade
+- Basilio B. Fraguela
+authors_affiliations: CITIC, Universidade da Coruña, A Coruña, Spain
 published: 2025-06-03
-publication: "2025 IEEE International Parallel and Distributed Processing Symposium (IPDPS)"
+publication: 2025 IEEE International Parallel and Distributed Processing Symposium (IPDPS)
 publication_type: conference
 publication_status: published
-source: "https://zenodo.org/records/17962768/files/Adapt-S_Effective_DNN_Pruning_via_Unified_Accuracy_and_Performance_Tuning_2025.pdf"
+source: https://zenodo.org/records/17962768/files/Adapt-S_Effective_DNN_Pruning_via_Unified_Accuracy_and_Performance_Tuning_2025.pdf
 sources:
-  - "https://zenodo.org/records/17962768/files/Adapt-S_Effective_DNN_Pruning_via_Unified_Accuracy_and_Performance_Tuning_2025.pdf"
-  - "https://doi.org/10.1109/IPDPS64566.2025.00018"
-implementation: "テンプレートベースの多段タイリング疎カーネル（CVW向け実装とVENOM向けSpatha）を対象に、枝刈り候補探索・カーネル候補探索・コストモデル・層感度解析を実装。枝刈り自体はSTenによる層ごとの大きさ枝刈りとSparseML統合の二次漸進枝刈りの2経路で評価。対象GPUは主にRTX 3090、枝刈り学習はA100-40GB。公式公開コードURLは一次論文中で確認できなかった。"
+- https://zenodo.org/records/17962768/files/Adapt-S_Effective_DNN_Pruning_via_Unified_Accuracy_and_Performance_Tuning_2025.pdf
+- https://doi.org/10.1109/IPDPS64566.2025.00018
+implementation: テンプレートベースの多段タイリング疎カーネル（CVW向け実装とVENOM向けSpatha）を対象に、枝刈り候補探索・カーネル候補探索・コストモデル・層感度解析を実装。枝刈り自体はSTenによる層ごとの大きさ枝刈りとSparseML統合の二次漸進枝刈りの2経路で評価。対象GPUは主にRTX 3090、枝刈り学習はA100-40GB。公式公開コードURLは一次論文中で確認できなかった。
 code: null
 last_checked: 2026-12-20
 worker_id: muse
 worker_run_key: muse-20261220-cont1700-research2
-worker_completed_at: "2026-12-20T17:19:00+09:00"
+worker_completed_at: '2026-12-20T17:19:00+09:00'
 reference_main_sha: fcf539aa919cd47eea93d38e6d186f99bf69351d
 quality_self_review_passed: true
-quality_self_review_version: "2026-10-07-v1"
+quality_self_review_version: 2026-10-07-v1
 quality_body_chars: 5834
 quality_method_chars: 2332
 quality_evaluation_chars: 1027
 quality_limitation_chars: 261
 references:
-  - canonical_id: arXiv:2205.01068
-  - canonical_id: arXiv:2302.13971
-  - canonical_id: arXiv:1712.00409
-  - canonical_id: arXiv:2001.08361
-  - canonical_id: DOI:10.1145/3489517.3530588
-  - canonical_id: DOI:10.1145/3581784.3607087
-  - canonical_id: arXiv:1711.09224
-  - canonical_id: arXiv:2109.04838
-  - canonical_id: arXiv:2104.08378
-  - canonical_id: DOI:10.1145/3620666.3651351
-  - canonical_id: DOI:10.1145/3582016.3582047
-  - canonical_id: DOI:10.1145/3434402
-  - canonical_id: arXiv:2304.07613
-  - canonical_id: arXiv:1606.05250
-  - canonical_id: arXiv:1704.05426
+- canonical_id: arXiv:2205.01068
+- canonical_id: arXiv:2302.13971
+- canonical_id: arXiv:1712.00409
+- canonical_id: arXiv:2001.08361
+- canonical_id: DOI:10.1145/3489517.3530588
+- canonical_id: DOI:10.1145/3581784.3607087
+- canonical_id: arXiv:1711.09224
+- canonical_id: arXiv:2109.04838
+- canonical_id: arXiv:2104.08378
+- canonical_id: DOI:10.1145/3620666.3651351
+- canonical_id: DOI:10.1145/3582016.3582047
+- canonical_id: DOI:10.1145/3434402
+- canonical_id: arXiv:2304.07613
+- canonical_id: arXiv:1606.05250
+- canonical_id: arXiv:1704.05426
 references_checked_at: 2026-12-20
 references_source: primary-reference-section
 references_total: 32
 last_audited: null
 audit_version: 0
+implementation_status: official-code-not-confirmed
 ---
 
 # AdAPT-S：枝刈り形式とカーネル設定を層ごとに同時最適化する
