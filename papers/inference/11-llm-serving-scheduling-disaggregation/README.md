@@ -3038,6 +3038,10 @@
   実装：✓ ・ リポジトリ内被引用：6  
   次のリクエストの到来を予告する助言リクエストを使い、KVキャッシュを背景で先読みして配置を先に決めることで、無状態サービングの負荷分散と有状態サービングのキャッシュ再利用を両立させる。
 
+- **2024-11 · [SkyServe: Serving AI Models across Regions and Clouds with Spot Instances](2024-2411.01438-skyserve-serving-ai-models-across-regions-and-clouds-with-spot-instances.md)**  
+  実装：[✓](https://github.com/skypilot-org/skypilot) ・ リポジトリ内被引用：6  
+  スポットインスタンスの強制終了に弱いという問題を、レプリカを複数リージョンと複数クラウドへ分散し、安いスポットを多めに確保し、不足時はオンデマンドへ切り替える方策で解くサービングシステム。コストは平均43%減り、遅延も他のシステムより大きく改善した。
+
 - **2024-04 · [Prepacking: A Simple Method for Fast Prefilling and Increased Throughput in Large Language Models](2024-2404.09529-prepacking-a-simple-method-for-fast-prefilling-and-increased-throughput-in-large-language-models.md)**  
   実装：[✓](https://github.com/siyan-zhao/prepacking) ・ リポジトリ内被引用：6  
   Prepackingは、長さの異なる複数の入力プロンプトを一括処理する際、短いプロンプトを最長プロンプトまでパディングすることで発生する無駄な計算とGPUメモリ消費を減らす方式である。論文は単一のNVIDIA A6000-48GBで、1.3Bから13Bまでのモデルを使って検証する。
@@ -3049,10 +3053,6 @@
 - **2024-12 · [Multi-Bin Batching for Increasing LLM Inference Throughput](2024-2412.04504-multi-bin-batching-for-increasing-llm-inference-throughput.md)**  
   実装：✓ ・ リポジトリ内被引用：5  
   しかし固定バッチ方式では、バッチに含まれる要求のうち最も長い生成が終わるまで、そのバッチ全体が実行資源を占有する。2026年改訂版の実測では、単一A100 80GB上のllama.cppでDollyワークロードを処理し、推定長8ビンが固定バッチの273.53生成トークン/秒から684.02生成トークン/秒へ改善する。
-
-- **2024-11 · [SkyServe: Serving AI Models across Regions and Clouds with Spot Instances](2024-2411.01438-skyserve-serving-ai-models-across-regions-and-clouds-with-spot-instances.md)**  
-  実装：[✓](https://github.com/skypilot-org/skypilot) ・ リポジトリ内被引用：5  
-  スポットインスタンスの強制終了に弱いという問題を、レプリカを複数リージョンと複数クラウドへ分散し、安いスポットを多めに確保し、不足時はオンデマンドへ切り替える方策で解くサービングシステム。コストは平均43%減り、遅延も他のシステムより大きく改善した。
 
 - **2024-11 · [Saving GPU Hours in LLM Inference System Development and Online Workloads with Simulation and DBMS-Inspired Cache Replacement Policies](2024-2411.07447-dbms-inspired-cache-replacement-llm-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：5  
@@ -3118,6 +3118,10 @@
   実装：[✓](https://github.com/mehransi/Themis) ・ リポジトリ内被引用：1  
   推論パイプラインの負荷急増時は100ms未満で追従するインプレース垂直スケーリングで吸収し、LSTMが負荷安定を検知すると高効率な1コア多数の水平スケーリングへ移行する二段階オートスケーリング基盤Themis。
 
+- **2024-06 · [VELO: A Vector Database-Assisted Cloud-Edge Collaborative LLM QoS Optimization Framework](2024-2406.13399-velo-a-vector-database-assisted-cloud-edge-collaborative-llm-qos-optimiz.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  エッジにベクトルデータベースを置いて過去の質問応答を再利用し、多エージェント強化学習がリクエスト特徴と検索結果を見て即答・増強・直接依頼を使い分けることで、モデルを改変せずに報酬を最大14.59パーセント上げたクラウドとエッジの協調枠組み。
+
 - **2024-06 · [PrivacyRestore: Privacy-Preserving Inference in Large Language Models via Privacy Removal and Restoration](2024-2406.01394-privacyrestore-privacy-preserving-inference-in-large-language-models-via.md)**  
   実装：[✓](https://github.com/wjw136/PrivacyRestore) ・ リポジトリ内被引用：1  
   クライアントで機微スパンを削除し単一ノイズ付きメタベクトル経由でサーバの共通上位K注意ヘッドをステアリング復元することで定数プライバシー予算2εと元速度の64〜78%を両立するPrivacyRestore。
@@ -3153,10 +3157,6 @@
 - **2024-07 · [Loki: A System for Serving ML Inference Pipelines with Hardware and Accuracy Scaling](2024-2407.03583-loki-a-system-for-serving-ml-inference-pipelines-with-hardware-and-accur.md)**  
   実装：[✓](https://github.com/UMass-LIDS/Loki) ・ リポジトリ内被引用：0  
   ハードウェア増減とパイプライン全体の精度バリアント選択を統合MILPで最適化し、分岐負荷乗数と機会的リルーティングにより固定クラスタ容量を2.7倍・SLO違反を10分の1へ改善した推論パイプラインサービングシステム。
-
-- **2024-06 · [VELO: A Vector Database-Assisted Cloud-Edge Collaborative LLM QoS Optimization Framework](2024-2406.13399-velo-a-vector-database-assisted-cloud-edge-collaborative-llm-qos-optimiz.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  エッジにベクトルデータベースを置いて過去の質問応答を再利用し、多エージェント強化学習がリクエスト特徴と検索結果を見て即答・増強・直接依頼を使い分けることで、モデルを改変せずに報酬を最大14.59パーセント上げたクラウドとエッジの協調枠組み。
 
 - **2024-06 · [Fast Graph Vector Search via Hardware Acceleration and Delayed-Synchronization Traversal](2024-2406.12385-fast-graph-vector-search-via-hardware-acceleration-and-delayed-synchroni.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -3197,7 +3197,7 @@
 ### 4年前（2023-01〜2023-12）
 
 - **2023-09 · [Efficient Memory Management for Large Language Model Serving with PagedAttention](2023-2309.06180-vllm-pagedattention-efficient-memory-management.md)**  
-  実装：[✓](https://github.com/vllm-project/vllm) ・ リポジトリ内被引用：2349  
+  実装：[✓](https://github.com/vllm-project/vllm) ・ リポジトリ内被引用：2350  
   vLLMは、要求ごとに大きな連続領域を予約していたKVキャッシュを固定長ブロックへ分解し、論理的な並びとGPU上の物理配置を分離する。必要なブロックだけ動的に割り当て、同じ接頭辞のKVを共有することで、限られたGPUメモリへより多くの要求を同時に載せる。
 
 - **2023-12 · [SGLang: Efficient Execution of Structured Language Model Programs](2023-2312.07104-sglang-efficient-execution-structured-language-model-programs.md)**  

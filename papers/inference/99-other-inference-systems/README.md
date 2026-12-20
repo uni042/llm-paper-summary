@@ -1868,6 +1868,10 @@
   実装：✓ ・ リポジトリ内被引用：2  
   本研究は、文書検索とLLM呼出しを組み合わせる質問応答で、回答そのものでもKVキャッシュでもなく、質問に合わせて生成した中間の文書要約をキャッシュする方法を扱う。文書を検索した後に要約し、その要約と質問を使って回答する複数段階のワークフローでは、同じ文書に対して似た質問が繰り返される。
 
+- **2025-05 · [Hierarchical Document Refinement for Long-context Retrieval-augmented Generation](2025-2505.10413-hierarchical-document-refinement-for-long-context-retrieval-augmented-ge.md)**  
+  実装：[✓](https://github.com/ignorejjj/LongRefiner) ・ リポジトリ内被引用：2  
+  検索文書を階層木へ起こし直し、問いの情報範囲に応じた局所得点と全域得点で節点を選ぶ精錬器で、全文投入より約十分の一のトークンで七課題すべて最高精度を達成した。
+
 - **2025-03 · [Towards Extreme Pruning of LLMs with Plug-and-Play Mixed Sparsity](2025-2503.11164-towards-extreme-pruning-of-llms-with-plug-and-play-mixed-sparsity.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
   大規模言語モデルの重みを学習後に削減する際、既存のMagnitude、SparseGPT、Wandaなどは、重みを残す重要度の測り方を工夫してきた。その後、各層の疎度を遺伝的アルゴリズムに似た進化的探索で調整する。代表例はLLaMA-13B、WikiText、75%削減、ブロック幅M=4のWandaである。
@@ -2043,10 +2047,6 @@
 - **2025-05 · [Lossless Token Sequence Compression via Meta-Tokens](2025-2506.00307-lossless-token-sequence-compression-via-meta-tokens.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   繰り返すトークン部分列をプロンプト専用辞書付きのメタトークンへ置換する無損失なプロンプト圧縮で、木構造理解では27パーセント短縮しても精度低下が1ポイント未満にとどまる方式。
-
-- **2025-05 · [Hierarchical Document Refinement for Long-context Retrieval-augmented Generation](2025-2505.10413-hierarchical-document-refinement-for-long-context-retrieval-augmented-ge.md)**  
-  実装：[✓](https://github.com/ignorejjj/LongRefiner) ・ リポジトリ内被引用：1  
-  検索文書を階層木へ起こし直し、問いの情報範囲に応じた局所得点と全域得点で節点を選ぶ精錬器で、全文投入より約十分の一のトークンで七課題すべて最高精度を達成した。
 
 - **2025-05 · [First Finish Search: Efficient Test-Time Scaling in Large Language Models](2025-2505.18149-first-finish-search-efficient-test-time-scaling-in-large-language-models.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -2766,6 +2766,10 @@
   実装：✓ ・ リポジトリ内被引用：2  
   低bitのLLM推論では、すべての重みや活性を同じ低精度へ変換するより、精度低下に敏感な部分を高精度で残す混合量子化が有効になる場合がある。
 
+- **2024-10 · [Markov Chain of Thought for Efficient Mathematical Reasoning](2024-2410.17635-markov-chain-of-thought-for-efficient-mathematical-reasoning.md)**  
+  実装：[✓](https://github.com/james-yw/Markov-Chain-of-Thought) ・ リポジトリ内被引用：2  
+  推論ステップごとに履歴を簡約した新しい問題へ置き換えて文脈とKVキャッシュを破棄するマルコフ思考連鎖で、長い数学推論のプロンプト長をほぼ一定に保ち、精度を維持しながら効率を1.90倍に高めた研究。
+
 - **2024-10 · [LevAttention: Time, Space, and Streaming Efficient Algorithm for Heavy Attentions](2024-2410.05462-levattention-time-space-and-streaming-efficient-algorithm-for-heavy-atte.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
   実験は画像分類用の視覚Transformer（ViT）であり、LLMのKVキャッシュ圧縮やGPU推論時間の改善を直接実証したものではない。
@@ -2801,10 +2805,6 @@
 - **2024-10 · [Optimized Spatial Architecture Mapping Flow for Transformer Accelerators](2024-2410.07407-optimized-spatial-architecture-mapping-flow-for-transformer-accelerators.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   SAMT（Spatial 構成 Mapping for Transformers）は、Transformer推論の行列演算をTPU型・NVDLA型などの空間アクセラレータへ割り当てる際に、演算子融合の選択とPE（processing element）上のデータフローを同時に最適化する探索フローである。
-
-- **2024-10 · [Markov Chain of Thought for Efficient Mathematical Reasoning](2024-2410.17635-markov-chain-of-thought-for-efficient-mathematical-reasoning.md)**  
-  実装：[✓](https://github.com/james-yw/Markov-Chain-of-Thought) ・ リポジトリ内被引用：1  
-  推論ステップごとに履歴を簡約した新しい問題へ置き換えて文脈とKVキャッシュを破棄するマルコフ思考連鎖で、長い数学推論のプロンプト長をほぼ一定に保ち、精度を維持しながら効率を1.90倍に高めた研究。
 
 - **2024-10 · [AERO: Entropy-Guided Framework for Private LLM Inference](2024-2410.13060-aero-entropy-guided-framework-for-private-llm-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
