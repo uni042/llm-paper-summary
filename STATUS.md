@@ -1,6 +1,6 @@
 # LLM論文サーベイ 稼働状況
 
-> 自動生成: **2026-12-20 17:09:30 JST**
+> 自動生成: **2026-12-20 17:25:00 JST**
 
 このページは **耐久保存された直接証拠だけ** から毎回ゼロベースで生成します。
 `run-ledger.json`、`next-jobs.json`、`discovery-state.json`、旧 `STATUS.md` の値は判定に使いません。
@@ -13,9 +13,9 @@
 |---|---:|
 | 収録候補論文数 | **2176** |
 | 未claim Research job | **2176** |
-| 直近24hのResearch処理完了 | **44** |
-| 最終Research処理完了 | **12-20 13:40:00 JST** |
-| 最終Discovery探索完了 | **12-20 13:16:30 JST** |
+| 直近24hのResearch処理完了 | **45** |
+| 最終Research処理完了 | **12-20 17:14:00 JST** |
+| 最終Discovery探索完了 | **12-20 17:20:00 JST** |
 | 整合性異常 | **0** |
 
 ## 16KB未満論文サマリーの再監査
@@ -55,9 +55,9 @@
 | 処理済み | **64025** |
 | 未処理Discovery候補 | **96866** |
 | 収録済み | **6744** |
-| Research / Audit候補へ昇格済み | **21** |
+| Research / Audit候補へ昇格済み | **15** |
 | 無関係として除外 | **41060** |
-| 微妙として除外 | **16200** |
+| 微妙として除外 | **16206** |
 
 ### 探索候補の事前フィルタリング（可逆）
 
@@ -89,7 +89,7 @@
 
 - 消化率: **39.8%**
 - 現在の生在庫: 後方references **66949件** / 前方引用 **31244件**。後方候補を優先し、前方プールは後方プールに存在する同一identityを保持しません。
-- 前方・後方を統合してidentity重複を除いた未処理面は **97480件**。そこから既にResearch / Audit候補へ昇格したidentityを除いた値が上表の未処理Discovery候補です。
+- 前方・後方を統合してidentity重複を除いた未処理面は **97474件**。そこから既にResearch / Audit候補へ昇格したidentityを除いた値が上表の未処理Discovery候補です。
 - 処理済み = 収録済み + Research / Audit候補へ昇格済み + 無関係 + 微妙。前方引用・後方referencesの出自は区別せず、DOI/arXiv/title aliasを統合して数えます。
 - STATUS生成時にpaper実体、Research/Audit job、relevance台帳、現在の前方/後方候補からゼロベースで再計算します。
 
@@ -116,7 +116,7 @@
 | 指標 | 現在値 |
 |---|---:|
 | maintenance pending | **false** |
-| 最終maintenance完了 | **12-20 11:13:30 JST（5時間55分前）** |
+| 最終maintenance完了 | **12-20 11:13:30 JST（6時間11分前）** |
 | 最終maintenance status | **passed** |
 | consistency | **passed** |
 | health | **passed** |
@@ -136,19 +136,19 @@ maintenance固有の値は `maintenance-cycle.json` を正本とし、通常のj
 
 | 指標 | 現在値 |
 |---|---:|
-| 直近6hのResearch完了 | **11** |
-| 直近6hのDiscovery run | **1** |
-| 直近6hのDiscovery本文確認・分類 | **1** |
-| 最終Research完了 | **12-20 13:40:00 JST** |
-| 最終Discovery完了 | **12-20 13:16:30 JST** |
+| 直近6hのResearch完了 | **15** |
+| 直近6hのDiscovery run | **3** |
+| 直近6hのDiscovery本文確認・分類 | **3** |
+| 最終Research完了 | **12-20 17:14:00 JST** |
+| 最終Discovery完了 | **12-20 17:20:00 JST** |
 
 ### 最新Library-first run
 
-- Research: **12-20 13:40:00 JST** / worker — / run muse-20261220-cont1300-quality-c-02 / 成果 **1件**
-  - evidence: .survey/import-inbox/results/research/2023-2303.09184-block-wise-bit-compression-of-transformer-based-models.json
-- Discovery: **12-20 13:16:30 JST** / worker muse / run muse-20261220-cont1300-research
+- Research: **12-20 17:14:00 JST** / worker — / run muse-20261220-cont1700-quality-a-03 / 成果 **1件**
+  - evidence: .survey/import-inbox/results/research/2023-2303.09752-colt5-faster-long-range-transformers-with-conditional-computation.json
+- Discovery: **12-20 17:20:00 JST** / worker muse / run muse-20261220-cont1700-research2
   - 本文確認・分類 **1件** / accept **0件** / unrelated+borderline **1件**
-  - evidence: .survey/import-inbox/results/discovery/discovery-20261220-1315-muse-postread-fccm62733.json
+  - evidence: .survey/import-inbox/pending/discovery/discovery-20261220-1720-muse-prescreen-cxlpooling-hipcw66559.json
 
 ### Codex探索成果の反映状況
 
