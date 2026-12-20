@@ -1,7 +1,7 @@
 # Scheduled worker :00 worklist
 
 Worker: `scheduled-chat-00`  
-Generated: `2026-12-20T13:27:25+00:00`
+Generated: `2026-12-20T18:03:27+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -500,14 +500,14 @@ ready総数: **7** / 未claim総数: **7** / このworker向け: **3**
 | 470 | 24 | 1 | 1 | DOI:10.23919/DATE.2018.8341971 | Maximizing system performance by balancing computation loads in LSTM accelerators | 2018-03-19 | Design, Automation and Test in Europe | 24 | 1 |  | [source](https://doi.org/10.23919/DATE.2018.8341971) |
 | 471 | 24 | 1 | 1 | arXiv:2305.14901 | Chain-of-Questions Training with Latent Answers for Robust Multistep Question Answering | 2023-05-24 | Conference on Empirical Methods in Natural Language Processing | 14 | 1 |  | [source](https://arxiv.org/abs/2305.14901) |
 | 472 | 24 | 1 | 1 | arXiv:2505.17190 | Tropical Attention: Neural Algorithmic Reasoning for Combinatorial Algorithms | 2025-05-22 | Neural Information Processing Systems | 14 | 1 |  | [source](https://arxiv.org/abs/2505.17190) |
-| 473 | 23 | 1 | 1 | DOI:10.1016/j.ijepes.2024.110349 | Short-term residential load forecasting via transfer learning and multi-attention fusion for EVs’ coordinated charging | 2025-03-01 | International Journal of Electrical Power &amp; Energy Systems | 23 | 1 | 注意カーネル最適化 / 入出力認識アルゴリズム / 長文脈 / GPUメモリ階層 | [source](https://doi.org/10.1016/j.ijepes.2024.110349) |
-| 474 | 23 | 1 | 1 | DOI:10.1109/JSEN.2022.3204607 | PerUnet: Deep Signal Channel Attention in Unet for WiFi-Based Human Pose Estimation | 2022-10-15 | IEEE Sensors Journal | 23 | 1 |  | [source](https://doi.org/10.1109/JSEN.2022.3204607) |
-| 475 | 23 | 1 | 1 | DOI:10.3390/e25010020 | CSI-Former: Pay More Attention to Pose Estimation with WiFi | 2022-12-22 | Entropy | 23 | 1 |  | [source](https://doi.org/10.3390/e25010020) |
-| 476 | 23 | 1 | 1 | arXiv:2207.13649 | Explain My Surprise: Learning Efficient Long-Term Memory by Predicting Uncertain Outcomes | 2022-07-27 | Neural Information Processing Systems | 13 | 1 |  | [source](https://arxiv.org/abs/2207.13649) |
-| 477 | 22 | 1 | 1 | DOI:10.1145/3488560.3498427 | Fighting Mainstream Bias in Recommender Systems via Local Fine Tuning | 2022-02-11 | Web Search and Data Mining | 22 | 1 |  | [source](https://doi.org/10.1145/3488560.3498427) |
-| 478 | 22 | 1 | 1 | SemanticScholar:26588ee8bd446bebc2038df9ce133ce6705320d5 | CipherGPT: Secure Two-Party GPT Inference | 2023 | IACR Cryptology ePrint Archive | 22 | 1 |  | [source](https://www.semanticscholar.org/paper/26588ee8bd446bebc2038df9ce133ce6705320d5) |
-| 479 | 22 | 1 | 1 | arXiv:2001.01871 | Attention over Parameters for Dialogue Systems | 2020-01-07 | arXiv.org | 22 | 1 |  | [source](https://arxiv.org/abs/2001.01871) |
-| 480 | 22 | 1 | 1 | arXiv:2411.03524 | Mitigating Metric Bias in Minimum Bayes Risk Decoding | 2024-11-05 | Conference on Machine Translation | 22 | 1 |  | [source](https://arxiv.org/abs/2411.03524) |
+| 473 | 23 | 1 | 1 | DOI:10.1016/j.eswa.2024.125462 | Simulating judicial trial logic: Dual residual cross-attention learning for predicting legal judgment in long documents | 2024-09-01 | Expert systems with applications | 23 | 1 |  | [source](https://doi.org/10.1016/j.eswa.2024.125462) |
+| 474 | 23 | 1 | 1 | DOI:10.1109/ACCESS.2020.3028367 | 2D-HRA: Two-Dimensional Hierarchical Ring-Based All-Reduce Algorithm in Large-Scale Distributed Machine Learning | 2020 | IEEE Access | 23 | 1 |  | [source](https://doi.org/10.1109/ACCESS.2020.3028367) |
+| 475 | 23 | 1 | 1 | DOI:10.1145/3485824 | MNEMOSENE: Tile Architecture and Simulator for Memristor-based Computation-in-memory | 2022-01-29 | ACM Journal on Emerging Technologies in Computing Systems | 23 | 1 |  | [source](https://doi.org/10.1145/3485824) |
+| 476 | 23 | 1 | 1 | arXiv:2204.06517 | Learning Self-Modulating Attention in Continuous Time Space with Applications to Sequential Recommendation | 2022-03-30 | International Conference on Machine Learning | 13 | 1 |  | [source](https://arxiv.org/abs/2204.06517) |
+| 477 | 23 | 1 | 1 | arXiv:2305.20019 | Monotonic Location Attention for Length Generalization | 2023-05-31 | International Conference on Machine Learning | 13 | 1 |  | [source](https://arxiv.org/abs/2305.20019) |
+| 478 | 22 | 1 | 1 | SemanticScholar:16d2632cc502504192d868ff148ac7c002e204e2 | Tangram: Bridging Immutable and Mutable Abstractions for Distributed Data Analytics | 2019 | USENIX Annual Technical Conference | 12 | 1 |  | [source](https://www.semanticscholar.org/paper/16d2632cc502504192d868ff148ac7c002e204e2) |
+| 479 | 22 | 1 | 1 | SemanticScholar:d7dd36d6110518fd759a396c4e3812d31280756b | ExtMem: Enabling Application-Aware Virtual Memory Management for Data-Intensive Applications | 2024 | USENIX Annual Technical Conference | 12 | 1 | Training Offload / Memory Systems | [source](https://www.semanticscholar.org/paper/d7dd36d6110518fd759a396c4e3812d31280756b) |
+| 480 | 22 | 1 | 1 | arXiv:2306.16688 | SRL: Scaling Distributed Reinforcement Learning to Over Ten Thousand Cores | 2023-06-29 | International Conference on Learning Representations | 12 | 1 |  | [source](https://arxiv.org/abs/2306.16688) |
 | 481 | 21 | 1 | 1 | DOI:10.1007/s10489-025-06361-0 | Mixmamba-fewshot: mamba and attention mixer-based method with few-shot learning for bearing fault diagnosis | 2025-02-27 | Applied intelligence (Boston) | 21 | 1 | state space models / selective SSM / recurrent inference / hardware-aware sequence modeling | [source](https://doi.org/10.1007/s10489-025-06361-0) |
 | 482 | 21 | 1 | 1 | DOI:10.18653/v1/2024.emnlp-main.927 | Explicit Memory Learning with Expectation Maximization | 2024 | Conference on Empirical Methods in Natural Language Processing | 11 | 1 | inference-systems | [source](https://doi.org/10.18653/v1/2024.emnlp-main.927) |
 | 483 | 21 | 1 | 1 | arXiv:2405.20237 | Training-efficient density quantum machine learning | 2024-05-30 | npj Quantum Information | 21 | 1 |  | [source](https://arxiv.org/abs/2405.20237) |

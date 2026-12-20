@@ -1,7 +1,7 @@
 # Scheduled worker :30 worklist
 
 Worker: `scheduled-chat-30`  
-Generated: `2026-12-20T13:27:25+00:00`
+Generated: `2026-12-20T18:03:27+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -499,14 +499,14 @@ ready総数: **7** / 未claim総数: **7** / このworker向け: **2**
 | 470 | 24 | 1 | 1 | arXiv:2007.07803 | Fine-Tune Longformer for Jointly Predicting Rumor Stance and Veracity | 2020-07-15 | COMAD/CODS | 24 | 1 |  | [source](https://arxiv.org/abs/2007.07803) |
 | 471 | 24 | 1 | 1 | arXiv:2309.11707 | Efficient Long-Short Temporal Attention Network for Unsupervised Video Object Segmentation | 2023-09-21 | Pattern Recognition | 24 | 1 |  | [source](https://arxiv.org/abs/2309.11707) |
 | 472 | 23 | 1 | 1 | DOI:10.1007/978-3-030-69143-1_28 | Enhanced Back-Translation for Low Resource Neural Machine Translation Using Self-training | 2020-06-04 | Information and Communication Technologies and Accessibility | 23 | 1 |  | [source](https://doi.org/10.1007/978-3-030-69143-1_28) |
-| 473 | 23 | 1 | 1 | DOI:10.1016/j.iot.2024.101403 | Combinative model compression approach for enhancing 1D CNN efficiency for EIT-based Hand Gesture Recognition on IoT edge devices | 2024-10-01 | Internet of Things | 23 | 1 |  | [source](https://doi.org/10.1016/j.iot.2024.101403) |
-| 474 | 23 | 1 | 1 | DOI:10.1109/TNSE.2021.3073897 | Minimizing Training Time of Distributed Machine Learning by Reducing Data Communication | 2021-04-01 | IEEE Transactions on Network Science and Engineering | 23 | 1 |  | [source](https://doi.org/10.1109/TNSE.2021.3073897) |
-| 475 | 23 | 1 | 1 | SemanticScholar:1c46d17e0aaac1eee1a2cd064d6d06b17e34d60e | Hydrozoa: Dynamic Hybrid-Parallel DNN Training on Serverless Containers | 2022 | Conference on Machine Learning and Systems | 13 | 1 |  | [source](https://www.semanticscholar.org/paper/1c46d17e0aaac1eee1a2cd064d6d06b17e34d60e) |
-| 476 | 23 | 1 | 1 | arXiv:2211.14742 | Dynamic Feature Pruning and Consolidation for Occluded Person Re-Identification | 2022-11-27 | AAAI Conference on Artificial Intelligence | 23 | 1 |  | [source](https://arxiv.org/abs/2211.14742) |
-| 477 | 22 | 1 | 1 | DOI:10.18653/v1/2025.babylm-main.28 | Findings of the Third BabyLM Challenge: Accelerating Language Modeling Research with Cognitively Plausible Data | 2025 | Proceedings of the First BabyLM Workshop | 22 | 1 | moe-mla-rope-small-model-architecture | [source](https://doi.org/10.18653/v1/2025.babylm-main.28) |
-| 478 | 22 | 1 | 1 | SemanticScholar:9d3230e8fad598f646b718c82ecf41ffe36bad81 | Reshape and Adapt for Output Quantization (RAOQ): Quantization-aware Training for In-memory Computing Systems | 2024 | International Conference on Machine Learning | 12 | 1 |  | [source](https://www.semanticscholar.org/paper/9d3230e8fad598f646b718c82ecf41ffe36bad81) |
-| 479 | 22 | 1 | 1 | arXiv:2007.02066 | Weight-Dependent Gates for Network Pruning | 2020-07-04 | IEEE transactions on circuits and systems for video technology (Print) | 22 | 1 | 21-static-structured-pruning | [source](https://arxiv.org/abs/2007.02066) |
-| 480 | 22 | 1 | 1 | arXiv:2502.19230 | Two Heads Are Better Than One: Dual-Model Verbal Reflection at Inference-Time | 2025-02-26 | Conference on Empirical Methods in Natural Language Processing | 12 | 1 | LLM Serving / Scheduling / Disaggregation | [source](https://arxiv.org/abs/2502.19230) |
+| 473 | 23 | 1 | 1 | DOI:10.1016/j.ijepes.2024.110349 | Short-term residential load forecasting via transfer learning and multi-attention fusion for EVs’ coordinated charging | 2025-03-01 | International Journal of Electrical Power &amp; Energy Systems | 23 | 1 | 注意カーネル最適化 / 入出力認識アルゴリズム / 長文脈 / GPUメモリ階層 | [source](https://doi.org/10.1016/j.ijepes.2024.110349) |
+| 474 | 23 | 1 | 1 | DOI:10.1109/JSEN.2022.3204607 | PerUnet: Deep Signal Channel Attention in Unet for WiFi-Based Human Pose Estimation | 2022-10-15 | IEEE Sensors Journal | 23 | 1 |  | [source](https://doi.org/10.1109/JSEN.2022.3204607) |
+| 475 | 23 | 1 | 1 | DOI:10.3390/e25010020 | CSI-Former: Pay More Attention to Pose Estimation with WiFi | 2022-12-22 | Entropy | 23 | 1 |  | [source](https://doi.org/10.3390/e25010020) |
+| 476 | 23 | 1 | 1 | arXiv:2207.13649 | Explain My Surprise: Learning Efficient Long-Term Memory by Predicting Uncertain Outcomes | 2022-07-27 | Neural Information Processing Systems | 13 | 1 |  | [source](https://arxiv.org/abs/2207.13649) |
+| 477 | 22 | 1 | 1 | DOI:10.1145/3488560.3498427 | Fighting Mainstream Bias in Recommender Systems via Local Fine Tuning | 2022-02-11 | Web Search and Data Mining | 22 | 1 |  | [source](https://doi.org/10.1145/3488560.3498427) |
+| 478 | 22 | 1 | 1 | SemanticScholar:26588ee8bd446bebc2038df9ce133ce6705320d5 | CipherGPT: Secure Two-Party GPT Inference | 2023 | IACR Cryptology ePrint Archive | 22 | 1 |  | [source](https://www.semanticscholar.org/paper/26588ee8bd446bebc2038df9ce133ce6705320d5) |
+| 479 | 22 | 1 | 1 | arXiv:2001.01871 | Attention over Parameters for Dialogue Systems | 2020-01-07 | arXiv.org | 22 | 1 |  | [source](https://arxiv.org/abs/2001.01871) |
+| 480 | 22 | 1 | 1 | arXiv:2411.03524 | Mitigating Metric Bias in Minimum Bayes Risk Decoding | 2024-11-05 | Conference on Machine Translation | 22 | 1 |  | [source](https://arxiv.org/abs/2411.03524) |
 | 481 | 21 | 1 | 1 | DOI:10.1016/j.aquaculture.2024.742008 | DCA-MVIT: Fused DSGated convolution and CA attention for fish feeding behavior recognition in recirculating aquaculture systems | 2024-12-01 | Aquaculture | 21 | 1 | state space models / selective SSM / recurrent inference / hardware-aware sequence modeling | [source](https://doi.org/10.1016/j.aquaculture.2024.742008) |
 | 482 | 21 | 1 | 1 | SemanticScholar:6aa8ca81c755843bb814f01b4f2a25fc8f3b781d | EnergyNet: Energy-Efficient Dynamic Inference | 2018-10-20 |  | 21 | 1 |  | [source](https://www.semanticscholar.org/paper/6aa8ca81c755843bb814f01b4f2a25fc8f3b781d) |
 | 483 | 21 | 1 | 1 | arXiv:2406.01460 | MLIP: Efficient Multi-Perspective Language-Image Pretraining with Exhaustive Data Utilization | 2024-06-03 | International Conference on Machine Learning | 11 | 1 |  | [source](https://arxiv.org/abs/2406.01460) |
