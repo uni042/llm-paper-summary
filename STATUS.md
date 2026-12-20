@@ -1,6 +1,6 @@
 # LLM論文サーベイ 稼働状況
 
-> 自動生成: **2026-12-21 07:24:20 JST**
+> 自動生成: **2026-12-21 07:35:37 JST**
 
 このページは **耐久保存された直接証拠だけ** から毎回ゼロベースで生成します。
 `run-ledger.json`、`next-jobs.json`、`discovery-state.json`、旧 `STATUS.md` の値は判定に使いません。
@@ -14,7 +14,7 @@
 | 収録候補論文数 | **2174** |
 | 未claim Research job | **2174** |
 | 直近24hのResearch処理完了 | **49** |
-| 最終Research処理完了 | **12-21 07:23:00 JST** |
+| 最終Research処理完了 | **12-21 07:32:00 JST** |
 | 最終Discovery探索完了 | **12-21 03:20:32 JST** |
 | 整合性異常 | **0** |
 
@@ -51,9 +51,9 @@
 
 | 指標 | 件数 |
 |---|---:|
-| 探索候補総数 | **161018** |
+| 探索候補総数 | **161034** |
 | 処理済み | **64069** |
-| 未処理Discovery候補 | **96949** |
+| 未処理Discovery候補 | **96965** |
 | 収録済み | **6776** |
 | Research / Audit候補へ昇格済み | **11** |
 | 無関係として除外 | **41070** |
@@ -63,33 +63,33 @@
 
 | 判定段階 | 件数 |
 |---|---:|
-| 未処理候補（フィルタ前） | **96949** |
+| 未処理候補（フィルタ前） | **96965** |
 | 機械規則による暫定隔離 | **2242** |
-| 拡張機械規則による追加隔離 | **1462** |
-| 機械規則通過後 | **93245** |
-| 系統内前方引用スコアによる選抜保留 | **23311** |
-| 暫定隔離合計 | **27015** |
-| **読解可能候補（隔離後）** | **69934** |
+| 拡張機械規則による追加隔離 | **1466** |
+| 機械規則通過後 | **93257** |
+| 系統内前方引用スコアによる選抜保留 | **23314** |
+| 暫定隔離合計 | **27022** |
+| **読解可能候補（隔離後）** | **69943** |
 | 前方引用が同一系統で2本以上の候補 | **417** |
 | 前方引用が同一系統で3本以上の候補 | **78** |
 
 - 選抜順: **同一系統の前方引用本数（最多系統）→系統内引用合計→技術的関連語→従来の優先度**。
-- 可逆選抜: **quarantine** / 機械規則通過候補から **75.0%** / 目標 **69934件**（監査復活枠なし）。
+- 可逆選抜: **quarantine** / 機械規則通過候補から **75.0%** / 目標 **69943件**（監査復活枠なし）。
 
 ### 拡張規則の判定と適用状況
 
 - 拡張規則モード: **quarantine**
-- 拡張規則に一致した候補: **1462件**（基本規則との重複を除去）
-- 実際の追加隔離: **1462件**
-- 分野別内訳: **{'expanded_domain:clinical_applications': 114, 'expanded_domain:content_moderation': 26, 'expanded_domain:educational_legal_applications': 26, 'expanded_domain:environmental_applications': 10, 'expanded_domain:financial_applications': 64, 'expanded_domain:geoscience_applications': 59, 'expanded_domain:materials_applications': 33, 'expanded_domain:vision_applications': 1130}**
+- 拡張規則に一致した候補: **1466件**（基本規則との重複を除去）
+- 実際の追加隔離: **1466件**
+- 分野別内訳: **{'expanded_domain:clinical_applications': 114, 'expanded_domain:content_moderation': 26, 'expanded_domain:educational_legal_applications': 26, 'expanded_domain:environmental_applications': 10, 'expanded_domain:financial_applications': 64, 'expanded_domain:geoscience_applications': 59, 'expanded_domain:materials_applications': 33, 'expanded_domain:vision_applications': 1134}**
 - 拡張規則がshadowの場合は件数だけを測定し隔離には含めない。quarantineの場合は上記の隔離合計へ算入する。一次論文・候補台帳は削除せず、隔離候補の自動監査再投入は行わない。
 
 - モード: 規則 **quarantine** / 教師あり分類器は撤去済み。
 - 全数との差は暫定隔離数。元候補・引用プール・relevance判定台帳は削除せず、現在の候補identityから再計算する。
 
 - 消化率: **39.8%**
-- 現在の生在庫: 後方references **67002件** / 前方引用 **31268件**。後方候補を優先し、前方プールは後方プールに存在する同一identityを保持しません。
-- 前方・後方を統合してidentity重複を除いた未処理面は **97558件**。そこから既にResearch / Audit候補へ昇格したidentityを除いた値が上表の未処理Discovery候補です。
+- 現在の生在庫: 後方references **67021件** / 前方引用 **31268件**。後方候補を優先し、前方プールは後方プールに存在する同一identityを保持しません。
+- 前方・後方を統合してidentity重複を除いた未処理面は **97578件**。そこから既にResearch / Audit候補へ昇格したidentityを除いた値が上表の未処理Discovery候補です。
 - 処理済み = 収録済み + Research / Audit候補へ昇格済み + 無関係 + 微妙。前方引用・後方referencesの出自は区別せず、DOI/arXiv/title aliasを統合して数えます。
 - STATUS生成時にpaper実体、Research/Audit job、relevance台帳、現在の前方/後方候補からゼロベースで再計算します。
 
@@ -116,7 +116,7 @@
 | 指標 | 現在値 |
 |---|---:|
 | maintenance pending | **false** |
-| 最終maintenance完了 | **12-20 11:13:30 JST（20時間10分前）** |
+| 最終maintenance完了 | **12-20 11:13:30 JST（20時間22分前）** |
 | 最終maintenance status | **passed** |
 | consistency | **passed** |
 | health | **passed** |
@@ -136,16 +136,16 @@ maintenance固有の値は `maintenance-cycle.json` を正本とし、通常のj
 
 | 指標 | 現在値 |
 |---|---:|
-| 直近6hのResearch完了 | **20** |
+| 直近6hのResearch完了 | **24** |
 | 直近6hのDiscovery run | **2** |
 | 直近6hのDiscovery本文確認・分類 | **27** |
-| 最終Research完了 | **12-21 07:23:00 JST** |
+| 最終Research完了 | **12-21 07:32:00 JST** |
 | 最終Discovery完了 | **12-21 03:20:32 JST** |
 
 ### 最新Library-first run
 
-- Research: **12-21 07:23:00 JST** / worker — / run antigravity-20261221-0723-r16 / 成果 **1件**
-  - evidence: .survey/import-inbox/results/research/2026-2612.20546-fisher-hessian-based-mixed-format-quantization.json
+- Research: **12-21 07:32:00 JST** / worker — / run antigravity-20261221-0732-r20 / 成果 **1件**
+  - evidence: .survey/import-inbox/results/research/2026-2612.20748-digit-budget-quantization-cheap-weights-for-hardwired-language-models.json
 - Discovery: **12-21 03:20:32 JST** / worker antigravity-local / run antigravity-20261221-0245-r01::chunk-0001-of-0002
   - 本文確認・分類 **20件** / accept **8件** / unrelated+borderline **12件**
   - evidence: .survey/import-inbox/results/discovery/discovery-20261221-0245-antigravity-r01--chunk-0001-of-0002.json

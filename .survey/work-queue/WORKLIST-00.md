@@ -1,7 +1,7 @@
 # Scheduled worker :00 worklist
 
 Worker: `scheduled-chat-00`  
-Generated: `2026-12-20T22:30:18+00:00`
+Generated: `2026-12-20T22:44:05+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -23,8 +23,8 @@ ready総数: **7** / 未claim総数: **7** / このworker向け: **3**
 
 ## リスト入り判定待ち Discovery候補
 
-未判定総数: **97526** / このworker向け: **500**
-事前選別: **quarantine** / 暫定隔離 **27164** / 監査再投入 **0** / 機械規則適用後 **93815** / 選抜率 **75.0%** （候補の正本は保持。隔離はunrelated判定ではない）
+未判定総数: **97546** / このworker向け: **500**
+事前選別: **quarantine** / 暫定隔離 **27172** / 監査再投入 **0** / 機械規則適用後 **93831** / 選抜率 **75.0%** （候補の正本は保持。隔離はunrelated判定ではない）
 
 | # | priority | 系統内引用最多 | 系統内引用合計 | identity | title | published | venue | 全被引用 | 参照関係 | 系統候補 | source |
 |---:|---:|---:|---:|---|---|---|---|---:|---:|---|---|
@@ -61,9 +61,9 @@ ready総数: **7** / 未claim総数: **7** / このworker向け: **3**
 | 31 | 0 | 1 | 2 | SemanticScholar:87e9dcf0f567fb41663be59ab85ef0f76b25c121 | On the Design of Novel XOR-based A ! ention Mechanism for Enhanced E " iciency of Transformers |  |  | 0 | 2 |  | [source](https://www.semanticscholar.org/paper/87e9dcf0f567fb41663be59ab85ef0f76b25c121) |
 | 32 | 10 | 1 | 2 | arXiv:2606.17537 | Non-Autoregressive Minimum Bayes' Risk Decoding for Fast Speech Recognition | 2026-06-16 | Interspeech | 0 | 2 | Inference / Parallel and Non-Autoregressive Decoding | [source](https://arxiv.org/abs/2606.17537) |
 | 33 | 3 | 1 | 2 | arXiv:2512.17589 | Torrent : A Distributed DMA for Efficient and Flexible Point-to-Multipoint Data Movement | 2025-12-19 | Design, Automation and Test in Europe | 3 | 2 | ニアメモリ計算とヘテロジニアスSoCの系譜。最終レベルキャッシュ近傍の計算（ChenらのIntel 4の先行チップ等）と、スパースML向け異種RISC-V SoCである先行チップRASoCのスパースアクセラレータ設計を受け継ぎ、密とスパースの両アクセラレータを同一チップへ統合した立場を取る | [source](https://arxiv.org/abs/2512.17589) |
-| 34 | 108 | 1 | 2 | arXiv:2606.12105 | DAM-VLA: Decoupled Asynchronous Multimodal Vision Language Action model | 2026-06-10 | arXiv.org | 8 | 3 | 小型VLA・視覚トークン削減・非同期ロボット推論, 画素の類似度に基づくヒューリスティクスで過去フレームの計算を再利用する系譜に対し、再利用可能性そのものを学習で分離し、多段階の保持期間と学習された再計算判断を組み合わせた研究 | [source](https://arxiv.org/abs/2606.12105) |
-| 35 | 101 | 1 | 2 | DOI:10.1016/j.eswa.2026.132390 | Depth-selective LoRA: Augmenting mixture-of-recursions with sparse low-rank adaptation | 2026-04-01 | Expert systems with applications | 1 | 2 |  | [source](https://doi.org/10.1016/j.eswa.2026.132390) |
-| 36 | 101 | 1 | 2 | DOI:10.1186/s13677-026-00870-0 | Large model-driven edge-cloud collaboration for next-gen animation systems | 2026-03-02 | J. Cloud Comput. | 1 | 2 | 層単位の静的分割によるエッジ・クラウド協調推論に対し、ヘッド単位の細粒度分割と安定性保証付きの学習型動的制御を組み合わせた研究 | [source](https://doi.org/10.1186/s13677-026-00870-0) |
+| 34 | 111 | 1 | 2 | arXiv:2606.12105 | DAM-VLA: Decoupled Asynchronous Multimodal Vision Language Action model | 2026-06-10 | arXiv.org | 11 | 3 | 小型VLA・視覚トークン削減・非同期ロボット推論, 画素の類似度に基づくヒューリスティクスで過去フレームの計算を再利用する系譜に対し、再利用可能性そのものを学習で分離し、多段階の保持期間と学習された再計算判断を組み合わせた研究 | [source](https://arxiv.org/abs/2606.12105) |
+| 35 | 102 | 1 | 2 | DOI:10.1016/j.eswa.2026.132390 | Depth-selective LoRA: Augmenting mixture-of-recursions with sparse low-rank adaptation | 2026-04-01 | Expert systems with applications | 2 | 2 |  | [source](https://doi.org/10.1016/j.eswa.2026.132390) |
+| 36 | 101 | 1 | 2 | DOI:10.1117/12.3097560 | ADEPT: adaptive delegation of expert prompts to trained SLMs for agentic AI use cases | 2026-01-16 | International Conference on Artificial Intelligence, Automation, and Algorithms | 1 | 2 |  | [source](https://doi.org/10.1117/12.3097560) |
 | 37 | 10 | 1 | 2 | DOI:10.1007/s44163-026-02512-5 | A closed loop multimodal auditing framework for enhancing artificial intelligence reliability in medical emergency response | 2026-10-23 | Discover Artificial Intelligence | 0 | 2 |  | [source](https://doi.org/10.1007/s44163-026-02512-5) |
 | 38 | 10 | 1 | 2 | DOI:10.1609/aaai.v40i32.39922 | Efficient Plug-and-Play Weight Refinement for Sparse Large Models | 2026-03-14 | AAAI Conference on Artificial Intelligence | 0 | 2 |  | [source](https://doi.org/10.1609/aaai.v40i32.39922) |
 | 39 | 10 | 1 | 2 | arXiv:2609.24066 | Efficient Reasoning Exploration via State-Conditioned Latent Steering with Progress Guidance | 2026-09-21 | arXiv.org | 0 | 2 | 04-conditional-computation, LLM Serving / Scheduling / Disaggregation | [source](https://arxiv.org/abs/2609.24066) |

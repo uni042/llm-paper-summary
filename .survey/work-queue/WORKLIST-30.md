@@ -1,7 +1,7 @@
 # Scheduled worker :30 worklist
 
 Worker: `scheduled-chat-30`  
-Generated: `2026-12-20T22:30:18+00:00`
+Generated: `2026-12-20T22:44:05+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -22,8 +22,8 @@ ready総数: **7** / 未claim総数: **7** / このworker向け: **2**
 
 ## リスト入り判定待ち Discovery候補
 
-未判定総数: **97526** / このworker向け: **500**
-事前選別: **quarantine** / 暫定隔離 **27164** / 監査再投入 **0** / 機械規則適用後 **93815** / 選抜率 **75.0%** （候補の正本は保持。隔離はunrelated判定ではない）
+未判定総数: **97546** / このworker向け: **500**
+事前選別: **quarantine** / 暫定隔離 **27172** / 監査再投入 **0** / 機械規則適用後 **93831** / 選抜率 **75.0%** （候補の正本は保持。隔離はunrelated判定ではない）
 
 | # | priority | 系統内引用最多 | 系統内引用合計 | identity | title | published | venue | 全被引用 | 参照関係 | 系統候補 | source |
 |---:|---:|---:|---:|---|---|---|---|---:|---:|---|---|
@@ -61,8 +61,8 @@ ready総数: **7** / 未claim総数: **7** / このworker向け: **2**
 | 32 | 10 | 1 | 2 | arXiv:2610.26827 | KEEP-Bench: Evaluating Evidence Preservation in Context Compression | 2026-10-19 | arXiv.org | 0 | 2 | 07-kv-cache-optimization-compression | [source](https://arxiv.org/abs/2610.26827) |
 | 33 | 1 | 1 | 2 | DOI:10.1016/j.parco.2024.103114 | FastPTM: Fast weights loading of pre-trained models for parallel inference service provisioning | 2024-10-01 | Parallel Computing | 1 | 2 | LLM Serving / Scheduling / Disaggregation, Transformer inference runtime and variable-length request batching | [source](https://doi.org/10.1016/j.parco.2024.103114) |
 | 34 | 106 | 1 | 2 | arXiv:2608.05080 | Optimizing What Policies Learn From: Recoverability-aware Rollout Intervention Learning | 2026-08-05 | arXiv.org | 6 | 2 |  | [source](https://arxiv.org/abs/2608.05080) |
-| 35 | 101 | 1 | 2 | DOI:10.1109/MECO70748.2026.11579082 | Riemannian Intent Manifolds for Session-Based Search: A Joint Embedding Predictive Architecture for Intent Forecasting | 2026-06-09 | Mediterranean Conference on Embedded Computing | 1 | 2 |  | [source](https://doi.org/10.1109/MECO70748.2026.11579082) |
-| 36 | 101 | 1 | 2 | arXiv:2607.00482 | Know When to Stop: Segment-Level Credit Assignment for Reducing Overthinking | 2026-07-01 | arXiv.org | 1 | 2 | 04-conditional-computation | [source](https://arxiv.org/abs/2607.00482) |
+| 35 | 102 | 1 | 2 | arXiv:2610.00972 | VeriHarness: Scaling Agentic Verification for Long-Horizon Tasks | 2026-10-01 | arXiv.org | 2 | 3 | 04-conditional-computation | [source](https://arxiv.org/abs/2610.00972) |
+| 36 | 101 | 1 | 2 | DOI:10.1186/s13677-026-00870-0 | Large model-driven edge-cloud collaboration for next-gen animation systems | 2026-03-02 | J. Cloud Comput. | 1 | 2 | 層単位の静的分割によるエッジ・クラウド協調推論に対し、ヘッド単位の細粒度分割と安定性保証付きの学習型動的制御を組み合わせた研究 | [source](https://doi.org/10.1186/s13677-026-00870-0) |
 | 37 | 10 | 1 | 2 | DOI:10.1016/j.eswa.2026.133857 | Reason-aware grounding verification with calibrated rejection thresholds for privacy-aware offline Arabic-English edge RAG voice assistants on NVIDIA Jetson | 2026-08-01 | Expert systems with applications | 0 | 2 | LLM Serving / Scheduling / Disaggregation, post-training quantization / second-order compression / weight-only LLM inference | [source](https://doi.org/10.1016/j.eswa.2026.133857) |
 | 38 | 10 | 1 | 2 | arXiv:2603.23989 | CoCR-RAG: Enhancing Retrieval-Augmented Generation in Web Q&A via Concept-oriented Context Reconstruction | 2026-03-25 | arXiv.org | 0 | 2 |  | [source](https://arxiv.org/abs/2603.23989) |
 | 39 | 10 | 1 | 2 | arXiv:2609.37151 | FlowMAS: Learning Multi-Agent Workflow Topology via Information-guided Generative Flow Network | 2026-09-29 | arXiv.org | 0 | 2 |  | [source](https://arxiv.org/abs/2609.37151) |

@@ -1,7 +1,7 @@
 # Scheduled worker :45 worklist
 
 Worker: `scheduled-chat-45`  
-Generated: `2026-12-20T22:30:18+00:00`
+Generated: `2026-12-20T22:44:05+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -22,8 +22,8 @@ ready総数: **7** / 未claim総数: **7** / このworker向け: **2**
 
 ## リスト入り判定待ち Discovery候補
 
-未判定総数: **97526** / このworker向け: **500**
-事前選別: **quarantine** / 暫定隔離 **27164** / 監査再投入 **0** / 機械規則適用後 **93815** / 選抜率 **75.0%** （候補の正本は保持。隔離はunrelated判定ではない）
+未判定総数: **97546** / このworker向け: **500**
+事前選別: **quarantine** / 暫定隔離 **27172** / 監査再投入 **0** / 機械規則適用後 **93831** / 選抜率 **75.0%** （候補の正本は保持。隔離はunrelated判定ではない）
 
 | # | priority | 系統内引用最多 | 系統内引用合計 | identity | title | published | venue | 全被引用 | 参照関係 | 系統候補 | source |
 |---:|---:|---:|---:|---|---|---|---|---:|---:|---|---|
@@ -60,9 +60,9 @@ ready総数: **7** / 未claim総数: **7** / このworker向け: **2**
 | 31 | 10 | 1 | 2 | DOI:10.23919/DATE69613.2026.11539161 | FSR-GeMM: A Scalable FSR-Parallel Photonic Accelerator for Real-Valued GeMM Computing | 2026-04-20 | Design, Automation and Test in Europe | 0 | 2 | 光アクセラレータの系譜。著者らの先行研究であるTRON（Transformer用）とGHOST（GNN用）を1本にまとめた概要論文であり、シリコンフォトニクスの通信向け素子を計算へ転用する流れに位置づく | [source](https://doi.org/10.23919/DATE69613.2026.11539161) |
 | 32 | 10 | 1 | 2 | arXiv:2611.01865 | A Compute Center Anyone Can Join: A Peer-to-Peer System for AI Inference | 2026-11-01 |  | 0 | 2 | 異種GPUサービング・分散推論・パイプライン並列・動的ルーティング | [source](https://arxiv.org/abs/2611.01865) |
 | 33 | 0 | 1 | 2 | DOI:10.2139/ssrn.4685416 | The MixGauss Attention | 2024 | Social Science Research Network | 0 | 2 | inference-systems | [source](https://doi.org/10.2139/ssrn.4685416) |
-| 34 | 102 | 1 | 2 | arXiv:2605.25524 | ProSR: Process-Shaped Spatial Reasoning for Reliable Chain-of-Thought in VLMs | 2026-05-25 | arXiv.org | 2 | 2 |  | [source](https://arxiv.org/abs/2605.25524) |
-| 35 | 101 | 1 | 2 | DOI:10.1117/12.3097560 | ADEPT: adaptive delegation of expert prompts to trained SLMs for agentic AI use cases | 2026-01-16 | International Conference on Artificial Intelligence, Automation, and Algorithms | 1 | 2 |  | [source](https://doi.org/10.1117/12.3097560) |
-| 36 | 101 | 1 | 2 | arXiv:2610.00972 | VeriHarness: Scaling Agentic Verification for Long-Horizon Tasks | 2026-10-01 | arXiv.org | 1 | 3 | 04-conditional-computation | [source](https://arxiv.org/abs/2610.00972) |
+| 34 | 104 | 1 | 2 | arXiv:2605.25524 | ProSR: Process-Shaped Spatial Reasoning for Reliable Chain-of-Thought in VLMs | 2026-05-25 | arXiv.org | 4 | 2 |  | [source](https://arxiv.org/abs/2605.25524) |
+| 35 | 101 | 1 | 2 | DOI:10.1109/MECO70748.2026.11579082 | Riemannian Intent Manifolds for Session-Based Search: A Joint Embedding Predictive Architecture for Intent Forecasting | 2026-06-09 | Mediterranean Conference on Embedded Computing | 1 | 2 |  | [source](https://doi.org/10.1109/MECO70748.2026.11579082) |
+| 36 | 101 | 1 | 2 | arXiv:2607.00482 | Know When to Stop: Segment-Level Credit Assignment for Reducing Overthinking | 2026-07-01 | arXiv.org | 1 | 2 | 04-conditional-computation | [source](https://arxiv.org/abs/2607.00482) |
 | 37 | 10 | 1 | 2 | DOI:10.1016/j.sysarc.2026.104056 | Anchor-NDP: An importance-based prefix KV management framework for CXL-enabled NDP | 2026-12-01 | Journal of systems architecture | 0 | 2 | cpu-offload | [source](https://doi.org/10.1016/j.sysarc.2026.104056) |
 | 38 | 10 | 1 | 2 | arXiv:2608.12822 | RealmEye: Virtual Machine Introspection for Arm CCA Realm VMs | 2026-08-13 | arXiv.org | 0 | 2 | 99-other-inference-systems, TEEによる秘匿実行とLoRAによる分離可能な適応を組み合わせ、保護の単位をモデル全体から提供者ごとのアダプタへ小さくすることで、分割実行を実用的な遅延に収めた推論システム研究。推論システムとの関連は、分割実行のスケジューリングと遅延評価が論文の中核の1つをなす点にある | [source](https://arxiv.org/abs/2608.12822) |
 | 39 | 10 | 1 | 2 | arXiv:2610.02882 | DyRA: Dynamic Residual Approximation for Efficient Matrix Multiplication in DNNs | 2026-10-02 | arXiv.org | 0 | 2 | 16-weight-quantization-compression | [source](https://arxiv.org/abs/2610.02882) |
