@@ -1,0 +1,29 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "origin": "research_postread_relevance",
+ "worker_id": "muse",
+ "run_key": "muse-20261220-cont1700-research2",
+ "reference_main_sha": "fcf539aa919cd47eea93d38e6d186f99bf69351d",
+ "record_count": 1,
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/icassp43922.2022.9746285",
+   "identity_tokens": [
+    "DOI:10.1109/icassp43922.2022.9746285",
+    "https://doi.org/10.1109/icassp43922.2022.9746285",
+    "arXiv:2010.14841"
+   ],
+   "title": "Quantized Winograd Acceleration for CONV1D Equipped ASR Models on Mobile Devices",
+   "reason": "同一性確認の結果、近縁arXiv:2010.14841「INT8 Winograd Acceleration for Conv1D Equipped ASR Models Deployed on Mobile Devices」は、著者（Yiwu Yao・Chengyu Wang・Jun Huangが共通、arXiv版は11名）、Range-Scaled Quantization（RSQ）、ConvDFSMN、Wav2letterの1.48倍高速化とWER約0.07%低下という代表結果まで一致する同一研究の先行版であり、papers/にarXiv:2010.14841の収録はなかったためskipせずarXiv版全文を通読した。内容はモバイル音声認識（ASR）のConv1D層を対象に、Winograd変換の加算オーバーフローを避ける整数範囲スケーリング（重みを7ビット区間[-42,42]へ）と量子化ノイズ損失を組み合わせ、ARMv7上でINT8 Winograd演算子を実装するものである。量子化カーネルとして関連はあるが、対象は畳み込み型ASRモデルに限定され、トランスフォーマー・LLMのトークン生成・KVキャッシュ・注意機構への機構や適用検証は一切ないため、LLM推論システムへの直接貢献の根拠が弱くborderlineと判定した。",
+   "source_url": "https://arxiv.org/pdf/2010.14841",
+   "body_check": "research_fulltext_relevance_review: 微妙リスト未掲載、papers/8,333ファイルにarXiv:2010.14841・Winograd題名の収録なし、pending/research取り直しでも重複なしを確認。OpenAlexでは出版版DOIはclosedだが、同一研究の先行版arXiv:2010.14841（5ページ）の全文PDFを通読し、著者・RSQ・ConvDFSMN・代表数値の一致で同一性を確認したうえで関連性を再判定した。Semantic Scholarはこのrunで429となったためスキル規則により打ち切り未確認",
+   "first_checked_at": "2026-12-20T17:20:00+09:00",
+   "last_checked_at": "2026-12-20T17:20:00+09:00",
+   "linked_from": [
+    "worker-worklist research_audit (2026-12-20 17:00 continuation pool)"
+   ]
+  }
+ ]
+}
