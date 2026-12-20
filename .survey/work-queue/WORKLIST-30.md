@@ -1,7 +1,7 @@
 # Scheduled worker :30 worklist
 
 Worker: `scheduled-chat-30`  
-Generated: `2026-12-19T22:45:07+00:00`
+Generated: `2026-12-20T01:24:19+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -27,8 +27,8 @@ ready総数: **21** / 未claim総数: **21** / このworker向け: **7**
 
 ## リスト入り判定待ち Discovery候補
 
-未判定総数: **97436** / このworker向け: **500**
-事前選別: **quarantine** / 暫定隔離 **27139** / 監査再投入 **0** / 機械規則適用後 **93729** / 選抜率 **75.0%** （候補の正本は保持。隔離はunrelated判定ではない）
+未判定総数: **97439** / このworker向け: **500**
+事前選別: **quarantine** / 暫定隔離 **27140** / 監査再投入 **0** / 機械規則適用後 **93732** / 選抜率 **75.0%** （候補の正本は保持。隔離はunrelated判定ではない）
 
 | # | priority | 系統内引用最多 | 系統内引用合計 | identity | title | published | venue | 全被引用 | 参照関係 | 系統候補 | source |
 |---:|---:|---:|---:|---|---|---|---|---:|---:|---|---|
@@ -205,7 +205,7 @@ ready総数: **21** / 未claim総数: **21** / このworker向け: **7**
 | 171 | 74 | 1 | 1 | SemanticScholar:5dc62bdeb879e030a05d1d1bdab9a04de9d23b32 | Transformer-XL: Language Modeling with Longer-Term Dependency | 2018-09-27 |  | 74 | 1 |  | [source](https://www.semanticscholar.org/paper/5dc62bdeb879e030a05d1d1bdab9a04de9d23b32) |
 | 172 | 55 | 1 | 1 | SemanticScholar:942aec6e9dddcaa6700e14a2f6e1b77164a092cb | HyperGrid Transformers: Towards A Single Model for Multiple Tasks | 2021 | International Conference on Learning Representations | 45 | 1 |  | [source](https://www.semanticscholar.org/paper/942aec6e9dddcaa6700e14a2f6e1b77164a092cb) |
 | 173 | 49 | 1 | 1 | DOI:10.1016/j.inffus.2024.102248 | Vision transformer: To discover the "four secrets" of image patches | 2024-05-01 | Information Fusion | 49 | 1 |  | [source](https://doi.org/10.1016/j.inffus.2024.102248) |
-| 174 | 43 | 1 | 1 | DOI:10.1016/j.neucom.2025.131928 | A comprehensive survey on automatic text summarization with exploration of LLM-based methods | 2025-11-01 | Neurocomputing | 43 | 1 |  | [source](https://doi.org/10.1016/j.neucom.2025.131928) |
+| 174 | 44 | 1 | 1 | DOI:10.1016/j.neucom.2025.131928 | A comprehensive survey on automatic text summarization with exploration of LLM-based methods | 2025-11-01 | Neurocomputing | 44 | 1 |  | [source](https://doi.org/10.1016/j.neucom.2025.131928) |
 | 175 | 41 | 1 | 1 | SemanticScholar:34d124291050ec7da53f4c1fec2b0d18554de58a | Explaining Information Flow Inside Vision Transformers Using Markov Chain | 2021 |  | 41 | 1 |  | [source](https://www.semanticscholar.org/paper/34d124291050ec7da53f4c1fec2b0d18554de58a) |
 | 176 | 37 | 1 | 1 | DOI:10.1016/j.jss.2022.111557 | Efficient transformer with code token learner for code clone detection | 2022-11-01 | Journal of Systems and Software | 37 | 1 |  | [source](https://doi.org/10.1016/j.jss.2022.111557) |
 | 177 | 30 | 1 | 1 | DOI:10.1007/s11432-024-4402-2 | Agent4Vul: multimodal LLM agents for smart contract vulnerability detection | 2025-05-19 | Science China Information Sciences | 30 | 1 |  | [source](https://doi.org/10.1007/s11432-024-4402-2) |
@@ -485,17 +485,17 @@ ready総数: **21** / 未claim総数: **21** / このworker向け: **7**
 | 451 | 34 | 1 | 1 | DOI:10.1038/s41592-024-02373-9 | Smart parallel automated cryo-electron tomography | 2024-08-08 | Nature Methods | 34 | 1 | PyTorch 2 torch.compileの設計と評価を報告する論文。 | [source](https://doi.org/10.1038/s41592-024-02373-9) |
 | 452 | 33 | 1 | 1 | DOI:10.1016/j.future.2021.10.007 | Distributed workflows with Jupyter | 2021-10-01 | Future generations computer systems | 33 | 1 |  | [source](https://doi.org/10.1016/j.future.2021.10.007) |
 | 453 | 33 | 1 | 1 | SemanticScholar:d931f84abfc4550c10ceb113b142c8eb3e07571e | Curriculum Learning: A Regularization Method for Efficient and Stable Billion-Scale GPT Model Pre-Training | 2021 | arXiv.org | 33 | 1 |  | [source](https://www.semanticscholar.org/paper/d931f84abfc4550c10ceb113b142c8eb3e07571e) |
-| 454 | 31 | 1 | 1 | DOI:10.3389/fams.2022.838601 | ExaTN: Scalable GPU-Accelerated High-Performance Processing of General Tensor Networks at Exascale | 2022-07-06 | Frontiers in Applied Mathematics and Statistics | 31 | 1 | 99-other-inference-systems | [source](https://doi.org/10.3389/fams.2022.838601) |
-| 455 | 31 | 1 | 1 | SemanticScholar:ec45ad65952b423f6cdf684cde99bb5570f40c7f | Decentralized Distributed PPO: Solving PointGoal Navigation | 2019-11-01 | International Conference on Learning Representations | 21 | 1 |  | [source](https://www.semanticscholar.org/paper/ec45ad65952b423f6cdf684cde99bb5570f40c7f) |
-| 456 | 29 | 1 | 1 | DOI:10.1007/s10766-021-00717-y | A Comparative Survey of Big Data Computing and HPC: From a Parallel Programming Model to a Cluster Architecture | 2021-05-26 | International journal of parallel programming | 29 | 1 |  | [source](https://doi.org/10.1007/s10766-021-00717-y) |
-| 457 | 29 | 1 | 1 | SemanticScholar:c3c815df94774c1d738203e6d299782e800c27aa | Analysis and Exploitation of Dynamic Pricing in the Public Cloud for ML Training | 2020 |  | 29 | 1 |  | [source](https://www.semanticscholar.org/paper/c3c815df94774c1d738203e6d299782e800c27aa) |
-| 458 | 28 | 1 | 1 | DOI:10.1109/TITS.2023.3267035 | SDTAN: Scalable Deep Time-Aware Attention Network for Interpretable Hard Landing Prediction | 2023-09-01 | IEEE transactions on intelligent transportation systems (Print) | 28 | 1 |  | [source](https://doi.org/10.1109/TITS.2023.3267035) |
-| 459 | 27 | 1 | 1 | DOI:10.1109/ICCV48922.2021.00195 | Spatial-Temporal Consistency Network for Low-Latency Trajectory Forecasting | 2021-10-01 | IEEE International Conference on Computer Vision | 27 | 1 | 99-other-inference-systems | [source](https://doi.org/10.1109/ICCV48922.2021.00195) |
-| 460 | 27 | 1 | 1 | SemanticScholar:ba0f9a7aeec55d7c106b408e3836cf1c802fd486 | Accelerated Quality-Diversity for Robotics through Massive Parallelism | 2022 | arXiv.org | 27 | 1 |  | [source](https://www.semanticscholar.org/paper/ba0f9a7aeec55d7c106b408e3836cf1c802fd486) |
-| 461 | 27 | 1 | 1 | arXiv:2406.06594 | Stock movement prediction with multimodal stable fusion via gated cross-attention mechanism | 2024-06-06 | Complex & Intelligent Systems | 27 | 1 |  | [source](https://arxiv.org/abs/2406.06594) |
-| 462 | 26 | 1 | 1 | DOI:10.1109/ICCSC66714.2025.11135279 | A Survey of Model Compression Techniques for TinyML Applications | 2025-06-19 | IEEE International Conference on Circuits and Systems for Communications | 26 | 1 |  | [source](https://doi.org/10.1109/ICCSC66714.2025.11135279) |
-| 463 | 26 | 1 | 1 | arXiv:2112.05277 | Skeletal Graph Self-Attention: Embedding a Skeleton Inductive Bias into Sign Language Production | 2021-12-06 | SLTAT | 26 | 1 | sparse attention / long-context Transformer | [source](https://arxiv.org/abs/2112.05277) |
-| 464 | 25 | 1 | 1 | DOI:10.1016/j.autcon.2024.105508 | Construction workers' unsafe behavior detection through adaptive spatiotemporal sampling and optimized attention based video monitoring | 2024-09-01 | Automation in Construction | 25 | 1 |  | [source](https://doi.org/10.1016/j.autcon.2024.105508) |
+| 454 | 31 | 1 | 1 | DOI:10.1093/bioinformatics/btae631 | BIMSA: accelerating long sequence alignment using processing-in-memory | 2024-10-16 | bioRxiv | 31 | 1 |  | [source](https://doi.org/10.1093/bioinformatics/btae631) |
+| 455 | 31 | 1 | 1 | SemanticScholar:2a7023e7d1dbd6ea0d98efd09a1f18d8599fe78f | PRIMER: Pyramid-based Masked Sentence Pre-training for Multi-document Summarization | 2021 | arXiv.org | 31 | 1 |  | [source](https://www.semanticscholar.org/paper/2a7023e7d1dbd6ea0d98efd09a1f18d8599fe78f) |
+| 456 | 30 | 1 | 1 | DOI:10.1145/3447818.3460355 | Athena: high-performance sparse tensor contraction sequence on heterogeneous memory | 2021-06-03 | International Conference on Supercomputing | 20 | 1 |  | [source](https://doi.org/10.1145/3447818.3460355) |
+| 457 | 29 | 1 | 1 | DOI:10.1016/j.neucom.2024.127801 | Two-stage fine-tuning with ChatGPT data augmentation for learning class-imbalanced data | 2024-05-01 | Neurocomputing | 29 | 1 |  | [source](https://doi.org/10.1016/j.neucom.2024.127801) |
+| 458 | 29 | 1 | 1 | arXiv:2406.02832 | Efficient Minimum Bayes Risk Decoding using Low-Rank Matrix Completion Algorithms | 2024-06-05 | Neural Information Processing Systems | 19 | 1 |  | [source](https://arxiv.org/abs/2406.02832) |
+| 459 | 28 | 1 | 1 | arXiv:2509.10852 | Pre-Storage Reasoning for Episodic Memory: Shifting Inference Burden to Memory for Personalized Dialogue | 2025-09-13 | Conference on Empirical Methods in Natural Language Processing | 18 | 1 |  | [source](https://arxiv.org/abs/2509.10852) |
+| 460 | 27 | 1 | 1 | DOI:10.1609/aaai.v36i11.21487 | Training on the Test Set: Mapping the System-Problem Space in AI | 2022-06-28 | AAAI Conference on Artificial Intelligence | 27 | 1 |  | [source](https://doi.org/10.1609/aaai.v36i11.21487) |
+| 461 | 27 | 1 | 1 | arXiv:2401.02749 | Hyperparameter-Free Approach for Faster Minimum Bayes Risk Decoding | 2024-01-05 | Annual Meeting of the Association for Computational Linguistics | 17 | 1 |  | [source](https://arxiv.org/abs/2401.02749) |
+| 462 | 26 | 1 | 1 | DOI:10.1109/CVPR46437.2021.01382 | Delving Deep into Many-to-many Attention for Few-shot Video Object Segmentation | 2021-06-01 | Computer Vision and Pattern Recognition | 26 | 1 |  | [source](https://doi.org/10.1109/CVPR46437.2021.01382) |
+| 463 | 26 | 1 | 1 | DOI:10.1109/TASLP.2023.3275030 | DBSA-Net: Dual Branch Self-Attention Network for Underwater Acoustic Signal Denoising | 2023 | IEEE/ACM Transactions on Audio Speech and Language Processing | 26 | 1 |  | [source](https://doi.org/10.1109/TASLP.2023.3275030) |
+| 464 | 26 | 1 | 1 | arXiv:2509.18428 | Latent Action Pretraining Through World Modeling | 2025-09-22 | arXiv.org | 26 | 2 | 小型VLA・視覚トークン削減・非同期ロボット推論 | [source](https://arxiv.org/abs/2509.18428) |
 | 465 | 25 | 1 | 1 | DOI:10.1109/MICRO61859.2024.00058 | CPElide: Efficient Multi-Chiplet GPU Implicit Synchronization | 2024-11-02 | Micro | 15 | 1 | PyTorch 2 torch.compileの設計と評価を報告する論文。 | [source](https://doi.org/10.1109/MICRO61859.2024.00058) |
 | 466 | 25 | 1 | 1 | DOI:10.1145/3494981 | Context-Aware Compilation of DNN Training Pipelines across Edge and Cloud | 2021-12-27 | Proceedings of the ACM on Interactive Mobile Wearable and Ubiquitous Technologies | 25 | 1 |  | [source](https://doi.org/10.1145/3494981) |
 | 467 | 25 | 1 | 1 | arXiv:2106.04516 | Launchpad: A Programming Model for Distributed Machine Learning Research | 2021-06-07 | arXiv.org | 25 | 1 |  | [source](https://arxiv.org/abs/2106.04516) |

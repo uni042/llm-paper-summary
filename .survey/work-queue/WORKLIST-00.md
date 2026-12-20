@@ -1,7 +1,7 @@
 # Scheduled worker :00 worklist
 
 Worker: `scheduled-chat-00`  
-Generated: `2026-12-19T22:45:07+00:00`
+Generated: `2026-12-20T01:24:19+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -27,8 +27,8 @@ ready総数: **21** / 未claim総数: **21** / このworker向け: **7**
 
 ## リスト入り判定待ち Discovery候補
 
-未判定総数: **97436** / このworker向け: **500**
-事前選別: **quarantine** / 暫定隔離 **27139** / 監査再投入 **0** / 機械規則適用後 **93729** / 選抜率 **75.0%** （候補の正本は保持。隔離はunrelated判定ではない）
+未判定総数: **97439** / このworker向け: **500**
+事前選別: **quarantine** / 暫定隔離 **27140** / 監査再投入 **0** / 機械規則適用後 **93732** / 選抜率 **75.0%** （候補の正本は保持。隔離はunrelated判定ではない）
 
 | # | priority | 系統内引用最多 | 系統内引用合計 | identity | title | published | venue | 全被引用 | 参照関係 | 系統候補 | source |
 |---:|---:|---:|---:|---|---|---|---|---:|---:|---|---|
@@ -161,7 +161,7 @@ ready総数: **21** / 未claim総数: **21** / このworker向け: **7**
 | 127 | 10 | 1 | 1 | arXiv:2606.05682 | Beyond Output Matching: Preserving Internal Geometry in NVFP4 LLM Distillation | 2026-06-04 | arXiv.org | 0 | 1 | 構造化状態空間モデル（S4系）→ 選択的SSM（Mamba／S6）→ SSD／Mamba-2 | [source](https://arxiv.org/abs/2606.05682) |
 | 128 | 10 | 1 | 1 | arXiv:2609.30416 | All In Good Time: Causality-Aware Framework for LLM-Based Simultaneous Speech-to-Speech Translation | 2026-09-24 | arXiv.org | 0 | 1 | 07-kv-cache-optimization-compression | [source](https://arxiv.org/abs/2609.30416) |
 | 129 | 10 | 1 | 1 | arXiv:2612.02876 | Prediction Can Benefit Understanding: Visual Prediction as Complementary Supervision for Video LLMs | 2026-12-01 |  | 0 | 1 |  | [source](https://arxiv.org/abs/2612.02876) |
-| 130 | 8 | 1 | 1 | DOI:10.1016/j.neunet.2025.108423 | RaLo: Rank-aware low-rank adaptation for pre-trained foundation models | 2025-12-01 | Neural Networks | 8 | 1 | 重み専用量子化 / 推論カーネル | [source](https://doi.org/10.1016/j.neunet.2025.108423) |
+| 130 | 9 | 1 | 1 | DOI:10.1016/j.neunet.2025.108423 | RaLo: Rank-aware low-rank adaptation for pre-trained foundation models | 2025-12-01 | Neural Networks | 9 | 1 | 重み専用量子化 / 推論カーネル | [source](https://doi.org/10.1016/j.neunet.2025.108423) |
 | 131 | 3 | 1 | 1 | arXiv:2512.06393 | Conflict-Aware Fusion: Mitigating Logic Inertia in Large Language Models via Structured Cognitive Priors | 2025-12-06 |  | 3 | 1 | 04-conditional-computation | [source](https://arxiv.org/abs/2512.06393) |
 | 132 | 2 | 1 | 1 | DOI:10.1109/EdgeCom66327.2025.00036 | A Survey of Privacy Preservation Techniques for Large Language Models | 2025-11-07 | 2025 IEEE 11th International Conference on Edge Computing and Scalable Cloud (EdgeCom) | 2 | 1 |  | [source](https://doi.org/10.1109/EdgeCom66327.2025.00036) |
 | 133 | 2 | 1 | 1 | arXiv:2501.08421 | SEAL: Speaker Error Correction using Acoustic-conditioned Large Language Models | 2025-01-14 | IEEE International Conference on Acoustics, Speech, and Signal Processing | 2 | 1 |  | [source](https://arxiv.org/abs/2501.08421) |
@@ -485,17 +485,17 @@ ready総数: **21** / 未claim総数: **21** / このworker向け: **7**
 | 451 | 35 | 1 | 1 | SemanticScholar:dcf8c77c7c0c579f5ab8260518280d999305e20a | FlashTP: Fused, Sparsity-Aware Tensor Product for Machine Learning Interatomic Potentials | 2025 | International Conference on Machine Learning | 25 | 1 | 注意カーネル最適化 / 入出力認識アルゴリズム / 長文脈 / GPUメモリ階層 | [source](https://www.semanticscholar.org/paper/dcf8c77c7c0c579f5ab8260518280d999305e20a) |
 | 452 | 34 | 1 | 1 | SemanticScholar:f02194f924673bea4a9411116f2bae914df24ed4 | Dual Multi-head Co-attention for Multi-choice Reading Comprehension | 2020-01-26 | arXiv.org | 34 | 1 |  | [source](https://www.semanticscholar.org/paper/f02194f924673bea4a9411116f2bae914df24ed4) |
 | 453 | 33 | 1 | 1 | SemanticScholar:89eb2fd47d93dd15354c84c41df599669c68b829 | Chasing All-Round Graph Representation Robustness: Model, Training, and Optimization | 2023 | International Conference on Learning Representations | 23 | 1 |  | [source](https://www.semanticscholar.org/paper/89eb2fd47d93dd15354c84c41df599669c68b829) |
-| 454 | 31 | 1 | 1 | DOI:10.1093/bioinformatics/btae631 | BIMSA: accelerating long sequence alignment using processing-in-memory | 2024-10-16 | bioRxiv | 31 | 1 |  | [source](https://doi.org/10.1093/bioinformatics/btae631) |
-| 455 | 31 | 1 | 1 | SemanticScholar:2a7023e7d1dbd6ea0d98efd09a1f18d8599fe78f | PRIMER: Pyramid-based Masked Sentence Pre-training for Multi-document Summarization | 2021 | arXiv.org | 31 | 1 |  | [source](https://www.semanticscholar.org/paper/2a7023e7d1dbd6ea0d98efd09a1f18d8599fe78f) |
-| 456 | 30 | 1 | 1 | DOI:10.1145/3447818.3460355 | Athena: high-performance sparse tensor contraction sequence on heterogeneous memory | 2021-06-03 | International Conference on Supercomputing | 20 | 1 |  | [source](https://doi.org/10.1145/3447818.3460355) |
-| 457 | 29 | 1 | 1 | DOI:10.1016/j.neucom.2024.127801 | Two-stage fine-tuning with ChatGPT data augmentation for learning class-imbalanced data | 2024-05-01 | Neurocomputing | 29 | 1 |  | [source](https://doi.org/10.1016/j.neucom.2024.127801) |
-| 458 | 29 | 1 | 1 | arXiv:2406.02832 | Efficient Minimum Bayes Risk Decoding using Low-Rank Matrix Completion Algorithms | 2024-06-05 | Neural Information Processing Systems | 19 | 1 |  | [source](https://arxiv.org/abs/2406.02832) |
-| 459 | 28 | 1 | 1 | arXiv:2509.10852 | Pre-Storage Reasoning for Episodic Memory: Shifting Inference Burden to Memory for Personalized Dialogue | 2025-09-13 | Conference on Empirical Methods in Natural Language Processing | 18 | 1 |  | [source](https://arxiv.org/abs/2509.10852) |
-| 460 | 27 | 1 | 1 | DOI:10.1609/aaai.v36i11.21487 | Training on the Test Set: Mapping the System-Problem Space in AI | 2022-06-28 | AAAI Conference on Artificial Intelligence | 27 | 1 |  | [source](https://doi.org/10.1609/aaai.v36i11.21487) |
-| 461 | 27 | 1 | 1 | arXiv:2401.02749 | Hyperparameter-Free Approach for Faster Minimum Bayes Risk Decoding | 2024-01-05 | Annual Meeting of the Association for Computational Linguistics | 17 | 1 |  | [source](https://arxiv.org/abs/2401.02749) |
-| 462 | 26 | 1 | 1 | DOI:10.1109/CVPR46437.2021.01382 | Delving Deep into Many-to-many Attention for Few-shot Video Object Segmentation | 2021-06-01 | Computer Vision and Pattern Recognition | 26 | 1 |  | [source](https://doi.org/10.1109/CVPR46437.2021.01382) |
-| 463 | 26 | 1 | 1 | DOI:10.1109/TASLP.2023.3275030 | DBSA-Net: Dual Branch Self-Attention Network for Underwater Acoustic Signal Denoising | 2023 | IEEE/ACM Transactions on Audio Speech and Language Processing | 26 | 1 |  | [source](https://doi.org/10.1109/TASLP.2023.3275030) |
-| 464 | 26 | 1 | 1 | arXiv:2509.18428 | Latent Action Pretraining Through World Modeling | 2025-09-22 | arXiv.org | 26 | 2 | 小型VLA・視覚トークン削減・非同期ロボット推論 | [source](https://arxiv.org/abs/2509.18428) |
+| 454 | 31 | 1 | 1 | DOI:10.1016/j.sysarc.2022.102464 | A survey and experimental analysis of checkpointing techniques for energy harvesting devices | 2022-03-01 | Journal of systems architecture | 31 | 1 | 08-edge-on-device-llm-systems | [source](https://doi.org/10.1016/j.sysarc.2022.102464) |
+| 455 | 31 | 1 | 1 | DOI:10.52202/068431-2778 | Exposing and Exploiting Fine-Grained Block Structures for Fast and Accurate Sparse Training | 2022 | Neural Information Processing Systems | 21 | 1 |  | [source](https://doi.org/10.52202/068431-2778) |
+| 456 | 30 | 1 | 1 | DOI:10.1038/s41598-025-91815-1 | Enhanced Mamba model with multi-head attention mechanism and learnable scaling parameters for remaining useful life prediction | 2025-02-28 | Scientific Reports | 30 | 1 | state space models / selective SSM / recurrent inference / hardware-aware sequence modeling | [source](https://doi.org/10.1038/s41598-025-91815-1) |
+| 457 | 29 | 1 | 1 | DOI:10.1016/j.knosys.2023.110526 | Coarse-to-fine sparse self-attention for vehicle re-identification | 2023-04-01 | Knowledge-Based Systems | 29 | 1 |  | [source](https://doi.org/10.1016/j.knosys.2023.110526) |
+| 458 | 29 | 1 | 1 | arXiv:2402.11197 | Centroid-Based Efficient Minimum Bayes Risk Decoding | 2024-02-17 | Annual Meeting of the Association for Computational Linguistics | 19 | 1 |  | [source](https://arxiv.org/abs/2402.11197) |
+| 459 | 28 | 1 | 1 | DOI:10.1109/TPDS.2021.3062721 | Overlapping Communication With Computation in Parameter Server for Scalable DL Training | 2021-09-01 | IEEE Transactions on Parallel and Distributed Systems | 28 | 1 |  | [source](https://doi.org/10.1109/TPDS.2021.3062721) |
+| 460 | 27 | 1 | 1 | DOI:10.1109/secon48991.2020.9158425 | Provisioning Edge Inference as a Service via Online Learning | 2020-06-01 | Annual IEEE Communications Society Conference on Sensor, Mesh and Ad Hoc Communications and Networks | 27 | 1 | 08-edge-on-device-llm-systems | [source](https://doi.org/10.1109/secon48991.2020.9158425) |
+| 461 | 27 | 1 | 1 | arXiv:2208.12392 | DiVa: An Accelerator for Differentially Private Machine Learning | 2022-08-26 | Micro | 17 | 1 |  | [source](https://arxiv.org/abs/2208.12392) |
+| 462 | 27 | 1 | 1 | arXiv:2510.01265 | RLP: Reinforcement as a Pretraining Objective | 2025-09-26 | arXiv.org | 27 | 1 |  | [source](https://arxiv.org/abs/2510.01265) |
+| 463 | 26 | 1 | 1 | DOI:10.1109/MICRO61859.2024.00099 | ICED: An Integrated CGRA Framework Enabling DVFS-Aware Acceleration | 2024-11-02 | Micro | 16 | 1 |  | [source](https://doi.org/10.1109/MICRO61859.2024.00099) |
+| 464 | 26 | 1 | 1 | arXiv:2502.18113 | Accelerating Graph Indexing for ANNS on Modern CPUs | 2025-02-25 | Proc. ACM Manag. Data | 26 | 1 |  | [source](https://arxiv.org/abs/2502.18113) |
 | 465 | 25 | 1 | 1 | DOI:10.1109/JIOT.2023.3300695 | ASA-Net: Adaptive Sparse Attention Network for Robust Electric Load Forecasting | 2024-02-01 | IEEE Internet of Things Journal | 25 | 1 |  | [source](https://doi.org/10.1109/JIOT.2023.3300695) |
 | 466 | 25 | 1 | 1 | DOI:10.1145/3411029.3411037 | RAT - Resilient Allreduce Tree for Distributed Machine Learning | 2020-08-03 | Asia-Pacific Workshop on Networking | 25 | 1 |  | [source](https://doi.org/10.1145/3411029.3411037) |
 | 467 | 25 | 1 | 1 | arXiv:2103.06231 | Quantization-Guided Training for Compact TinyML Models | 2021-03-10 | arXiv.org | 25 | 1 |  | [source](https://arxiv.org/abs/2103.06231) |

@@ -1,7 +1,7 @@
 # Scheduled worker :45 worklist
 
 Worker: `scheduled-chat-45`  
-Generated: `2026-12-19T22:45:07+00:00`
+Generated: `2026-12-20T01:24:19+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -27,8 +27,8 @@ ready総数: **21** / 未claim総数: **21** / このworker向け: **7**
 
 ## リスト入り判定待ち Discovery候補
 
-未判定総数: **97436** / このworker向け: **500**
-事前選別: **quarantine** / 暫定隔離 **27139** / 監査再投入 **0** / 機械規則適用後 **93729** / 選抜率 **75.0%** （候補の正本は保持。隔離はunrelated判定ではない）
+未判定総数: **97439** / このworker向け: **500**
+事前選別: **quarantine** / 暫定隔離 **27140** / 監査再投入 **0** / 機械規則適用後 **93732** / 選抜率 **75.0%** （候補の正本は保持。隔離はunrelated判定ではない）
 
 | # | priority | 系統内引用最多 | 系統内引用合計 | identity | title | published | venue | 全被引用 | 参照関係 | 系統候補 | source |
 |---:|---:|---:|---:|---|---|---|---|---:|---:|---|---|
@@ -61,7 +61,7 @@ ready総数: **21** / 未claim総数: **21** / このworker向け: **7**
 | 27 | 0 | 1 | 2 | SemanticScholar:69182d77e8306d3a1b54a31a04c3b299503139bd | Low-Width Approximations and Sparsification for Scaling Graph Transformers |  |  | 0 | 2 |  | [source](https://www.semanticscholar.org/paper/69182d77e8306d3a1b54a31a04c3b299503139bd) |
 | 28 | 10 | 1 | 2 | DOI:10.23919/DATE69613.2026.11539161 | FSR-GeMM: A Scalable FSR-Parallel Photonic Accelerator for Real-Valued GeMM Computing | 2026-04-20 | Design, Automation and Test in Europe | 0 | 2 | 光アクセラレータの系譜。著者らの先行研究であるTRON（Transformer用）とGHOST（GNN用）を1本にまとめた概要論文であり、シリコンフォトニクスの通信向け素子を計算へ転用する流れに位置づく | [source](https://doi.org/10.23919/DATE69613.2026.11539161) |
 | 29 | 3 | 1 | 2 | arXiv:2512.17589 | Torrent : A Distributed DMA for Efficient and Flexible Point-to-Multipoint Data Movement | 2025-12-19 | Design, Automation and Test in Europe | 3 | 2 | ニアメモリ計算とヘテロジニアスSoCの系譜。最終レベルキャッシュ近傍の計算（ChenらのIntel 4の先行チップ等）と、スパースML向け異種RISC-V SoCである先行チップRASoCのスパースアクセラレータ設計を受け継ぎ、密とスパースの両アクセラレータを同一チップへ統合した立場を取る | [source](https://arxiv.org/abs/2512.17589) |
-| 30 | 104 | 1 | 2 | arXiv:2608.05080 | Optimizing What Policies Learn From: Recoverability-aware Rollout Intervention Learning | 2026-08-05 | arXiv.org | 4 | 2 |  | [source](https://arxiv.org/abs/2608.05080) |
+| 30 | 106 | 1 | 2 | arXiv:2608.05080 | Optimizing What Policies Learn From: Recoverability-aware Rollout Intervention Learning | 2026-08-05 | arXiv.org | 6 | 2 |  | [source](https://arxiv.org/abs/2608.05080) |
 | 31 | 101 | 1 | 2 | DOI:10.1117/12.3097560 | ADEPT: adaptive delegation of expert prompts to trained SLMs for agentic AI use cases | 2026-01-16 | International Conference on Artificial Intelligence, Automation, and Algorithms | 1 | 2 |  | [source](https://doi.org/10.1117/12.3097560) |
 | 32 | 10 | 1 | 2 | DOI:10.1016/j.eswa.2026.133857 | Reason-aware grounding verification with calibrated rejection thresholds for privacy-aware offline Arabic-English edge RAG voice assistants on NVIDIA Jetson | 2026-08-01 | Expert systems with applications | 0 | 2 | LLM Serving / Scheduling / Disaggregation, post-training quantization / second-order compression / weight-only LLM inference | [source](https://doi.org/10.1016/j.eswa.2026.133857) |
 | 33 | 10 | 1 | 2 | arXiv:2603.23989 | CoCR-RAG: Enhancing Retrieval-Augmented Generation in Web Q&A via Concept-oriented Context Reconstruction | 2026-03-25 | arXiv.org | 0 | 2 |  | [source](https://arxiv.org/abs/2603.23989) |
@@ -485,17 +485,17 @@ ready総数: **21** / 未claim総数: **21** / このworker向け: **7**
 | 451 | 34 | 1 | 1 | DOI:10.1145/3503222.3507721 | Astraea: towards QoS-aware and resource-efficient multi-stage GPU services | 2022-02-28 | International Conference on Architectural Support for Programming Languages and Operating Systems | 34 | 1 |  | [source](https://doi.org/10.1145/3503222.3507721) |
 | 452 | 33 | 1 | 1 | DOI:10.1109/CICC60959.2024.10529018 | Silicon Photonics Chip I/O for Ultra High-Bandwidth and Energy-Efficient Die-to-Die Connectivity | 2024-04-21 | IEEE Custom Integrated Circuits Conference | 33 | 1 |  | [source](https://doi.org/10.1109/CICC60959.2024.10529018) |
 | 453 | 32 | 1 | 1 | DOI:10.1016/j.iswa.2023.200231 | Distributed artificial intelligence: Taxonomy, review, framework, and reference architecture | 2023-05-01 | Intelligent Systems with Applications | 32 | 1 |  | [source](https://doi.org/10.1016/j.iswa.2023.200231) |
-| 454 | 31 | 1 | 1 | DOI:10.52202/068431-2778 | Exposing and Exploiting Fine-Grained Block Structures for Fast and Accurate Sparse Training | 2022 | Neural Information Processing Systems | 21 | 1 |  | [source](https://doi.org/10.52202/068431-2778) |
-| 455 | 30 | 1 | 1 | DOI:10.1038/s41598-025-91815-1 | Enhanced Mamba model with multi-head attention mechanism and learnable scaling parameters for remaining useful life prediction | 2025-02-28 | Scientific Reports | 30 | 1 | state space models / selective SSM / recurrent inference / hardware-aware sequence modeling | [source](https://doi.org/10.1038/s41598-025-91815-1) |
-| 456 | 29 | 1 | 1 | DOI:10.1016/j.knosys.2023.110526 | Coarse-to-fine sparse self-attention for vehicle re-identification | 2023-04-01 | Knowledge-Based Systems | 29 | 1 |  | [source](https://doi.org/10.1016/j.knosys.2023.110526) |
-| 457 | 29 | 1 | 1 | arXiv:2402.11197 | Centroid-Based Efficient Minimum Bayes Risk Decoding | 2024-02-17 | Annual Meeting of the Association for Computational Linguistics | 19 | 1 |  | [source](https://arxiv.org/abs/2402.11197) |
-| 458 | 28 | 1 | 1 | DOI:10.1109/TPDS.2021.3062721 | Overlapping Communication With Computation in Parameter Server for Scalable DL Training | 2021-09-01 | IEEE Transactions on Parallel and Distributed Systems | 28 | 1 |  | [source](https://doi.org/10.1109/TPDS.2021.3062721) |
-| 459 | 27 | 1 | 1 | DOI:10.1109/secon48991.2020.9158425 | Provisioning Edge Inference as a Service via Online Learning | 2020-06-01 | Annual IEEE Communications Society Conference on Sensor, Mesh and Ad Hoc Communications and Networks | 27 | 1 | 08-edge-on-device-llm-systems | [source](https://doi.org/10.1109/secon48991.2020.9158425) |
-| 460 | 27 | 1 | 1 | arXiv:2208.12392 | DiVa: An Accelerator for Differentially Private Machine Learning | 2022-08-26 | Micro | 17 | 1 |  | [source](https://arxiv.org/abs/2208.12392) |
-| 461 | 27 | 1 | 1 | arXiv:2510.01265 | RLP: Reinforcement as a Pretraining Objective | 2025-09-26 | arXiv.org | 27 | 1 |  | [source](https://arxiv.org/abs/2510.01265) |
-| 462 | 26 | 1 | 1 | DOI:10.1109/MICRO61859.2024.00099 | ICED: An Integrated CGRA Framework Enabling DVFS-Aware Acceleration | 2024-11-02 | Micro | 16 | 1 |  | [source](https://doi.org/10.1109/MICRO61859.2024.00099) |
-| 463 | 26 | 1 | 1 | arXiv:2502.18113 | Accelerating Graph Indexing for ANNS on Modern CPUs | 2025-02-25 | Proc. ACM Manag. Data | 26 | 1 |  | [source](https://arxiv.org/abs/2502.18113) |
-| 464 | 25 | 1 | 1 | DOI:10.1016/j.sysarc.2022.102464 | A survey and experimental analysis of checkpointing techniques for energy harvesting devices | 2022-03-01 | Journal of systems architecture | 25 | 1 | 08-edge-on-device-llm-systems | [source](https://doi.org/10.1016/j.sysarc.2022.102464) |
+| 454 | 31 | 1 | 1 | DOI:10.3389/fams.2022.838601 | ExaTN: Scalable GPU-Accelerated High-Performance Processing of General Tensor Networks at Exascale | 2022-07-06 | Frontiers in Applied Mathematics and Statistics | 31 | 1 | 99-other-inference-systems | [source](https://doi.org/10.3389/fams.2022.838601) |
+| 455 | 31 | 1 | 1 | SemanticScholar:ec45ad65952b423f6cdf684cde99bb5570f40c7f | Decentralized Distributed PPO: Solving PointGoal Navigation | 2019-11-01 | International Conference on Learning Representations | 21 | 1 |  | [source](https://www.semanticscholar.org/paper/ec45ad65952b423f6cdf684cde99bb5570f40c7f) |
+| 456 | 29 | 1 | 1 | DOI:10.1007/s10766-021-00717-y | A Comparative Survey of Big Data Computing and HPC: From a Parallel Programming Model to a Cluster Architecture | 2021-05-26 | International journal of parallel programming | 29 | 1 |  | [source](https://doi.org/10.1007/s10766-021-00717-y) |
+| 457 | 29 | 1 | 1 | SemanticScholar:c3c815df94774c1d738203e6d299782e800c27aa | Analysis and Exploitation of Dynamic Pricing in the Public Cloud for ML Training | 2020 |  | 29 | 1 |  | [source](https://www.semanticscholar.org/paper/c3c815df94774c1d738203e6d299782e800c27aa) |
+| 458 | 28 | 1 | 1 | DOI:10.1109/TITS.2023.3267035 | SDTAN: Scalable Deep Time-Aware Attention Network for Interpretable Hard Landing Prediction | 2023-09-01 | IEEE transactions on intelligent transportation systems (Print) | 28 | 1 |  | [source](https://doi.org/10.1109/TITS.2023.3267035) |
+| 459 | 27 | 1 | 1 | DOI:10.1109/ICCV48922.2021.00195 | Spatial-Temporal Consistency Network for Low-Latency Trajectory Forecasting | 2021-10-01 | IEEE International Conference on Computer Vision | 27 | 1 | 99-other-inference-systems | [source](https://doi.org/10.1109/ICCV48922.2021.00195) |
+| 460 | 27 | 1 | 1 | SemanticScholar:ba0f9a7aeec55d7c106b408e3836cf1c802fd486 | Accelerated Quality-Diversity for Robotics through Massive Parallelism | 2022 | arXiv.org | 27 | 1 |  | [source](https://www.semanticscholar.org/paper/ba0f9a7aeec55d7c106b408e3836cf1c802fd486) |
+| 461 | 27 | 1 | 1 | arXiv:2406.06594 | Stock movement prediction with multimodal stable fusion via gated cross-attention mechanism | 2024-06-06 | Complex & Intelligent Systems | 27 | 1 |  | [source](https://arxiv.org/abs/2406.06594) |
+| 462 | 26 | 1 | 1 | DOI:10.1109/ICCSC66714.2025.11135279 | A Survey of Model Compression Techniques for TinyML Applications | 2025-06-19 | IEEE International Conference on Circuits and Systems for Communications | 26 | 1 |  | [source](https://doi.org/10.1109/ICCSC66714.2025.11135279) |
+| 463 | 26 | 1 | 1 | arXiv:2112.05277 | Skeletal Graph Self-Attention: Embedding a Skeleton Inductive Bias into Sign Language Production | 2021-12-06 | SLTAT | 26 | 1 | sparse attention / long-context Transformer | [source](https://arxiv.org/abs/2112.05277) |
+| 464 | 25 | 1 | 1 | DOI:10.1016/j.autcon.2024.105508 | Construction workers' unsafe behavior detection through adaptive spatiotemporal sampling and optimized attention based video monitoring | 2024-09-01 | Automation in Construction | 25 | 1 |  | [source](https://doi.org/10.1016/j.autcon.2024.105508) |
 | 465 | 25 | 1 | 1 | DOI:10.1109/TMC.2022.3149584 | Optimizing Aggregation Frequency for Hierarchical Model Training in Heterogeneous Edge Computing | 2023-07-01 | IEEE Transactions on Mobile Computing | 25 | 1 |  | [source](https://doi.org/10.1109/TMC.2022.3149584) |
 | 466 | 25 | 1 | 1 | SemanticScholar:3d4744525f91dff6d2e37e487aa4bf8c2beedb93 | Self-Supervised Generative Adversarial Compression | 2020 | Neural Information Processing Systems | 15 | 1 |  | [source](https://www.semanticscholar.org/paper/3d4744525f91dff6d2e37e487aa4bf8c2beedb93) |
 | 467 | 25 | 1 | 1 | arXiv:2401.02317 | BA-SAM: Scalable Bias-Mode Attention Mask for Segment Anything Model | 2024-01-04 | Computer Vision and Pattern Recognition | 25 | 1 | sparse attention / long-context Transformer | [source](https://arxiv.org/abs/2401.02317) |
