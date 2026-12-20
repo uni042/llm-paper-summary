@@ -23,7 +23,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - [06-moe-quantization-compression](../06-moe-quantization-compression/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（477本）
+## 自動生成の論文一覧（478本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/09-kernel-runtime-compilation/)
 
@@ -1611,6 +1611,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2025-06 · [Spectra 1.1: Scaling Laws and Efficient Inference for Ternary Language Models](2025-2506.23025-spectra-1-1-scaling-laws-and-efficient-inference-for-ternary-language-mo.md)**  
   実装：[✓](https://github.com/NolanoOrg/TriRun) ・ リポジトリ内被引用：0  
   三値言語モデルのスケーリング則と推論高速化を一体で示す研究。パラメータより学習トークンの拡大が効くことを示し、重みを1.6ビットと2ビットへ詰める方式とGPUカーネルTriRunで70Bモデルを4.9倍高速化した。
+
+- **2025-06 · [Adapt-S: Effective DNN Pruning via Unified Accuracy and Performance Tuning](2025-d8631d30f4e4-adapt-s-effective-dnn-pruning-via-unified-accuracy-and-performance-tunin.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  大規模言語モデルを含むトランスフォーマーの推論では、注意機構と多層パーセプトロンの線形層が重み行列と活性値行列の積を繰り返す。
 
 - **2025-05 · [Turning LLM Activations Quantization-Friendly](2025-2506.01967-turning-llm-activations-quantization-friendly.md)**  
   実装：[✓](https://github.com/czakop/smooth-rot-exper) ・ リポジトリ内被引用：0  

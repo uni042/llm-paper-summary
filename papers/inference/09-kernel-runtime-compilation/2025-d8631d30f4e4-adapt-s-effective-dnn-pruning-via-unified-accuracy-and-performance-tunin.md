@@ -49,6 +49,8 @@ references:
 references_checked_at: 2026-12-20
 references_source: primary-reference-section
 references_total: 32
+last_audited: null
+audit_version: 0
 ---
 
 # AdAPT-S：枝刈り形式とカーネル設定を層ごとに同時最適化する

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "50506f5ce1df3a50942e0035179cac95dcb5a66a",
+  "base_commit": "17410c4b05c821e4ee7d094966d366feebef1d6c",
   "last_full_scan_at": "2026-12-18T04:42:49+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -188,6 +188,7 @@
     "2023-2304.11520-processing-natural-language-on-embedded-devices-how-well-do-transformer-models-perform.json",
     "2023-2305.02440-cheaply-evaluating-inference-efficiency-metrics-for-autoregressive-transformer-apis.json",
     "2023-2305.10818-diffusion-language-models-generation-can-be-halted-early.json",
+    "2023-2305.13144-response-length-perception-and-sequence-scheduling-an-llm-empowered-llm-inference-pipeline.json",
     "2023-2305.13484-flover-a-temporal-fusion-framework-for-efficient-autoregressive-model-parallel-inference.json",
     "2023-2305.14380-finding-the-pillars-of-strength-for-multi-head-attention.json",
     "2023-2305.14405-neuralmatrix-compute-the-entire-neural-networks-with-linear-matrix-operations-for-efficient-inference.json",
@@ -243,6 +244,7 @@
     "2024-2401.11243-lrp-qvit-mixed-precision-vision-transformer-quantization-via-layer-wise-relevance-propagation.json",
     "2024-2401.12961-eloquent-a-more-robust-transmission-scheme-for-llm-token-streaming.json",
     "2024-2401.14109-compactifai-extreme-compression-of-large-language-models-using-quantum-i.json",
+    "2024-2401.17644-burstgpt-real-world-llm-serving-workload-dataset.json",
     "2024-2402.00913-institutional-platform-for-secure-self-service-large-language-model-exploration.json",
     "2024-2402.03142-less-is-ken-a-universal-and-simple-non-parametric-pruning-algorithm-for-large-language-models.json",
     "2024-2402.03480-trillion-parameter-ai-serving-infrastructure-for-scientific-discovery-a-survey-and-vision.json",
@@ -474,6 +476,7 @@
     "2025-2502.13374-task-agnostic-prompt-compression-with-context-aware-sentence-embedding-and-reward-guided-task-descriptor.json",
     "2025-2502.14008-maskprune-mask-based-llm-pruning-for-layer-wise-uniform-structures.json",
     "2025-2502.15075-quantize-what-counts-more-for-keys-less-for-values.json",
+    "2025-2502.15197-tetris-optimal-draft-token-selection-for-batch-speculative-decoding.json",
     "2025-2502.16782-cipherprune-efficient-and-scalable-private-transformer-inference.json",
     "2025-2502.17728-llm-inference-acceleration-via-efficient-operation-fusion.json",
     "2025-2502.18627-pacq-a-simt-microarchitecture-for-efficient-dataflow-in-hyper-asymmetric-gemms.json",
@@ -868,6 +871,7 @@
     "2025-669983a19a92-optimizing-mixture-of-experts-inference-time-via-model-deployment-and-communication-scheduling.json",
     "2025-72feac01c8db-enabling-efficient-gpu-communication-over-multiple-nics-with-fuselink.json",
     "2025-7e148a9b32f9-efficient-self-attention-with-smart-pruning-for-sustainable-large-language-models.json",
+    "2025-83e6bd386a39-adapt-s-effective-dnn-pruning-via-unified-accuracy-and-performance-tuning.json",
     "2025-8ff4d782b598-vulnerability-to-stability-scalable-large-language-model-in-queue-based-web-service.json",
     "2025-9cce4f3ac879-faster-speculative-decoding-via-effective-draft-decoder-with-pruned-candidate-tree.json",
     "2025-9d0005ab2d5d-minimizing-transformer-inference-overhead-using-controlling-element-on-shenwei-ai-accelerator.json",
@@ -67912,6 +67916,42 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2305.13144": {
+      "order": [
+        "2026-12-20T08:26:36+00:00",
+        "2023-2305.13144-response-length-perception-and-sequence-scheduling-an-llm-empowered-llm-inference-pipeline.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arxiv:2401.17644": {
+      "order": [
+        "2026-12-20T08:26:40+00:00",
+        "2024-2401.17644-burstgpt-real-world-llm-serving-workload-dataset.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2502.15197": {
+      "order": [
+        "2026-12-20T08:26:42+00:00",
+        "2025-2502.15197-tetris-optimal-draft-token-selection-for-batch-speculative-decoding.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "DOI:10.1109/IPDPS64566.2025.00018": {
+      "order": [
+        "2026-12-20T08:26:44+00:00",
+        "2025-83e6bd386a39-adapt-s-effective-dnn-pruning-via-unified-accuracy-and-performance-tuning.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -85405,6 +85445,18 @@
     "arxiv:2605.22106": [
       "papers/inference/07-kv-cache-optimization-compression/2026-2605.22106-arborkv-structure-aware-kv-cache-management.md",
       "papers/inference/07-kv-cache-optimization-compression/2026-2605.22106-arborkv-structure-aware-kv-cache-management.md"
+    ],
+    "arxiv:2305.13144": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2305.13144-response-length-perception-and-sequence-scheduling-an-llm-empowered-llm-inference-pipeline.md"
+    ],
+    "arxiv:2401.17644": [
+      "papers/inference/19-inference-evaluation-benchmarking/2024-2401.17644-burstgpt-real-world-llm-serving-workload-dataset.md"
+    ],
+    "arxiv:2502.15197": [
+      "papers/inference/05-speculative-decoding-moe/2025-2502.15197-tetris-optimal-draft-token-selection-for-batch-speculative-decoding.md"
+    ],
+    "doi:10.1109/ipdps64566.2025.00018": [
+      "papers/inference/09-kernel-runtime-compilation/2025-d8631d30f4e4-adapt-s-effective-dnn-pruning-via-unified-accuracy-and-performance-tunin.md"
     ]
   }
 }
