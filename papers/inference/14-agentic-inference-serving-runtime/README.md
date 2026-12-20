@@ -137,6 +137,10 @@
   実装：✓ ・ リポジトリ内被引用：2  
   RAG各段階を資源・通信付き演算子へ変換し、ゼロコピー通信とCPU/GPU重畳で復号外のオーケストレーション律速を削減する。
 
+- **2026-06 · [Libra: Efficient Resource Management for Agentic RL Post-Training](2026-2606.03077-libra-efficient-resource-management-for-agentic-rl-post-training.md)**  
+  実装：[✓](https://github.com/NetX-lab/Libra) ・ リポジトリ内被引用：2  
+  Libraは、ツール呼び出しを伴う大規模言語モデル（LLM）の強化学習後学習において、軌跡生成（Rollout）と勾配更新（学習）の双方を対象とする資源管理システムである。原著の最大改善はパイプライン処理能力4.2倍、報酬収束までの実時間2.7倍であり、初版の3.0倍・2.5倍と混同してはならない。
+
 - **2026-05 · [Parallel Context Compaction for Long-Horizon LLM Agent Serving](2026-2605.23296-parallel-context-compaction-for-long-horizon-llm-agent-serving.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
   長期LLMエージェントの逐次コンテキスト要約が入力長・指示不感かつ高遅延・高ばらつきである問題を実測解明し、プレフィックスKV共有と対象末尾XML配置を用いた並列ブロック圧縮により要約量・精度の制御性と最大2.13倍の圧縮スループット向上を達成する研究。
@@ -208,10 +212,6 @@
 - **2026-06 · [Ling and Ring 2.6 Technical Report: Efficient and Instant Agentic Intelligence at Trillion-Parameter Scale](2026-2606.15079-ling-and-ring-2-6-technical-report-efficient-and-instant-agentic-intelli.md)**  
   実装：[✓](https://github.com/inclusionAI/Ling-V2.5) ・ リポジトリ内被引用：1  
   学習済み1兆モデルを線形注意とMLAの7対1ハイブリッドへ移植し、トークン効率の事後学習とKPopによるエージェント強化学習で、長文脈の推論効率と実務エージェント能力を同時に高めた技術報告。
-
-- **2026-06 · [Libra: Efficient Resource Management for Agentic RL Post-Training](2026-2606.03077-libra-efficient-resource-management-for-agentic-rl-post-training.md)**  
-  実装：[✓](https://github.com/NetX-lab/Libra) ・ リポジトリ内被引用：1  
-  Libraは、ツール呼び出しを伴う大規模言語モデル（LLM）の強化学習後学習において、軌跡生成（Rollout）と勾配更新（学習）の双方を対象とする資源管理システムである。原著の最大改善はパイプライン処理能力4.2倍、報酬収束までの実時間2.7倍であり、初版の3.0倍・2.5倍と混同してはならない。
 
 - **2026-05 · [Stateful Inference for Low-Latency Multi-Agent Tool Calling](2026-2605.26289-stateful-inference-for-low-latency-multi-agent-tool-calling.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
