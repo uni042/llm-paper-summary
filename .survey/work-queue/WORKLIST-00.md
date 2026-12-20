@@ -1,7 +1,7 @@
 # Scheduled worker :00 worklist
 
 Worker: `scheduled-chat-00`  
-Generated: `2026-12-20T08:30:01+00:00`
+Generated: `2026-12-20T08:42:48+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -13,19 +13,18 @@ Generated: `2026-12-20T08:30:01+00:00`
 
 ## 未処理 Research / Audit
 
-ready総数: **11** / 未claim総数: **11** / このworker向け: **4**
+ready総数: **7** / 未claim総数: **7** / このworker向け: **3**
 
 | # | score | 種別 | identity | title | source | 想定配置先 |
 |---:|---:|---|---|---|---|---|
 | 1 | 101 | research | DOI:10.1145/3774904.3792337 | Energy-Efficient and Dequantization-Free Quantization of LLMs: A Spiking Neural Network Approach to Salient Value Mitigation | [primary](https://doi.org/10.1145/3774904.3792337) | `papers/inference/99-other-inference-systems/2026-93feb35fa88e-energy-efficient-and-dequantization-free-quantization-of-llms-a-spiking-neural-network-approach-to-salient-value-mitigat.md` |
 | 2 | 20 | research | DOI:10.1109/MM.2026.3669502 | Architecting Long-Context Large Language Model Acceleration With Packing–Prefetch Scheduler and Ultralarge Capacity On-Chip Memories | [primary](https://doi.org/10.1109/MM.2026.3669502) | `papers/inference/99-other-inference-systems/2026-d0644b8fd8dd-architecting-long-context-large-language-model-acceleration-with-packingprefetch-scheduler-and-ultralarge-capacity-on-ch.md` |
-| 3 | 4 | research | DOI:10.1109/ICCD65941.2025.00047 | Taming Sparse Giants: Deploying Mixture-of-Experts on 3D Heterogeneous Compute-in-Memory Systems | [primary](https://doi.org/10.1109/ICCD65941.2025.00047) | `papers/inference/99-other-inference-systems/2025-d60c237110f2-taming-sparse-giants-deploying-mixture-of-experts-on-3d-heterogeneous-compute-in-memory-systems.md` |
-| 4 | 0 | research | SemanticScholar:999d47de9cf872b65420dddd0f2cebc85433e5ed | L ARGE L ANGUAGE M ODEL C ASCADES WITH M IX - TURE OF T HOUGHT R EPRESENTATIONS FOR C OST - E FFICIENT R EASONING | [primary](https://www.semanticscholar.org/paper/999d47de9cf872b65420dddd0f2cebc85433e5ed) | `papers/inference/99-other-inference-systems/0000-e4b0335ef265-l-arge-l-anguage-m-odel-c-ascades-with-m-ix-ture-of-t-hought-r-epresentations-for-c-ost-e-fficient-r-easoning.md` |
+| 3 | 0 | research | SemanticScholar:999d47de9cf872b65420dddd0f2cebc85433e5ed | L ARGE L ANGUAGE M ODEL C ASCADES WITH M IX - TURE OF T HOUGHT R EPRESENTATIONS FOR C OST - E FFICIENT R EASONING | [primary](https://www.semanticscholar.org/paper/999d47de9cf872b65420dddd0f2cebc85433e5ed) | `papers/inference/99-other-inference-systems/0000-e4b0335ef265-l-arge-l-anguage-m-odel-c-ascades-with-m-ix-ture-of-t-hought-r-epresentations-for-c-ost-e-fficient-r-easoning.md` |
 
 ## リスト入り判定待ち Discovery候補
 
-未判定総数: **97439** / このworker向け: **500**
-事前選別: **quarantine** / 暫定隔離 **27140** / 監査再投入 **0** / 機械規則適用後 **93731** / 選抜率 **75.0%** （候補の正本は保持。隔離はunrelated判定ではない）
+未判定総数: **97440** / このworker向け: **500**
+事前選別: **quarantine** / 暫定隔離 **27141** / 監査再投入 **0** / 機械規則適用後 **93732** / 選抜率 **75.0%** （候補の正本は保持。隔離はunrelated判定ではない）
 
 | # | priority | 系統内引用最多 | 系統内引用合計 | identity | title | published | venue | 全被引用 | 参照関係 | 系統候補 | source |
 |---:|---:|---:|---:|---|---|---|---|---:|---:|---|---|

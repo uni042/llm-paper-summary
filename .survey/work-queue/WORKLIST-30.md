@@ -1,7 +1,7 @@
 # Scheduled worker :30 worklist
 
 Worker: `scheduled-chat-30`  
-Generated: `2026-12-20T08:30:01+00:00`
+Generated: `2026-12-20T08:42:48+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -13,19 +13,17 @@ Generated: `2026-12-20T08:30:01+00:00`
 
 ## 未処理 Research / Audit
 
-ready総数: **11** / 未claim総数: **11** / このworker向け: **4**
+ready総数: **7** / 未claim総数: **7** / このworker向け: **2**
 
 | # | score | 種別 | identity | title | source | 想定配置先 |
 |---:|---:|---|---|---|---|---|
 | 1 | 74 | audit | arXiv:2503.03777 | FlexInfer: Breaking Memory Constraint via Flexible and Efficient Offloading for On-Device LLM Inference | [primary](https://arxiv.org/abs/2503.03777) | `papers/inference/01-offload-hierarchical-memory/2025-2503.03777-flexinfer-flexible-efficient-on-device-offloading.md` |
 | 2 | 10 | research | DOI:10.1109/FCCM68464.2026.00065 | TileFuse: Fused Mixed-Precision Kernels for Quantized LLM Inference on AMD XDNA2 NPUs | [primary](https://doi.org/10.1109/FCCM68464.2026.00065) | `papers/inference/99-other-inference-systems/2026-9cab9345b8ea-tilefuse-fused-mixed-precision-kernels-for-quantized-llm-inference-on-amd-xdna2-npus.md` |
-| 3 | 1 | research | DOI:10.1109/HiPCW66559.2025.00021 | Evaluating CXL Memory Pooling for Scalable LLM Inference | [primary](https://doi.org/10.1109/HiPCW66559.2025.00021) | `papers/inference/99-other-inference-systems/2025-0fcbeb51bdc1-evaluating-cxl-memory-pooling-for-scalable-llm-inference.md` |
-| 4 | 0 | research | DOI:10.1109/icassp43922.2022.9746285 | Quantized Winograd Acceleration for CONV1D Equipped ASR Models on Mobile Devices | [primary](https://doi.org/10.1109/icassp43922.2022.9746285) | `papers/inference/99-other-inference-systems/2022-a3205bacbe88-quantized-winograd-acceleration-for-conv1d-equipped-asr-models-on-mobile-devices.md` |
 
 ## リスト入り判定待ち Discovery候補
 
-未判定総数: **97439** / このworker向け: **500**
-事前選別: **quarantine** / 暫定隔離 **27140** / 監査再投入 **0** / 機械規則適用後 **93731** / 選抜率 **75.0%** （候補の正本は保持。隔離はunrelated判定ではない）
+未判定総数: **97440** / このworker向け: **500**
+事前選別: **quarantine** / 暫定隔離 **27141** / 監査再投入 **0** / 機械規則適用後 **93732** / 選抜率 **75.0%** （候補の正本は保持。隔離はunrelated判定ではない）
 
 | # | priority | 系統内引用最多 | 系統内引用合計 | identity | title | published | venue | 全被引用 | 参照関係 | 系統候補 | source |
 |---:|---:|---:|---:|---|---|---|---|---:|---:|---|---|
