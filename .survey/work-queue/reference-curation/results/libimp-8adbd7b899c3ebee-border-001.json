@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8adbd7b899c3ebee-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/ispass64960.2025.00025",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/ispass64960.2025.00025",
+    "identity_tokens": [
+      "DOI:10.1109/ispass64960.2025.00025"
+    ],
+    "reason": "候補はシストリックアレイとベクトルユニットを持つ異種アクセラレータのサイクル精度シミュレータで、推論基盤の計測に関連しうるが、OpenAlexではclosed accessでOA本文がなく、Semantic ScholarのopenAccessPdfも空（CLOSED）であり、IEEE出版社の購読制ページ以外に公開された一次全文（出版社OA・著者リポジトリ受理原稿）を確認できなかった。購読制の壁を迂回せず、要旨だけではResearch品質基準を満たす執筆ができないため、本文取得不可としてborderlineに記録し微妙リストへ反映させる。OA版が公開された場合のみ再検討する。",
+    "first_checked_at": "2026-12-20T04:16:21+00:00",
+    "last_checked_at": "2026-12-20T04:16:21+00:00",
+    "linked_from": [
+      "worker-worklist research_audit (2026-12-20 13:00 continuation pool)"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "COCOSSim: A Cycle-Accurate Simulator for Heterogeneous Systolic Array Architectures"
+  },
+  "processed_at": "2026-12-20T04:16:21+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8adbd7b899c3",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

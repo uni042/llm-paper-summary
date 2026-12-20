@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9c11c1a1b7db4fc1-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2604.16502",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2604.16502",
+    "identity_tokens": [
+      "arXiv:2604.16502"
+    ],
+    "reason": "候補は大規模視覚言語モデルの層枝刈りとして推論効率化に直接関係するが、arXiv v2で著者により取り下げ済みである。取り下げ理由は、先行研究arXiv:2410.11042の手法を引用なしに再現し、関連リポジトリのコードとデータを開示なしに利用したことであり、帰属を明示した改訂版が将来用意される可能性が注記されている。取り下げ済みで帰属問題のある原稿を一次資料としてResearchまとめを作成すべきではないため、本文取得不可（著者取り下げ）としてborderlineに記録し、微妙リストへ反映させる。改訂版が公開された場合のみ新しい証拠として再検討する。",
+    "first_checked_at": "2026-12-20T04:16:22+00:00",
+    "last_checked_at": "2026-12-20T04:16:22+00:00",
+    "linked_from": [
+      "worker-worklist research_audit (2026-12-20 13:00 continuation pool)"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Topology-Aware Layer Pruning for Large Vision-Language Models"
+  },
+  "processed_at": "2026-12-20T04:16:22+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9c11c1a1b7db",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
