@@ -23,7 +23,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - [06-moe-quantization-compression](../06-moe-quantization-compression/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（485本）
+## 自動生成の論文一覧（486本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/09-kernel-runtime-compilation/)
 
@@ -45,7 +45,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   タイル依存関係を記号形状のイベントテンソルとして表し、可変形状とMoEのデータ依存分岐を再コンパイルせず静的・動的メガカーネルへ変換するコンパイラ抽象。
 
 - **2026-02 · [On State Reduction in Linear Attention](2026-2602.04852-on-state-reduction-in-linear-attention.md)**  
-  実装：[✓](https://github.com/camail-official/LinearAttentionPruning) ・ リポジトリ内被引用：11  
+  実装：[✓](https://github.com/camail-official/LinearAttentionPruning) ・ リポジトリ内被引用：12  
   線形注意（linear 注意機構）は、通常のソフトマックス注意と異なり、過去のトークンを固定サイズの行列型状態へ逐次圧縮できる。Gated DeltaNet 1.3Bでは、状態次元を50%削減し回復用微調整を行った場合、WikiText-2困惑度は元モデル16.8に対しDRRQRで16.3、ゼロショット平均精度は59.4から58.0となった。
 
 - **2026-09 · [LeapQuant: Efficient Linear Attention with Accurate Recurrent State Quantization](2026-2609.38166-leapquant-efficient-linear-attention-with-accurate-recurrent-state-quant.md)**  
@@ -57,16 +57,16 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実LLM serving由来のGPUカーネル課題を統一トレースで検証し、エージェント生成カーネルをSGLang/vLLMへ低オーバーヘッドで動的適用する閉ループ基盤。
 
 - **2026-08 · [DeltaLog: Deferred Materialization of Recurrent States for Linear Attention Decoding](2026-2608.15533-deltalog-deferred-materialization-of-recurrent-states-for-linear-attention-decoding.md)**  
-  実装：✓ ・ リポジトリ内被引用：7  
+  実装：✓ ・ リポジトリ内被引用：8  
   線形注意の密な再帰状態を基底状態と有界な差分ログへ分解し、毎トークンの全状態書き戻しを周期的なマージへ遅延する。
+
+- **2026-05 · [KVBuffer: IO-aware Serving for Linear Attention](2026-2605.19049-kvbuffer-io-aware-serving-for-linear-attention.md)**  
+  実装：✓ ・ リポジトリ内被引用：7  
+  KVBufferは、線形注意（linear 注意機構）を使う大規模言語モデル（LLM）の推論サービングにおいて、毎トークン更新される大きな内部状態へのメモリアクセスを減らすための機構である。
 
 - **2026-09 · [Taming Bitwise Behavior in GPU Kernels with Tensor Core: Black-Box Reconstruction, Compiler Enforcement, and Static Verification](2026-2609.11356-taming-bitwise-behavior-gpu-tensor-core-kernels.md)**  
   実装：✓ ・ リポジトリ内被引用：6  
   GPU縮約順序を記述子化し、非公開行列積のビット挙動復元、コンパイラでの平衡木強制、命令列の静的同値判定を接続して再現性と自動調整を両立する。
-
-- **2026-05 · [KVBuffer: IO-aware Serving for Linear Attention](2026-2605.19049-kvbuffer-io-aware-serving-for-linear-attention.md)**  
-  実装：✓ ・ リポジトリ内被引用：6  
-  KVBufferは、線形注意（linear 注意機構）を使う大規模言語モデル（LLM）の推論サービングにおいて、毎トークン更新される大きな内部状態へのメモリアクセスを減らすための機構である。
 
 - **2026-06 · [FOCUS: DLLMs Know How to Tame Their Compute Bound](2026-2601.23278-focus-dllms-know-how-to-tame-their-compute-bound.md)**  
   実装：[✓](https://github.com/sands-lab/FOCUS) ・ リポジトリ内被引用：5  
@@ -283,6 +283,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2026-11 · [KVPath: Connecting Key-Value Representations Across Transformer Layers](2026-2611.16072-kvpath-connecting-key-value-representations-across-transformer-layers.md)**  
   実装：[✓](https://github.com/luoxuan-cs/KVPath) ・ リポジトリ内被引用：1  
   KV表現を層ごとに独立に持たず、第1層の全次元ベースKV＋各層の低次元デルタKVで深さ方向のパスとして構成する新しいKV表現パラダイム。Residual（残差加算）とRolling（スロット置換）の2変種で、GQAではキャッシュ最大68.65%削減・パープレキシティ改善、MLAでも最大54.90%削減を示した。実 serving 性能は未測定。
+
+- **2026-11 · [FlashQLA: Efficient Context Parallelism for Gated DeltaNet](2026-2611.32039-flashqla-efficient-context-parallelism-for-gated-deltanet.md)**  
+  実装：[✓](https://github.com/QwenLM/FlashQLA) ・ リポジトリ内被引用：1  
+  Gated DeltaNetの文脈並列で、減衰窓に基づく境界状態準備の削減、カード内外の二重並列での要約共有、遅延モデルによる分割選択を組み合わせ、単一GPUで順伝播1.7〜3.1倍、8GPU・100万トークンで順伝播最大4.8倍を達成した実行フレームワーク。
 
 - **2026-11 · [CacheWeave: Learning to Recompute for Efficient Position-Independent KV Caching](2026-2611.01735-cacheweave-learning-to-recompute-for-efficient-position-independent-kv-c.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -566,6 +570,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：✓ ・ リポジトリ内被引用：0  
   Blackwell向けFlashAttention-4の遊休ワープ15にNVLink対称メモリ通信と出力LSE併合を完全融合し、5種CPアルゴリズムを単一カーネル化して13既存ライブラリ比最大1.39倍高速化する手法。
 
+- **2026-12 · [Leveraging Collective Communication to Relieve Straggler Situation in Hybrid Parallel LLM Training](2026-2612.27662-leveraging-collective-communication-to-relieve-straggler-situation-in-hy.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  H100上のハイブリッドTP+SP学習における動的ストラグラーとTPO/NVLS競合を解析し、NVSHMEMベースの非対称AR/RS/AGと非同期メタデータ掲示板で平均8.4%（最大10.2%）の高速化を実証。
+
 - **2026-12 · [KernelFuser: Automating Kernel Fusion with LLM Agents](2026-2612.21258-kernelfuser-automating-kernel-fusion-with-llm-agents.md)**  
   実装：[✓](https://wenbinwang12.github.io/KernelFuser/) ・ リポジトリ内被引用：0  
   PyTorchモジュールの順伝播・逆伝播グラフ上でGEMMや注意カーネルをアンカーとする融合計画を列挙し、LLMエージェントがTriton/TLX/Helionで生成・最適化した融合カーネルを「全パラメータ更新を保存する正しさゲート」と「最速の非融合実装を上回る性能ゲート」で入力形状ごとに選別適用するKernelFuserを提案。
@@ -673,10 +681,6 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2026-11 · [From Grammar Deltas to Token Masks: Incremental Constrained Decoding under Runtime Grammar Evolution](2026-2611.32807-from-grammar-deltas-to-token-masks-incremental-constrained-decoding-unde.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   追加のみの実行時文法更新に対し、確定接頭辞の解析状態を保持して新しい規則の影響だけを伝播させ、再コンパイルなしの因数分解射影で正確なトークンマスクを作る増分制約付きデコード方式。全再構成と等価な結果を保ち、更新遅延の中央値を10.7〜11.5倍、追加の生成時間上乗せを53.1〜81.9%削減した。
-
-- **2026-11 · [FlashQLA: Efficient Context Parallelism for Gated DeltaNet](2026-2611.32039-flashqla-efficient-context-parallelism-for-gated-deltanet.md)**  
-  実装：[✓](https://github.com/QwenLM/FlashQLA) ・ リポジトリ内被引用：0  
-  Gated DeltaNetの文脈並列で、減衰窓に基づく境界状態準備の削減、カード内外の二重並列での要約共有、遅延モデルによる分割選択を組み合わせ、単一GPUで順伝播1.7〜3.1倍、8GPU・100万トークンで順伝播最大4.8倍を達成した実行フレームワーク。
 
 - **2026-11 · [EpiLoRA: Fusing Many LoRA Adapters into Low-Precision GEMMs for Serving and RL](2026-2611.03899-epilora-fusing-many-lora-adapters-into-low-precision-gemms-for-serving-a.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -1977,7 +1981,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 ### 8年前（2019-01〜2019-12）
 
 - **2019-06 · [Triton: An Intermediate Language and Compiler for Tiled Neural Network Computations](2019-triton-an-intermediate-language-and-compiler-for-tiled-neural-network-computations.md)**  
-  実装：[✓](https://github.com/triton-lang/triton) ・ リポジトリ内被引用：274  
+  実装：[✓](https://github.com/triton-lang/triton) ・ リポジトリ内被引用：275  
   深層学習の演算を高速なGPUカーネルにするには、数式を記述するだけでは足りない。入力配列のどの部分をまとめて読み出し、何回再利用し、どのスレッドに配り、いつ共有メモリへ移すかによって性能が大きく変わる。既存のcuBLASやcuDNNが対象とする標準演算なら高性能な実装を利用できるが、新しい行列演算や不規則な参照を伴う演算では、そのまま使えない。
 
 - **2019-10 · [Structured Pruning of Large Language Models](2019-1910.04732-structured-pruning-of-large-language-models.md)**  

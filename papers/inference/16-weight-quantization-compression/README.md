@@ -25,7 +25,7 @@
 - [08-edge-on-device-llm-systems](../08-edge-on-device-llm-systems/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（481本）
+## 自動生成の論文一覧（484本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/16-weight-quantization-compression/)
 
@@ -420,6 +420,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   4ビット量子化LLMの各層更新を教師固定ドリフトと残差に分解する診断法により、Llama-3.1-8B NF4（第29層）でトークン整合した残差構造が出力KLと下流選択分布を左右することを示し、低周波モードが補正利得の29.5%を回収できると報告した。
 
+- **2026-12 · [ReAdam: Reformulating Adam for Low-bit Quantization](2026-2612.29311-readam-reformulating-adam-for-low-bit-quantization.md)**  
+  実装：[✓](https://github.com/Darshan7575/bitsandbytes) ・ リポジトリ内被引用：0  
+  Adamのオプティマイザ状態を生の1次・2次モーメントではなくスケール St と有効更新量 Ut に等価再定式化し、St^2のAdafactor圧縮とUtの4ビット対数・線形ハイブリッド量子化＋確率的丸めで状態メモリをFP32比7.2%（LPMM比-5.3%）へ削減した。
+
 - **2026-12 · [Page Parcels: Reducing Memory Storage and Traffic Requirements for Lossless LLM Inference](2026-2612.21497-page-parcels-reducing-memory-storage-and-traffic-requirements-for-lossle.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   固定幅指数符号と外れ値ストリームによる無損失圧縮データを、仮想ページ単位の独立復元可能な可変長チャンク（Chunk Vector索引）および物理フレーム跨ぎのPage Parcelとして格納・メモリ経路上で復元する組織を提案し、4LLMのBF16容量を70.9〜71.2%・2層DRAM転送を24.7〜28.7%削減した。
@@ -435,6 +439,14 @@
 - **2026-12 · [Digit-Budget Quantization: Cheap Weights for Hardwired Language Models](2026-2612.20748-digit-budget-quantization-cheap-weights-for-hardwired-language-models.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   重みを論理回路へ固定する推論チップ向けに、CSD非ゼロ桁数（加算器数）ペナルティ付き丸めをGPTQ誤差補償へ組み込んだDBQを提案し、45nm論理合成でコスト妥当性（R^2=0.994）と同一コスト下のINT4優位を実証した。
+
+- **2026-12 · [Can a weight editor still identify its target after quantization?](2026-2612.23086-can-a-weight-editor-still-identify-its-target-after-quantization.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  4-bit量子化で全回答が保たれても重み編集器の対象特定が壊れうる現象を理論証明し、直接OMP読み出し・座標プローブ・確率的丸めでQwen2.5-3BとSmolLM2-135Mの全決定パネル回復を実証。
+
+- **2026-12 · [Beyond Local Reconstruction: Transition Reconstruction for Quantizing Diffusion Models](2026-2612.23758-beyond-local-reconstruction-transition-reconstruction-for-quantizing-dif.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  拡散モデルPTQで局所再構成を廃止しネイティブ逆遷移の次状態を直接整合するTRecQ-DMを提案。6バックボーンW4A4最良、校正最大3.75倍高速・メモリ73.4%減、INT4実機2.91〜4.55倍高速化を達成。
 
 - **2026-12 · [AdaWhiten: Adaptive Factor Selection for Low-Rank MoE Compression](2026-2612.28368-adawhiten-adaptive-factor-selection-for-low-rank-moe-compression.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -1477,7 +1489,7 @@
 ### 3年前（2024-01〜2024-12）
 
 - **2024-03 · [QuaRot: Outlier-Free 4-Bit Inference in Rotated LLMs](2024-2404.00456-quarot-outlier-free-4-bit-inference-in-rotated-llms.md)**  
-  実装：[✓](https://github.com/spcl/QuaRot) ・ リポジトリ内被引用：385  
+  実装：[✓](https://github.com/spcl/QuaRot) ・ リポジトリ内被引用：386  
   クアロットは、大規模言語モデルの重み、活性化、キー・バリューキャッシュをすべて4ビットへ落とす際に最大の障害となる活性化の外れ値を、例外チャネルとして高精度に残すのではなく、モデルの出力を変えない直交回転で多数の次元へ分散させる量子化手法である。
 
 - **2024-02 · [QuIP#: Even Better LLM Quantization with Hadamard Incoherence and Lattice Codebooks](2024-2402.04396-quip-even-better-llm-quantization-with-hadamard-incoherence-and-lattice-.md)**  

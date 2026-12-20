@@ -3,7 +3,7 @@
 複数requestを複数GPU / nodeで処理するLLM servingについて、request順、batch、prefill / decodeのGPU配分、KV再利用・転送、request移動などを調整し、latencyとresource効率を改善する研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（837本）
+## 自動生成の論文一覧（838本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/11-llm-serving-scheduling-disaggregation/)
 
@@ -1061,6 +1061,10 @@
 - **2026-12 · [DepthPivot: Moving the Prefill-Decode Boundary in LLM Serving](2026-2612.07221-depthpivot-moving-the-prefill-decode-boundary-in-llm-serving.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   プリフィル・デコード分離（Prefill-Decode disaggregation; PD分離）は、計算律速のプリフィルとメモリ律速のデコードを別々のGPUプールで実行し、長いプリフィルがデコードの次トークンを遅らせる干渉を断つ方式である。
+
+- **2026-12 · [DeciTrain: Scheduling Decentralized LLM Training with Specialized Decision Models](2026-2612.28692-decitrain-scheduling-decentralized-llm-training-with-specialized-decisio.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  異種GPUと不均一ネットワークで構成される分散LLM学習クラスタ向けに、特化型決定モデル（Jev）を選択的に組み込んだスケジューラDeciTrainを提案した論文。
 
 - **2026-12 · [CP-KV Sharding: Breaking the KV Capacity Wall in Context Parallelism for Long-Context LLM Serving](2026-2612.26616-cp-kv-sharding-breaking-the-kv-capacity-wall-in-context-parallelism-for-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -3205,7 +3209,7 @@
 ### 4年前（2023-01〜2023-12）
 
 - **2023-09 · [Efficient Memory Management for Large Language Model Serving with PagedAttention](2023-2309.06180-vllm-pagedattention-efficient-memory-management.md)**  
-  実装：[✓](https://github.com/vllm-project/vllm) ・ リポジトリ内被引用：2350  
+  実装：[✓](https://github.com/vllm-project/vllm) ・ リポジトリ内被引用：2351  
   vLLMは、要求ごとに大きな連続領域を予約していたKVキャッシュを固定長ブロックへ分解し、論理的な並びとGPU上の物理配置を分離する。必要なブロックだけ動的に割り当て、同じ接頭辞のKVを共有することで、限られたGPUメモリへより多くの要求を同時に載せる。
 
 - **2023-12 · [SGLang: Efficient Execution of Structured Language Model Programs](2023-2312.07104-sglang-efficient-execution-structured-language-model-programs.md)**  

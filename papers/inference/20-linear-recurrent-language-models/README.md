@@ -32,7 +32,7 @@
 この系統は複数論文からなる明確な近傍クラスタとしてDiscoveryの昇格ゲートを通過した。単一論文だけを理由に細分化せず、上記の分類境界を維持する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（81本）
+## 自動生成の論文一覧（82本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/20-linear-recurrent-language-models/)
 
@@ -98,6 +98,10 @@
 - **2026-12 · [Gordian: Cutting the Knot to Upcycle Transformers into Position-Free Long-Context Hybrids](2026-2612.18111-gordian-cutting-the-knot-to-upcycle-transformers-into-position-free-long.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   密TransformerからGDN＋MLAハイブリッドへの蒸留時に、RoPE除去後の長文崩壊がアテンションではなく「初期線形層の過剰記憶による位置情報の分布外化」にあることを解明し、初期30%区間でのランダムRoPE除去・学習不要減衰下限・位置依存温度・CARVE層配置を組み合わせることで…
+
+- **2026-12 · [FastRebase: Online Low-Rank State Compression for Linear-Attention Decoding](2026-2612.28739-fastrebase-online-low-rank-state-compression-for-linear-attention-decodi.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  線形注意モデルの再帰状態圧縮で、減衰統計によるオフラインのヘッド別ランク決定と、残差バッファ併用・オンライン特異値分解不要の値側基底リサイクルを分離し、再帰トラフィックを最大86.8%減らしてエンドツーエンドのデコードを最大2.39倍高速化する。
 
 - **2026-12 · [Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models](2026-2612.25599-do-loops-count-as-reasoning-steps-on-the-nature-of-recurrence-in-pretrai.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -236,11 +240,11 @@
 ### 3年前（2024-01〜2024-12）
 
 - **2024-12 · [Gated Delta Networks: Improving Mamba2 with Delta Rule](2024-2412.06464-gated-delta-networks-improving-mamba2-with-delta-rule.md)**  
-  実装：[✓](https://github.com/NVlabs/GatedDeltaNet) ・ リポジトリ内被引用：247  
+  実装：[✓](https://github.com/NVlabs/GatedDeltaNet) ・ リポジトリ内被引用：248  
   本論文は、長文脈を固定容量の状態へ圧縮する線形再帰言語モデルが、記憶の保持と更新を両立しにくい問題を扱う。
 
 - **2024-05 · [Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality](2024-2405.21060-transformers-are-ssms-generalized-models-and-efficient-algorithms-throug.md)**  
-  実装：[✓](https://github.com/state-spaces/mamba) ・ リポジトリ内被引用：182  
+  実装：[✓](https://github.com/state-spaces/mamba) ・ リポジトリ内被引用：183  
   これに対し、状態空間モデル（State Space モデル; SSM）は履歴を固定サイズの隠れ状態へ圧縮するため、学習は系列長に比例する計算量、生成は1トークン当たり定数サイズの状態で済む。
 
 - **2024-02 · [Simple linear attention language models balance the recall-throughput tradeoff](2024-2402.18668-simple-linear-attention-language-models-balance-the-recall-throughput-tr.md)**  
@@ -310,7 +314,7 @@
   また再帰式を素朴にGPUへ実装すると、逐次依存や高帯域メモリへの状態書き込みが律速となる。著者らは二つの仕組みを提案する。
 
 - **2023-07 · [Retentive Network: A Successor to Transformer for Large Language Models](2023-2307.08621-retentive-network-a-successor-to-transformer-for-large-language-models.md)**  
-  実装：✓ ・ リポジトリ内被引用：155  
+  実装：✓ ・ リポジトリ内被引用：156  
   RetNetは、指数減衰付き保持演算を並列・再帰・チャンク再帰の三形式で同じ重みのまま実行する。6.7Bモデルの8K入力ではTransformerのKVキャッシュ方式に対し復号8.4倍、メモリ約70%削減を報告し、学習の並列性と固定状態復号を両立する。
 
 - **2023-03 · [Resurrecting Recurrent Neural Networks for Long Sequences](2023-2303.06349-resurrecting-recurrent-neural-networks-for-long-sequences.md)**  

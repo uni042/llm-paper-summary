@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（841本）
+## 自動生成の論文一覧（844本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -526,6 +526,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   LLM推論の最適化選択を人手の静的設定から外すため、トークン列・KV状態・モデル束縛の論理状態と論理制約で生成を表し、コストモデルで物理プランを選び、状態変化に応じて物理・論理の再計画を行う適応型最適化器のビジョンを提示し、H100とA100の2つのケーススタディで物理実現間の最大1.9倍のスループット差と配置予測の有効性を示した。
 
+- **2026-12 · [The Dimensional Cost of Context in Language Models](2026-2612.28600-the-dimensional-cost-of-context-in-language-models.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  21モデルで予測分布を保つ共有低ランク写像が幅の58.3〜80%を要する理由が「プレフィックスごとの敏感方向の回転」にあると解明し、2段階適応補正で測定数23〜25%削減と高頻度バイアス抑制を実証。
+
 - **2026-12 · [MLP Cache: A Post-Hoc Memory-Compute Trade-off for Transformer Inference](2026-2612.02874-mlp-cache-a-post-hoc-memory-compute-trade-off-for-transformer-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   凍結したMLPの繰り返し現れる入力領域を小さな局所予測器として事後に保存する近似キャッシュを提案し、グラフスペクトル座標による領域階層と木の動的計画法による予算配分で、Qwen3.5-9BのMLP呼び出しの24から28パーセントを置換してバッチ1デコードで最大1.38倍を実測し、利得が成り立つ条件をヒット率と固定費の損益規則として定量化した。
@@ -537,6 +541,14 @@
 - **2026-12 · [EVidRL: Efficient Long-Video Reinforcement Learning through Cross-Stage Execution Orchestration](2026-2612.29397-evidrl-efficient-long-video-reinforcement-learning-through-cross-stage-e.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   長尺動画強化学習の圧縮スパース注意とコンテキスト並列に対応した分散共有プレフィックス学習（DST）、ロールアウト・学習間の視覚特徴再利用（ViTreuse）、プロンプト親和性ルーティングを統合した EVidRL により…
+
+- **2026-12 · [DP-ZAO: Differentially Private Zeroth-Order Adaptive Optimization for Fine-Tuning LLMs](2026-2612.28713-dp-zao-differentially-private-zeroth-order-adaptive-optimization-for-fin.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  差分プライバシー零次最適化（DPZO）における推定誤差とノイズ増幅を抑えるため、層別部分空間摂動・多方向係数の秘密集約・平滑化1次モーメントに基づく遅延適応モーメント更新を統合し、厳格なε予算下で高い精度とメモリ効率を両立した。
+
+- **2026-12 · [Composable and Exact Context Parallelism for Million-Token LLM Training](2026-2612.28227-composable-and-exact-context-parallelism-for-million-token-llm-training.md)**  
+  実装：[✓](https://gitcode.com/Ascend/FSDPTurbo) ・ リポジトリ内被引用：0  
+  混在型LLMの100万トークン学習に向けて、6分類のモジュール依存コントラクトと5種の厳密なコンテキスト並列方式の対応、および合成時の7つの正しさ条件を定式化し、7モデルで30〜60 GB/ランク・メモリとステップ時間半減を実証した研究。
 
 - **2026-12 · [CED-Loop: Depth Looping for Memory-Bound Decoder Inference](2026-2612.07005-ced-loop-depth-looping-for-memory-bound-decoder-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -2623,7 +2635,7 @@
   混合専門家（Mixture-of-Experts; MoE）は総パラメータを増やしながら、各トークンで一部専門家だけを実行することで、密 モデルより計算量を抑えられる。
 
 - **2024-02 · [Massive Activations in Large Language Models](2024-2402.17762-massive-activations-in-large-language-models.md)**  
-  実装：[✓](https://github.com/locuslab/massive-activations) ・ リポジトリ内被引用：85  
+  実装：[✓](https://github.com/locuslab/massive-activations) ・ リポジトリ内被引用：86  
   著者らは入力を変えたときの値の変動と、推論中に値を直接置換する介入実験から、巨大活性値が単なる数値的不安定さではなく、自己注意（self-注意機構）へ一定の加算成分を供給する暗黙のバイアス（implicit bias）として働くと結論付ける。
 
 - **2024-07 · [Learning to (Learn at Test Time): RNNs with Expressive Hidden States](2024-2407.04620-learning-to-learn-at-test-time-rnns-with-expressive-hidden-states.md)**  
@@ -3041,7 +3053,7 @@
   大規模言語モデルの回転位置埋め込み（Rotary Position Embedding、RoPE）は、クエリとキーを位置に応じた角度だけ回転し、両者の内積が相対位置を反映するように設計される。128Kまでのパスキー検索では7B・13Bとも平均正答率99.4%を報告する。
 
 - **2023-10 · [Ring Attention with Blockwise Transformers for Near-Infinite Context](2023-2310.01889-ring-attention-blockwise-transformers.md)**  
-  実装：[✓](https://github.com/lhao499/llm_large_context) ・ リポジトリ内被引用：143  
+  実装：[✓](https://github.com/lhao499/llm_large_context) ・ リポジトリ内被引用：144  
   キー・値ブロックをリング転送しながらブロック注意計算を重畳し、系列長に依存しない活性化メモリで最大文脈長をデバイス数に比例して拡張する分散注意方式。
 
 - **2023-04 · [Learning to Compress Prompts with Gist Tokens](2023-2304.08467-learning-to-compress-prompts-with-gist-tokens.md)**  
@@ -3357,7 +3369,7 @@
 ### 8年前（2019-01〜2019-12）
 
 - **2019-09 · [Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism](2019-1909.08053-megatron-lm-training-multi-billion-parameter-language-models-using-model.md)**  
-  実装：[✓](https://github.com/NVIDIA/Megatron-LM) ・ リポジトリ内被引用：450  
+  実装：[✓](https://github.com/NVIDIA/Megatron-LM) ・ リポジトリ内被引用：451  
   この論文の対象は、巨大な言語モデルの学習時に、モデル重み・勾配・最適化器状態が単一GPUのメモリに収まらない問題である。従来のモデル全体を別の言語や専用コンパイラで書き直す方法とは異なり、PyTorchの既存Transformer実装へ少数の集約通信を挿入する設計である。
 
 - **2019-04 · [Mask-Predict: Parallel Decoding of Conditional Masked Language Models](2019-1904.09324-mask-predict-parallel-decoding-of-conditional-masked-language-models.md)**  

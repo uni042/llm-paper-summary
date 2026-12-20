@@ -28,7 +28,7 @@
 この系統は複数論文からなる明確な近傍クラスタとしてDiscoveryの昇格ゲートを通過した。単一論文だけを理由に細分化せず、上記の分類境界を維持する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（105本）
+## 自動生成の論文一覧（106本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/21-static-structured-pruning/)
 
@@ -78,6 +78,10 @@
 - **2026-12 · [The Cost of Pruning Looped Language Models](2026-2612.20448-the-cost-of-pruning-looped-language-models.md)**  
   実装：[✓](https://github.com/wandb/looped_language_models) ・ リポジトリ内被引用：0  
   ループ型LLM（Ouro/Huginn）でループ削減と層枝刈りを同一計算量削減下に比較し、回復学習なしではループ削減が圧倒的に低損失であること、収束性の有無で枝刈り耐性が決まること、LoopCDは層枝刈り回復に不向きなことを実証。
+
+- **2026-12 · [BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget](2026-2612.25139-bandit-pruning-frozen-diffusion-transformers-once-for-any-budget.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  凍結DiTのニューロン/ヘッドを軌道終点感度で1回だけ順位付けし、0.9%の予算条件付きアダプタで任意スパース率を2.73GB単一モデル提供するBanDiTを提案。40%削減でFID 2.32を達成。
 
 - **2026-11 · [AutoCompress: Automated Hardware-Guided Model Compression](2026-2611.08290-autocompress-automated-hardware-guided-model-compression.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

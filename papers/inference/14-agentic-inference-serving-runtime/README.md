@@ -24,7 +24,7 @@
 - [10-kv-cache-offload-recomputation](../10-kv-cache-offload-recomputation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（164本）
+## 自動生成の論文一覧（165本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/14-agentic-inference-serving-runtime/)
 
@@ -302,6 +302,10 @@
 - **2026-12 · [Eidolon: Accelerating OS Agent Serving with Speculative Action Execution](2026-2612.21689-eidolon-accelerating-os-agent-serving-with-speculative-action-execution.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   提案システムEidolonは、方策が思考している間にドラフタが候補操作を早期に作り、隔離されたデスクトップ分岐の上でその操作を実行しておく投機的アクション実行を行う。
+
+- **2026-12 · [Copying Verbatim Is Not Trivial: Token Misalignment in Substring-Constrained Decoding](2026-2612.28536-copying-verbatim-is-not-trivial-token-misalignment-in-substring-constrai.md)**  
+  実装：[✓](https://github.com/KNOT-FIT-BUT/extractively_guided_decoding) ・ リポジトリ内被引用：0  
+  バイト列接尾辞オートマトンをO(n)でトークン遷移へ変換して部分文字列制約のトークン不一致を解消し、6モデル・6タスクでSQuAD暴落回避（15.2→48.6）と根拠付き生成におけるプロンプト効果との切り分けを実証。
 
 - **2026-12 · [CoKV: Accelerating Multi-Agent Serving with KV Page Ownership](2026-2612.23532-cokv-accelerating-multi-agent-serving-with-kv-page-ownership.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
