@@ -1,6 +1,6 @@
 # LLM論文サーベイ 稼働状況
 
-> 自動生成: **2026-12-20 13:36:32 JST**
+> 自動生成: **2026-12-20 15:22:21 JST**
 
 このページは **耐久保存された直接証拠だけ** から毎回ゼロベースで生成します。
 `run-ledger.json`、`next-jobs.json`、`discovery-state.json`、旧 `STATUS.md` の値は判定に使いません。
@@ -13,8 +13,8 @@
 |---|---:|
 | 収録候補論文数 | **2176** |
 | 未claim Research job | **2176** |
-| 直近24hのResearch処理完了 | **43** |
-| 最終Research処理完了 | **12-20 13:18:00 JST** |
+| 直近24hのResearch処理完了 | **46** |
+| 最終Research処理完了 | **12-20 13:40:00 JST** |
 | 最終Discovery探索完了 | **12-20 13:16:30 JST** |
 | 整合性異常 | **0** |
 
@@ -64,17 +64,17 @@
 | 判定段階 | 件数 |
 |---|---:|
 | 未処理候補（フィルタ前） | **96866** |
-| 機械規則による暫定隔離 | **2241** |
+| 機械規則による暫定隔離 | **2242** |
 | 拡張機械規則による追加隔離 | **1459** |
-| 機械規則通過後 | **93166** |
+| 機械規則通過後 | **93165** |
 | 系統内前方引用スコアによる選抜保留 | **23291** |
-| 暫定隔離合計 | **26991** |
-| **読解可能候補（隔離後）** | **69875** |
+| 暫定隔離合計 | **26992** |
+| **読解可能候補（隔離後）** | **69874** |
 | 前方引用が同一系統で2本以上の候補 | **409** |
 | 前方引用が同一系統で3本以上の候補 | **78** |
 
 - 選抜順: **同一系統の前方引用本数（最多系統）→系統内引用合計→技術的関連語→従来の優先度**。
-- 可逆選抜: **quarantine** / 機械規則通過候補から **75.0%** / 目標 **69875件**（監査復活枠なし）。
+- 可逆選抜: **quarantine** / 機械規則通過候補から **75.0%** / 目標 **69874件**（監査復活枠なし）。
 
 ### 拡張規則の判定と適用状況
 
@@ -116,7 +116,7 @@
 | 指標 | 現在値 |
 |---|---:|
 | maintenance pending | **false** |
-| 最終maintenance完了 | **12-20 11:13:30 JST（2時間23分前）** |
+| 最終maintenance完了 | **12-20 11:13:30 JST（4時間8分前）** |
 | 最終maintenance status | **passed** |
 | consistency | **passed** |
 | health | **passed** |
@@ -136,16 +136,16 @@ maintenance固有の値は `maintenance-cycle.json` を正本とし、通常のj
 
 | 指標 | 現在値 |
 |---|---:|
-| 直近6hのResearch完了 | **8** |
+| 直近6hのResearch完了 | **11** |
 | 直近6hのDiscovery run | **1** |
 | 直近6hのDiscovery本文確認・分類 | **1** |
-| 最終Research完了 | **12-20 13:18:00 JST** |
+| 最終Research完了 | **12-20 13:40:00 JST** |
 | 最終Discovery完了 | **12-20 13:16:30 JST** |
 
 ### 最新Library-first run
 
-- Research: **12-20 13:18:00 JST** / worker — / run muse-20261220-cont1300-quality-d-03 / 成果 **1件**
-  - evidence: .survey/import-inbox/results/research/2025-2506.03296-apex-asynchronous-parallel-cpu-gpu-execution-for-online-llm-inference-on-constrained-gpus.json
+- Research: **12-20 13:40:00 JST** / worker — / run muse-20261220-cont1300-quality-c-02 / 成果 **1件**
+  - evidence: .survey/import-inbox/results/research/2023-2303.09184-block-wise-bit-compression-of-transformer-based-models.json
 - Discovery: **12-20 13:16:30 JST** / worker muse / run muse-20261220-cont1300-research
   - 本文確認・分類 **1件** / accept **0件** / unrelated+borderline **1件**
   - evidence: .survey/import-inbox/results/discovery/discovery-20261220-1315-muse-postread-fccm62733.json
