@@ -1,7 +1,7 @@
 # Scheduled worker :45 worklist
 
 Worker: `scheduled-chat-45`  
-Generated: `2026-12-20T22:07:51+00:00`
+Generated: `2026-12-20T22:30:18+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -13,19 +13,17 @@ Generated: `2026-12-20T22:07:51+00:00`
 
 ## 未処理 Research / Audit
 
-ready総数: **14** / 未claim総数: **14** / このworker向け: **4**
+ready総数: **7** / 未claim総数: **7** / このworker向け: **2**
 
 | # | score | 種別 | identity | title | source | 想定配置先 |
 |---:|---:|---|---|---|---|---|
 | 1 | 72 | audit | arXiv:2504.03775 | FlowKV: A Disaggregated Inference Framework with Low-Latency KV Cache Transfer and Load-Aware Scheduling | [primary](https://arxiv.org/abs/2504.03775) | `papers/inference/11-llm-serving-scheduling-disaggregation/2025-2504.03775-flowkv-low-latency-transfer-load-aware.md` |
-| 2 | 10 | research | arXiv:2612.28227 | Composable and Exact Context Parallelism for Million-Token LLM Training | [primary](https://arxiv.org/abs/2612.28227) | `papers/inference/99-other-inference-systems/2026-2612.28227-composable-and-exact-context-parallelism-for-million-token-llm-training.md` |
-| 3 | 10 | research | arXiv:2612.27635 | Predictable Output Harmonics When Key Quantization Breaks RoPE Shift Invariance | [primary](https://arxiv.org/abs/2612.27635) | `papers/inference/99-other-inference-systems/2026-2612.27635-predictable-output-harmonics-when-key-quantization-breaks-rope-shift-invariance.md` |
-| 4 | 10 | research | DOI:10.1109/FCCM68464.2026.00065 | TileFuse: Fused Mixed-Precision Kernels for Quantized LLM Inference on AMD XDNA2 NPUs | [primary](https://doi.org/10.1109/FCCM68464.2026.00065) | `papers/inference/99-other-inference-systems/2026-9cab9345b8ea-tilefuse-fused-mixed-precision-kernels-for-quantized-llm-inference-on-amd-xdna2-npus.md` |
+| 2 | 4 | research | DOI:10.1109/TON.2025.3645806 | Optimizing Mixture-of-Experts Inference Time via Model Deployment and Communication Scheduling | [primary](https://doi.org/10.1109/TON.2025.3645806) | `papers/inference/99-other-inference-systems/0000-669983a19a92-optimizing-mixture-of-experts-inference-time-via-model-deployment-and-communication-scheduling.md` |
 
 ## リスト入り判定待ち Discovery候補
 
-未判定総数: **97447** / このworker向け: **500**
-事前選別: **quarantine** / 暫定隔離 **27145** / 監査再投入 **0** / 機械規則適用後 **93736** / 選抜率 **75.0%** （候補の正本は保持。隔離はunrelated判定ではない）
+未判定総数: **97526** / このworker向け: **500**
+事前選別: **quarantine** / 暫定隔離 **27164** / 監査再投入 **0** / 機械規則適用後 **93815** / 選抜率 **75.0%** （候補の正本は保持。隔離はunrelated判定ではない）
 
 | # | priority | 系統内引用最多 | 系統内引用合計 | identity | title | published | venue | 全被引用 | 参照関係 | 系統候補 | source |
 |---:|---:|---:|---:|---|---|---|---|---:|---:|---|---|
@@ -99,27 +97,27 @@ ready総数: **14** / 未claim総数: **14** / このworker向け: **4**
 | 68 | 10 | 1 | 1 | arXiv:2612.16026 | Stand Alone, Improve Together: Distributed Error-Aware Collaborative Inference for Edge Large Language Models | 2026-12-10 |  | 0 | 1 | 23-model-routing-cascades | [source](https://arxiv.org/abs/2612.16026) |
 | 69 | 9 | 1 | 1 | DOI:10.1016/J.FUTURE.2019.07.054 | Exploiting potential of deep neural networks by layer-wise fine-grained parallelism | 2020-01-01 | Future generations computer systems | 9 | 1 |  | [source](https://doi.org/10.1016/J.FUTURE.2019.07.054) |
 | 70 | 6 | 1 | 1 | arXiv:2509.01624 | Q-Sched: Pushing the Boundaries of Few-Step Diffusion Models with Quantization-Aware Scheduling | 2025-09-01 | arXiv.org | 6 | 1 |  | [source](https://arxiv.org/abs/2509.01624) |
-| 71 | 4 | 1 | 1 | arXiv:2411.06251 | Quasi-random Multi-Sample Inference for Large Language Models | 2024-11-09 | arXiv.org | 4 | 1 |  | [source](https://arxiv.org/abs/2411.06251) |
-| 72 | 1 | 1 | 1 | DOI:10.1109/DAC63849.2025.11132501 | DM-Tune: Quantizing Diffusion Models with Mixture-of-Gaussian Guided Noise Tuning | 2025-06-22 | Design Automation Conference | 1 | 1 |  | [source](https://doi.org/10.1109/DAC63849.2025.11132501) |
-| 73 | 0 | 1 | 1 | DOI:10.1109/CIR65373.2025.11257416 | HE-BFP: Huffman-Encoded Block Floating Point for Efficient Compression of LLMs | 2025-09-12 | 2025 International Conference on Computational Intelligence and Robotics (CIR) | 0 | 1 | post-training quantization / second-order compression / weight-only LLM inference | [source](https://doi.org/10.1109/CIR65373.2025.11257416) |
-| 74 | 0 | 1 | 1 | DOI:10.1109/TNSE.2026.3747152 | LIVC: Layer-Adaptive Integrity Verification for Efficient and Secure Inter-GPU Network Communication in Distributed LLM Inference | 2026 | IEEE Transactions on Network Science and Engineering | 0 | 1 | LLMサービング、エッジ推論、協調推論、資源管理・スケジューリング | [source](https://doi.org/10.1109/TNSE.2026.3747152) |
-| 75 | 130 | 1 | 1 | SemanticScholar:b8a919f4a2aaa97bef19aa43e01f8bc347693b73 | NASViT: Neural Architecture Search for Efficient Vision Transformers with Gradient Conflict aware Supernet Training | 2022 | International Conference on Learning Representations | 120 | 1 |  | [source](https://www.semanticscholar.org/paper/b8a919f4a2aaa97bef19aa43e01f8bc347693b73) |
-| 76 | 104 | 1 | 1 | DOI:10.1016/j.knosys.2026.115830 | HAQ-ViT: A hardware-aware post-training quantization for efficient vision transformer inference | 2026-03-01 | Knowledge-Based Systems | 4 | 1 |  | [source](https://doi.org/10.1016/j.knosys.2026.115830) |
-| 77 | 102 | 1 | 1 | DOI:10.1016/j.sysarc.2026.103836 | GateAttn-ViT: Entropy-gated, attention-guided token pruning for resource-efficient Vision Transformer acceleration on FPGAs | 2026-05-01 | Journal of systems architecture | 2 | 1 | 注意カーネル最適化 / 入出力認識アルゴリズム / 長文脈 / GPUメモリ階層 | [source](https://doi.org/10.1016/j.sysarc.2026.103836) |
-| 78 | 101 | 1 | 1 | DOI:10.1016/j.ins.2026.123828 | SpikeGraphormer: A high-performance graph transformer with spiking graph attention | 2026-11-01 | Information Sciences | 1 | 1 | large-scale LLM inference / tensor partitioning / TPU serving / KV-cache memory efficiency | [source](https://doi.org/10.1016/j.ins.2026.123828) |
-| 79 | 48 | 1 | 1 | DOI:10.1016/J.NEUCOM.2021.05.084 | Joint structured pruning and dense knowledge distillation for efficient transformer model compression | 2021-05-27 | Neurocomputing | 48 | 1 |  | [source](https://doi.org/10.1016/J.NEUCOM.2021.05.084) |
-| 80 | 33 | 1 | 1 | SemanticScholar:17eaf8f5d53407baa3c8ce3bdf5cc1a3503182eb | Adder Attention for Vision Transformer | 2021 | Neural Information Processing Systems | 23 | 1 |  | [source](https://www.semanticscholar.org/paper/17eaf8f5d53407baa3c8ce3bdf5cc1a3503182eb) |
-| 81 | 22 | 1 | 1 | DOI:10.1016/j.compeleceng.2024.109180 | Model compression of deep neural network architectures for visual pattern recognition: Current status and future directions | 2024-05-01 | Computers & electrical engineering | 22 | 1 |  | [source](https://doi.org/10.1016/j.compeleceng.2024.109180) |
-| 82 | 15 | 1 | 1 | DOI:10.1007/s10489-021-02588-9 | Optimal distributed parallel algorithms for deep learning framework Tensorflow | 2021-07-14 | Applied intelligence (Boston) | 15 | 1 |  | [source](https://doi.org/10.1007/s10489-021-02588-9) |
-| 83 | 13 | 1 | 1 | DOI:10.1145/3718958.3750481 | HACK: Homomorphic Acceleration via Compression of the Key-Value Cache for Disaggregated LLM Inference | 2025-02-05 | Conference on Applications, Technologies, Architectures, and Protocols for Computer Communication | 13 | 2 | Prefill/Decode Disaggregation / Selective KV Transfer | [source](https://doi.org/10.1145/3718958.3750481) |
-| 84 | 12 | 1 | 1 | SemanticScholar:71946f0222ddcafbb5ecde33ffaaca7c6510b27a | MemReasoner: A Memory-augmented LLM Architecture for Multi-hop Reasoning |  |  | 12 | 1 | inference-systems | [source](https://www.semanticscholar.org/paper/71946f0222ddcafbb5ecde33ffaaca7c6510b27a) |
-| 85 | 10 | 1 | 1 | DOI:10.1016/j.cam.2026.118114 | Riemannian Geometry-Based Optimization for Deep Neural Networks in Resource-Constrained IoT Devices: A Mathematical Framework for Model Compression | 2026-09-01 | Journal of Computational and Applied Mathematics | 0 | 1 |  | [source](https://doi.org/10.1016/j.cam.2026.118114) |
-| 86 | 10 | 1 | 1 | DOI:10.1016/j.mejo.2026.107549 | A reconfigurable piecewise-quadratic activation unit for microelectronic neural network inference | 2026-10-01 | Microelectronics Journal | 0 | 1 |  | [source](https://doi.org/10.1016/j.mejo.2026.107549) |
-| 87 | 10 | 1 | 1 | DOI:10.1145/3770743.3804172 | Maple: Efficient Data-Transfer-Aware Mapping Exploration for NDP-enabled Edge LLM Inference | 2026-07-26 |  | 0 | 1 |  | [source](https://doi.org/10.1145/3770743.3804172) |
-| 88 | 10 | 1 | 1 | arXiv:2611.34667 | Learning to Be Truncated: Preparing LLM Checkpoints for SVD Compression | 2026-11-25 |  | 0 | 1 |  | [source](https://arxiv.org/abs/2611.34667) |
-| 89 | 6 | 1 | 1 | SemanticScholar:83f136eb14d829f345eca6ffddac599ab002c683 | Characterizing and Improving MPC-based Private Inference for Transformer-based Models | 2021 |  | 6 | 1 | 99-other-inference-systems | [source](https://www.semanticscholar.org/paper/83f136eb14d829f345eca6ffddac599ab002c683) |
-| 90 | 5 | 1 | 1 | SemanticScholar:0648d9eed7b0fc0e2184c19f1ec7946b65a07b92 | An end-to-end approach for speeding up neural network inference | 2018-12-11 |  | 5 | 1 |  | [source](https://www.semanticscholar.org/paper/0648d9eed7b0fc0e2184c19f1ec7946b65a07b92) |
-| 91 | 4 | 1 | 1 | DOI:10.1007/s10489-023-04513-8 | Dynamic connection pruning for densely connected convolutional neural networks | 2023-03-08 | Applied intelligence (Boston) | 4 | 1 | Inference / Structured Model Compression and Pruning | [source](https://doi.org/10.1007/s10489-023-04513-8) |
+| 71 | 3 | 1 | 1 | arXiv:2408.06995 | Low-Bitwidth Floating Point Quantization for Efficient High-Quality Diffusion Models | 2024-08-13 | IEEE International Symposium on Workload Characterization | 3 | 1 |  | [source](https://arxiv.org/abs/2408.06995) |
+| 72 | 1 | 1 | 1 | DOI:10.1109/ICEIC57457.2023.10049943 | AGT: Channel Pruning Using Adaptive Gradient Training for Accelerating Convolutional Neural Networks | 2023-02-05 | International Conference on Electronics, Information and Communications | 1 | 1 | 21-static-structured-pruning | [source](https://doi.org/10.1109/ICEIC57457.2023.10049943) |
+| 73 | 0 | 1 | 1 | DOI:10.1109/ICCD65941.2025.00084 | Flame: A Multiplier-Free LLM Accelerator with Dynamic Block Floating Point | 2025-11-10 | ICCD | 0 | 1 | 量子化や枝刈りとは直交する、テンソル演算そのものの算術コストを下げる系統の研究 | [source](https://doi.org/10.1109/ICCD65941.2025.00084) |
+| 74 | 0 | 1 | 1 | DOI:10.31224/5468 | EDEN: Efficient Decoding Methods for Language Models on Encrypted Data | 2025 |  | 0 | 1 |  | [source](https://doi.org/10.31224/5468) |
+| 75 | 120 | 1 | 1 | SemanticScholar:920241246c82176173d442fd43214b2762be6e56 | Elastic Resource Sharing for Distributed Deep Learning | 2021 | Symposium on Networked Systems Design and Implementation | 110 | 1 |  | [source](https://www.semanticscholar.org/paper/920241246c82176173d442fd43214b2762be6e56) |
+| 76 | 103 | 1 | 1 | DOI:10.1016/j.device.2025.101019 | Photonic neural networks for in-memory and in-sensor computing for AI processors | 2026-01-01 | Device | 3 | 1 |  | [source](https://doi.org/10.1016/j.device.2025.101019) |
+| 77 | 102 | 1 | 1 | DOI:10.1145/3770743.3804029 | sMoE: Elastic MoE-Based Inference with Serverless Computing via Fine-grained Expert Scaling | 2026-07-26 |  | 2 | 1 |  | [source](https://doi.org/10.1145/3770743.3804029) |
+| 78 | 80 | 1 | 1 | SemanticScholar:b745b5512ad3b1f652dc0cbb5ddf5a940f397f7d | MONGOOSE: A Learnable LSH Framework for Efficient Neural Network Training | 2021 | International Conference on Learning Representations | 70 | 1 |  | [source](https://www.semanticscholar.org/paper/b745b5512ad3b1f652dc0cbb5ddf5a940f397f7d) |
+| 79 | 40 | 1 | 1 | SemanticScholar:bad6d69eb0368f22c85c94facaeae6818a7e2fc2 | Accelerating Collective Communication in Data Parallel Training across Deep Learning Frameworks | 2022 | Symposium on Networked Systems Design and Implementation | 30 | 1 |  | [source](https://www.semanticscholar.org/paper/bad6d69eb0368f22c85c94facaeae6818a7e2fc2) |
+| 80 | 27 | 1 | 1 | SemanticScholar:ca07aa57eb5de3b9bf7e05dc6c03079295834ac3 | Efficient Deployment of Transformer Models on Edge TPU Accelerators: A Real System Evaluation | 2023 |  | 27 | 1 |  | [source](https://www.semanticscholar.org/paper/ca07aa57eb5de3b9bf7e05dc6c03079295834ac3) |
+| 81 | 22 | 1 | 1 | DOI:10.1016/j.ins.2024.120567 | OnceNAS: Discovering efficient on-device inference neural networks for edge devices | 2024-04-01 | Information Sciences | 22 | 1 |  | [source](https://doi.org/10.1016/j.ins.2024.120567) |
+| 82 | 15 | 1 | 1 | DOI:10.1016/j.patrec.2023.10.014 | Multi-Dimension Compression of Feed-Forward Network in Vision Transformers | 2023-10-01 | Pattern Recognition Letters | 15 | 1 |  | [source](https://doi.org/10.1016/j.patrec.2023.10.014) |
+| 83 | 13 | 1 | 1 | SemanticScholar:4237bdd7df710c08b58d02bb48f8dcecd2521a80 | Sparse Transformer: Concentrated Attention Through Explicit Selection | 2019-09-25 |  | 13 | 1 | sparse attention / long-context Transformer | [source](https://www.semanticscholar.org/paper/4237bdd7df710c08b58d02bb48f8dcecd2521a80) |
+| 84 | 10 | 1 | 1 | DOI:10.1007/978-3-030-58112-1_32 | Multi-objective Magnitude-Based Pruning for Latency-Aware Deep Neural Network Compression | 2020-09-05 | Parallel Problem Solving from Nature | 10 | 1 |  | [source](https://doi.org/10.1007/978-3-030-58112-1_32) |
+| 85 | 10 | 1 | 1 | DOI:10.1016/j.comnet.2026.112678 | MD2I: Multi-device model-distributed neural network inference in split computing | 2026-10-01 | Comput. Networks | 0 | 1 | papers/inference/99-other-inference-systems | [source](https://doi.org/10.1016/j.comnet.2026.112678) |
+| 86 | 10 | 1 | 1 | DOI:10.1016/j.neucom.2026.134207 | FGSEP: Finer-grained structured element pruning for efficient deep neural networks | 2026-06-01 | Neurocomputing | 0 | 1 |  | [source](https://doi.org/10.1016/j.neucom.2026.134207) |
+| 87 | 10 | 1 | 1 | SemanticScholar:8bed496508c1766d68356f0e4abeae25aa52a1d2 | Dissecting Training-Free Uncertainty Estimation in Multimodal LLMs | 2026-09-01 |  | 0 | 1 |  | [source](https://www.semanticscholar.org/paper/8bed496508c1766d68356f0e4abeae25aa52a1d2) |
+| 88 | 9 | 1 | 1 | SemanticScholar:c90fe514cd532f84b1b6a34965a17cd866037716 | Layer-Wise Neural Network Compression via Layer Fusion | 2021 | Asian Conference on Machine Learning | 9 | 1 |  | [source](https://www.semanticscholar.org/paper/c90fe514cd532f84b1b6a34965a17cd866037716) |
+| 89 | 5 | 1 | 1 | DOI:10.1007/978-3-030-02465-9_49 | Interactive Distributed Deep Learning with Jupyter Notebooks | 2018-06-24 | ISC High Performance | 5 | 1 |  | [source](https://doi.org/10.1007/978-3-030-02465-9_49) |
+| 90 | 5 | 1 | 1 | SemanticScholar:7fcc7f0674587365f269265053005e7dcf4f03b6 | Analysis of the Attention in Tabular Language Models | 2022 |  | 5 | 1 |  | [source](https://www.semanticscholar.org/paper/7fcc7f0674587365f269265053005e7dcf4f03b6) |
+| 91 | 4 | 1 | 1 | DOI:10.1016/j.imavis.2024.105239 | Simultaneous image patch attention and pruning for patch selective transformer | 2024-10-01 | Image and Vision Computing | 4 | 1 |  | [source](https://doi.org/10.1016/j.imavis.2024.105239) |
 | 92 | 4 | 1 | 1 | SemanticScholar:2c3a1553561ee8cb197db5b4ffb8a40b44dadacd | Verifier Matters: Enhancing Inference-Time Scaling for Video Diffusion Models |  |  | 4 | 1 |  | [source](https://www.semanticscholar.org/paper/2c3a1553561ee8cb197db5b4ffb8a40b44dadacd) |
 | 93 | 3 | 1 | 1 | DOI:10.1016/j.sysarc.2025.103573 | SADDLE: A runtime feedback control architecture for adaptive distributed deep learning in heterogeneous GPU clusters | 2025-11-01 | Journal of systems architecture | 3 | 1 |  | [source](https://doi.org/10.1016/j.sysarc.2025.103573) |
 | 94 | 2 | 1 | 1 | DOI:10.1016/j.iot.2024.101263 | Resource-aware in-edge distributed real-time deep learning | 2024-06-01 | Internet of Things | 2 | 1 |  | [source](https://doi.org/10.1016/j.iot.2024.101263) |
