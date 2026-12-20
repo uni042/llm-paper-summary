@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "4f2fea038fd549f67e4fbfc3ccd63d9df81090d5",
+  "base_commit": "9fcbe39969dec0b051c896e5106d7ed013b0ab31",
   "last_full_scan_at": "2026-12-18T04:42:49+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -181,6 +181,7 @@
     "2023-2302.11180-disco-distributed-inference-with-sparse-communications.json",
     "2023-2302.14705-acceltran-a-sparsity-aware-accelerator-for-dynamic-inference-with-transformers.json",
     "2023-2303.09184-block-wise-bit-compression-of-transformer-based-models.json",
+    "2023-2303.09752-colt5-faster-long-range-transformers-with-conditional-computation.json",
     "2023-2304.02721-to-asymmetry-and-beyond-structured-pruning-of-sequence-to-sequence-models-for-improved-inference-efficiency.json",
     "2023-2304.03986-swifttron-an-efficient-hardware-accelerator-for-quantized-transformers.json",
     "2023-2304.11520-processing-natural-language-on-embedded-devices-how-well-do-transformer-models-perform.json",
@@ -503,6 +504,7 @@
     "2025-2503.19876-sla-awareness-for-ai-assisted-coding.json",
     "2025-2503.20322-dynamic-pyramid-network-for-efficient-multimodal-large-language-models.json",
     "2025-2503.22451-stade-standard-deviation-as-a-pruning-metric.json",
+    "2025-2503.22562-niyama-breaking-the-silos-of-llm-inference-serving.json",
     "2025-2504.00434-hera-hybrid-edge-cloud-resource-allocation-for-cost-efficient-ai-agents.json",
     "2025-2504.00557-efficient-llama-3-2-vision-by-trimming-cross-attended-visual-features.json",
     "2025-2504.02118-llmpi-optimizing-llms-for-high-throughput-on-raspberry-pi.json",
@@ -1192,6 +1194,7 @@
     "2026-2604.04783-gpu-acceleration-of-tfhe-based-high-precision-nonlinear-layers-for-encrypted-llm-inference.json",
     "2026-2604.04930-early-stopping-for-large-reasoning-models-via-confidence-dynamics.json",
     "2026-2604.04972-rcp-representation-consistency-pruner-for-mitigating-distribution-shift-in-large-vision-language-models.json",
+    "2026-2604.05250-dualdiffusion-a-speculative-decoding-strategy-for-masked-diffusion-model.json",
     "2026-2604.05250-dualdiffusion-a-speculative-decoding-strategy-for-masked-diffusion-models.json",
     "2026-2604.05672-a1-truncated-vision-language-action-model.json",
     "2026-2604.05887-hybridkv-hybrid-kv-cache-compression-for-efficient-multimodal-large-language-model-inference.json",
@@ -20171,8 +20174,8 @@
     },
     "arXiv:2604.05250": {
       "order": [
-        "2026-11-24T05:24:47+00:00",
-        "2026-2604.05250-dualdiffusion-a-speculative-decoding-strategy-for-masked-diffusion-models.json"
+        "2026-12-20T08:13:38+00:00",
+        "2026-2604.05250-dualdiffusion-a-speculative-decoding-strategy-for-masked-diffusion-model.json"
       ],
       "status": "imported",
       "result": null,
@@ -38890,8 +38893,8 @@
     },
     "arXiv:2303.09752": {
       "order": [
-        "2026-10-08T05:40:43+00:00",
-        "interactive-20261008-bottom-up-reaudit-r3-colt5-2303.09752.json"
+        "2026-12-20T08:13:10+00:00",
+        "2023-2303.09752-colt5-faster-long-range-transformers-with-conditional-computation.json"
       ],
       "status": "imported",
       "result": null,
@@ -39025,8 +39028,8 @@
     },
     "arXiv:2503.22562": {
       "order": [
-        "2026-10-08T06:19:17+00:00",
-        "interactive-20261008-bottom-up-reaudit-r3-niyama-2503.22562.json"
+        "2026-12-20T08:13:17+00:00",
+        "2025-2503.22562-niyama-breaking-the-silos-of-llm-inference-serving.json"
       ],
       "status": "imported",
       "result": null,
@@ -71076,6 +71079,7 @@
       "papers/inference/99-other-inference-systems/2026-2604.04972-rcp-representation-consistency-pruner-for-mitigating-distribution-shift-.md"
     ],
     "arxiv:2604.05250": [
+      "papers/inference/05-speculative-decoding-moe/2026-2604.05250-dualdiffusion-a-speculative-decoding-strategy-for-masked-diffusion-model.md",
       "papers/inference/05-speculative-decoding-moe/2026-2604.05250-dualdiffusion-a-speculative-decoding-strategy-for-masked-diffusion-model.md"
     ],
     "arxiv:2604.05672": [
@@ -77120,6 +77124,7 @@
       "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2302.11665-alpaserve.md"
     ],
     "arxiv:2303.09752": [
+      "papers/inference/04-conditional-computation/2023-2303.09752-colt5-faster-long-range-transformers-with-conditional-computation.md",
       "papers/inference/04-conditional-computation/2023-2303.09752-colt5-faster-long-range-transformers-with-conditional-computation.md"
     ],
     "arxiv:2604.12989": [
@@ -77177,6 +77182,7 @@
       "papers/inference/11-llm-serving-scheduling-disaggregation/2025-2504.14966-slo-aware-scheduling-for-large-language-model-inferences.md"
     ],
     "arxiv:2503.22562": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2025-2503.22562-niyama-breaking-the-silos-of-llm-inference-serving.md",
       "papers/inference/11-llm-serving-scheduling-disaggregation/2025-2503.22562-niyama-breaking-the-silos-of-llm-inference-serving.md"
     ],
     "arxiv:2510.05497": [

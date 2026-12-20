@@ -1,14 +1,33 @@
 {
   "schema_version": 1,
   "artifact_type": "research",
-  "status": "blocked_metadata",
-  "source_sha256": "ac3f078fd00e34a3c86299d07c9c67f01a0536aad3fd736e2ae0d40888714d06",
-  "blocked_path": ".survey/import-inbox/blocked/research/2025-2501.13956-zep-a-temporal-knowledge-graph-architecture-for-agent-memory.md",
+  "status": "imported",
+  "source_sha256": "0cdc7a531ac9b899b4eb55bd53ee7c00a98339b8384138b53a1e36cad9b88945",
   "canonical_id": "arXiv:2501.13956",
-  "worker_completed_at": "2026-12-20T13:16:00+09:00",
-  "worker_run_key": "muse-20261220-cont1300-quality-b-03",
-  "failures": [
-    "arxiv_categories.cross_list"
-  ],
-  "processed_at": "2026-12-20T04:21:22+00:00"
+  "paper_path": "papers/inference/14-agentic-inference-serving-runtime/2025-2501.13956-zep-a-temporal-knowledge-graph-architecture-for-agent-memory.md",
+  "replaced_existing": true,
+  "content_comparison": {
+    "old_bytes": 16291,
+    "new_bytes": 24901,
+    "old_body_chars": 0,
+    "new_body_chars": 0,
+    "old_detail_chars": 2130,
+    "new_detail_chars": 5271
+  },
+  "previous_paper_sha256": "d3d70652709d22b73a71f535642800b632698c1d70ff467d7fb6cba115303e52",
+  "audit_status": "PASS",
+  "japanese_normalized": false,
+  "worker_completed_at": "2026-12-20T17:10:49+09:00",
+  "worker_run_key": "muse-20261220-cont1700-repair-zep-01",
+  "quality_metrics": {
+    "quality_gate_version": "2026-10-07-v1",
+    "body_chars": 7453,
+    "body_paragraphs": 34,
+    "method_chars": 1473,
+    "method_paragraphs": 9,
+    "evaluation_chars": 2918,
+    "limitation_chars": 880,
+    "insufficiency_flags": []
+  },
+  "processed_at": "2026-12-20T08:13:27+00:00"
 }

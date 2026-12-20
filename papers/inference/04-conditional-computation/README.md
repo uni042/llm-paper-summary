@@ -5,7 +5,7 @@
 MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり、この系統では主にTransformer本体の実行深度や処理対象tokenを動的に変える。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（363本）
+## 自動生成の論文一覧（365本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/04-conditional-computation/)
 
@@ -548,6 +548,10 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
   実装：[✓](https://github.com/AK-DREAM/EcoFrame) ・ リポジトリ内被引用：0  
   VLM自身の出力エントロピーでフレーム予算の早期終了・拡大を判定し、RoPE前深層アテンションの時間セル伝播で追加候補探索先を誘導することで、エージェント反復なしに長尺動画推論を適応化する学習不要スケジューラ。
 
+- **2026-08 · [VLZip: Unified Visual and Textual Compression for Interleaved Long-Context Modeling](2026-2608.08630-vlzip-unified-visual-and-textual-compression-for-interleaved-long-contex.md)**  
+  実装：[✓](https://github.com/ShareLab-SII/VLZip) ・ リポジトリ内被引用：0  
+  画像とテキストの両方をチャンク単位で層別ソフトプレフィックスへ蒸留し全デコーダ層へ注入することで系列を25分の1級に縮め、学習120K・推論280K超を可能にする視覚言語モデルの統合圧縮方式。
+
 - **2026-08 · [Reflection Steering: Disentangling Reflection from Reasoning in Activation Space for Token-Efficient Inference](2026-2608.25542-reflection-steering-disentangling-reflection-from-reasoning-in-activatio.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   振り返りの方向を主成分分析と一般推論方向への直交化で純化し、安定する層だけに上限付きの射影除去を適用することで、学習なしに推論トークンを平均16.9パーセント減らし、数学課題では正解率をほぼ保った活性値制御の研究。
@@ -671,6 +675,10 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
 - **2026-07 · [GOTS: Greedy Orthogonal Token Selection for High-Resolution Vision-Language Models](2026-2607.23913-gots-greedy-orthogonal-token-selection-for-high-resolution-vision-langua.md)**  
   実装：[✓](https://github.com/newLLing/GOTS) ・ リポジトリ内被引用：0  
   高解像度VLMの数千視覚トークンに対し、既選択集合が張る部分空間への直交残差エネルギー最大のトークンをQRCPで貪欲選抜する訓練不要・クエリ非依存手法GOTSを提案し、5%保持でMMTok比最大+11.7 ppの精度維持とプリフィル6.87倍・TTFT 31.9%短縮を実現した。
+
+- **2026-07 · [Every Time I Hire a Linguist, Inference Costs Go Down: On Linguistic Rules as Effective Prompt Compressors](2026-2607.25335-every-time-i-hire-a-linguist-inference-costs-go-down-on-linguistic-rules.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  トークン採点にLMの順伝播を使う代わりに、語彙・統語・意味・談話の言語規則だけの圧縮器を進化探索で自動発見し、配備時はCPU処理だけでプロンプトを圧縮して推論費用を下げる研究。
 
 - **2026-07 · [Deputy: Accelerating Large Language Model Inference with Dynamic Low-Rank Substitution](2026-475f29630847-deputy-accelerating-large-language-model-inference-with-dynamic-low-rank.md)**  
   実装：[✓](https://github.com/yuhua-zhou/Deputy) ・ リポジトリ内被引用：0  

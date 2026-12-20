@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（863本）
+## 自動生成の論文一覧（854本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -47,10 +47,6 @@
 - **2026-06 · [End-to-End Context Compression at Scale](2026-2606.09659-end-to-end-context-compression-at-scale.md)**  
   実装：[✓](https://github.com/LeonLixyz/LCLM) ・ リポジトリ内被引用：5  
   LCLM（Latent Context Language モデル）は、長いテキストを先に小型encoderで短い連続ベクトル列へ変換し、その列を大きいdecoderへ渡すコンテキスト圧縮方式である。
-
-- **2026-07 · [LightRot: A Light-Weighted Rotation Scheme and Architecture for Accurate Low-Bit Large Language Model Inference](2026-2607.27704-lightrot-a-light-weighted-rotation-scheme-and-architecture-for-accurate-.md)**  
-  実装：✓ ・ リポジトリ内被引用：4  
-  低ビットLLM推論では重みだけでなく、推論時に生成される入力活性（IA）とKVキャッシュを4ビットへ量子化したい。
 
 - **2026-05 · [Language Modeling with Hyperspherical Flows](2026-2605.11125-language-modeling-with-hyperspherical-flows.md)**  
   実装：[✓](https://github.com/jdeschena/s-flm) ・ リポジトリ内被引用：4  
@@ -123,10 +119,6 @@
 - **2026-08 · [Structured Memory for Edge Language Models: Persistent Context and Corpus Retrieval via O(1) SSM State Injection](2026-2608.02560-structured-memory-for-edge-language-models-persistent-context-and-corpus.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
   文書を隠れ状態として事前に保存し質問時に初期状態へ注入することで、検索付き生成の入力処理を約27秒から6ミリ秒未満へ短縮し、質問応答の品質が文脈内検索とほぼ一致することを示した。
-
-- **2026-08 · [OpRAG: A Resource-Deterministic Runtime for GPU-Backed Multi-Stage RAG Workflows](2026-2608.08340-oprag-resource-deterministic-rag-runtime.md)**  
-  実装：✓ ・ リポジトリ内被引用：2  
-  RAG各段階を資源・通信付き演算子へ変換し、ゼロコピー通信とCPU/GPU重畳で復号外のオーケストレーション律速を削減する。
 
 - **2026-08 · [Maia 200: A Software Defined Dataflow System for Large-scale AI Acceleration](2026-2608.24664-maia-200-a-software-defined-dataflow-system-for-large-scale-ai-accelerat.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
@@ -232,10 +224,6 @@
   実装：✓ ・ リポジトリ内被引用：2  
   LOOKATは、自己回帰Transformerの注意得点計算を、ベクトル検索における内積類似度検索として扱い、キーを圧縮したまま注意得点を計算する方式である。GPT-2の第1注意層で、64次元のキーを2個の1バイト符号へ圧縮すると、キー表現は128バイトから2バイトへ減り、キー単体の表現上の圧縮率は64倍となる。
 
-- **2026-11 · [The Sparsity Whisperer](2026-2608.06630-the-sparsity-whisperer.md)**  
-  実装：[✓](https://github.com/Shavit-Lab/Whisper) ・ リポジトリ内被引用：1  
-  枝刈りで守るべきものを活性値の大きさから入力対の出力差へ広げ、層単位・ニューロン単位・二階再構成の三方式で、高いスパース率ほどスパースジーピーティーやワンダに対する改善が広がることを示す。
-
 - **2026-11 · [Shallow Encoding Emits Deep Memories](2026-2611.06084-shallow-encoding-emits-deep-memories.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   ハイブリッドモデルの「深い記憶の書き込みは浅い層から出せる」「再帰状態はシンク＋低ランク」という二性質を使い、プリフィルの層数を最大63%まで削り再帰状態を2.0〜3.9倍小さくして、公式試験ほぼ無損失のままスループットを1.2〜1.4倍にするサービング手法SEED。
@@ -255,10 +243,6 @@
 - **2026-09 · [SMat-Attention: Structured Long-Context Sequence Modeling](2026-2609.36062-smat-attention-structured-long-context-sequence-modeling.md)**  
   実装：[✓](https://anonymous.4open.science/r/smat_attention/README.md) ・ リポジトリ内被引用：1  
   SMat-注意機構は、過去へのアクセスを「任意の過去トークン」か「全履歴を一つに要約」かの二択とせず、選択できる過去トークン集合の組合せ的な豊かさをVC次元dで制御する。実験では、Mamba-2やGated DeltaNetに学習可能なプロフィールと4つの要約読出しを追加し、複数キー検索で精度を改善した。
-
-- **2026-08 · [When Entropy Is Not Enough: Reclaiming Lost Semantics in LLM Output Length Prediction](2026-2608.15592-when-entropy-is-not-enough-reclaiming-lost-semantics-in-llm-output-lengt.md)**  
-  実装：✓ ・ リポジトリ内被引用：1  
-  プリフィル中の注意から意味の重みを取り出し位置バイアスを除いた上で、エントロピーによる不確かさの重みと融合して出力長分布を予測し、長さに応じたスケジューリングのパディングと待ちを減らす研究。
 
 - **2026-08 · [TurboBus: Pooling PCIe Bandwidth for LLM Workloads via Scale-Up Fabrics](2026-2fe550669a96-turbobus-pooling-pcie-bandwidth-for-llm-workloads-via-scale-up-fabrics.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -758,10 +742,6 @@
   実装：✓ ・ リポジトリ内被引用：0  
   VoiceMemは、音声対話システムの過去会話記憶を、応答を遅らせずに少数の関連記憶へ絞るための索引・更新・検索方式である。
 
-- **2026-08 · [VLZip: Unified Visual and Textual Compression for Interleaved Long-Context Modeling](2026-2608.08630-vlzip-unified-visual-and-textual-compression-for-interleaved-long-contex.md)**  
-  実装：[✓](https://github.com/ShareLab-SII/VLZip) ・ リポジトリ内被引用：0  
-  画像とテキストの両方をチャンク単位で層別ソフトプレフィックスへ蒸留し全デコーダ層へ注入することで系列を25分の1級に縮め、学習120K・推論280K超を可能にする視覚言語モデルの統合圧縮方式。
-
 - **2026-08 · [The Parser Already Knows: Lightweight Bias Correction in Constrained Decoding](2026-2608.10137-the-parser-already-knows-lightweight-bias-correction-in-constrained-deco.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   文法マスクが壊す分布のずれを、パーサ状態・レクサ状態・候補トークンから学習した軽量補正で戻し、ビットベクトル文法でマスク比最大113倍のKL改善をマスク並みの速さで得る研究。
@@ -797,10 +777,6 @@
 - **2026-08 · [Is Discrete Difficulty Sufficient? Leveraging Continuous Difficulty for Efficient Self-Consistency in LLMs](2026-2608.24590-is-discrete-difficulty-sufficient-leveraging-continuous-difficulty-for-e.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   出力エントロピーを最終トークン埋め込みから予測する線形プローブで問題の難しさを連続信号として推定し、自己整合性のサンプリング本数を問題ごとに比例配分することで、正解率をほぼ保ったままトークン消費を最大76.7パーセント削減した効率的なテスト時計算配分の研究。
-
-- **2026-08 · [F-WANDA: Fisher-Reweighted Post-Training Pruning for Sustainable Deployment of Large Language Models](2026-2608.00481-f-wanda-fisher-reweighted-post-training-pruning-for-sustainable-deployme.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  Wandaの行一様な枝刈り予算を、逆伝播1回で得た出力ニューロンごとの経験的フィッシャー量に応じて再配分する学習後枝刈り。知識系タスクの精度をWanda比+1.4〜1.6ポイント改善し、枝刈りエネルギーは高品質なSparseGPTの約3分の1に収まる。
 
 - **2026-08 · [CoBa: Cost-Effective Test-Time Scaling via Compute-Balanced Routing](2026-2608.07424-coba-cost-effective-test-time-scaling-via-compute-balanced-routing.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -878,10 +854,6 @@
   実装：✓ ・ リポジトリ内被引用：0  
   ゼロ知識LLM推論検証が「計算努力量」を拘束しない隙を突き、公開モデル構造・パラメータ数とZK証明を完全に維持したまま内部で小型モデルのみを実行できる2種類の無学習ゴースト重み構成（深さ方向Attack A・幅方向Attack B）を提示し、zkGPT上で推論と証明コストの非対称性を実証した。
 
-- **2026-07 · [Gleam: Adaptive Network-Efficient CUDA API Remoting for Cross-Device GPU Sharing over LANs](2026-2607.23115-gleam-adaptive-network-efficient-cuda-api-remoting-for-cross-device-gpu-.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  構内ネットワーク越しのCUDAリモーティングで、重みのハッシュキャッシュ、呼出しの非同期化、競合を予測する割当て、文脈保護を組み合わせ、リモーティング効率1.4から24.2倍とスループット最大1.79倍を達成する。
-
 - **2026-07 · [FlowHN: Adaptive Token Routing for Efficient Parallel Hybrid Networks](2026-9723e70ce878-flowhn-adaptive-token-routing-for-efficient-parallel-hybrid-networks.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   注意分枝と状態空間モデル分枝を並列に置き、トークンをFLOP費用に比例して決定的に振り分けて層ごとに回転させることで、学習型ルーティングのばらつきなしに負荷を均し、32K文脈で比較対象の約3倍のスループットと最高水準のMFUを出すハイブリッドアーキテクチャ。
@@ -889,10 +861,6 @@
 - **2026-07 · [FlashRT: Agent Harness for Guiding Agents to Deploy Real-Time Multimodal Applications](2026-2607.18171-flashrt-agent-harness-for-guiding-agents-to-deploy-real-time-multimodal-.md)**  
   実装：[✓](https://github.com/Infini-AI-Lab/FlashRT) ・ リポジトリ内被引用：0  
   単体モデルのカーネルを高速化するだけでは、どの段階をどのGPUへ配置し、いつ出力を小分けで次段へ渡し、どの段階の永続状態を共有できるかというアプリケーション全体の最適化は解けない。
-
-- **2026-07 · [Every Time I Hire a Linguist, Inference Costs Go Down: On Linguistic Rules as Effective Prompt Compressors](2026-2607.25335-every-time-i-hire-a-linguist-inference-costs-go-down-on-linguistic-rules.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  トークン採点にLMの順伝播を使う代わりに、語彙・統語・意味・談話の言語規則だけの圧縮器を進化探索で自動発見し、配備時はCPU処理だけでプロンプトを圧縮して推論費用を下げる研究。
 
 - **2026-07 · [Efficient Frame Selection for Long Videos at Test Time with Attention-Based MLLM Selectors](2026-2607.15689-efficient-frame-selection-for-long-videos-at-test-time-with-attention-ba.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -913,10 +881,6 @@
 - **2026-07 · [CLARO: Controlled Attribute-Driven Reasoning Optimization for Efficient Chain-of-Thought](2026-682e6def443e-claro-controlled-attribute-driven-reasoning-optimization-for-efficient-c.md)**  
   実装：[✓](https://github.com/odedsc/CLARO) ・ リポジトリ内被引用：0  
   思考連鎖の長さではなく、読みやすさ・数式密度・統語圧縮・低冗長さという言語構造の属性を正解条件付きの報酬で強化学習し、トークン予算内での精度を最大で相対63.6%改善する効率的推論方式CLAROと、その即効版である属性誘導プロンプト。
-
-- **2026-07 · [ChronoStitch: Training-Free Composition of Visual KV Memories for Long-Horizon Temporal Reasoning](2026-2607.19547-chronostitch-training-free-composition-of-visual-kv-memories-for-long-ho.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  独立に保存した視覚KVキャッシュを、3軸の回転位置への再基底化とずれの大きいトークンの選択的再計算で学習なしに合成し、時間推論の精度を素朴な連結より改善しつつ、共同プリフィルより3.3倍速く質問へ答える方法。
 
 - **2026-07 · [Auto: The AGI Compiler](2026-2607.04542-auto-the-agi-compiler.md)**  
   実装：[✓](https://github.com/RightNow-AI/auto) ・ リポジトリ内被引用：0  

@@ -16,7 +16,7 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 方向は異なるが、いずれも**KV cacheがdecode時のmemory容量やmemory bandwidthのボトルネックになることを直接緩和する**研究として扱う。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（858本）
+## 自動生成の論文一覧（859本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/07-kv-cache-optimization-compression/)
 
@@ -2246,6 +2246,10 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 - **2026-07 · [DepthWeave-KV: Token-Adaptive Cross-Layer Residual Factorization for Long-Context KV Cache Compression](2026-2607.06523-depthweave-kv-token-adaptive-cross-layer-residual-factorization-for-long.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   DepthWeave-KVは、長文脈TransformerのKVキャッシュを、隣接する層間の冗長性とトークンごとの重要度の違いを同時に利用して圧縮する手法である。
+
+- **2026-07 · [ChronoStitch: Training-Free Composition of Visual KV Memories for Long-Horizon Temporal Reasoning](2026-2607.19547-chronostitch-training-free-composition-of-visual-kv-memories-for-long-ho.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  独立に保存した視覚KVキャッシュを、3軸の回転位置への再基底化とずれの大きいトークンの選択的再計算で学習なしに合成し、時間推論の精度を素朴な連結より改善しつつ、共同プリフィルより3.3倍速く質問へ答える方法。
 
 - **2026-07 · [Anchoring the Cache: Mitigating Contextual Hallucination in KV-Compressed Long-Context Summarization](2026-07a1c74f044c-anchoring-the-cache-mitigating-contextual-hallucination-in-kv-compressed.md)**  
   実装：[✓](https://github.com/FYYFU/HeadKV) ・ リポジトリ内被引用：0  

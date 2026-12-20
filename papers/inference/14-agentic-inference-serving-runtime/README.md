@@ -24,7 +24,7 @@
 - [10-kv-cache-offload-recomputation](../10-kv-cache-offload-recomputation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（159本）
+## 自動生成の論文一覧（160本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/14-agentic-inference-serving-runtime/)
 
@@ -132,6 +132,10 @@
 - **2026-09 · [CliffCompaction: Cost-Efficient Compaction for Long-Horizon Coding Agents](2026-2609.26779-cliffcompaction-cost-efficient-compaction-for-long-horizon-coding-agents.md)**  
   実装：[✓](https://github.com/nguyenvuthientrang/cliffcompaction) ・ リポジトリ内被引用：2  
   上限予算まで履歴を自然成長させてKVキャッシュを再利用した上で、言い換えなしの切り詰めと前回圧縮結果の完全破棄により文脈ドリフトを防ぐエージェント向け文脈圧縮CliffCompactionを提案し、費用半減・自ホストvLLM最大2.62倍高速化・KernelBench 3.58倍を達成した。
+
+- **2026-08 · [OpRAG: A Resource-Deterministic Runtime for GPU-Backed Multi-Stage RAG Workflows](2026-2608.08340-oprag-resource-deterministic-rag-runtime.md)**  
+  実装：✓ ・ リポジトリ内被引用：2  
+  RAG各段階を資源・通信付き演算子へ変換し、ゼロコピー通信とCPU/GPU重畳で復号外のオーケストレーション律速を削減する。
 
 - **2026-05 · [Parallel Context Compaction for Long-Horizon LLM Agent Serving](2026-2605.23296-parallel-context-compaction-for-long-horizon-llm-agent-serving.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
