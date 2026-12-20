@@ -3,7 +3,7 @@
 スマートフォン、個人PC、edge deviceなど、**VRAM・RAM・memory bandwidth・電力に厳しい制約がある環境でLLMを実行する**ためのsystem研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（215本）
+## 自動生成の論文一覧（216本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/08-edge-on-device-llm-systems/)
 
@@ -153,6 +153,10 @@
   応答間の意味的一致を教師信号にし、デバイス側モデルのプリフィル隠れ状態を再利用する軽量予測器とクラスタ別ベイズ最適化閾値で、3層協調推論のルーティングを適応化した研究。
 
 ### 直近12か月・未被引用（2026-01〜2026-12）
+
+- **2026-12 · [Resource-Constrained LLM Inference in Edge Computing Systems with Provable Guarantees](2026-2612.23325-resource-constrained-llm-inference-in-edge-computing-systems-with-provab.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  エッジLLM推論の資源予算制約下で、未知コストのオンライン線形回帰と2セグメント類似度キャッシュをLyapunov drift-plus-penaltyに統合し、理論的な予算満足・最適性保証付きで固定レート比較対象比最大約7pt（相対23%）の精度改善を達成した。
 
 - **2026-12 · [Optimizing LLM Inference on Heterogeneous Edge SoCs with Operator-Level Controls](2026-2612.05714-optimizing-llm-inference-on-heterogeneous-edge-socs-with-operator-level-.md)**  
   実装：[✓](https://anonymous.4open.science/r/llamacppAEE3/) ・ リポジトリ内被引用：0  

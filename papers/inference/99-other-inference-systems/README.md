@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（840本）
+## 自動生成の論文一覧（841本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -529,6 +529,10 @@
 - **2026-12 · [MLP Cache: A Post-Hoc Memory-Compute Trade-off for Transformer Inference](2026-2612.02874-mlp-cache-a-post-hoc-memory-compute-trade-off-for-transformer-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   凍結したMLPの繰り返し現れる入力領域を小さな局所予測器として事後に保存する近似キャッシュを提案し、グラフスペクトル座標による領域階層と木の動的計画法による予算配分で、Qwen3.5-9BのMLP呼び出しの24から28パーセントを置換してバッチ1デコードで最大1.38倍を実測し、利得が成り立つ条件をヒット率と固定費の損益規則として定量化した。
+
+- **2026-12 · [Learned Rotations for Low-Bandwidth Pipeline-Parallel GRPO](2026-2612.25732-learned-rotations-for-low-bandwidth-pipeline-parallel-grpo.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  低帯域パイプライン並列GRPOで、エネルギー集中辞書学習と次トークンKL精緻化の2段階で学んだ直交回転基底をハイブリッド活性値圧縮へ適用し、11.46倍圧縮でも有効報酬グループを9倍に回復してMATH-500精度62.4%（非圧縮63.0%）と2.81倍の高速化を達成する。
 
 - **2026-12 · [EVidRL: Efficient Long-Video Reinforcement Learning through Cross-Stage Execution Orchestration](2026-2612.29397-evidrl-efficient-long-video-reinforcement-learning-through-cross-stage-e.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -1589,11 +1593,11 @@
 ### 2年前（2025-01〜2025-12）
 
 - **2025-08 · [Dream 7B: Diffusion Large Language Models](2025-2508.15487-dream-7b-diffusion-large-language-models.md)**  
-  実装：[✓](https://github.com/DreamLM/Dream) ・ リポジトリ内被引用：182  
+  実装：[✓](https://github.com/DreamLM/Dream) ・ リポジトリ内被引用：183  
   自己回帰モデルから初期化した70億拡散言語モデルで、系列全体の反復復元により計画課題と任意順生成を強化し、推論反復数で品質と速度を調整する。
 
 - **2025-03 · [Block Diffusion: Interpolating Between Autoregressive and Diffusion Language Models](2025-2503.09573-block-diffusion-interpolating-between-autoregressive-and-diffusion-langu.md)**  
-  実装：[✓](https://github.com/kuleshov-group/bd3lms) ・ リポジトリ内被引用：150  
+  実装：[✓](https://github.com/kuleshov-group/bd3lms) ・ リポジトリ内被引用：151  
   マスク率をデータに応じて区間制限する学習方式と、清浄系列・雑音系列を特殊注意で同時処理する実装を導入した。
 
 - **2025-03 · [L1: Controlling How Long A Reasoning Model Thinks With Reinforcement Learning](2025-2503.04697-l1-controlling-how-long-a-reasoning-model-thinks-with-reinforcement-lear.md)**  
@@ -1601,7 +1605,7 @@
   長い思考は難問での正答率を上げ得るが、単純な問題に数千トークンを費やすと不要な逐次生成が増える。著者が提案する長さ制御方策最適化（Length Controlled Policy Optimization、LCPO）には二種類ある。指定長との平均偏差は数学課題で約3%である。
 
 - **2025-09 · [Fast-dLLM v2: Efficient Block-Diffusion LLM](2025-2509.26328-fast-dllm-v2-block-diffusion-hierarchical-cache.md)**  
-  実装：[✓](https://github.com/NVlabs/Fast-dLLM/tree/main/v2) ・ リポジトリ内被引用：66  
+  実装：[✓](https://github.com/NVlabs/Fast-dLLM/tree/main/v2) ・ リポジトリ内被引用：67  
   自己回帰モデルをブロック拡散へ少量追加学習し、ブロック間KVキャッシュとブロック内DualCache、信頼度並列復号を階層化して品質を保ちながら生成を高速化する。
 
 - **2025-01 · [Titans: Learning to Memorize at Test Time](2025-2501.00663-titans-learning-to-memorize-at-test-time.md)**  
@@ -1840,6 +1844,10 @@
   実装：[✓](https://github.com/BICLab/SpikingBrain-7B) ・ リポジトリ内被引用：2  
   SpikingBrainは、標準Transformerの長文脈計算・KVキャッシュ負荷と、非NVIDIA GPUでの大規模学習の難しさを同時に扱う研究である。成果は一つの高速注意機構カーネルにとどまらない。
 
+- **2025-09 · [PipelineRL: Faster On-policy Reinforcement Learning for Long Sequence Generation](2025-2509.19128-pipelinerl-faster-on-policy-reinforcement-learning-for-long-sequence-gen.md)**  
+  実装：[✓](https://github.com/ServiceNow/pipelinerl) ・ リポジトリ内被引用：2  
+  PipelineRLは、大規模言語モデルの長文推論を強化学習で訓練するときに、系列生成器と訓練器の並行実行および生成途中の重み更新（in-flight 重み update）を組み合わせるシステムである。
+
 - **2025-09 · [AttnComp: Attention-Guided Adaptive Context Compression for Retrieval-Augmented Generation](2025-2509.17486-attncomp-attention-guided-adaptive-context-compression-for-retrieval-aug.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
   中間層の注意で文書の関連度を測り、累積注意が閾値へ達するまでだけ文書を残す適応型圧縮で、検索拡張生成の正解率を無圧縮より上げながら入力を17倍に圧縮し遅延を半分にする方式。
@@ -1988,10 +1996,6 @@
   実装：✓ ・ リポジトリ内被引用：1  
   複数の小さいモデルの出力同士の意味的な一致を振り分け信号にし、学習なし・ブラックボックス対応のまま、大きいモデルの計算量の40パーセントで同等以上の品質と最大61パーセントの遅延削減を達成する自由生成向けカスケード。
 
-- **2025-09 · [PipelineRL: Faster On-policy Reinforcement Learning for Long Sequence Generation](2025-2509.19128-pipelinerl-faster-on-policy-reinforcement-learning-for-long-sequence-gen.md)**  
-  実装：[✓](https://github.com/ServiceNow/pipelinerl) ・ リポジトリ内被引用：1  
-  PipelineRLは、大規模言語モデルの長文推論を強化学習で訓練するときに、系列生成器と訓練器の並行実行および生成途中の重み更新（in-flight 重み update）を組み合わせるシステムである。
-
 - **2025-09 · [Effective Model Pruning: Measuring the Redundancy of Model Components](2025-2509.25606-effective-model-pruning-measuring-the-redundancy-of-model-components.md)**  
   実装：[✓](https://github.com/noMushroomw/Effective-model-pruning) ・ リポジトリ内被引用：1  
   ニューラルネットワークの枝刈りでは、重要度の低い重みや注意ヘッドを削除するためにMagnitude、Wanda、勾配感度などのスコアを用いる。例えばLLMで全層一律50%の非構造化枝刈りを指定すると、スコアの分布が集中している層と均一な層へ同じ予算を押し付ける。
@@ -2007,6 +2011,10 @@
 - **2025-08 · [Not All Errors Are Created Equal: ASCoT Addresses Late-Stage Fragility in Efficient LLM Reasoning](2025-2508.05282-not-all-errors-are-created-equal-ascot-addresses-late-stage-fragility-in.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   誤り注入の実験で終盤の段の誤りほど最終答えを壊すことを示し、意味の薄いトークンの間引きと、位置で重み付けした危険度が高い段だけの二経路修正を組み合わせ、八十億規模モデルで生成トークンを約二割減らしつつ正解率の低下を一・一ポイントに抑えたと報告した。
+
+- **2025-08 · [Hardwired-Neurons Language Processing Units as General-Purpose Cognitive Substrates](2025-2508.16151-hardwired-neurons-language-processing-units-as-general-purpose-cognitive.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  LLMの重みを金属配線の形状として回路へ埋め込み、メモリアクセスを消すことで桁違いのスループットとエネルギー効率を狙う言語処理ユニットと、その製造を成立させる配線埋め込み方法の提案。
 
 - **2025-08 · [GPT-OSS-20B: A Comprehensive Deployment-Centric Analysis of OpenAI's Open-Weight Mixture of Experts Model](2025-2508.16700-gpt-oss-20b-a-comprehensive-deployment-centric-analysis-of-openai-s-open.md)**  
   実装：[✓](https://github.com/deepdik/GPT-OSS-20B-analysis) ・ リポジトリ内被引用：1  
@@ -2371,10 +2379,6 @@
 - **2025-08 · [TOAST: Fast and scalable auto-partitioning based on principled static analysis](2025-2508.15010-toast-fast-and-scalable-auto-partitioning-based-on-principled-static-ana.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   探索の前に静的解析で同一に分割すべき次元と分割の競合を特定し、その結果だけをモンテカルロ木探索のアクションと状態にする自動分割器。伝播の事前計算と競合の互換集合による選択肢の削減で、専門家の手作業や既存の自動分割器より速いステップ時間を、メモリ不足なしに全自動で得る。
-
-- **2025-08 · [Hardwired-Neurons Language Processing Units as General-Purpose Cognitive Substrates](2025-2508.16151-hardwired-neurons-language-processing-units-as-general-purpose-cognitive.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  LLMの重みを金属配線の形状として回路へ埋め込み、メモリアクセスを消すことで桁違いのスループットとエネルギー効率を狙う言語処理ユニットと、その製造を成立させる配線埋め込み方法の提案。
 
 - **2025-08 · [FlowLoader: an efficient large language model loader via parallel transmissions and local multi-tier caching](2025-5c3e01573991-flowloader-an-efficient-large-language-model-loader-via-parallel-transmi.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -3353,7 +3357,7 @@
 ### 8年前（2019-01〜2019-12）
 
 - **2019-09 · [Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism](2019-1909.08053-megatron-lm-training-multi-billion-parameter-language-models-using-model.md)**  
-  実装：[✓](https://github.com/NVIDIA/Megatron-LM) ・ リポジトリ内被引用：449  
+  実装：[✓](https://github.com/NVIDIA/Megatron-LM) ・ リポジトリ内被引用：450  
   この論文の対象は、巨大な言語モデルの学習時に、モデル重み・勾配・最適化器状態が単一GPUのメモリに収まらない問題である。従来のモデル全体を別の言語や専用コンパイラで書き直す方法とは異なり、PyTorchの既存Transformer実装へ少数の集約通信を挿入する設計である。
 
 - **2019-04 · [Mask-Predict: Parallel Decoding of Conditional Masked Language Models](2019-1904.09324-mask-predict-parallel-decoding-of-conditional-masked-language-models.md)**  

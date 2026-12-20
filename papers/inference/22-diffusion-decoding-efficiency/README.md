@@ -29,7 +29,7 @@ Include inference-time methods whose primary mechanism schedules, selects, branc
 この系統は複数論文からなる明確な近傍クラスタとしてDiscoveryの昇格ゲートを通過した。単一論文だけを理由に細分化せず、上記の分類境界を維持する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（64本）
+## 自動生成の論文一覧（65本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/22-diffusion-decoding-efficiency/)
 
@@ -123,6 +123,10 @@ Include inference-time methods whose primary mechanism schedules, selects, branc
 - **2026-12 · [Rider: Effective Acceleration of Rollback-Capable Diffusion Language Models](2026-2612.07680-rider-effective-acceleration-of-rollback-capable-diffusion-language-mode.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   予測が連続一致した位置のKVを再利用し、確信度の低下が大きい候補だけをロールバックすることで、ロールバック可能な拡散言語モデルの再計算と無駄なステップを同時に削り、最大7.50倍に高速化した。
+
+- **2026-12 · [Fast Block Diffusion Training via Multi-Mask Context Sharing](2026-2612.26899-fast-block-diffusion-training-via-multi-mask-context-sharing.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  ブロック拡散言語モデルの学習で、同一クリーン文脈をK通りの相補マスク系列へスパース注意で共有するMulti-Mask 学習（MMT）により計算稼働率を50%からK/(1+K)へ上げ、1028M事前学習で最大1.75倍高速化とNELBO改善を両立する。
 
 - **2026-12 · [DSparse: A Block Diffusion Drafter with Block-Shared Sparse Attention](2026-2612.19852-dsparse-a-block-diffusion-drafter-with-block-shared-sparse-attention.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

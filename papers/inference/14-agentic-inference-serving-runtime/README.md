@@ -24,7 +24,7 @@
 - [10-kv-cache-offload-recomputation](../10-kv-cache-offload-recomputation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（162本）
+## 自動生成の論文一覧（164本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/14-agentic-inference-serving-runtime/)
 
@@ -262,6 +262,14 @@
 - **2026-12 · [SpecSched: A Coordinated Speculative Decoding Control Plane for Multi-Agent Workflows on Edge GPUs](2026-2612.19820-specsched-a-coordinated-speculative-decoding-control-plane-for-multi-age.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   投機的デコードの検証予算を、候補1件がワークフロー完了時間へ与える限界便益で配分し、クリティカルパス確率の推定と目的関数の重み付けにより完了時間・優先度・公平性を単一の貪欲配分器で扱う制御プレーンSpecSchedを提案した。
+
+- **2026-12 · [Resource-Compatible Elision of Speculative Value Construction for Semantic JSON Decoding](2026-2612.26115-resource-compatible-elision-of-speculative-value-construction-for-semant.md)**  
+  実装：[✓](https://github.com/research-repo-bai/semantic-json-elision) ・ リポジトリ内被引用：0  
+  意味的JSON制約デコードの候補トークン検査で「値完了・イベント発火なし」を証明しつつメモリ制限挙動を保存して一時的な値構築とundo記録を省略し、再生2.34〜3.76倍・3Bモデル実生成1.16〜1.32倍高速化した。
+
+- **2026-12 · [REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling](2026-2612.27713-reinforce-k-stable-asynchronous-rl-with-kl-regularized-importance-sampli.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  非同期LLM強化学習で、クリップなし重要度サンプリングにロールアウト方策との逆KL罰則項を1項加えるだけでカーネル移植なしに重み lagとカーネル mismatch双方の分散爆発を抑え、35B MoEエージェントで最良精度・推論課題でTII並みの安定学習を実現する。
 
 - **2026-12 · [RedRSI-Serve: A Trustworthy, High-Efficiency, and Self-Evolving Multi-Agent RSI System for Production LLM Serving](2026-2612.18163-redrsi-serve-a-trustworthy-high-efficiency-and-self-evolving-multi-agent.md)**  
   実装：[✓](https://github.com/redai-studio/RedRSI-Serve) ・ リポジトリ内被引用：0  

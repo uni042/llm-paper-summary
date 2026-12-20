@@ -25,7 +25,7 @@
 - [08-edge-on-device-llm-systems](../08-edge-on-device-llm-systems/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（475本）
+## 自動生成の論文一覧（481本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/16-weight-quantization-compression/)
 
@@ -396,6 +396,10 @@
 
 ### 直近12か月・未被引用（2026-01〜2026-12）
 
+- **2026-12 · [What to Measure When Allocating Precision in MoE Models](2026-2612.20436-what-to-measure-when-allocating-precision-in-moe-models.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  MoE混合精度量子化で通常ルーティング下の単一歪み和が破綻する原因を「ルーティング残差の重複計上による93.7〜99.7%相殺」と解明し、固定ルート歪みHの射影Fisher最小化＋予算保存ビット移動精錬で平均2ビット・精度低下3pt未満とH100 2.47倍スループットを達成した。
+
 - **2026-12 · [The Calibration Forward Is Part of the Artifact: Build Nondeterminism and Calibration-Execution Sensitivity in Weight-Only LLM Quantization](2026-2612.26652-the-calibration-forward-is-part-of-the-artifact-build-nondeterminism-and.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   可変長キャリブレーション時の cuDNN SDPA 非決定性が GPTQ 量子化重みの 221/224 テンソルを分岐させ PPL 盲点下で 130K 長文脈正答率を 0.20〜0.80 へ大きく揺らすことを診断し、Flash 決定論化とバックエンド記述必須プロトコルおよび役割別 RRF-GPTQ を提示した。
@@ -404,9 +408,17 @@
   実装：✓ ・ リポジトリ内被引用：0  
   大規模言語モデルの推論コストを下げる学習後量子化では、重みだけでなく活性値も低ビット化すると行列積を低ビット整数演算で実行でき、入力処理（プリフィル）の高速化まで得られる。
 
+- **2026-12 · [SALTQ: Saliency-Allocated Low-Bit Trainability for Quantized LLM Fine-Tuning](2026-2612.24385-saltq-saliency-allocated-low-bit-trainability-for-quantized-llm-fine-tun.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  均一INT2/INT3チェックポイントを直接学習するため、活性値エネルギー上位の顕著列だけを配備ビット幅で完全学習し他グループは低コストなゼロ点のみ更新、さらに区間共有置換AutoSegmentを併用してQLoRA並みの時間でINT2比較対象すべてを上回った。
+
 - **2026-12 · [Round the Sink, Not the Basis: Learned Sink Rounding for Low-Bit LLM Quantization](2026-2612.21533-round-the-sink-not-the-basis-learned-sink-rounding-for-low-bit-llm-quant.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   重み・活性値・KVキャッシュをまとめて低ビット化する学習後量子化では、外れ値を分散させる回転が要になる。固定回転のモデルと学習型回転のモデルの間で、量子化する部分集合だけを入れ替える介入を行うと、注意入力のうち位置0、すなわち注意シンクのトークンだけを学習側の座標で量子化することで、固定回転と学習型回転のパープレキシティ差の90%から94%が回復した。
+
+- **2026-12 · [Residual Geometry as a Diagnostic for Hidden Failure Modes in Fast Language Model Compression](2026-2612.23595-residual-geometry-as-a-diagnostic-for-hidden-failure-modes-in-fast-langu.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  4ビット量子化LLMの各層更新を教師固定ドリフトと残差に分解する診断法により、Llama-3.1-8B NF4（第29層）でトークン整合した残差構造が出力KLと下流選択分布を左右することを示し、低周波モードが補正利得の29.5%を回収できると報告した。
 
 - **2026-12 · [Page Parcels: Reducing Memory Storage and Traffic Requirements for Lossless LLM Inference](2026-2612.21497-page-parcels-reducing-memory-storage-and-traffic-requirements-for-lossle.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -415,6 +427,14 @@
 - **2026-12 · [Fixing the Errors That Flip Answers: Output-Weighted Low-Rank Correction for Quantized Vision-Language Models](2026-2612.20204-fixing-the-errors-that-flip-answers-output-weighted-low-rank-correction-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   低ビット量子化したモデルには、量子化で生じた重みの残差に対する低ランク補正を後付けでき、限られた追加保存量で精度の一部を取り戻せる。
+
+- **2026-12 · [Fisher-Hessian Based Mixed-Format Quantization](2026-2612.20546-fisher-hessian-based-mixed-format-quantization.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  INT4とFP4の相補性を活かすため、パラメータ間依存（Hessian）と損失感度（Fisher対角）を統合したチャネル単位の重要度指標でフォーマットを適応選択するFH-MFQを提案し、RTN/GPTQ/QuaRotおよびNVFP4/MXFP4で一貫してPPLとMMLUを改善した。
+
+- **2026-12 · [Digit-Budget Quantization: Cheap Weights for Hardwired Language Models](2026-2612.20748-digit-budget-quantization-cheap-weights-for-hardwired-language-models.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  重みを論理回路へ固定する推論チップ向けに、CSD非ゼロ桁数（加算器数）ペナルティ付き丸めをGPTQ誤差補償へ組み込んだDBQを提案し、45nm論理合成でコスト妥当性（R^2=0.994）と同一コスト下のINT4優位を実証した。
 
 - **2026-12 · [AdaWhiten: Adaptive Factor Selection for Low-Rank MoE Compression](2026-2612.28368-adawhiten-adaptive-factor-selection-for-low-rank-moe-compression.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -1732,6 +1752,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   損失の曲率を表すヘッセ行列で量子化誤差の重要度を測り、ブロック単位に反復量子化しながら残りの重みを更新する学習後量子化。コードブック表現で、比較方式が4ビットを要する精度をより少ないビットで狙う。
 
+- **2024-04 · [What Happens When Small Is Made Smaller? Exploring the Impact of Compression on Small Data Pretrained Language Models](2024-2404.04759-what-happens-when-small-is-made-smaller-exploring-the-impact-of-compress.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  1GB未満の低資源コーパスで学習された小型多言語モデルAfriBERTa（111M・126M）に知識蒸留・大きさ枝刈り・量子化（動的量子化とLLM.int8()）を適用し、サイズ削減・推論時間・10言語NERのF1・分布外汎化のトレードオフを実証評価した。
+
 - **2024-04 · [From a Lossless (~1.5:1) Compression Algorithm for Llama2 7B Weights to Variable Precision, Variable Range, Compressed Numeric Data Types for CNNs and LLMs](2024-2404.10896-from-a-lossless-1-5-1-compression-algorithm-for-llama2-7b-weights-to-var.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   Llama2 7Bの重みの指数分布の偏りを利用し、重みをコードと追加データへ分けてコードだけをANSでエントロピー符号化することで、値を変えずに重みを約66%へ圧縮し、約200 LUTのFPGA展開器で毎クロック1要素を供給できる無損失重み圧縮と、そのカスタム数値型への一般化。
@@ -1873,15 +1897,15 @@
 ### 5年前（2022-01〜2022-12）
 
 - **2022-10 · [GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers](2022-2210.17323-gptq.md)**  
-  実装：[✓](https://github.com/IST-DASLab/gptq) ・ リポジトリ内被引用：935  
+  実装：[✓](https://github.com/IST-DASLab/gptq) ・ リポジトリ内被引用：939  
   二次情報に基づく誤差補償をGPU向けに再設計し、175B級LLMを数時間で3〜4bit化して単一A100実行と約3.24倍の生成高速化を実現した基礎的GPTQ研究。
 
 - **2022-11 · [SmoothQuant: Accurate and Efficient Post-Training Quantization for Large Language Models](2022-2211.10438-smoothquant-accurate-and-efficient-post-training-quantization-for-large-language-models.md)**  
-  実装：[✓](https://github.com/mit-han-lab/smoothquant) ・ リポジトリ内被引用：800  
+  実装：[✓](https://github.com/mit-han-lab/smoothquant) ・ リポジトリ内被引用：801  
   活性値全体を単純に8ビットへ写すと、その少数の外れ値が量子化範囲を広げ、通常値へ割り当てられる段階数が減って精度が崩れる。OPT、BLOOM、GLM、MT-NLGなどで8ビット重み・8ビット活性値（W8A8）を実現し、精度低下をほぼ抑えながら最大1.56倍の推論高速化と2倍のメモリ削減を報告し、530Bモデルを単一ノードで提供可能にした。
 
 - **2022-11 · [LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale](2022-2208.07339-llm-int8-8-bit-matrix-multiplication-for-transformers-at-scale.md)**  
-  実装：[✓](https://github.com/TimDettmers/bitsandbytes) ・ リポジトリ内被引用：374  
+  実装：[✓](https://github.com/TimDettmers/bitsandbytes) ・ リポジトリ内被引用：375  
   特徴次元の外れ値を16-bitへ分離し、残る99.9%以上をベクトル単位INT8で計算する。175B級モデルの品質とほぼ半減の重み容量を両立する一方、小さい行列では量子化費用が速度改善を打ち消す。
 
 - **2022-06 · [ZeroQuant: Efficient and Affordable Post-Training Quantization for Large-Scale Transformers](2022-2206.01861-zeroquant-efficient-and-affordable-post-training-quantization-for-large-.md)**  

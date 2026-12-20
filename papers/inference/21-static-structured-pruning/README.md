@@ -28,7 +28,7 @@
 この系統は複数論文からなる明確な近傍クラスタとしてDiscoveryの昇格ゲートを通過した。単一論文だけを理由に細分化せず、上記の分類境界を維持する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（103本）
+## 自動生成の論文一覧（105本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/21-static-structured-pruning/)
 
@@ -49,6 +49,10 @@
   実装：[✓](https://github.com/YiranHuangIrene/VLMCompression) ・ リポジトリ内被引用：1  
   本論文は新しい単一の枝刈りアルゴリズムを提案するというより、何を削るか、何を再学習するか、どれだけのデータを使うかの組合せを、異なる視覚言語モデルで統制して比較する研究である。
 
+- **2026-04 · [SimDiff: Depth Pruning via Similarity and Difference](2026-2604.19520-simdiff-depth-pruning-via-similarity-and-difference.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  SimDiffは、隣接層の隠れ状態について方向の違いと変化の大きさを別々に計算し、重み付きの重要度へ統合する。一次論文は25%剪定したLLaMA2-7Bで元モデルの10課題平均の91.44%を維持し、LLaMA3.1-8Bで12層を削った場合にA40上の生成スループット1.49倍を報告する。
+
 - **2026-03 · [Task-aware Block Pruning with Output Distribution Signals for Large Language Models](2026-7c4a0355f923-task-aware-block-pruning-with-output-distribution-signals-for-large-lang.md)**  
   実装：[✓](https://github.com/Song-haJo/TaBP) ・ リポジトリ内被引用：1  
   各ブロック前後の出力分布の統計的変化を複数選択式質問応答の較正データで集約して重要度を測るブロック枝刈りTaBPを提案し、LLaMA-3-8Bで25%のブロックを削除しても平均正解率60.93%を保ち、感度分析型の比較対象56.6%前後を上回った。
@@ -66,6 +70,14 @@
   本論文は大規模言語モデル（LLM）の構造化枝刈り（structured 枝刈り）で、削除すべきチャネルの選択をより正確にするため、多領域の較正データと反復的な重要度の再計算を組み合わせる。Qwen2.5-32Bを50%構造化枝刈りした6課題ゼロショット評価では、FLAPの平均36.59点に対して提案法は46.65点となる。
 
 ### 直近12か月・未被引用（2026-01〜2026-12）
+
+- **2026-12 · [What Does Layer Pruning Remove? Answer Format and Knowledge in Depth-Pruned Language Models](2026-2612.27951-what-does-layer-pruning-remove-answer-format-and-knowledge-in-depth-prun.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  層枝刈り後のMMLU急落を深さ別・形式別・線形プローブ・ヘッド除去・外部2,000問微調整で切り分け、深さ53〜76%の除去が主に「知識」ではなく「記号回答形式」を壊すだけで81〜88%回復可能であることを実証した。
+
+- **2026-12 · [The Cost of Pruning Looped Language Models](2026-2612.20448-the-cost-of-pruning-looped-language-models.md)**  
+  実装：[✓](https://github.com/wandb/looped_language_models) ・ リポジトリ内被引用：0  
+  ループ型LLM（Ouro/Huginn）でループ削減と層枝刈りを同一計算量削減下に比較し、回復学習なしではループ削減が圧倒的に低損失であること、収束性の有無で枝刈り耐性が決まること、LoopCDは層枝刈り回復に不向きなことを実証。
 
 - **2026-11 · [AutoCompress: Automated Hardware-Guided Model Compression](2026-2611.08290-autocompress-automated-hardware-guided-model-compression.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -150,10 +162,6 @@
 - **2026-05 · [Ghosted Layers: Unconstrained Activation Alignment for Recovering Layer-Pruned LLMs](2026-2605.15491-ghosted-layers-unconstrained-activation-alignment-for-recovering-layer-p.md)**  
   実装：[✓](https://github.com/daniel-eai/ghosted_layers_official_repository) ・ リポジトリ内被引用：0  
   大規模言語モデルの深さ方向の構造的枝刈りは、トランスフォーマーの復号層を丸ごと削除し、特殊な疎行列カーネルを必要とせずにモデルの演算と重みを減らせる。LLaMA-3.1-8Bで32層中7層をLLM-Streamlineにより削除した場合、9課題平均正答率は無補正の42.60%から60.01%へ回復する。
-
-- **2026-04 · [SimDiff: Depth Pruning via Similarity and Difference](2026-2604.19520-simdiff-depth-pruning-via-similarity-and-difference.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  SimDiffは、隣接層の隠れ状態について方向の違いと変化の大きさを別々に計算し、重み付きの重要度へ統合する。一次論文は25%剪定したLLaMA2-7Bで元モデルの10課題平均の91.44%を維持し、LLaMA3.1-8Bで12層を削った場合にA40上の生成スループット1.49倍を報告する。
 
 - **2026-04 · [GRASPrune: Global Gating for Budgeted Structured Pruning of Large Language Models](2026-2604.19398-grasprune-global-gating-for-budgeted-structured-pruning-of-large-languag.md)**  
   実装：[✓](https://github.com/ZiY-Wang/GRASPrune) ・ リポジトリ内被引用：0  
