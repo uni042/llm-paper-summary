@@ -1,0 +1,747 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-7a3757fad81d81dd-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-7a3757fad81d",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "arXiv:2612.22645",
+    "arXiv:2612.23595",
+    "arXiv:2612.25732",
+    "arXiv:2612.26899",
+    "arXiv:2612.27635",
+    "arXiv:2612.27713",
+    "arXiv:2612.28227",
+    "arXiv:2612.28739"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 8,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "1282f2d2b55102edd3cf64e5636053cf16d2b7a9",
+  "raw_search_result_count": 8,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 8,
+  "provider_progress": {
+    "requested_count": 8,
+    "status_counts": {
+      "allowed": 8,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-20T17:55:06.554590+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "arXiv:2612.22645",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.23595",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.25732",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.26899",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.27635",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.27713",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.28227",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.28739",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "Fast Block Diffusion Training via Multi-Mask Context Sharing",
+      "source_url": "https://arxiv.org/abs/2612.26899",
+      "year": 2026,
+      "published": "2026-12-16",
+      "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Block Diffusion Language Models generate multiple blocks of text sequentially, while tokens within each block are denoised in parallel, enabling efficient parallel decoding. However, their training suffers from low computational utilization: each sample is duplicated into a clean context and a masked copy, yet only the masked portion contributes to the training loss, resulting in merely 50% compute utilization. In this paper, we propose Multi-Mask Training (MMT), a simple yet effective training paradigm that significantly improves computational efficiency through context sharing. Our key idea is to generate K different mask patterns for the same clean text and process them together in a single forward pass via a sparse attention mechanism, where each masked segment attends to the shared clean context while remaining isolated from other segments. In pretraining, our proposed approach yields better performance under matched compute, despite being exposed to fewer unique training instances. Under a matched-step protocol, MMT maintains comparable downstream quality while improving training efficiency in AR-to-Diffusion adaptation. This reveals a compelling trade-off between data uniqueness and training efficiency in block diffusion models, demonstrating that the rich training signals from diverse mask samplings can effectively compensate for reduced exposure to unique data.",
+      "identifiers": [
+        "SemanticScholar:c978427ee2ff459826d9b249e0e0c06a9b8ae625"
+      ],
+      "semantic_scholar_id": "c978427ee2ff459826d9b249e0e0c06a9b8ae625",
+      "canonical_id": "arXiv:2612.26899",
+      "arxiv_id": "2612.26899",
+      "doi": "10.18653/2026.emnlp-main.2034",
+      "authors": [
+        "Teng-Yu Pan",
+        "Weilin Zhao",
+        "Yu-Tao Sun",
+        "Yang-Hao Li",
+        "Jian-Yong Wang",
+        "Xu Han"
+      ],
+      "priority": 20,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 10,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 20,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 4,
+        "matched_prestigious_venue": "Empirical Methods in Natural Language Processing"
+      }
+    },
+    {
+      "title": "Selective Partial Sum Reuse for Bit-Sliced Matrix Multiplication",
+      "source_url": "https://arxiv.org/abs/2612.22645",
+      "year": 2026,
+      "published": "2026-12-14",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Bit-slicing for GEMM computation has become a widely adopted technique for accelerating quantized DNNs, replacing costly integer multiplications with lightweight shift-and-add operations and naturally exposing bit-level sparsity. However, bit-level sparsity alone typically eliminates only about half of the additions. Although prior studies have attempted to go beyond this limit through comprehensive reuse of partial sums across all exposed bit-vector patterns, this approach requires costly routing or exponentially growing lookup tables, limiting scalability under practical hardware budgets. To overcome this limitation, we shift from comprehensive reuse to selective reuse, which retains only a compact set of high-contribution recurring patterns, termed hot patterns. We realize this principle through an algorithm-architecture co-design framework consisting of Hot Pattern Encoding (HPE) and Hot Pattern Precompute Caching (HPPC). HPE constructs a budgeted set of hot patterns while accounting for pattern overlap and encodes their dependency-ordered definitions and reuse locations. HPPC consumes this representation to materialize and cache the selected pattern sums on chip and reuse them through lightweight direct lookups on a shared datapath. By decoupling reuse-scope size from pattern-cache capacity, the framework enables fine-grained performance-resource tradeoffs while preserving substantial reuse benefits. Across the evaluated LLM weight GEMMs, HPPC achieves geometric-mean speedups of 1.32$\\times$ and 1.38$\\times$ over state-of-the-art dependency-based and LUT-based accelerators, respectively.",
+      "identifiers": [
+        "SemanticScholar:a8ce1498e42d6e4cd3ad31626515edb30697d9d7"
+      ],
+      "semantic_scholar_id": "a8ce1498e42d6e4cd3ad31626515edb30697d9d7",
+      "canonical_id": "arXiv:2612.22645",
+      "arxiv_id": "2612.22645",
+      "authors": [
+        "Yuta Nagahara",
+        "Takuto Nakamori",
+        "Yuki Ichikawa",
+        "Hikari Otsuka",
+        "Tatsuya Kaneko",
+        "Thiem van Chu",
+        "M. Motomura",
+        "D. Fujiki"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 6,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Residual Geometry as a Diagnostic for Hidden Failure Modes in Fast Language Model Compression",
+      "source_url": "https://arxiv.org/abs/2612.23595",
+      "year": 2026,
+      "published": "2026-12-15",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Low-bit quantization is usually judged by whether the compressed model still works: perplexity, output KL, downstream accuracy, or layer reconstruction error. These metrics are useful, but they can hide which part of the internal computation was preserved. We study 4-bit language-model compression by decomposing each transformer layer update into a teacher-fixed predictable drift and a drift-subtracted residual. On Llama-3.1-8B with NF4 quantization, moving the quantized residual toward the corresponding full-precision teacher residual reduces teacher-to-model output KL, while removing, shuffling, or randomizing the residual sharply worsens it. The same intervention improves teacher-faithful multiple-choice distributions on PIQA and ARC-Easy. Finally, low-frequency modes of a teacher-residual graph recover part of the oracle correction gain, suggesting that residual-update structure is a useful target for future compression methods.",
+      "identifiers": [
+        "SemanticScholar:c1f987c17fe2cd5eff90cd3b6640f76adc2d7a10"
+      ],
+      "semantic_scholar_id": "c1f987c17fe2cd5eff90cd3b6640f76adc2d7a10",
+      "canonical_id": "arXiv:2612.23595",
+      "arxiv_id": "2612.23595",
+      "authors": [
+        "Jun-Sik Yoo"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 5,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Learned Rotations for Low-Bandwidth Pipeline-Parallel GRPO",
+      "source_url": "https://arxiv.org/abs/2612.25732",
+      "year": 2026,
+      "published": "2026-12-16",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Communication-efficient model parallelism is essential for enabling collaborative reinforcement learning (RL) of large language models over low-bandwidth networks. Unlike supervised training, online RL relies on the policy to generate its own training data, making aggressive communication compression particularly challenging. We investigate compression of activations and activation gradients throughout pipeline-parallel group relative policy optimization (GRPO). While hybrid quantization preserves learning at moderate compression ratios, more aggressive compression degrades rollout quality and substantially reduces reward variation. To overcome this limitation, we learn orthogonal coding bases that concentrate activation energy into high-precision coordinates and refine them to preserve next-token predictions. At 11.46x payload compression, our learned basis produces nine times as many informative reward groups as the original basis before the first policy update. In 300-step experiments on Qwen2.5-Math-1.5B with four simulated pipeline stages, our approach achieves 62.4% MATH-500 avg\\@8 accuracy, compared with 21.2% using the original basis and 63.0% with uncompressed GRPO. A packed systems test achieves a 2.81x speedup in rollout generation and training forward and backward passes under emulated 20 Mbit/s links.",
+      "identifiers": [
+        "SemanticScholar:f3ba4f089948bd2e4e4e9c572997e87c382189b4"
+      ],
+      "semantic_scholar_id": "f3ba4f089948bd2e4e4e9c572997e87c382189b4",
+      "canonical_id": "arXiv:2612.25732",
+      "arxiv_id": "2612.25732",
+      "doi": "10.48550/arxiv.2612.25732",
+      "authors": [
+        "Paul Janson",
+        "Eugene Belilovsky"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 4,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Predictable Output Harmonics When Key Quantization Breaks RoPE Shift Invariance",
+      "source_url": "https://arxiv.org/abs/2612.27635",
+      "year": 2026,
+      "published": "2026-12-16",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Rotary position embeddings (RoPE) make attention invariant to global position shifts in exact arithmetic. We show that key quantization can break this invariance in a mathematically predictable manner, producing structured harmonics in language model logits. We derive spectral selection rules governed by quantizer symmetry rather than bit width, enabling predictions of harmonic migration, phase evolution, and selective cancellation. We investigate these predictions across eight language models spanning four model families, 0.6B to 7B parameters, and four input domains. In exploratory six-model experiments, transcribed from stage summaries whose raw curves are still being audited, the first two harmonics follow both predicted migration directions under all 48 experimental conditions, with 97.9% (282/288) agreement across the first six harmonic orders. Controlled interventions demonstrate harmonic controllability and nonlinear generation of higher-order harmonics from fundamental perturbations. We further prove that changing the quantization coordinate frame restores position-shift invariance in exact arithmetic at unchanged cache storage cost, while distinguishing positional stability from prediction fidelity. Our findings establish a mathematical link between quantizer geometry and model output spectra, providing a framework for predicting, controlling, and diagnosing quantization-induced positional errors.",
+      "identifiers": [
+        "SemanticScholar:f8dc270d117a9d90344403b692300d4a13c3ef33"
+      ],
+      "semantic_scholar_id": "f8dc270d117a9d90344403b692300d4a13c3ef33",
+      "canonical_id": "arXiv:2612.27635",
+      "arxiv_id": "2612.27635",
+      "authors": [
+        "Zhen-Yu Feng"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 4,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling",
+      "source_url": "https://arxiv.org/abs/2612.27713",
+      "year": 2026,
+      "published": "2026-12-17",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Asynchronous reinforcement learning (RL) lets a language model keep learning while its rollouts are still being generated, at the price of a mismatch: the rollout engine and the learner assign different probabilities to the same token, because the engine's weights are older (weight lag) and its numerical kernels differ (kernel mismatch). Common corrections such as masks and clipping buy stability by giving up exactness, while trainer-inference invariance (TII) keeps importance sampling (IS) exact by engineering the kernel mismatch away, which is hard even with a coding agent and leaves weight lag untouched. We propose REINFORCE-K, a much simpler method: it keeps unclipped IS and adds one loss term, a forward-KL penalty that keeps the learner close to the probabilities the engine recorded, whichever source the mismatch comes from. The penalty targets what makes IS unstable: we prove that, for bounded ratios, it bounds the variance of the importance weights, while the reward update of each token stays unbiased. On long-horizon tool-calling agents in real software environments, a far harder task than reasoning, REINFORCE-K gives the best held-out result on a 35B mixture-of-experts model, and it keeps a weaker, dense 9B model training where a sample mask collapses. In a controlled comparison on a reasoning task, with no kernel engineering, it trains as stably and as accurately as IS with TII where token caps and masks collapse and a sample mask degrades, and it remains stable at larger policy lags.",
+      "identifiers": [
+        "SemanticScholar:3c786ddecc2aa00d4610aea3a174b8fec39c78c0"
+      ],
+      "semantic_scholar_id": "3c786ddecc2aa00d4610aea3a174b8fec39c78c0",
+      "canonical_id": "arXiv:2612.27713",
+      "arxiv_id": "2612.27713",
+      "authors": [
+        "Jian Hu",
+        "Yi-Fan Zhang",
+        "Bin-Feng Xu",
+        "Hao Zhang",
+        "Ling-Lin Jing",
+        "Shao-Kun Zhang",
+        "Yun-Heng Zou",
+        "Hui-Ying Li",
+        "J. Kautz",
+        "Yi Dong"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 3,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Composable and Exact Context Parallelism for Million-Token LLM Training",
+      "source_url": "https://arxiv.org/abs/2612.28227",
+      "year": 2026,
+      "published": "2026-12-17",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Training large language models on sequences of one million tokens is now routine, but the blocks that process them are not: a single model may alternate between softmax attention, block-sparse attention driven by a learned indexer, linear attention with a chunked delta rule, a vision tower, and lookup tables holding tens of billions of parameters. Context parallelism (CP) is what makes such sequences fit. Different modules, however, require different dependencies and partitioning choices. We focus on the sequence each module's correct computation relies on. We formalize this dependency as a per-module contract, map six classes of model modules onto five CP schemes, and show that every class admits a formulation numerically exact with respect to the whole sequence, while the cost structures differ sharply. Because a real model uses several schemes in one training step, we state seven correctness conditions for composing them, each illustrated by an observed failure. We also address vision towers, which we shard by image, and lookup tables, which we shard by row; exchanging the tokens across each shard boundary keeps every n-gram window identical to the whole-sequence computation. For sparse attention we show how a global-index constraint forces selection into global coordinates, and give a localized formulation whose communication scales with the number of selected tokens, not with sequence length. Across seven models, we tailor the partitioning scheme to each model's structure in order to reach one million tokens: the reported runs select a scheme per module and reach 512K-1024K tokens within 30-60 GB per rank and, at equal sequence length, halves memory and step time relative to a single scheme.",
+      "identifiers": [
+        "SemanticScholar:1c0e40026b452298ec709d2d8a27c0d467c80955"
+      ],
+      "semantic_scholar_id": "1c0e40026b452298ec709d2d8a27c0d467c80955",
+      "canonical_id": "arXiv:2612.28227",
+      "arxiv_id": "2612.28227",
+      "authors": [
+        "Hong-Hao Ma",
+        "Heng-Mao Zhang"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 3,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "FastRebase: Online Low-Rank State Compression for Linear-Attention Decoding",
+      "source_url": "https://arxiv.org/abs/2612.28739",
+      "year": 2026,
+      "published": "2026-12-17",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Linear attention replaces the growing key-value cache of Transformers with a fixed-size recurrent state, but repeatedly accessing this state can still incur substantial memory traffic during batched decoding. Low-rank approximation offers a natural way to reduce this cost. However, maintaining such representations online is challenging due to the cost of repeated singular value decompositions (SVDs). To address this, we introduce FastRebase, which selectively compresses recurrent states into a hybrid low-rank representation throughout inference without online SVDs. Our key insight is that rank allocation and subspace tracking can be decoupled. FastRebase uses decay-aware offline calibration to select heads for compression and determine their ranks. Its hybrid state combines a low-rank history with a residual buffer of recent key-value associations, enabling periodic rebasing that amortizes the cost of subspace updates over multiple decoding steps. At each rebase, FastRebase adapts the subspace to the input sequence using GPU-efficient projections and small-matrix solves. We implement FastRebase with custom Triton kernels and evaluate it on four linear attention models spanning scalar decay, diagonal decay, and delta-rule transitions. FastRebase reduces recurrent-state traffic by 67.1-86.8% while closely matching the dense baselines in zero-shot accuracy, long-context perplexity, and retrieval accuracy. At batch size 128 on an H100 GPU, the traffic reduction translates into 2.42-5.32x speedups for linear-attention recurrence and 1.49-2.39x for end-to-end decoding. These benefits extend to the Qwen3.5-9B hybrid model, where FastRebase accelerates decoding while maintaining near-dense quality.",
+      "identifiers": [
+        "SemanticScholar:7ac3ef603224b55af75b7af170c1ff1dfbcb9c56"
+      ],
+      "semantic_scholar_id": "7ac3ef603224b55af75b7af170c1ff1dfbcb9c56",
+      "canonical_id": "arXiv:2612.28739",
+      "arxiv_id": "2612.28739",
+      "authors": [
+        "Sang-Heon Lee",
+        "Hyuk-Jae Lee"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 3,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2612.26899",
+      "identity_tokens": [
+        "id:DOI:10.18653/2026.emnlp-main.2034",
+        "id:SemanticScholar:c978427ee2ff459826d9b249e0e0c06a9b8ae625",
+        "id:arXiv:2612.26899",
+        "title:fast block diffusion training via multimask context sharing",
+        "url:https://arxiv.org/abs/2612.26899"
+      ],
+      "record": {
+        "title": "Fast Block Diffusion Training via Multi-Mask Context Sharing",
+        "source_url": "https://arxiv.org/abs/2612.26899",
+        "year": 2026,
+        "published": "2026-12-16",
+        "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Block Diffusion Language Models generate multiple blocks of text sequentially, while tokens within each block are denoised in parallel, enabling efficient parallel decoding. However, their training suffers from low computational utilization: each sample is duplicated into a clean context and a masked copy, yet only the masked portion contributes to the training loss, resulting in merely 50% compute utilization. In this paper, we propose Multi-Mask Training (MMT), a simple yet effective training paradigm that significantly improves computational efficiency through context sharing. Our key idea is to generate K different mask patterns for the same clean text and process them together in a single forward pass via a sparse attention mechanism, where each masked segment attends to the shared clean context while remaining isolated from other segments. In pretraining, our proposed approach yields better performance under matched compute, despite being exposed to fewer unique training instances. Under a matched-step protocol, MMT maintains comparable downstream quality while improving training efficiency in AR-to-Diffusion adaptation. This reveals a compelling trade-off between data uniqueness and training efficiency in block diffusion models, demonstrating that the rich training signals from diverse mask samplings can effectively compensate for reduced exposure to unique data.",
+        "identifiers": [
+          "SemanticScholar:c978427ee2ff459826d9b249e0e0c06a9b8ae625"
+        ],
+        "semantic_scholar_id": "c978427ee2ff459826d9b249e0e0c06a9b8ae625",
+        "canonical_id": "arXiv:2612.26899",
+        "arxiv_id": "2612.26899",
+        "doi": "10.18653/2026.emnlp-main.2034",
+        "authors": [
+          "Teng-Yu Pan",
+          "Weilin Zhao",
+          "Yu-Tao Sun",
+          "Yang-Hao Li",
+          "Jian-Yong Wang",
+          "Xu Han"
+        ],
+        "priority": 20,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 10,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 20,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 4,
+          "matched_prestigious_venue": "Empirical Methods in Natural Language Processing"
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.22645",
+      "identity_tokens": [
+        "id:SemanticScholar:a8ce1498e42d6e4cd3ad31626515edb30697d9d7",
+        "id:arXiv:2612.22645",
+        "title:selective partial sum reuse for bitsliced matrix multiplication",
+        "url:https://arxiv.org/abs/2612.22645"
+      ],
+      "record": {
+        "title": "Selective Partial Sum Reuse for Bit-Sliced Matrix Multiplication",
+        "source_url": "https://arxiv.org/abs/2612.22645",
+        "year": 2026,
+        "published": "2026-12-14",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Bit-slicing for GEMM computation has become a widely adopted technique for accelerating quantized DNNs, replacing costly integer multiplications with lightweight shift-and-add operations and naturally exposing bit-level sparsity. However, bit-level sparsity alone typically eliminates only about half of the additions. Although prior studies have attempted to go beyond this limit through comprehensive reuse of partial sums across all exposed bit-vector patterns, this approach requires costly routing or exponentially growing lookup tables, limiting scalability under practical hardware budgets. To overcome this limitation, we shift from comprehensive reuse to selective reuse, which retains only a compact set of high-contribution recurring patterns, termed hot patterns. We realize this principle through an algorithm-architecture co-design framework consisting of Hot Pattern Encoding (HPE) and Hot Pattern Precompute Caching (HPPC). HPE constructs a budgeted set of hot patterns while accounting for pattern overlap and encodes their dependency-ordered definitions and reuse locations. HPPC consumes this representation to materialize and cache the selected pattern sums on chip and reuse them through lightweight direct lookups on a shared datapath. By decoupling reuse-scope size from pattern-cache capacity, the framework enables fine-grained performance-resource tradeoffs while preserving substantial reuse benefits. Across the evaluated LLM weight GEMMs, HPPC achieves geometric-mean speedups of 1.32$\\times$ and 1.38$\\times$ over state-of-the-art dependency-based and LUT-based accelerators, respectively.",
+        "identifiers": [
+          "SemanticScholar:a8ce1498e42d6e4cd3ad31626515edb30697d9d7"
+        ],
+        "semantic_scholar_id": "a8ce1498e42d6e4cd3ad31626515edb30697d9d7",
+        "canonical_id": "arXiv:2612.22645",
+        "arxiv_id": "2612.22645",
+        "authors": [
+          "Yuta Nagahara",
+          "Takuto Nakamori",
+          "Yuki Ichikawa",
+          "Hikari Otsuka",
+          "Tatsuya Kaneko",
+          "Thiem van Chu",
+          "M. Motomura",
+          "D. Fujiki"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 6,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.23595",
+      "identity_tokens": [
+        "id:SemanticScholar:c1f987c17fe2cd5eff90cd3b6640f76adc2d7a10",
+        "id:arXiv:2612.23595",
+        "title:residual geometry as a diagnostic for hidden failure modes in fast language model compression",
+        "url:https://arxiv.org/abs/2612.23595"
+      ],
+      "record": {
+        "title": "Residual Geometry as a Diagnostic for Hidden Failure Modes in Fast Language Model Compression",
+        "source_url": "https://arxiv.org/abs/2612.23595",
+        "year": 2026,
+        "published": "2026-12-15",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Low-bit quantization is usually judged by whether the compressed model still works: perplexity, output KL, downstream accuracy, or layer reconstruction error. These metrics are useful, but they can hide which part of the internal computation was preserved. We study 4-bit language-model compression by decomposing each transformer layer update into a teacher-fixed predictable drift and a drift-subtracted residual. On Llama-3.1-8B with NF4 quantization, moving the quantized residual toward the corresponding full-precision teacher residual reduces teacher-to-model output KL, while removing, shuffling, or randomizing the residual sharply worsens it. The same intervention improves teacher-faithful multiple-choice distributions on PIQA and ARC-Easy. Finally, low-frequency modes of a teacher-residual graph recover part of the oracle correction gain, suggesting that residual-update structure is a useful target for future compression methods.",
+        "identifiers": [
+          "SemanticScholar:c1f987c17fe2cd5eff90cd3b6640f76adc2d7a10"
+        ],
+        "semantic_scholar_id": "c1f987c17fe2cd5eff90cd3b6640f76adc2d7a10",
+        "canonical_id": "arXiv:2612.23595",
+        "arxiv_id": "2612.23595",
+        "authors": [
+          "Jun-Sik Yoo"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 5,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.25732",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2612.25732",
+        "id:SemanticScholar:f3ba4f089948bd2e4e4e9c572997e87c382189b4",
+        "id:arXiv:2612.25732",
+        "title:learned rotations for lowbandwidth pipelineparallel grpo",
+        "url:https://arxiv.org/abs/2612.25732"
+      ],
+      "record": {
+        "title": "Learned Rotations for Low-Bandwidth Pipeline-Parallel GRPO",
+        "source_url": "https://arxiv.org/abs/2612.25732",
+        "year": 2026,
+        "published": "2026-12-16",
+        "venue": "arXiv.org",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Communication-efficient model parallelism is essential for enabling collaborative reinforcement learning (RL) of large language models over low-bandwidth networks. Unlike supervised training, online RL relies on the policy to generate its own training data, making aggressive communication compression particularly challenging. We investigate compression of activations and activation gradients throughout pipeline-parallel group relative policy optimization (GRPO). While hybrid quantization preserves learning at moderate compression ratios, more aggressive compression degrades rollout quality and substantially reduces reward variation. To overcome this limitation, we learn orthogonal coding bases that concentrate activation energy into high-precision coordinates and refine them to preserve next-token predictions. At 11.46x payload compression, our learned basis produces nine times as many informative reward groups as the original basis before the first policy update. In 300-step experiments on Qwen2.5-Math-1.5B with four simulated pipeline stages, our approach achieves 62.4% MATH-500 avg\\@8 accuracy, compared with 21.2% using the original basis and 63.0% with uncompressed GRPO. A packed systems test achieves a 2.81x speedup in rollout generation and training forward and backward passes under emulated 20 Mbit/s links.",
+        "identifiers": [
+          "SemanticScholar:f3ba4f089948bd2e4e4e9c572997e87c382189b4"
+        ],
+        "semantic_scholar_id": "f3ba4f089948bd2e4e4e9c572997e87c382189b4",
+        "canonical_id": "arXiv:2612.25732",
+        "arxiv_id": "2612.25732",
+        "doi": "10.48550/arxiv.2612.25732",
+        "authors": [
+          "Paul Janson",
+          "Eugene Belilovsky"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 4,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.27635",
+      "identity_tokens": [
+        "id:SemanticScholar:f8dc270d117a9d90344403b692300d4a13c3ef33",
+        "id:arXiv:2612.27635",
+        "title:predictable output harmonics when key quantization breaks rope shift invariance",
+        "url:https://arxiv.org/abs/2612.27635"
+      ],
+      "record": {
+        "title": "Predictable Output Harmonics When Key Quantization Breaks RoPE Shift Invariance",
+        "source_url": "https://arxiv.org/abs/2612.27635",
+        "year": 2026,
+        "published": "2026-12-16",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Rotary position embeddings (RoPE) make attention invariant to global position shifts in exact arithmetic. We show that key quantization can break this invariance in a mathematically predictable manner, producing structured harmonics in language model logits. We derive spectral selection rules governed by quantizer symmetry rather than bit width, enabling predictions of harmonic migration, phase evolution, and selective cancellation. We investigate these predictions across eight language models spanning four model families, 0.6B to 7B parameters, and four input domains. In exploratory six-model experiments, transcribed from stage summaries whose raw curves are still being audited, the first two harmonics follow both predicted migration directions under all 48 experimental conditions, with 97.9% (282/288) agreement across the first six harmonic orders. Controlled interventions demonstrate harmonic controllability and nonlinear generation of higher-order harmonics from fundamental perturbations. We further prove that changing the quantization coordinate frame restores position-shift invariance in exact arithmetic at unchanged cache storage cost, while distinguishing positional stability from prediction fidelity. Our findings establish a mathematical link between quantizer geometry and model output spectra, providing a framework for predicting, controlling, and diagnosing quantization-induced positional errors.",
+        "identifiers": [
+          "SemanticScholar:f8dc270d117a9d90344403b692300d4a13c3ef33"
+        ],
+        "semantic_scholar_id": "f8dc270d117a9d90344403b692300d4a13c3ef33",
+        "canonical_id": "arXiv:2612.27635",
+        "arxiv_id": "2612.27635",
+        "authors": [
+          "Zhen-Yu Feng"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 4,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.27713",
+      "identity_tokens": [
+        "id:SemanticScholar:3c786ddecc2aa00d4610aea3a174b8fec39c78c0",
+        "id:arXiv:2612.27713",
+        "title:reinforcek stable asynchronous rl with klregularized importance sampling",
+        "url:https://arxiv.org/abs/2612.27713"
+      ],
+      "record": {
+        "title": "REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling",
+        "source_url": "https://arxiv.org/abs/2612.27713",
+        "year": 2026,
+        "published": "2026-12-17",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Asynchronous reinforcement learning (RL) lets a language model keep learning while its rollouts are still being generated, at the price of a mismatch: the rollout engine and the learner assign different probabilities to the same token, because the engine's weights are older (weight lag) and its numerical kernels differ (kernel mismatch). Common corrections such as masks and clipping buy stability by giving up exactness, while trainer-inference invariance (TII) keeps importance sampling (IS) exact by engineering the kernel mismatch away, which is hard even with a coding agent and leaves weight lag untouched. We propose REINFORCE-K, a much simpler method: it keeps unclipped IS and adds one loss term, a forward-KL penalty that keeps the learner close to the probabilities the engine recorded, whichever source the mismatch comes from. The penalty targets what makes IS unstable: we prove that, for bounded ratios, it bounds the variance of the importance weights, while the reward update of each token stays unbiased. On long-horizon tool-calling agents in real software environments, a far harder task than reasoning, REINFORCE-K gives the best held-out result on a 35B mixture-of-experts model, and it keeps a weaker, dense 9B model training where a sample mask collapses. In a controlled comparison on a reasoning task, with no kernel engineering, it trains as stably and as accurately as IS with TII where token caps and masks collapse and a sample mask degrades, and it remains stable at larger policy lags.",
+        "identifiers": [
+          "SemanticScholar:3c786ddecc2aa00d4610aea3a174b8fec39c78c0"
+        ],
+        "semantic_scholar_id": "3c786ddecc2aa00d4610aea3a174b8fec39c78c0",
+        "canonical_id": "arXiv:2612.27713",
+        "arxiv_id": "2612.27713",
+        "authors": [
+          "Jian Hu",
+          "Yi-Fan Zhang",
+          "Bin-Feng Xu",
+          "Hao Zhang",
+          "Ling-Lin Jing",
+          "Shao-Kun Zhang",
+          "Yun-Heng Zou",
+          "Hui-Ying Li",
+          "J. Kautz",
+          "Yi Dong"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 3,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.28227",
+      "identity_tokens": [
+        "id:SemanticScholar:1c0e40026b452298ec709d2d8a27c0d467c80955",
+        "id:arXiv:2612.28227",
+        "title:composable and exact context parallelism for milliontoken llm training",
+        "url:https://arxiv.org/abs/2612.28227"
+      ],
+      "record": {
+        "title": "Composable and Exact Context Parallelism for Million-Token LLM Training",
+        "source_url": "https://arxiv.org/abs/2612.28227",
+        "year": 2026,
+        "published": "2026-12-17",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Training large language models on sequences of one million tokens is now routine, but the blocks that process them are not: a single model may alternate between softmax attention, block-sparse attention driven by a learned indexer, linear attention with a chunked delta rule, a vision tower, and lookup tables holding tens of billions of parameters. Context parallelism (CP) is what makes such sequences fit. Different modules, however, require different dependencies and partitioning choices. We focus on the sequence each module's correct computation relies on. We formalize this dependency as a per-module contract, map six classes of model modules onto five CP schemes, and show that every class admits a formulation numerically exact with respect to the whole sequence, while the cost structures differ sharply. Because a real model uses several schemes in one training step, we state seven correctness conditions for composing them, each illustrated by an observed failure. We also address vision towers, which we shard by image, and lookup tables, which we shard by row; exchanging the tokens across each shard boundary keeps every n-gram window identical to the whole-sequence computation. For sparse attention we show how a global-index constraint forces selection into global coordinates, and give a localized formulation whose communication scales with the number of selected tokens, not with sequence length. Across seven models, we tailor the partitioning scheme to each model's structure in order to reach one million tokens: the reported runs select a scheme per module and reach 512K-1024K tokens within 30-60 GB per rank and, at equal sequence length, halves memory and step time relative to a single scheme.",
+        "identifiers": [
+          "SemanticScholar:1c0e40026b452298ec709d2d8a27c0d467c80955"
+        ],
+        "semantic_scholar_id": "1c0e40026b452298ec709d2d8a27c0d467c80955",
+        "canonical_id": "arXiv:2612.28227",
+        "arxiv_id": "2612.28227",
+        "authors": [
+          "Hong-Hao Ma",
+          "Heng-Mao Zhang"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 3,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.28739",
+      "identity_tokens": [
+        "id:SemanticScholar:7ac3ef603224b55af75b7af170c1ff1dfbcb9c56",
+        "id:arXiv:2612.28739",
+        "title:fastrebase online lowrank state compression for linearattention decoding",
+        "url:https://arxiv.org/abs/2612.28739"
+      ],
+      "record": {
+        "title": "FastRebase: Online Low-Rank State Compression for Linear-Attention Decoding",
+        "source_url": "https://arxiv.org/abs/2612.28739",
+        "year": 2026,
+        "published": "2026-12-17",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Linear attention replaces the growing key-value cache of Transformers with a fixed-size recurrent state, but repeatedly accessing this state can still incur substantial memory traffic during batched decoding. Low-rank approximation offers a natural way to reduce this cost. However, maintaining such representations online is challenging due to the cost of repeated singular value decompositions (SVDs). To address this, we introduce FastRebase, which selectively compresses recurrent states into a hybrid low-rank representation throughout inference without online SVDs. Our key insight is that rank allocation and subspace tracking can be decoupled. FastRebase uses decay-aware offline calibration to select heads for compression and determine their ranks. Its hybrid state combines a low-rank history with a residual buffer of recent key-value associations, enabling periodic rebasing that amortizes the cost of subspace updates over multiple decoding steps. At each rebase, FastRebase adapts the subspace to the input sequence using GPU-efficient projections and small-matrix solves. We implement FastRebase with custom Triton kernels and evaluate it on four linear attention models spanning scalar decay, diagonal decay, and delta-rule transitions. FastRebase reduces recurrent-state traffic by 67.1-86.8% while closely matching the dense baselines in zero-shot accuracy, long-context perplexity, and retrieval accuracy. At batch size 128 on an H100 GPU, the traffic reduction translates into 2.42-5.32x speedups for linear-attention recurrence and 1.49-2.39x for end-to-end decoding. These benefits extend to the Qwen3.5-9B hybrid model, where FastRebase accelerates decoding while maintaining near-dense quality.",
+        "identifiers": [
+          "SemanticScholar:7ac3ef603224b55af75b7af170c1ff1dfbcb9c56"
+        ],
+        "semantic_scholar_id": "7ac3ef603224b55af75b7af170c1ff1dfbcb9c56",
+        "canonical_id": "arXiv:2612.28739",
+        "arxiv_id": "2612.28739",
+        "authors": [
+          "Sang-Heon Lee",
+          "Hyuk-Jae Lee"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 3,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:bc66da949c136011d80d959d1fc9c4c39da1280bf3aa91c7a632da506dbcc1ad",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
