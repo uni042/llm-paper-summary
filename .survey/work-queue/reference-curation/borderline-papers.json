@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-20T08:12:02+00:00",
-  "record_count": 16566,
+  "updated_at": "2026-12-20T08:25:35+00:00",
+  "record_count": 16569,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -261693,6 +261693,52 @@
       ],
       "borderline_recheck_count": 0,
       "title": "DNN-Adapt: Reinforcement Learning-Based Hybrid Batching for Efficient DNN Serving"
+    },
+    "DOI:10.1109/iccd65941.2025.00047": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/iccd65941.2025.00047",
+      "identity_tokens": [
+        "DOI:10.1109/iccd65941.2025.00047"
+      ],
+      "reason": "候補は3次元積層の異種Compute-in-Memory（SRAM層とReRAM層、熱・デバイス制約込み）へMoEモデルのエキスパート射影を配置するOPTIMEXで、面積・エネルギー・遅延・パープレキシティを多目的最適化し、全SRAM比で面積最大60.9%・エネルギー54.7%削減、全ReRAM比でパープレキシティ最大98.4%低下、ヒューリスティクス比でも面積73.1%・遅延74.9%等の改善を要旨で主張する。MoE推論の配置・メモリ階層として対象内だが、OpenAlexではclosed accessでbest_oa_locationとlocationsにOA本文がなく、arXivの同一題名プレプリントもなく、題名・方式名のWeb検索でも公開された一次全文は見つからなかった。出版社（IEEE）の購読制ページ以外に読める一次資料がなく、購読制の壁を迂回せず、要旨だけではResearch品質基準を満たす執筆ができないため、本文取得不可としてborderlineに記録し微妙リストへ反映させる。OA版が公開された場合のみ再検討する。",
+      "first_checked_at": "2026-12-20T08:25:27+00:00",
+      "last_checked_at": "2026-12-20T08:25:27+00:00",
+      "linked_from": [
+        "worker-worklist research_audit (2026-12-20 17:00 continuation pool)"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Taming Sparse Giants: Deploying Mixture-of-Experts on 3D Heterogeneous Compute-in-Memory Systems"
+    },
+    "DOI:10.1109/hipcw66559.2025.00021": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/hipcw66559.2025.00021",
+      "identity_tokens": [
+        "DOI:10.1109/hipcw66559.2025.00021"
+      ],
+      "reason": "候補は長文脈LLM推論でKVキャッシュ容量がHBMを超えたときの選択肢として、CXL 3.xのメモリプーリングを再計算・分散DDRと比較する解析モデル研究で、10万トークン超の領域で分散DDRよりセグメント残余待ちが小さく、再計算の急激なスループット崩壊を避けて高いスループットを保てると要旨で主張する。KVキャッシュの階層メモリとして対象内だが、OpenAlexではclosed accessでbest_oa_locationとlocationsにOA本文がなく、arXivの同一題名プレプリントもなく、題名のWeb検索でも公開された一次全文は見つからなかった（同名の別論文・解説のみ）。出版社（IEEE）の購読制ページ以外に読める一次資料がなく、購読制の壁を迂回せず、要旨だけではResearch品質基準を満たす執筆ができないため、本文取得不可としてborderlineに記録し微妙リストへ反映させる。OA版が公開された場合のみ再検討する。",
+      "first_checked_at": "2026-12-20T08:25:31+00:00",
+      "last_checked_at": "2026-12-20T08:25:31+00:00",
+      "linked_from": [
+        "worker-worklist research_audit (2026-12-20 17:00 continuation pool)"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Evaluating CXL Memory Pooling for Scalable LLM Inference"
+    },
+    "DOI:10.1109/icassp43922.2022.9746285": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icassp43922.2022.9746285",
+      "identity_tokens": [
+        "DOI:10.1109/icassp43922.2022.9746285",
+        "arXiv:2010.14841"
+      ],
+      "reason": "同一性確認の結果、近縁arXiv:2010.14841「INT8 Winograd Acceleration for Conv1D Equipped ASR Models Deployed on Mobile Devices」は、著者（Yiwu Yao・Chengyu Wang・Jun Huangが共通、arXiv版は11名）、Range-Scaled Quantization（RSQ）、ConvDFSMN、Wav2letterの1.48倍高速化とWER約0.07%低下という代表結果まで一致する同一研究の先行版であり、papers/にarXiv:2010.14841の収録はなかったためskipせずarXiv版全文を通読した。内容はモバイル音声認識（ASR）のConv1D層を対象に、Winograd変換の加算オーバーフローを避ける整数範囲スケーリング（重みを7ビット区間[-42,42]へ）と量子化ノイズ損失を組み合わせ、ARMv7上でINT8 Winograd演算子を実装するものである。量子化カーネルとして関連はあるが、対象は畳み込み型ASRモデルに限定され、トランスフォーマー・LLMのトークン生成・KVキャッシュ・注意機構への機構や適用検証は一切ないため、LLM推論システムへの直接貢献の根拠が弱くborderlineと判定した。",
+      "first_checked_at": "2026-12-20T08:25:34+00:00",
+      "last_checked_at": "2026-12-20T08:25:34+00:00",
+      "linked_from": [
+        "worker-worklist research_audit (2026-12-20 17:00 continuation pool)"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Quantized Winograd Acceleration for CONV1D Equipped ASR Models on Mobile Devices"
     }
   }
 }
