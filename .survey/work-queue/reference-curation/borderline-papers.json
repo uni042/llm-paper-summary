@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-20T08:25:35+00:00",
-  "record_count": 16569,
+  "updated_at": "2026-12-20T17:45:54+00:00",
+  "record_count": 16574,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -260467,21 +260467,6 @@
       "borderline_recheck_count": 0,
       "title": "Inference-Time Rethinking with Latent Thought Vectors for Math Reasoning"
     },
-    "arXiv:2612.27215": {
-      "classification": "borderline",
-      "canonical_id": "arXiv:2612.27215",
-      "identity_tokens": [
-        "arXiv:2612.27215",
-        "id:arXiv:2612.27215",
-        "url:https://arxiv.org/abs/2612.27215"
-      ],
-      "reason": "自己回帰動画生成の蒸留が主目的で、学習可能なKV圧縮・選択機構を含むものの評価は動画品質と長期一貫性が中心であり、LLM推論システムへの直接貢献は動画生成応用の中の一要素にとどまるためborderlineとした。",
-      "first_checked_at": "2026-12-17T17:56:14+00:00",
-      "last_checked_at": "2026-12-17T22:44:15+00:00",
-      "linked_from": [],
-      "borderline_recheck_count": 0,
-      "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation"
-    },
     "arXiv:2612.26372": {
       "classification": "borderline",
       "canonical_id": "arXiv:2612.26372",
@@ -260724,11 +260709,13 @@
       "classification": "borderline",
       "canonical_id": "arXiv:2612.27532",
       "identity_tokens": [
-        "arXiv:2612.27532"
+        "arXiv:2612.27532",
+        "id:arXiv:2612.27532",
+        "url:https://arxiv.org/abs/2612.27532"
       ],
-      "reason": "多段要約ディレクトリでエージェント自身が文脈整理と原文想起を判断するPenro Loopは推論コスト削減を示すが、主貢献はエージェント側の文脈管理ポリシーであり推論システム機構ではないためborderlineとした。",
+      "reason": "Reduces long-horizon LLM agent inference cost by up to 90% at 1M context via model-driven multi-level context summarization/recall, though it operates at the agent prompt-policy layer rather than KV/runtime systems.",
       "first_checked_at": "2026-12-18T04:26:58+00:00",
-      "last_checked_at": "2026-12-18T04:26:58+00:00",
+      "last_checked_at": "2026-12-20T17:45:52+00:00",
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "Penro Loop: The Endless Ascent Inside a Finite Context Window"
@@ -261739,6 +261726,96 @@
       ],
       "borderline_recheck_count": 0,
       "title": "Quantized Winograd Acceleration for CONV1D Equipped ASR Models on Mobile Devices"
+    },
+    "arXiv:2612.27623": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.27623",
+      "identity_tokens": [
+        "arXiv:2612.27623",
+        "id:arXiv:2612.27623",
+        "url:https://arxiv.org/abs/2612.27623"
+      ],
+      "reason": "Proposes ATLAS, an agentic compilation and kernel-optimization framework for AMD AI Engines (AIE-ML v1/v2) achieving 2.21-8.17x speedups over reference kernels, but targets generic edge DNN kernels rather than LLM inference specifically.",
+      "first_checked_at": "2026-12-20T17:45:52+00:00",
+      "last_checked_at": "2026-12-20T17:45:52+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Advancing Agentic Code Generation and Optimization for AMD AI Engines"
+    },
+    "arXiv:2612.27663": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.27663",
+      "identity_tokens": [
+        "arXiv:2612.27663",
+        "id:arXiv:2612.27663",
+        "url:https://arxiv.org/abs/2612.27663"
+      ],
+      "reason": "Applies 4-bit on-device weights, masked list attention, and per-step top-k retrieval for 1.9x faster decoding on speech LLMs, though its primary focus is ASR contextual name biasing.",
+      "first_checked_at": "2026-12-20T17:45:52+00:00",
+      "last_checked_at": "2026-12-20T17:45:52+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Streaming Contextual Biasing for On-Device Speech LLMs"
+    },
+    "arXiv:2612.24159": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.24159",
+      "identity_tokens": [
+        "arXiv:2612.24159",
+        "id:arXiv:2612.24159",
+        "url:https://arxiv.org/abs/2612.24159"
+      ],
+      "reason": "Audits INT8/NF4/AWQ post-training quantization impacts on Llama-3.1-8B, Qwen2.5-7B, and Mistral-7B, focusing on safety and fairness disparities rather than inference speed or compression algorithms.",
+      "first_checked_at": "2026-12-20T17:45:52+00:00",
+      "last_checked_at": "2026-12-20T17:45:52+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "The Compression Tax: An Audit of How Post-Training Quantization Redistributes Safety and Fairness Failures in Open Language Models"
+    },
+    "arXiv:2612.23549": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.23549",
+      "identity_tokens": [
+        "arXiv:2612.23549",
+        "id:arXiv:2612.23549",
+        "url:https://arxiv.org/abs/2612.23549"
+      ],
+      "reason": "Benchmarks 4-bit GGUF quantization speed, memory, and cross-lingual answer retention on 3B-4B models on a 16 GB laptop, but centers on English/Ukrainian linguistic disparity rather than system design.",
+      "first_checked_at": "2026-12-20T17:45:52+00:00",
+      "last_checked_at": "2026-12-20T17:45:52+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Which Correct Answers Survive Quantisation? Paired Evidence from Ukrainian and English Questions in Small GGUF Language Models"
+    },
+    "arXiv:2612.28745": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.28745",
+      "identity_tokens": [
+        "arXiv:2612.28745",
+        "id:arXiv:2612.28745",
+        "url:https://arxiv.org/abs/2612.28745"
+      ],
+      "reason": "Targets masked diffusion LMs (LLaDA, Dream) at inference time with minimal extra passes, but focuses on jailbreak safety probing rather than diffusion decoding throughput or KV systems.",
+      "first_checked_at": "2026-12-20T17:45:52+00:00",
+      "last_checked_at": "2026-12-20T17:45:52+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Two-Stage Hidden-State Safety Monitoring for Masked Diffusion Language Models"
+    },
+    "arXiv:2612.22004": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.22004",
+      "identity_tokens": [
+        "arXiv:2612.22004",
+        "id:arXiv:2612.22004",
+        "url:https://arxiv.org/abs/2612.22004"
+      ],
+      "reason": "Studies how SmoothQuant/AWQ SwiGLU channel rescaling interacts with model editing and packed 4-bit CUDA kernels, though the primary task is knowledge editing rather than inference acceleration.",
+      "first_checked_at": "2026-12-20T17:45:52+00:00",
+      "last_checked_at": "2026-12-20T17:45:52+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Same Function, Different Edits: Gauge-Invariant Model Editing for SwiGLU Language Models"
     }
   }
 }
