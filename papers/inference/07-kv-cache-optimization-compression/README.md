@@ -683,7 +683,7 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 
 - **2026-05 · [ArborKV: Structure-Aware KV Cache Management for Scaling Tree-based LLM Reasoning](2026-2605.22106-arborkv-structure-aware-kv-cache-management.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
-  活動経路の保護、トークン単位の選択的追い出し、後戻り時の遅延再構築を組み合わせ、単一RTX 4090上のToT評価で同一キャッシュ予算の系列方式を上回り、256展開の探索を5.6 GiBで完了した。
+  Yeqiu Chen、Ziyan Liu、Zhenxin Huang、Runquan Gui、Hong Wang、Lei Liuによる、Tree-of-Thoughts（ToT）型の探索推論を対象にしたKVキャッシュ管理方式である。
 
 - **2026-04 · [YOCO++: Enhancing YOCO with KV Residual Connections for Efficient LLM Inference](2026-2604.13556-yoco-enhancing-yoco-with-kv-residual-connections-for-efficient-llm-infer.md)**  
   実装：[✓](https://github.com/wuyou2002/YOCO-plus) ・ リポジトリ内被引用：2  
