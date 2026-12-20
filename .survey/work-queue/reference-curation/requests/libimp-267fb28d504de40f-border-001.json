@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "request_id": "libimp-267fb28d504de40f-border-001",
+  "operation": "mark_borderline",
+  "canonical_id": "DOI:10.1109/ICCD65941.2025.00047",
+  "reason": "候補は3次元積層の異種Compute-in-Memory（SRAM層とReRAM層、熱・デバイス制約込み）へMoEモデルのエキスパート射影を配置するOPTIMEXで、面積・エネルギー・遅延・パープレキシティを多目的最適化し、全SRAM比で面積最大60.9%・エネルギー54.7%削減、全ReRAM比でパープレキシティ最大98.4%低下、ヒューリスティクス比でも面積73.1%・遅延74.9%等の改善を要旨で主張する。MoE推論の配置・メモリ階層として対象内だが、OpenAlexではclosed accessでbest_oa_locationとlocationsにOA本文がなく、arXivの同一題名プレプリントもなく、題名・方式名のWeb検索でも公開された一次全文は見つからなかった。出版社（IEEE）の購読制ページ以外に読める一次資料がなく、購読制の壁を迂回せず、要旨だけではResearch品質基準を満たす執筆ができないため、本文取得不可としてborderlineに記録し微妙リストへ反映させる。OA版が公開された場合のみ再検討する。",
+  "title": "Taming Sparse Giants: Deploying Mixture-of-Experts on 3D Heterogeneous Compute-in-Memory Systems",
+  "identity_tokens": [
+    "DOI:10.1109/ICCD65941.2025.00047",
+    "https://doi.org/10.1109/ICCD65941.2025.00047"
+  ],
+  "linked_from": [
+    "worker-worklist research_audit (2026-12-20 17:00 continuation pool)"
+  ],
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-267fb28d504d",
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false
+}
