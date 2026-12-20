@@ -95,6 +95,13 @@ def _inferred_paper_record(path: Path, repo_root: Path) -> dict[str, Any] | None
     except Exception:
         meta, body = {}, path.read_text(encoding="utf-8", errors="replace")
 
+    first_nonempty = next(
+        (line.strip() for line in body.splitlines() if line.strip()),
+        "",
+    )
+    if not meta and re.match(r"^#\s*Moved(?:\s|$)", first_nonempty, re.IGNORECASE):
+        return None
+
     record = dict(meta or {})
     title = str(record.get("title") or "").strip()
     if not title:

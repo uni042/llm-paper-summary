@@ -342,6 +342,69 @@ identity: arXiv:2607.08780
                 selected, ["job-kept", "job-audit", "job-borderline"]
             )
 
+    def test_moved_stub_is_excluded_from_paper_index_and_resolution(self) -> None:
+        import resolve_paper_identity
+
+        with tempfile.TemporaryDirectory() as td:
+            repo = Path(td)
+            moved_target = (
+                repo
+                / "papers/inference/16-weight-quantization-compression"
+                / "2024-2404.00456-quarot-outlier-free-4-bit-inference-in-rotated-llms.md"
+            )
+            moved_target.parent.mkdir(parents=True, exist_ok=True)
+            moved_target.write_text(
+                """---
+canonical_id: "arXiv:2404.00456"
+arxiv_id: "2404.00456"
+title: "QuaRot: Outlier-Free 4-Bit Inference in Rotated LLMs"
+lineage: "16-weight-quantization-compression"
+source: "https://arxiv.org/abs/2404.00456"
+---
+
+# QuaRot
+
+本文。
+""",
+                encoding="utf-8",
+            )
+            stub = (
+                repo
+                / "papers/inference/99-other-inference-systems"
+                / "2024-2404.00456-quarot-outlier-free-4-bit-inference-in-rotated-llms.md"
+            )
+            stub.parent.mkdir(parents=True, exist_ok=True)
+            stub.write_text(
+                "# Moved\n\n"
+                "This paper record moved to "
+                "papers/inference/16-weight-quantization-compression/"
+                "2024-2404.00456-quarot-outlier-free-4-bit-inference-in-rotated-llms.md.\n",
+                encoding="utf-8",
+            )
+
+            index = research_job_reconciliation.build_paper_index(repo)
+            self.assertEqual(index["paper_count"], 1)
+            self.assertNotIn(
+                stub.relative_to(repo).as_posix(),
+                index["by_path"],
+            )
+            self.assertEqual(index["token_conflicts"], {})
+
+            resolved = resolve_paper_identity.resolve(
+                repo,
+                {
+                    "canonical_id": "arXiv:2404.00456",
+                    "arxiv_id": "2404.00456",
+                    "source_url": "https://arxiv.org/abs/2404.00456",
+                },
+                paper_index=index,
+            )
+            self.assertEqual(resolved["status"], "represented")
+            self.assertEqual(
+                resolved["paper_path"],
+                moved_target.relative_to(repo).as_posix(),
+            )
+
 
 if __name__ == "__main__":
     unittest.main()
