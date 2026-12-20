@@ -1,7 +1,7 @@
 # Scheduled worker :45 worklist
 
 Worker: `scheduled-chat-45`  
-Generated: `2026-12-20T18:03:27+00:00`
+Generated: `2026-12-20T18:32:53+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -13,12 +13,14 @@ Generated: `2026-12-20T18:03:27+00:00`
 
 ## 未処理 Research / Audit
 
-ready総数: **7** / 未claim総数: **7** / このworker向け: **2**
+ready総数: **14** / 未claim総数: **14** / このworker向け: **4**
 
 | # | score | 種別 | identity | title | source | 想定配置先 |
 |---:|---:|---|---|---|---|---|
 | 1 | 72 | audit | arXiv:2504.03775 | FlowKV: A Disaggregated Inference Framework with Low-Latency KV Cache Transfer and Load-Aware Scheduling | [primary](https://arxiv.org/abs/2504.03775) | `papers/inference/11-llm-serving-scheduling-disaggregation/2025-2504.03775-flowkv-low-latency-transfer-load-aware.md` |
-| 2 | 4 | research | DOI:10.1109/TON.2025.3645806 | Optimizing Mixture-of-Experts Inference Time via Model Deployment and Communication Scheduling | [primary](https://doi.org/10.1109/TON.2025.3645806) | `papers/inference/99-other-inference-systems/0000-669983a19a92-optimizing-mixture-of-experts-inference-time-via-model-deployment-and-communication-scheduling.md` |
+| 2 | 10 | research | arXiv:2612.28227 | Composable and Exact Context Parallelism for Million-Token LLM Training | [primary](https://arxiv.org/abs/2612.28227) | `papers/inference/99-other-inference-systems/2026-2612.28227-composable-and-exact-context-parallelism-for-million-token-llm-training.md` |
+| 3 | 10 | research | arXiv:2612.27635 | Predictable Output Harmonics When Key Quantization Breaks RoPE Shift Invariance | [primary](https://arxiv.org/abs/2612.27635) | `papers/inference/99-other-inference-systems/2026-2612.27635-predictable-output-harmonics-when-key-quantization-breaks-rope-shift-invariance.md` |
+| 4 | 10 | research | DOI:10.1109/FCCM68464.2026.00065 | TileFuse: Fused Mixed-Precision Kernels for Quantized LLM Inference on AMD XDNA2 NPUs | [primary](https://doi.org/10.1109/FCCM68464.2026.00065) | `papers/inference/99-other-inference-systems/2026-9cab9345b8ea-tilefuse-fused-mixed-precision-kernels-for-quantized-llm-inference-on-amd-xdna2-npus.md` |
 
 ## リスト入り判定待ち Discovery候補
 

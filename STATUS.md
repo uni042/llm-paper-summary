@@ -1,6 +1,6 @@
 # LLM論文サーベイ 稼働状況
 
-> 自動生成: **2026-12-21 02:59:02 JST**
+> 自動生成: **2026-12-21 03:24:31 JST**
 
 このページは **耐久保存された直接証拠だけ** から毎回ゼロベースで生成します。
 `run-ledger.json`、`next-jobs.json`、`discovery-state.json`、旧 `STATUS.md` の値は判定に使いません。
@@ -11,11 +11,11 @@
 
 | 指標 | 現在値 |
 |---|---:|
-| 収録候補論文数 | **2175** |
-| 未claim Research job | **2175** |
-| 直近24hのResearch処理完了 | **43** |
+| 収録候補論文数 | **2183** |
+| 未claim Research job | **2183** |
+| 直近24hのResearch処理完了 | **37** |
 | 最終Research処理完了 | **12-20 17:40:00 JST** |
-| 最終Discovery探索完了 | **12-21 02:46:00 JST** |
+| 最終Discovery探索完了 | **12-21 03:20:32 JST** |
 | 整合性異常 | **0** |
 
 ## 16KB未満論文サマリーの再監査
@@ -41,9 +41,9 @@
 
 | 指標 | 件数 |
 |---|---:|
-| canonical_id確認済みの一意な候補論文 | **2175** |
+| canonical_id確認済みの一意な候補論文 | **2183** |
 | canonical_idなしの候補Research job | **0** |
-| 非終端Research job合計 | **2175** |
+| 非終端Research job合計 | **2183** |
 
 `canonical_id` がないjobは同一論文か別論文かを直接証明できないため、候補論文数へ推定加算しません。
 
@@ -51,11 +51,11 @@
 
 | 指標 | 件数 |
 |---|---:|
-| 探索候補総数 | **160873** |
-| 処理済み | **64041** |
+| 探索候補総数 | **160880** |
+| 処理済み | **64048** |
 | 未処理Discovery候補 | **96832** |
 | 収録済み | **6745** |
-| Research / Audit候補へ昇格済み | **11** |
+| Research / Audit候補へ昇格済み | **18** |
 | 無関係として除外 | **41071** |
 | 微妙として除外 | **16214** |
 
@@ -116,7 +116,7 @@
 | 指標 | 現在値 |
 |---|---:|
 | maintenance pending | **false** |
-| 最終maintenance完了 | **12-20 11:13:30 JST（15時間45分前）** |
+| 最終maintenance完了 | **12-20 11:13:30 JST（16時間11分前）** |
 | 最終maintenance status | **passed** |
 | consistency | **passed** |
 | health | **passed** |
@@ -140,15 +140,15 @@ maintenance固有の値は `maintenance-cycle.json` を正本とし、通常のj
 | 直近6hのDiscovery run | **2** |
 | 直近6hのDiscovery本文確認・分類 | **27** |
 | 最終Research完了 | **12-20 17:40:00 JST** |
-| 最終Discovery完了 | **12-21 02:46:00 JST** |
+| 最終Discovery完了 | **12-21 03:20:32 JST** |
 
 ### 最新Library-first run
 
 - Research: **12-20 17:40:00 JST** / worker — / run muse-20261220-cont1700-quality-c-03 / 成果 **1件**
   - evidence: .survey/import-inbox/results/research/2023-2302.11665-alpaserve.json
-- Discovery: **12-21 02:46:00 JST** / worker antigravity-local / run antigravity-20261221-0245-r01::chunk-0002-of-0002
-  - 本文確認・分類 **7件** / accept **0件** / unrelated+borderline **7件**
-  - evidence: .survey/import-inbox/results/discovery/discovery-20261221-0245-antigravity-r01--chunk-0002-of-0002.json
+- Discovery: **12-21 03:20:32 JST** / worker antigravity-local / run antigravity-20261221-0245-r01::chunk-0001-of-0002
+  - 本文確認・分類 **20件** / accept **8件** / unrelated+borderline **12件**
+  - evidence: .survey/import-inbox/results/discovery/discovery-20261221-0245-antigravity-r01--chunk-0001-of-0002.json
 
 ### Codex探索成果の反映状況
 
@@ -288,7 +288,7 @@ maintenance固有の値は `maintenance-cycle.json` を正本とし、通常のj
 
 | status | 件数 |
 |---|---:|
-| ready | **2175** |
+| ready | **2183** |
 
 ### 候補の重複・識別情報欠損
 
@@ -316,11 +316,11 @@ maintenance固有の値は `maintenance-cycle.json` を正本とし、通常のj
 
 | 指標 | 件数 |
 |---|---:|
-| 成功result未照合のimmutable submission | **218** |
+| 成功result未照合のimmutable submission | **220** |
 | └ Research | **71** |
 | └ Audit | **2** |
 | └ Discovery | **143** |
-| └ Other/Unknown | **2** |
+| └ Other/Unknown | **4** |
 
 ### 厳格検証が未成立のcompleted job
 

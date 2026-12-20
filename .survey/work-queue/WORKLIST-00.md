@@ -1,7 +1,7 @@
 # Scheduled worker :00 worklist
 
 Worker: `scheduled-chat-00`  
-Generated: `2026-12-20T18:03:27+00:00`
+Generated: `2026-12-20T18:32:53+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -13,13 +13,15 @@ Generated: `2026-12-20T18:03:27+00:00`
 
 ## 未処理 Research / Audit
 
-ready総数: **7** / 未claim総数: **7** / このworker向け: **3**
+ready総数: **14** / 未claim総数: **14** / このworker向け: **5**
 
 | # | score | 種別 | identity | title | source | 想定配置先 |
 |---:|---:|---|---|---|---|---|
 | 1 | 101 | research | DOI:10.1145/3774904.3792337 | Energy-Efficient and Dequantization-Free Quantization of LLMs: A Spiking Neural Network Approach to Salient Value Mitigation | [primary](https://doi.org/10.1145/3774904.3792337) | `papers/inference/99-other-inference-systems/2026-93feb35fa88e-energy-efficient-and-dequantization-free-quantization-of-llms-a-spiking-neural-network-approach-to-salient-value-mitigat.md` |
-| 2 | 20 | research | DOI:10.1109/MM.2026.3669502 | Architecting Long-Context Large Language Model Acceleration With Packing–Prefetch Scheduler and Ultralarge Capacity On-Chip Memories | [primary](https://doi.org/10.1109/MM.2026.3669502) | `papers/inference/99-other-inference-systems/2026-d0644b8fd8dd-architecting-long-context-large-language-model-acceleration-with-packingprefetch-scheduler-and-ultralarge-capacity-on-ch.md` |
-| 3 | 0 | research | SemanticScholar:999d47de9cf872b65420dddd0f2cebc85433e5ed | L ARGE L ANGUAGE M ODEL C ASCADES WITH M IX - TURE OF T HOUGHT R EPRESENTATIONS FOR C OST - E FFICIENT R EASONING | [primary](https://www.semanticscholar.org/paper/999d47de9cf872b65420dddd0f2cebc85433e5ed) | `papers/inference/99-other-inference-systems/0000-e4b0335ef265-l-arge-l-anguage-m-odel-c-ascades-with-m-ix-ture-of-t-hought-r-epresentations-for-c-ost-e-fficient-r-easoning.md` |
+| 2 | 20 | research | arXiv:2612.26899 | Fast Block Diffusion Training via Multi-Mask Context Sharing | [primary](https://arxiv.org/abs/2612.26899) | `papers/inference/99-other-inference-systems/2026-2612.26899-fast-block-diffusion-training-via-multi-mask-context-sharing.md` |
+| 3 | 10 | research | arXiv:2612.28739 | FastRebase: Online Low-Rank State Compression for Linear-Attention Decoding | [primary](https://arxiv.org/abs/2612.28739) | `papers/inference/99-other-inference-systems/2026-2612.28739-fastrebase-online-low-rank-state-compression-for-linear-attention-decoding.md` |
+| 4 | 10 | research | arXiv:2612.23595 | Residual Geometry as a Diagnostic for Hidden Failure Modes in Fast Language Model Compression | [primary](https://arxiv.org/abs/2612.23595) | `papers/inference/99-other-inference-systems/2026-2612.23595-residual-geometry-as-a-diagnostic-for-hidden-failure-modes-in-fast-language-model-compression.md` |
+| 5 | 4 | research | DOI:10.1109/TON.2025.3645806 | Optimizing Mixture-of-Experts Inference Time via Model Deployment and Communication Scheduling | [primary](https://doi.org/10.1109/TON.2025.3645806) | `papers/inference/99-other-inference-systems/0000-669983a19a92-optimizing-mixture-of-experts-inference-time-via-model-deployment-and-communication-scheduling.md` |
 
 ## リスト入り判定待ち Discovery候補
 
