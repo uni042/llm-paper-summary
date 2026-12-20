@@ -196,6 +196,10 @@ GPUメモリに収まらないLLMを動かすため、主に**model weightやMoE
   実装：✓ ・ リポジトリ内被引用：1  
   学習済み事前ルータの予測を実ルーティングとして一トークン先行させ、SSD上のMoE重みを計算と重ねて配送し、35B級を約3GiBで動かす。
 
+- **2026-09 · [OLED-MoE: Accelerating MoE-Based dLLM Inference via Inter-Iteration Locality-Aware Expert Offloading](2026-2609.33385-oled-moe-accelerating-moe-based-dllm-inference-via-inter-iteration-local.md)**  
+  実装：[✓](https://github.com/flashserve/OLED-MoE) ・ リポジトリ内被引用：1  
+  OLED-MoEは、拡散型大規模言語モデル（diffusion large language モデル、以下dLLM）に混合専門家モデル（Mixture of エキスパート、MoE）を組み合わせたときの専門家重みの配置問題を扱う。そこでCPUメモリに重みを置き、必要な専門家だけをGPUへ転送する、あるいはCPUで計算するオフロードが必要になる。
+
 - **2026-09 · [Mira: Memory-Efficient MoE Inference Using Adaptive Caching and Predictive Expert Staging](2026-2609.38090-mira-memory-efficient-moe-inference-using-adaptive-caching-and-predictiv.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   専門家の将来利用を予測してCPUから先に搬入し、頻出専門家と短期予測専門家を別々のGPUキャッシュで管理する単一GPU向け推論システム。
@@ -285,10 +289,6 @@ GPUメモリに収まらないLLMを動かすため、主に**model weightやMoE
 - **2026-09 · [PATTON: Enabling Commodity PIM for Production LLM Serving](2026-2609.11392-patton-commodity-pim-production-llm-serving.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   vLLMの論理KVブロックを汎用PIMの物理配置・命令へ変換し、階層グラニュール割当とCommit Zoneで動的キャッシュ管理・GEMV効率・毎トークン書き込み効率を両立するPIMランタイム。
-
-- **2026-09 · [OLED-MoE: Accelerating MoE-Based dLLM Inference via Inter-Iteration Locality-Aware Expert Offloading](2026-2609.33385-oled-moe-accelerating-moe-based-dllm-inference-via-inter-iteration-local.md)**  
-  実装：[✓](https://github.com/flashserve/OLED-MoE) ・ リポジトリ内被引用：0  
-  OLED-MoEは、拡散型大規模言語モデル（diffusion large language モデル、以下dLLM）に混合専門家モデル（Mixture of エキスパート、MoE）を組み合わせたときの専門家重みの配置問題を扱う。そこでCPUメモリに重みを置き、必要な専門家だけをGPUへ転送する、あるいはCPUで計算するオフロードが必要になる。
 
 - **2026-09 · [MILO: Efficient Many-shot In-Context Learning with Block-wise Low-rank Compression](2026-2609.29913-milo-efficient-many-shot-in-context-learning-with-block-wise-low-rank-co.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -665,11 +665,11 @@ GPUメモリに収まらないLLMを動かすため、主に**model weightやMoE
 ### 4年前（2023-01〜2023-12）
 
 - **2023-03 · [FlexGen: High-Throughput Generative Inference of Large Language Models with a Single GPU](2023-2303.06865-flexgen-high-throughput-generative-inference-of-large-language-models-with-a-single-gpu.md)**  
-  実装：[✓](https://github.com/FMInference/FlexGen) ・ リポジトリ内被引用：606  
+  実装：[✓](https://github.com/FMInference/FlexGen) ・ リポジトリ内被引用：607  
   FlexGenは巨大LLMの重み・中間活性・KVキャッシュをGPU・CPU・SSDへ分け、計算順序とバッチでI/Oを使い回して単一GPUの生成スループットを高める。
 
 - **2023-12 · [PowerInfer: Fast Large Language Model Serving with a Consumer-grade GPU](2023-2312.12456-powerinfer.md)**  
-  実装：[✓](https://github.com/SJTU-IPADS/PowerInfer) ・ リポジトリ内被引用：213  
+  実装：[✓](https://github.com/SJTU-IPADS/PowerInfer) ・ リポジトリ内被引用：214  
   活性化頻度の高いニューロンをGPUへ常駐させ、低頻度ニューロンをCPUで疎計算するニューロン粒度のCPU-GPU協調推論基盤。
 
 - **2023-12 · [LLM in a flash: Efficient Large Language Model Inference with Limited Memory](2023-2312.11514-llm-in-a-flash-efficient-large-language-model-inference-with-limited-memory.md)**  
