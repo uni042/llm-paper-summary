@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-fc8cd25fb2152859-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/cloud67622.2025.00054",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/cloud67622.2025.00054",
+    "identity_tokens": [
+      "DOI:10.1109/cloud67622.2025.00054",
+      "https://people.ucsc.edu/~lhu82/Biobibnet/Workshop/25CLOUD_DNNAdapt.pdf"
+    ],
+    "reason": "全文読解の結果、本論文はWork-in-Progress論文であり、GPUをスロットへ分割して各スロットへのモデル配置・バッチサイズ増減（Batch Delta -4〜5）・並列実行フラグをPPOで決め、SLO充足率を優先マスクした報酬（SLO・GPU使用数・バッチ充足率・スロット切替率の重み付き和）で学習する汎用DNNサービングのバッチング設計を提示する。しかし著者自身が結論で「包括的な結果はまだない」と明記し、評価実験・比較対象・定量結果が全文に一切ない。対象もコンピュータビジョンからNLPまでの汎用DNNで、LLMのトークン生成・KVキャッシュ・連続バッチングへの機構や適用検証はない。サービングのバッチングとして関連はあるが、証拠とLLM推論システムへの直接貢献の根拠が弱いためborderlineと判定した。続報で評価が公開された場合のみ再検討する。",
+    "first_checked_at": "2026-12-20T08:12:02+00:00",
+    "last_checked_at": "2026-12-20T08:12:02+00:00",
+    "linked_from": [
+      "worker-worklist research_audit (2026-12-20 17:00 continuation pool)"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "DNN-Adapt: Reinforcement Learning-Based Hybrid Batching for Efficient DNN Serving"
+  },
+  "processed_at": "2026-12-20T08:12:02+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-fc8cd25fb215",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
