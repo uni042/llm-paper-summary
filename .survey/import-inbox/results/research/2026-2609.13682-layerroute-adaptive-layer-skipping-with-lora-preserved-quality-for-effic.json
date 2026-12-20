@@ -1,9 +1,33 @@
 {
   "schema_version": 1,
   "artifact_type": "research",
-  "status": "blocked_import",
-  "source_sha256": "158f22599d7fa0a08d16a50b824bf97c17004a0c57c3264478887bd51ffe7fff",
-  "blocked_path": ".survey/import-inbox/blocked/research/2026-2609.13682-layerroute-adaptive-layer-skipping-with-lora-preserved-quality-for-effic.md",
-  "error": "ValueError: identity resolves to multiple represented paper paths: papers/inference/04-conditional-computation/2026-2609.13682-layerroute-adaptive-layer-skipping-with-lora-preserved-quality-for-effic.md, papers/inference/99-other-inference-systems/2026-2609.13682-layerroute-adaptive-layer-skipping-with-lora-preserved-quality-for-effic.md",
-  "processed_at": "2026-12-18T22:53:08+00:00"
+  "status": "imported",
+  "source_sha256": "154432660e813e48cfbd6cae44638bb7a939e3987b7abafef5c2d85506ff547d",
+  "canonical_id": "arXiv:2609.13682",
+  "paper_path": "papers/inference/04-conditional-computation/2026-2609.13682-layerroute-adaptive-layer-skipping-with-lora-preserved-quality-for-effic.md",
+  "replaced_existing": true,
+  "content_comparison": {
+    "old_bytes": 10526,
+    "new_bytes": 23138,
+    "old_body_chars": 0,
+    "new_body_chars": 0,
+    "old_detail_chars": 2000,
+    "new_detail_chars": 4122
+  },
+  "previous_paper_sha256": "375fa626dc06c7dfe50002e3f3ed596426b23bfc05e785f397b7854d2d797dd1",
+  "audit_status": "PASS",
+  "japanese_normalized": false,
+  "worker_completed_at": "2026-12-19T07:44:52+09:00",
+  "worker_run_key": "muse-20261219-quality-b",
+  "quality_metrics": {
+    "quality_gate_version": "2026-10-07-v1",
+    "body_chars": 5709,
+    "body_paragraphs": 21,
+    "method_chars": 1333,
+    "method_paragraphs": 5,
+    "evaluation_chars": 1773,
+    "limitation_chars": 1016,
+    "insufficiency_flags": []
+  },
+  "processed_at": "2026-12-20T17:45:49+00:00"
 }

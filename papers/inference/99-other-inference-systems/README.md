@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（841本）
+## 自動生成の論文一覧（840本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -1045,10 +1045,6 @@
 - **2026-05 · [Inference Time Optimization with Confidence Dynamics](2026-2605.25244-inference-time-optimization-with-confidence-dynamics.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   正しい推論軌跡では確信度が伸びるという動態を捉え、先頭と末尾の確信度の差を重み付き投票へ組み込む回答選択で、追加生成なしに多数決より平均5.4%高い正解率を得た研究。
-
-- **2026-05 · [HybridServe: Stall-Free Distributed Disaggregated LLM Inference with Hybrid KVCache Buffering](2026-1e016ba4edaa-hybridserve-stall-free-distributed-disaggregated-llm-inference-with-hybr.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  従来のPush方式は、事前入力が終わるとキャッシュを復号側へすぐ送るため、後の復号時にノード間転送を待ちにくい。2台のV100を用いた実機では、前段停止が大きい条件で最初のトークンまでの時間が最大1.76倍高速化し、処理量は最大1.57倍改善した。
 
 - **2026-05 · [Hierarchical Mixture-of-Experts with Two-Stage Optimization](2026-2605.08292-hierarchical-mixture-of-experts-with-two-stage-optimization.md)**  
   実装：[✓](https://github.com/brain-lab-research/Hi-MoE) ・ リポジトリ内被引用：0  

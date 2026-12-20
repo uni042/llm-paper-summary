@@ -184,7 +184,7 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
 
 - **2026-09 · [LayerRoute: Adaptive Layer-Skipping with LoRA-Preserved Quality for Efficient LLM Inference](2026-2609.13682-layerroute-adaptive-layer-skipping-with-lora-preserved-quality-for-effic.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
-  同時にランク-8 LoRAを注意機構 射影へ入れ、層を飛ばすことで失われる表現能力をパラメータ-efficientに補償する。壁時計速度は全試行で改善し1.02〜1.06倍、平均1.04倍。
+  全ての入力へ同じ深さの計算を割り当てる通常の推論に対し、本方式は層ごとに「この入力系列ではこの層を実行するか、素通りさせるか」を離散的に決める小さなルータを置き、同時に注意機構の射影へ低ランク適応を入れて、層を飛ばした後の表現分布のずれを吸収させる。学習は単一の加速器で382秒、すなわち約6.4分と短い。
 
 - **2026-08 · [Visual Token Coding for Video Multimodal Large Language Models](2026-2608.28008-visual-token-coding-for-video-multimodal-large-language-models.md)**  
   実装：[✓](https://github.com/Msr233/VTC) ・ リポジトリ内被引用：1  
