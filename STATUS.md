@@ -1,6 +1,6 @@
 # LLM論文サーベイ 稼働状況
 
-> 自動生成: **2026-12-20 22:22:54 JST**
+> 自動生成: **2026-12-21 02:36:47 JST**
 
 このページは **耐久保存された直接証拠だけ** から毎回ゼロベースで生成します。
 `run-ledger.json`、`next-jobs.json`、`discovery-state.json`、旧 `STATUS.md` の値は判定に使いません。
@@ -116,7 +116,7 @@
 | 指標 | 現在値 |
 |---|---:|
 | maintenance pending | **false** |
-| 最終maintenance完了 | **12-20 11:13:30 JST（11時間9分前）** |
+| 最終maintenance完了 | **12-20 11:13:30 JST（15時間23分前）** |
 | 最終maintenance status | **passed** |
 | consistency | **passed** |
 | health | **passed** |
@@ -136,9 +136,9 @@ maintenance固有の値は `maintenance-cycle.json` を正本とし、通常のj
 
 | 指標 | 現在値 |
 |---|---:|
-| 直近6hのResearch完了 | **14** |
-| 直近6hのDiscovery run | **2** |
-| 直近6hのDiscovery本文確認・分類 | **2** |
+| 直近6hのResearch完了 | **0** |
+| 直近6hのDiscovery run | **0** |
+| 直近6hのDiscovery本文確認・分類 | **0** |
 | 最終Research完了 | **12-20 17:40:00 JST** |
 | 最終Discovery完了 | **12-20 17:25:40 JST** |
 
