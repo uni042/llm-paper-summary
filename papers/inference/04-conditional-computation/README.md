@@ -5,7 +5,7 @@
 MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり、この系統では主にTransformer本体の実行深度や処理対象tokenを動的に変える。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（356本）
+## 自動生成の論文一覧（363本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/04-conditional-computation/)
 
@@ -480,6 +480,10 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
   実装：✓ ・ リポジトリ内被引用：0  
   中間の層の窓の先頭側を繰り返す固定した5通りの深さを1組の重みで提供し、予算に応じて推論の計算量と品質を選べるようにした専門家の混合モデル。学習の各段階を通して深さの選択肢を保持する進め方まで含めて検証している。
 
+- **2026-09 · [When to Retrieve, When to Stay: Uncertainty-Aware Temporal Evidence Allocation for Streaming Video-LLMs](2026-2609.37345-when-to-retrieve-when-to-stay-uncertainty-aware-temporal-evidence-alloca.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  軽量エンコーダの類似度分布のエントロピーで意味検索と新しさの配分を適応させ、対象Video-LLMの視覚符号化を選ばれた観測だけに限定することで、ストリーミング動画理解の視覚処理費用を半分以下にする学習不要の証拠配分。
+
 - **2026-09 · [TeQCo: Temporal Quota Consistency for Training-Free Video Token Compression](2026-2610.32991-teqco-temporal-quota-consistency-for-training-free-video-token-compressi.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   内容変化でフレームごとの容量を決め、その配分を整数クォータとして後段へ継承することで、質問関連度による選択が時間位置を消せないようにした学習なしの動画トークン圧縮で、全入力比で最初のトークンまでの時間を約3割減らし精度低下を1ポイントに抑えた。
@@ -487,6 +491,22 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
 - **2026-09 · [StepPrune: Adaptive Sequential Visual Token Selection across Multimodal Large Language Models](2026-2609.13804-stepprune-adaptive-sequential-visual-token-selection-across-multimodal-l.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   多くの視覚言語モデルは、画像エンコーダが生成した数百〜数千個の視覚トークンをテキスト指示の前へ付けてLLMに入力する。これらの視覚prefixはプリフィルで全層を通るため、視覚側の冗長性が大きいと推論計算とKV容量の双方に負担をかける。StepPruneは視覚トークン保持を逐次的な意思決定問題として定義する。
+
+- **2026-09 · [Settle: Learning When to Stop Reasoning](2026-2609.38997-settle-learning-when-to-stop-reasoning.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  完了トレースの答えの安定性から停止ラベルを作り、既存の推論終了トークンへ停止判断を二値監督と参照正則化で学習させることで、通常デコードのまま推論トークンを約4割削減する手法。
+
+- **2026-09 · [Region-Level Policy Optimization for Fine-grained MLLM Perception](2026-2609.19745-region-level-policy-optimization-for-fine-grained-mllm-perception.md)**  
+  実装：[✓](https://github.com/YuHengsss/VisionRL2) ・ リポジトリ内被引用：0  
+  粗い像で証拠の位置を特定し解像度を選ばれた領域へ集中させる予測器を、領域を除いたときの正解尤度の変化を報酬とする強化学習で鍛え、約4倍少ない視覚トークンで最大予算の精度に届かせた研究。
+
+- **2026-09 · [Query Independent Variable Rate Visual Token Coding](2026-2610.00204-query-independent-variable-rate-visual-token-coding.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  視覚トークンを捨てずにトークンごとのビット数を変える可変レート符号化RDTok。実測の歪み・レート曲線上で予算配分を動的計画法で厳密に解き、クエリ非依存のため別質問への持ち越しでも劣化しない。等ビットで一様レートや枝刈りを上回る出力保持を示した。
+
+- **2026-09 · [Layer-Aware Position Embeddings for Visual Token Pruning in Multimodal Large Language Models](2026-2609.23715-layer-aware-position-embeddings-for-visual-token-pruning-in-multimodal-l.md)**  
+  実装：[✓](https://github.com/YahongWang1/LayerPos) ・ リポジトリ内被引用：0  
+  枝刈り後の位置番号を全層一律にせず、中間のグラウンディング敏感層だけ元の番号を保ち他は詰め直すことで、CDPrunerで77.8パーセント削減しても元の性能の98.2パーセントを保持する。
 
 - **2026-09 · [GleanVID: Complementary Token Selection for Efficient Video Large Language Models](2026-2609.37042-gleanvid-complementary-token-selection-for-efficient-video-large-languag.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -516,6 +536,10 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
   実装：✓ ・ リポジトリ内被引用：0  
   時間圧縮は視覚符号化の前、空間圧縮は質問が全格子を参照できる浅いデコーダ接頭辞の後という具合に圧縮時点を分け、選択済み状態を再計算せず継続する学習なし高速化で、EgoSchemaでは全入力と同精度のまま約2.8倍速くした。
 
+- **2026-09 · [Compression Beyond the Uncompressed: A Two-Stage Training Recipe for Soft Context Compression in RAG](2026-2609.05152-compression-beyond-the-uncompressed-a-two-stage-training-recipe-for-soft.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  soft context compressionは文書を短い連続embeddingへ置き換え、デコーダがそのembeddingから回答する方式である。教師の失敗を模倣せず、結果報酬から改善を探索する点が重要である。
+
 - **2026-09 · [Beyond One-Size-Fits-All: Sample-Adaptive Strategy Routing for Vision Token Pruning in MLLMs](2026-2609.10346-beyond-one-size-fits-all-sample-adaptive-strategy-routing-for-vision-tok.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   VIP-Routerは画像と質問ごとにFastV、VisionZip、PruMerge+、DART、無圧縮Fullから最適なvisual-トークン 枝刈り方針を選ぶ軽量ルータ。枝刈り-sensitiveなVTC-Bench Group Aでは5保持率平均accuracy 40.35%→51.19%、utility 30.88→37.68。
@@ -523,6 +547,10 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
 - **2026-08 · [When and Where to Look: Adaptive Visual Evidence Scheduling for Efficient Long Video Understanding](2026-2608.03918-when-and-where-to-look-adaptive-visual-evidence-scheduling-for-efficient.md)**  
   実装：[✓](https://github.com/AK-DREAM/EcoFrame) ・ リポジトリ内被引用：0  
   VLM自身の出力エントロピーでフレーム予算の早期終了・拡大を判定し、RoPE前深層アテンションの時間セル伝播で追加候補探索先を誘導することで、エージェント反復なしに長尺動画推論を適応化する学習不要スケジューラ。
+
+- **2026-08 · [Reflection Steering: Disentangling Reflection from Reasoning in Activation Space for Token-Efficient Inference](2026-2608.25542-reflection-steering-disentangling-reflection-from-reasoning-in-activatio.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  振り返りの方向を主成分分析と一般推論方向への直交化で純化し、安定する層だけに上限付きの射影除去を適用することで、学習なしに推論トークンを平均16.9パーセント減らし、数学課題では正解率をほぼ保った活性値制御の研究。
 
 - **2026-08 · [Not All Visual Tokens Are Equally Safe to Remove: Consequence-Sensitive Visual Token Compression](2026-2608.09176-not-all-visual-tokens-are-equally-safe-to-remove-consequence-sensitive-v.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

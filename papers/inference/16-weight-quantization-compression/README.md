@@ -25,7 +25,7 @@
 - [08-edge-on-device-llm-systems](../08-edge-on-device-llm-systems/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（468本）
+## 自動生成の論文一覧（471本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/16-weight-quantization-compression/)
 
@@ -261,6 +261,10 @@
 - **2026-08 · [ARCHead: Activation-Metric Residual Correction for Large Language Model Output Heads](2026-2608.02703-archead-activation-metric-residual-correction-for-large-language-model-output-heads.md)**  
   実装：[✓](https://github.com/suayptalha/archead) ・ リポジトリ内被引用：1  
   ARCHeadは、大規模言語モデル（LLM）の最終出力射影（language-modeling head; LM-head）に特化した学習後圧縮方式である。語彙数が大きいモデルでは、この例外だけで数百MBから1GB以上の重みを保持する。
+
+- **2026-08 · [A Layer Importance Metric for Quantization Accounting for the Speed-Quality Trade-off in Autoregressive Models](2026-2608.26926-a-layer-importance-metric-for-quantization-accounting-for-the-speed-qual.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  量子化の情報保持をSQNRで、速度利得をルーフライン型の解析予測で測り、重み付きで統合する層重要度指標を提案し、再実行なしの速度予測が平均誤差約3.4パーセントで実測と合うことを示した。
 
 - **2026-06 · [SpenseGPT: Practical One-shot Pruning Enabling Sparse and Dense GEMMs for LLM Inference](2026-2606.10445-spensegpt-practical-one-shot-pruning-enabling-sparse-and-dense-gemms-for.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -648,6 +652,10 @@
   実装：[✓](https://github.com/jiuyixu25/PreDE) ・ リポジトリ内被引用：0  
   PreDE（Predict Before You Deploy）は、世界行動モデル（World Action モデル、WAM）を学習後量子化したとき、候補ごとに高価な閉ループ試験を行う前に、タスク成功率の劣化を「受理・棄却・保留」の三値で予測する方式である。
 
+- **2026-09 · [Post-Training Ternarization of Qwen3-4B: Capability, Effective Bit Budget, Storage Compression, and Deployment](2026-2609.01962-post-training-ternarization-of-qwen3-4b-capability-effective-bit-budget-.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  Qwen3-4Bの線形重み81.62%を既存の回転・残差三値化・誤差補償で事後変換し、対象重みの実効1.641ビット、保存容量8.29→3.96GiBを実証。圧縮、能力保持、実行速度を分離して検証する。
+
 - **2026-09 · [Per-Matrix Optimality Is Not Enough: Three-Level Optimization for Low-Rank LLM Compression](2026-2609.15838-per-matrix-optimality-is-not-enough-three-level-optimization-for-low-ran.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   行列単位のSVD、ブロック単位の共同最適化、モデル全体の言語モデリング損失による磨き上げを256系列の較正だけでつなぎ、LLaMA-7Bの60パーセント圧縮でパープレキシティを42.1から11.4へ下げる三段階の低ランク圧縮。
@@ -663,6 +671,10 @@
 - **2026-09 · [G²PTQ: Improving LLM Post-Training Quantization with Generalized Gradient Compensation](2026-2609.31009-g-ptq-improving-llm-post-training-quantization-with-generalized-gradient.md)**  
   実装：[✓](https://github.com/G2PTQ/G2PTQ) ・ リポジトリ内被引用：0  
   G²PTQは、学習済み大規模言語モデル（LLM）の重みを低ビットへ変換する学習後量子化（post-学習 量子化、PTQ）を、量子化途中のモデル状態に応じて誤差補償を更新する処理として再設計した研究である。
+
+- **2026-09 · [GroupMask: Layer-Adaptive Group-wise Sparsity for Semi-Structured LLM Pruning](2026-2609.33977-groupmask-layer-adaptive-group-wise-sparsity-for-semi-structured-llm-pru.md)**  
+  実装：[✓](https://github.com/ZhengaoLi/GroupMask) ・ リポジトリ内被引用：0  
+  グループ単位で保持・削除する半構造化スパース化で、全層の選択子をハイパーネットワークが生成し予算正則化と自己蒸留で学習させ、N:Mでは効かなかった層適応配分がグループ粒度では効くことを示した枝刈り手法。
 
 - **2026-09 · [FlexPosit: Tunable Fractional Precision for LLM Inference Accelerators](2026-2609.04724-flexposit-tunable-fractional-precision-for-llm-inference-accelerators.md)**  
   実装：[✓](https://github.com/hplp/FlexPosit) ・ リポジトリ内被引用：0  

@@ -23,7 +23,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - [06-moe-quantization-compression](../06-moe-quantization-compression/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（473本）
+## 自動生成の論文一覧（477本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/09-kernel-runtime-compilation/)
 
@@ -323,6 +323,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2026-09 · [Herschel: Continuous Optimization of Production LLM Inference through On-Demand Profiling](2026-2609.40247-herschel-continuous-optimization-of-production-llm-inference-through-on-.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   本番LLM推論へ再起動なしに取り付けるオンデマンドプロファイリングと、非効率パターンの照合、AIエージェントによる統制実験を組み合わせた継続的最適化システムを提案した研究。
+
+- **2026-09 · [HEAT: Faster Fully Homomorphic Inference via Approximations-Weights Co-Adaptation](2026-2609.01730-heat-faster-fully-homomorphic-inference-via-approximations-weights-co-ad.md)**  
+  実装：[✓](https://github.com/gladia-research-group/heat) ・ リポジトリ内被引用：1  
+  対象は通常のGPU推論全般ではなく、暗号文上で加算・乗算・回転を組み合わせてTransformerを評価する、非常に高コストなプライバシー保護推論である。ただし比較する平文モデルは各方式の「自分自身の平文版」であり、同一平文モデルへの忠実度を直接比較した値ではない。
 
 - **2026-09 · [Does Execution Require Target KV Fidelity? A Mixed-Fidelity KV Runtime for LLM Serving](2026-2609.33536-does-execution-require-target-kv-fidelity-a-mixed-fidelity-kv-runtime-fo.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -810,6 +814,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：✓ ・ リポジトリ内被引用：0  
   重みと活性値をともに4ビットへ縮小する学習後量子化では、特定の活性値チャネルに継続的に現れる大きな値が、量子化に使用する尺度を広げ、通常値に割り当てられる表現段階を粗くする。
 
+- **2026-09 · [SpliTEE: Improving LLM Inference on Trusted Hardware with Differentially Private GPU Outsourcing](2026-2609.15039-splitee-improving-llm-inference-on-trusted-hardware-with-differentially-private-gpu-outsourcing.md)**  
+  実装：[✓](https://github.com/DPVault/SpliTEE) ・ リポジトリ内被引用：0  
+  TEE内のLLM線形演算を差分プライバシーで保護してGPUへ委譲し、プロンプト漏洩を抑えつつCPU-only TDX推論を約2倍高速化する。
+
 - **2026-09 · [REVISE: Validity-Guided Recovery for Online Revisions in Agent Workflows](2026-2609.00643-revise-validity-guided-recovery-for-online-revisions-in-agent-workflows.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   実行中のエージェントへの指示差し替えに対し、依存関係から影響範囲だけを特定して無効な作業を止め有効な進捗を再検証して流用するランタイムにより、古い出力を出さずにモデル呼び出しを全面再開より最大56.0%削減する回復方式。
@@ -821,6 +829,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2026-09 · [Model Casting and Low-Parameter Gating: Towards More Sparsely Activated FFNs](2026-2609.31975-model-casting-and-low-parameter-gating-towards-more-sparsely-activated-f.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   中間訓練で活性化を替えて全結合層の中間活性を目標どおり疎にし、低ランク化したゲートで理論上限3倍を超え、同一品質で学習不要方式の2倍の計算削減を得る方式。
+
+- **2026-09 · [Maverick: Private and Verifiable LLM Inference Made Practical via Matrix-Vector Multiplication Delegation](2026-2609.10264-maverick-private-and-verifiable-llm-inference-made-practical-via-matrix-.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  行列ベクトル積の委譲に、符号とスパースチャレンジによる情報理論的に健全な検証とLPN系マスクのプライバシーを組み合わせ、サーバ負担ほぼゼロで私的かつ検証可能なLLM推論を実現するMaverickの研究。
 
 - **2026-09 · [KV-Kaizen: Learning Context-Adaptive Cache Compression Choices](2026-2609.37988-kv-kaizen-learning-context-adaptive-cache-compression-choices.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -861,6 +873,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2026-09 · [Dissecting How Die Scaling Breaks GPU Fine-grained Scheduling](2026-2609.24270-dissecting-how-die-scaling-breaks-gpu-fine-grained-scheduling.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   ダイスケーリングが作る個体ごとの計算トポロジーとメモリの非一様性を軽量な実測で暴き、割当てる資源の個数ではなく物理的な割当て先まで考えることで、主流カーネルを最大1.22倍、多重化した言語モデル推論を最大14.3パーセント速くした分析と改善の研究。
+
+- **2026-09 · [DegreeSpar: Structured Degree Sparsity for Efficient Secure Transformer Inference](2026-2609.32204-degreespar-structured-degree-sparsity-for-efficient-secure-transformer-i.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  セキュアなトランスフォーマー推論の圧縮を、非線形多項式の次数という共通空間で構造化し、次数削減とトークン・次元の計算除去を一体で最適化して、精度を保ちながら基礎方式比2.29〜6.63倍の高速化を得る研究。
 
 - **2026-09 · [DeepSeek-V4-Flash on AMD gfx90a: Correctness Recovery and Inference Performance Engineering](2026-2609.15627-deepseek-v4-flash-on-amd-gfx90a-correctness-recovery-and-inference-performance-engineering.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

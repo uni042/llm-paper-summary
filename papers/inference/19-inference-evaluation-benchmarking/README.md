@@ -1330,7 +1330,7 @@
 
 - **2025-12 · [Viability and Performance of a Private LLM Server for SMBs: A Benchmark Analysis of Qwen3-30B on Consumer-Grade Hardware](2025-2512.23029-viability-and-performance-of-a-private-llm-server-for-smbs-a-benchmark-a.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
-  RTX 5090を1基使う自社サーバーで量子化Qwen3-30Bを実測した分析研究。品質はMMLU83パーセントでクラウドに近い一方、同時利用が増えると1人あたり効率が急落し、実用範囲は軽い同時利用に限られることを示す。
+  RTX 5090を1基使う自社サーバーで量子化Qwen3-30Bを実測した分析研究。MMLU83パーセントと品質はクラウドに近い一方、同時利用者が1人から4人で利用者あたりスループットが約4分の1へ落ち、実用は軽い同時利用に限られることを示す。
 
 - **2025-12 · [Sliced ReLU attention: Quasi-linear contextual expressivity via sorting](2025-2512.11411-sliced-relu-attention-quasi-linear-contextual-expressivity-via-sorting.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

@@ -110,7 +110,7 @@ GPUメモリに収まらないLLMを動かすため、主に**model weightやMoE
 
 - **2026-01 · [Harvest: Opportunistic Peer-to-Peer GPU Caching for LLM Inference](2026-2602.00328-harvest-opportunistic-peer-to-peer-gpu-caching-for-llm-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：4  
-  HarvestはNVLink接続された別GPUの空きHBMを一時キャッシュに使い、MoE重みやKVをホストDRAMから再取得する遅延を減らす。正本はCPUや再計算に残し、キャッシュ喪失にも耐える。
+  Harvestは、NVLinkでつながる別GPUの空きHBMをいつ回収されてもよい一時キャッシュとして借り、混合専門家のエキスパート重みとKVキャッシュの再取得をホスト側経由より速くする。正式な複製や再計算手段は別に残すため、借りた領域を失っても正しさは壊れず、従来の退避経路へ戻るだけである。
 
 - **2026-09 · [SSD-LLaMA: SSD-Native Inference for Trillion-Parameter MoE at 1+ Token/s on a Consumer PC](2026-2609.18110-ssd-llama-ssd-native-trillion-parameter-moe.md)**  
   実装：✓ ・ リポジトリ内被引用：3  

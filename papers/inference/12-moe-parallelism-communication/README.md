@@ -331,7 +331,7 @@ MoEの専門家並列、テンソル並列との混成、all-to-all通信、専�
 
 - **2025-09 · [GRACE-MoE: Grouping and Replication with Locality-Aware Routing for Efficient Distributed MoE Inference](2025-2509.25041-grace-moe-grouping-and-replication-with-locality-aware-routing-for-efficient-distributed-moe-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：11  
-  共活性に基づく階層専門家配置、動的複製、局所性・負荷認識ルーティング、階層疎通信を組み合わせ、分散MoE推論を最大4.66倍高速化するGRACE-MoE。
+  共活性の記録から専門家を階層配置し、偏りの原因になる人気専門家だけを複製して近い複製へ送ることで、通信量と負荷の偏りを同時に抑える分散推論方式。
 
 - **2025-12 · [Efficient MoE Serving in the Memory-Bound Regime: Balance Activated Experts, Not Tokens](2025-2512.09277-efficient-moe-serving-in-the-memory-bound-regime-balance-activated-exper.md)**  
   実装：✓ ・ リポジトリ内被引用：10  
