@@ -442,7 +442,7 @@
 
 - **2026-12 · [Fisher-Hessian Based Mixed-Format Quantization](2026-2612.20546-fisher-hessian-based-mixed-format-quantization.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
-  INT4とFP4の相補性を活かすため、パラメータ間依存（Hessian）と損失感度（Fisher対角）を統合したチャネル単位の重要度指標でフォーマットを適応選択するFH-MFQを提案し、RTN/GPTQ/QuaRotおよびNVFP4/MXFP4で一貫してPPLとMMLUを改善した。
+  チャネル単位の分布不均一性と出力損失への感度を同時に捉えるフィッシャー重み付きヘシアン指標でINT4とFP4を適応選択するFH-MFQを提案し、RTN・GPTQ・QuaRotおよびNVFP4・MXFP4のパープレキシティとMMLUを一貫して改善した。
 
 - **2026-12 · [Digit-Budget Quantization: Cheap Weights for Hardwired Language Models](2026-2612.20748-digit-budget-quantization-cheap-weights-for-hardwired-language-models.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
