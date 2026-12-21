@@ -41,7 +41,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   Mamba-3は、状態空間モデル（State Space モデル、SSM）を使う系列モデルを学習時の並列性だけでなく推論時の実行効率から設計し直す研究である。
 
 - **2026-04 · [Event Tensor: A Unified Abstraction for Compiling Dynamic Megakernel](2026-2604.13327-event-tensor-dynamic-megakernel-generation.md)**  
-  実装：✓ ・ リポジトリ内被引用：12  
+  実装：✓ ・ リポジトリ内被引用：13  
   タイル依存関係を記号形状のイベントテンソルとして表し、可変形状とMoEのデータ依存分岐を再コンパイルせず静的・動的メガカーネルへ変換するコンパイラ抽象。
 
 - **2026-02 · [On State Reduction in Linear Attention](2026-2602.04852-on-state-reduction-in-linear-attention.md)**  
@@ -135,6 +135,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2026-08 · [CoRun: Padding is Simple and Efficient for Deterministic LLM Inference](2026-2608.14376-corun-padding-is-simple-and-efficient-for-deterministic-llm-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：3  
   再現性が重要なモデル比較や強化学習のロールアウトでは、単なる見かけのゆらぎではなく運用上の問題となる。しかしこれではGPUが入力形状に応じて分割を最適化できず、行列積や注意機構の並列分割を制限する。
+
+- **2026-05 · [Ada-MK: Adaptive MegaKernel Optimization via Automated DAG-based Search for LLM Inference](2026-2605.11581-ada-mk-adaptive-megakernel-compilation.md)**  
+  実装：✓ ・ リポジトリ内被引用：3  
+  Ada-MKはLLMデコードをPTX命令水準の依存グラフへ分解し、共有メモリ配置とワープ役割をオフライン探索して分岐のないメガカーネルを生成し、L20でTensorRT-LLM比最大23.6%高速化する。
 
 - **2026-04 · [VFA: Relieving Vector Operations in Flash Attention with Global Maximum Pre-computation](2026-2604.12798-vfa-relieving-vector-operations-in-flash-attention-with-global-maximum-p.md)**  
   実装：✓ ・ リポジトリ内被引用：3  
@@ -232,10 +236,6 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：✓ ・ リポジトリ内被引用：2  
   提案システムPerseusは、(1)GPU側でデータ転送と通知を分離し、宛先群ごとに順序保証をまとめる分離通知（decoupled signaling）、(2)CPUプロキシが転送完了を待つ代わりに、NICのハードウェアfenceフラグで通知の順序を保証するNIC側順序制御（NIC-side ordering）を組み合わせる。
 
-- **2026-05 · [Ada-MK: Adaptive MegaKernel Optimization via Automated DAG-based Search for LLM Inference](2026-2605.11581-ada-mk-adaptive-megakernel-compilation.md)**  
-  実装：✓ ・ リポジトリ内被引用：2  
-  Ada-MKはLLMデコードをPTX命令水準の依存グラフへ分解し、共有メモリ配置とワープ役割をオフライン探索して分岐のないメガカーネルを生成し、L20でTensorRT-LLM比最大23.6%高速化する。
-
 - **2026-04 · [Nautilus: An Auto-Scheduling Tensor Compiler for Efficient Tiled GPU Kernels](2026-2604.14825-nautilus-an-auto-scheduling-tensor-compiler-for-efficient-tiled-gpu-kern.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
   大規模言語モデル（Large Language モデル; LLM）の注意計算を高速化するには、数学的に同じ式でも、演算の融合、行列の分割幅、共有メモリの配置、並列実行単位、GPU世代ごとの命令特性を考慮しなければならない。FlashAttention系のカーネルはこれらを手作業で高度に調整してきた。
@@ -291,6 +291,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2026-11 · [CacheWeave: Learning to Recompute for Efficient Position-Independent KV Caching](2026-2611.01735-cacheweave-learning-to-recompute-for-efficient-position-independent-kv-c.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   位置を問わない区画キャッシュの再利用へ適応したモデル自身で学習した選択器が、注意得点を使わずに再計算すべき区画を選ぶことで、予算百分の五で規則型二方式を全組で上回り完全な入力処理への相対低下を最大百分の八・三に抑え、初回トークン時間を最大十六・一倍、有効スループットを最大七・八倍にしたと報告した。
+
+- **2026-10 · [Understanding GPU Megakernels: Why Residency Can Mislead](2026-2611.00495-understanding-gpu-megakernels-why-residency-can-mislead.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  巨大核を元の演算子符号のまま別々の核へ再構成して比べ、依存起動で起動と先読みを重ねれば常駐実行に並ぶか百分の五・七上回ること、常駐側は順序付け費用が先読みで膨らむこと、早期準備の障害は処理ブロック単位の資源の受付制約であることを実測で示した分析である。
 
 - **2026-10 · [Static Bootstrap Placement for Encrypted Language Model Decoding](2026-2610.04912-static-bootstrap-placement-for-encrypted-language-model-decoding.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -725,10 +729,6 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2026-10 · [When Shards Fly: Cross-Tensor In-Flight Conversion for Low-Latency, Low-Memory Weight Updates in Disaggregated RL](2026-2611.00646-when-shards-fly-cross-tensor-in-flight-conversion-for-low-latency-low-me.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   訓練側からロールアウト側への重み同期で、シャード対応付けとレプリカ経路を再利用可能な計画へまとめ、変換と量子化と通信と書き込みを持続カーネルへ融合することで、完全更新を最大27.92倍速くし通信メモリも最小水準にした研究。
-
-- **2026-10 · [Understanding GPU Megakernels: Why Residency Can Mislead](2026-2611.00495-understanding-gpu-megakernels-why-residency-can-mislead.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  巨大核を元の演算子符号のまま別々の核へ再構成して比べ、依存起動で起動と先読みを重ねれば常駐実行に並ぶか百分の五・七上回ること、常駐側は順序付け費用が先読みで膨らむこと、早期準備の障害は処理ブロック単位の資源の受付制約であることを実測で示した分析である。
 
 - **2026-10 · [TranSAGE: Automating Spatial Accelerator Generation for Large-Scale Transformer Models](2026-2610.32279-transage-automating-spatial-accelerator-generation-for-large-scale-trans.md)**  
   実装：[✓](https://github.com/sjtu-zhao-lab/TranSAGE) ・ リポジトリ内被引用：0  
@@ -1317,7 +1317,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   大規模な混合専門家モデルの多数の専門家重みをCPUメモリに常駐させ、注意機構などをGPUで処理する異種混成推論基盤。CPUの行列演算命令を算術強度に応じて使い分け、非同期の実行制御と専門家計算の遅延反映によってCPU・GPUの相互待ちを減らす。低同時実行の巨大モデルを主対象とし、評価した環境は二基の高性能XeonとA100またはRTX 4080である。
 
 - **2025-12 · [MPK: A Compiler and Runtime for Mega-Kernelizing Tensor Programs](2025-2512.22219-mirage-persistent-kernel-mega-kernel-runtime.md)**  
-  実装：[✓](https://github.com/mirage-project/mirage) ・ リポジトリ内被引用：33  
+  実装：[✓](https://github.com/mirage-project/mirage) ・ リポジトリ内被引用：34  
   演算子単位の多数カーネル起動をSM粒度の依存グラフへ分解し、単一常駐巨大カーネル内の分散スケジューラで演算・通信・タスク間パイプラインを重ね、vLLM/SGLang比で最大1.7倍の推論遅延改善を示す。
 
 - **2025-04 · [TileLang: A Composable Tiled Programming Model for AI Systems](2025-2504.17577-tilelang-a-composable-tiled-programming-model-for-ai-systems.md)**  

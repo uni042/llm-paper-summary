@@ -5,7 +5,7 @@ MoEの大部分を占めるexpert重みを**低bit化、pruning、precision切�
 単にモデルを小さくするだけでなく、routing結果を崩さないこと、頻繁に使うexpertへ高い精度を残すこと、実際のGPU kernelで速くなるbit配置を選ぶことも重要な評価軸となる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（50本）
+## 自動生成の論文一覧（51本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/06-moe-quantization-compression/)
 
@@ -58,6 +58,10 @@ MoEの大部分を占めるexpert重みを**低bit化、pruning、precision切�
   実装：✓ ・ リポジトリ内被引用：2  
   ConMoEは、混合専門家モデル（Mixture-of-Experts; MoE）の推論に必要な専門家重みを、学習後の追加学習なしで縮小するための方式である。
 
+- **2026-10 · [ProQuant: Preserving Expert Quality over Quantity in Ultra-Low-Bit Quantization of Mixture-of-Experts Models](2026-2610.30779-proquant-preserving-expert-quality-over-quantity-in-ultra-low-bit-quanti.md)**  
+  実装：[✓](https://github.com/ThrowBug/ProQuant.git) ・ リポジトリ内被引用：1  
+  MoEの混合精度量子化で、1ビットの劣化エキスパートを残さず0ビットで枝刈りしてビット予算を重要エキスパートへ回す配分最適化と、ルーティングを保ったまま誤差を補償する等価変換型のRMSNorm微調整を組み合わせ、平均1.5ビットでも生成品質を保つ手法。
+
 - **2026-09 · [RAZOR: Pruning Replaceable Experts in LLMs](2026-2609.30465-razor-pruning-replaceable-experts-in-llms.md)**  
   実装：[✓](https://github.com/nick7nlp/Razor) ・ リポジトリ内被引用：1  
   専門家を丸ごと削除する専門家枝刈り（専門家 枝刈り）は、保持する重み容量を減らす直接的な方法だが、頻繁に使われない専門家を単純に捨てればよいとは限らない。
@@ -76,6 +80,10 @@ MoEの大部分を占めるexpert重みを**低bit化、pruning、precision切�
 
 ### 直近12か月・未被引用（2026-01〜2026-12）
 
+- **2026-12 · [Joint Runtime Optimization of Expert Count and Precision for Efficient On-Device MoE Inference](2026-2612.31103-joint-runtime-optimization-of-expert-count-and-precision-for-efficient-o.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  オンデバイスMoEオフロードのI/O律速を削るため、エキスパートを実行せず校正後誤差を予測して共有ビット予算下で活性エキスパート数Kと個別ビット精度を実行時に同時最適化する推論基盤をllama.cpp+AnyBCQ上に実装し、Jetson Orin NanoとPixel 11で均一4ビット比2.45〜4.15倍の高速化を達成した。
+
 - **2026-12 · [APRO-MoE: Adaptive Precision Offloading for Efficient SSD-backed MoE Serving](2026-2612.16084-apro-moe-adaptive-precision-offloading-for-efficient-ssd-backed-moe-serv.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   全MoEエキスパートの低精度ベースをメモリ常駐させてSSD読出しを差分精度昇格のみに限定し、ゲート重み蓄積で高精度集合を選ぶことで16並列出力スループットを最大19.75倍高速化したAPRO-MoEを提案した。
@@ -91,10 +99,6 @@ MoEの大部分を占めるexpert重みを**低bit化、pruning、precision切�
 - **2026-10 · [Shared Low-rank Basis Factorization for Data-free Mixture-of-Experts Compression](2026-2610.09342-shared-low-rank-basis-factorization-for-data-free-mixture-of-experts-com.md)**  
   実装：[✓](https://github.com/ctxGou/MoE-Compression) ・ リポジトリ内被引用：0  
   削除と統合には消えない構造的誤差があることを示し、共有基底を低ランク化して基底数を専門家数まで増やす重み再構成で、16Bから122Bの5モデル全てで三つの圧縮族の代表手法を上回り、26Bモデル圧縮率37パーセントでは平均点81.8対67.5の大差をつけた。
-
-- **2026-10 · [ProQuant: Preserving Expert Quality over Quantity in Ultra-Low-Bit Quantization of Mixture-of-Experts Models](2026-2610.30779-proquant-preserving-expert-quality-over-quantity-in-ultra-low-bit-quanti.md)**  
-  実装：[✓](https://github.com/ThrowBug/ProQuant.git) ・ リポジトリ内被引用：0  
-  MoEの混合精度量子化で、1ビットの劣化エキスパートを残さず0ビットで枝刈りしてビット予算を重要エキスパートへ回す配分最適化と、ルーティングを保ったまま誤差を補償する等価変換型のRMSNorm微調整を組み合わせ、平均1.5ビットでも生成品質を保つ手法。
 
 - **2026-10 · [Beyond Expert Rankings: Contrast Calibration for Mixed-Precision MoE Quantization](2026-2610.20353-beyond-expert-rankings-contrast-calibration-for-mixed-precision-moe-quan.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -150,13 +154,13 @@ MoEの大部分を占めるexpert重みを**低bit化、pruning、precision切�
   実装：[✓](https://github.com/darren-fzq/EAQuant) ・ リポジトリ内被引用：9  
   密モデル向けの事後学習量子化（Post-学習 量子化; PTQ）をMoEへそのまま持ち込むと、専門家ごとに異なる活性外れ値、量子化後のルータTop-kの入れ替わり、ほとんど選ばれない専門家の校正データ不足が重なる。EAQuantはこれを一つの量子化誤差として扱わず、専門家認識平滑化、ルーティング整合、専門家単位の校正データ均衡の三機構に分解して補正する。
 
+- **2025-11 · [Dynamic Expert Quantization for Scalable Mixture-of-Experts Inference](2025-2511.15015-dynamic-expert-quantization-for-scalable-mixture-of-experts-inference.md)**  
+  実装：[✓](https://github.com/kexinchu/DynaQuant) ・ リポジトリ内被引用：6  
+  DynaExqは、専門家混合モデル（Mixture of エキスパート; MoE）を単一GPUの限られた高帯域メモリへ載せるため、専門家ごとの量子化精度を推論中に変更するシステムである。論文はQwen3-30B-A3B、Qwen3-80B-A3B、Phi-3.5-MoEをRTX A6000 48GBの単一GPUで測定した。
+
 - **2025-03 · [DynaMo: Runtime Switchable Quantization for MoE with Cross-Dataset Adaptation](2025-2503.21135-dynamo-runtime-switchable-quantization-for-moe-with-cross-dataset-adaptation-moq.md)**  
   実装：✓ ・ リポジトリ内被引用：6  
   DynaMoは、混合専門家モデル（Mixture-of-Experts; MoE）の量子化を、固定された1種類の較正データに最適化するのではなく、複数のデータ集合にわたる専門家の重要度変動と、入力分布の変化に応じて調整する手法である。
-
-- **2025-11 · [Dynamic Expert Quantization for Scalable Mixture-of-Experts Inference](2025-2511.15015-dynamic-expert-quantization-for-scalable-mixture-of-experts-inference.md)**  
-  実装：[✓](https://github.com/kexinchu/DynaQuant) ・ リポジトリ内被引用：5  
-  DynaExqは、専門家混合モデル（Mixture of エキスパート; MoE）を単一GPUの限られた高帯域メモリへ載せるため、専門家ごとの量子化精度を推論中に変更するシステムである。論文はQwen3-30B-A3B、Qwen3-80B-A3B、Phi-3.5-MoEをRTX A6000 48GBの単一GPUで測定した。
 
 - **2025-09 · [MoPEQ: Mixture of Mixed Precision Quantized Experts](2025-2509.02512-mopeq-mixture-of-mixed-precision-quantized-experts.md)**  
   実装：[✓](https://github.com/krishnateja95/MoE-Mixed-Prec) ・ リポジトリ内被引用：5  
