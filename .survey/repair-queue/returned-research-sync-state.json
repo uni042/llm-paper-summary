@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "87a2fe205bd860b449a88e99a001c3d4fc4c7a0e",
+  "base_commit": "8ca0bc2e8ce1ba691ffe9e4db44a57273932b6a6",
   "last_full_scan_at": "2026-12-18T04:42:49+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -3075,8 +3075,14 @@
     "2026-2612.29390-prefix-cache-thrashing-stability-limits-and-admission-control-in-llm-age.json",
     "2026-2612.29397-evidrl-efficient-long-video-reinforcement-learning-through-cross-stage-e.json",
     "2026-2612.29415-duplexkv-understanding-and-learning-kv-cache-eviction-in-full-duplex-spe.json",
+    "2026-2612.29803-ims-priority-a-resilient-scheduler-for-chains-of-intelligent-microservic.json",
+    "2026-2612.29939-reducing-kv-cache-restoration-stalls-in-llm-serving.json",
+    "2026-2612.30315-mappedattention-grouping-similar-keys-into-virtual-pages-for-sparse-atte.json",
     "2026-2612.30452-spec-mk-fusing-the-draft-and-target-models-of-speculative-decoding-in-on.json",
+    "2026-2612.30684-omnirefill-reclaiming-audio-kv-budgets-for-active-visual-refilling-in-om.json",
+    "2026-2612.30841-embedkv-scalable-kv-cache-compression-via-embedded-transform-coding.json",
     "2026-2612.31103-joint-runtime-optimization-of-expert-count-and-precision-for-efficient-o.json",
+    "2026-2612.31105-padding-aware-adaptive-speculative-decoding-for-efficient-deterministic.json",
     "2026-2b611e85a822-layer-wise-heterogeneity-guided-heterogeneous-pruning-an-llm-compression-method.json",
     "2026-2bee00e318cb-lodar-layered-optimization-for-distributed-adaptive-llm-routing.json",
     "2026-2f321a2441b0-streamlining-long-chain-reasoning-via-differentiable-hierarchical-fusion.json",
@@ -68246,6 +68252,60 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2612.29803": {
+      "order": [
+        "2026-12-21T17:57:33+00:00",
+        "2026-2612.29803-ims-priority-a-resilient-scheduler-for-chains-of-intelligent-microservic.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.29939": {
+      "order": [
+        "2026-12-21T17:57:35+00:00",
+        "2026-2612.29939-reducing-kv-cache-restoration-stalls-in-llm-serving.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.30315": {
+      "order": [
+        "2026-12-21T17:57:37+00:00",
+        "2026-2612.30315-mappedattention-grouping-similar-keys-into-virtual-pages-for-sparse-atte.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.30684": {
+      "order": [
+        "2026-12-21T17:57:39+00:00",
+        "2026-2612.30684-omnirefill-reclaiming-audio-kv-budgets-for-active-visual-refilling-in-om.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.30841": {
+      "order": [
+        "2026-12-21T17:57:41+00:00",
+        "2026-2612.30841-embedkv-scalable-kv-cache-compression-via-embedded-transform-coding.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.31105": {
+      "order": [
+        "2026-12-21T17:57:43+00:00",
+        "2026-2612.31105-padding-aware-adaptive-speculative-decoding-for-efficient-deterministic.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -85890,6 +85950,24 @@
     "arxiv:2612.31103": [
       "papers/inference/06-moe-quantization-compression/2026-2612.31103-joint-runtime-optimization-of-expert-count-and-precision-for-efficient-o.md",
       "papers/inference/06-moe-quantization-compression/2026-2612.31103-joint-runtime-optimization-of-expert-count-and-precision-for-efficient-o.md"
+    ],
+    "arxiv:2612.29803": [
+      "papers/inference/14-agentic-inference-serving-runtime/2026-2612.29803-ims-priority-a-resilient-scheduler-for-chains-of-intelligent-microservic.md"
+    ],
+    "arxiv:2612.29939": [
+      "papers/inference/01-offload-hierarchical-memory/2026-2612.29939-reducing-kv-cache-restoration-stalls-in-llm-serving.md"
+    ],
+    "arxiv:2612.30315": [
+      "papers/inference/13-sparse-attention/2026-2612.30315-mappedattention-grouping-similar-keys-into-virtual-pages-for-sparse-atte.md"
+    ],
+    "arxiv:2612.30684": [
+      "papers/inference/07-kv-cache-optimization-compression/2026-2612.30684-omnirefill-reclaiming-audio-kv-budgets-for-active-visual-refilling-in-om.md"
+    ],
+    "arxiv:2612.30841": [
+      "papers/inference/07-kv-cache-optimization-compression/2026-2612.30841-embedkv-scalable-kv-cache-compression-via-embedded-transform-coding.md"
+    ],
+    "arxiv:2612.31105": [
+      "papers/inference/05-speculative-decoding-moe/2026-2612.31105-padding-aware-adaptive-speculative-decoding-for-efficient-deterministic-.md"
     ]
   }
 }

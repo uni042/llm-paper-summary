@@ -3,7 +3,7 @@
 GPUメモリに収まらないLLMを動かすため、主に**model weightやMoE expert**をCPU memory、peer GPU HBM、SSD / Flashなどへ置き、必要な部分だけGPUへ移す、CPU/GPUで分担して計算する、storage側で計算する研究をまとめる。KV cache固有のoffloadは [KV Cache Offload / Recomputation](../10-kv-cache-offload-recomputation/) に分離する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（170本）
+## 自動生成の論文一覧（171本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/01-offload-hierarchical-memory/)
 
@@ -249,6 +249,10 @@ GPUメモリに収まらないLLMを動かすため、主に**model weightやMoE
 - **2026-12 · [TwinCore: Native-Exact Heterogeneous CPU-GPU Serving for Memory-Constrained MoE Models](2026-2612.28716-twincore-native-exact-heterogeneous-cpu-gpu-serving-for-memory-constrain.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   TwinCoreは、縦型AVX2カーネルと活性化ルックアップ表によりCPU上のコールドエキスパート計算をGPUのテンソル Core演算および量子化・丸め順序とビット単位で一致させ、ホスト重みの単一レイアウト共有とVRAM上限内でのその場GPU復旧を組み合わせることで…
+
+- **2026-12 · [Reducing KV Cache Restoration Stalls in LLM Serving](2026-2612.29939-reducing-kv-cache-restoration-stalls-in-llm-serving.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  CPU退避KV復元に潜むCPUキュー詰まり・DMA先頭ブロッキング・SMメモリ競合の3要因を解明し、1 SMのUVA直接入力転送（DMA-bypass）と二重バッファ一括DMA＋全SM高速散在（stage-then-scatter）で調和させたPerryを提案し…
 
 - **2026-12 · [O-MoE: Oblivious Mixture-of-Experts in Confidential LLM Inference](2026-2612.25731-o-moe-oblivious-mixture-of-experts-in-confidential-llm-inference.md)**  
   実装：[✓](https://github.com/yuchengxj/Oblivious-Mixture-of-Experts) ・ リポジトリ内被引用：0  

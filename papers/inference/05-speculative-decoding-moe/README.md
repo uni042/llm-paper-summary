@@ -5,7 +5,7 @@ Speculative decodingで1回のtarget LLM実行から複数tokenを確定し、�
 MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexpert数や重み転送量も増えやすいため、受理されそうなdraftだけを選ぶ、必要expertを先読みする、GPU常駐expertを優先する等の研究も含める。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（576本）
+## 自動生成の論文一覧（577本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/05-speculative-decoding-moe/)
 
@@ -903,6 +903,10 @@ MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexp
 - **2026-12 · [PivotDraft: Redrafting Beyond the First Tree in Speculative Decoding](2026-2612.18073-pivotdraft-redrafting-beyond-the-first-tree-in-speculative-decoding.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   対象モデル（BF16）の確定済みKVキャッシュを共有参照するFP8プロキシで初期ドラフト木の有望幹と木外含む終端を予測し、同一検証ラウンド内で継続部分木を再ドラフトしてから一括BF16検証を行うことで、無損失のまま平均受理長を16.75〜19.57トークンへ倍増させ…
+
+- **2026-12 · [Padding-Aware Adaptive Speculative Decoding for Efficient Deterministic LLM Serving](2026-2612.31105-padding-aware-adaptive-speculative-decoding-for-efficient-deterministic-.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  決定性保証のため固定形状Mを保つCoRun等で42%超が空費されるパディング位置へ投機的検証を相乗りさせ、受理確率とラウンド費用予測でドラフト深さDとリクエスト別検証長Krを動的配分して再現性不変のまま大幅高速化を実現するシステムを提案し、H200上Qwen3-32BでCoRun比E2E最大59.6%・BI-SD比最大78.9%削減を達成した。
 
 - **2026-12 · [Outlier-Preserved Quantization for Speculative Decoding](2026-2612.16478-outlier-preserved-quantization-for-speculative-decoding.md)**  
   実装：[✓](https://github.com/whucs21Mzy/OPQSpec) ・ リポジトリ内被引用：0  
@@ -2045,7 +2049,7 @@ MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexp
   長文脈と大きなバッチを同時に扱うと、KVキャッシュの転送が推論を律速し、投機的復号の検証費用が相対的に小さくなる。MagicDecは疎KVドラフトと受理率・計算費用の解析を組み合わせ、従来の「大バッチでは投機が不利」という通説の成立範囲を明確にする。
 
 - **2024-05 · [SpecDec++: Boosting Speculative Decoding via Adaptive Candidate Lengths](2024-2405.19715-specdec-boosting-speculative-decoding-via-adaptive-candidate-lengths.md)**  
-  実装：[✓](https://github.com/Kaffaljidhmah2/SpecDec_pp) ・ リポジトリ内被引用：87  
+  実装：[✓](https://github.com/Kaffaljidhmah2/SpecDec_pp) ・ リポジトリ内被引用：88  
   SpecDec++は、大きな対象モデルの出力分布を保持する投機的復号（投機的復号）において、小さなドラフトモデルが何トークン先まで候補を作ってから対象モデルに検証させるかを、生成の途中で動的に決める手法である。
 
 - **2024-04 · [TriForce: Lossless Acceleration of Long Sequence Generation with Hierarchical Speculative Decoding](2024-2404.11912-triforce-lossless-acceleration-of-long-sequence-generation-with-hierarch.md)**  
@@ -2267,7 +2271,7 @@ MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexp
 ### 4年前（2023-01〜2023-12）
 
 - **2023-02 · [Accelerating Large Language Model Decoding with Speculative Sampling](2023-2302.01318-speculative-sampling.md)**  
-  実装：✓ ・ リポジトリ内被引用：670  
+  実装：✓ ・ リポジトリ内被引用：671  
   小型モデルの複数候補を大型モデルで並列検証し、出力分布を変えず700億パラメータモデルのデコードを最大約2.5倍高速化。
 
 - **2023-05 · [SpecInfer: Accelerating Generative Large Language Model Serving with Tree-based Speculative Inference and Verification](2023-2305.09781-specinfer-tree-speculative-inference.md)**  
