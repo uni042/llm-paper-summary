@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-026d83e71c748211-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2612.29870",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2612.29870",
+    "identity_tokens": [
+      "arXiv:2612.29870",
+      "id:arXiv:2612.29870",
+      "url:https://arxiv.org/abs/2612.29870"
+    ],
+    "reason": "ストリーミング動画からの3D視覚幾何再構築モデルStreamVGGT向けの無作為トークンサンプリング手法であり、LLM/VLMの推論・学習システムではないため対象外。",
+    "first_checked_at": "2026-12-21T17:39:06+00:00",
+    "last_checked_at": "2026-12-21T17:39:06+00:00",
+    "linked_from": [],
+    "title": "SampleVGGT: Breaking the Eviction Bias for Accurate and Efficient Long-Horizon Visual Geometry Streaming"
+  },
+  "processed_at": "2026-12-21T17:39:06+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-026d83e71c74",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

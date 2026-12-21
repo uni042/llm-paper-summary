@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-026d83e71c748211-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2612.29121",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2612.29121",
+    "identity_tokens": [
+      "arXiv:2612.29121",
+      "id:arXiv:2612.29121",
+      "url:https://arxiv.org/abs/2612.29121"
+    ],
+    "reason": "ウェアラブル人間行動認識（HAR）向け1次元CNNの重みをLLMへのプロンプトで直接生成させる応用実験であり、LLM推論・学習システム最適化ではないため対象外。",
+    "first_checked_at": "2026-12-18T22:39:48+00:00",
+    "last_checked_at": "2026-12-21T17:39:06+00:00",
+    "linked_from": [],
+    "title": "Beyond Training in Human Activity Recognition: Weight-Space Programming with LLMs"
+  },
+  "processed_at": "2026-12-21T17:39:06+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-026d83e71c74",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

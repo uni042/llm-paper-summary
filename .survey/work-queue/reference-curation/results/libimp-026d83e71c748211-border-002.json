@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-026d83e71c748211-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2612.29796",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2612.29796",
+    "identity_tokens": [
+      "arXiv:2612.29796",
+      "id:arXiv:2612.29796",
+      "url:https://arxiv.org/abs/2612.29796"
+    ],
+    "reason": "VLMの入力視覚トークンをGradient×Activation蒸留と空間多様性で言語モデル投入前に枝刈りする推論軽量化手法だが、アブストラクト段階では実機スループット・KV/ランタイムシステム評価の有無が未確認のため境界扱い。",
+    "first_checked_at": "2026-12-21T17:39:05+00:00",
+    "last_checked_at": "2026-12-21T17:39:05+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Ansight: Answer-Sensitive, Spatially Diverse Visual Token Pruning"
+  },
+  "processed_at": "2026-12-21T17:39:06+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-026d83e71c74",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

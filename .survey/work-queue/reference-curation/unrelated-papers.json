@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "unrelated",
   "purpose": "Durable exclusions for papers judged unrelated during structured-reference Discovery curation.",
-  "updated_at": "2026-12-20T17:45:54+00:00",
-  "record_count": 41306,
+  "updated_at": "2026-12-21T17:39:10+00:00",
+  "record_count": 41307,
   "records": {
     "arXiv:2303.08774": {
       "classification": "unrelated",
@@ -600917,9 +600917,9 @@
         "id:arXiv:2612.29121",
         "url:https://arxiv.org/abs/2612.29121"
       ],
-      "reason": "Uses LLMs to write 1D-CNN weights for wearable human activity recognition rather than advancing LLM inference or training systems.",
+      "reason": "ウェアラブル人間行動認識（HAR）向け1次元CNNの重みをLLMへのプロンプトで直接生成させる応用実験であり、LLM推論・学習システム最適化ではないため対象外。",
       "first_checked_at": "2026-12-18T22:39:48+00:00",
-      "last_checked_at": "2026-12-20T17:45:52+00:00",
+      "last_checked_at": "2026-12-21T17:39:06+00:00",
       "linked_from": [],
       "title": "Beyond Training in Human Activity Recognition: Weight-Space Programming with LLMs"
     },
@@ -602154,6 +602154,20 @@
       "last_checked_at": "2026-12-20T17:45:52+00:00",
       "linked_from": [],
       "title": "A$^2$-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models"
+    },
+    "arXiv:2612.29870": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.29870",
+      "identity_tokens": [
+        "arXiv:2612.29870",
+        "id:arXiv:2612.29870",
+        "url:https://arxiv.org/abs/2612.29870"
+      ],
+      "reason": "ストリーミング動画からの3D視覚幾何再構築モデルStreamVGGT向けの無作為トークンサンプリング手法であり、LLM/VLMの推論・学習システムではないため対象外。",
+      "first_checked_at": "2026-12-21T17:39:06+00:00",
+      "last_checked_at": "2026-12-21T17:39:06+00:00",
+      "linked_from": [],
+      "title": "SampleVGGT: Breaking the Eviction Bias for Accurate and Efficient Long-Horizon Visual Geometry Streaming"
     }
   }
 }

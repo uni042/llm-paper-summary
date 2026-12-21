@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-20T17:45:54+00:00",
-  "record_count": 16574,
+  "updated_at": "2026-12-21T17:39:09+00:00",
+  "record_count": 16575,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -261816,6 +261816,21 @@
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "Same Function, Different Edits: Gauge-Invariant Model Editing for SwiGLU Language Models"
+    },
+    "arXiv:2612.29796": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.29796",
+      "identity_tokens": [
+        "arXiv:2612.29796",
+        "id:arXiv:2612.29796",
+        "url:https://arxiv.org/abs/2612.29796"
+      ],
+      "reason": "VLMの入力視覚トークンをGradient×Activation蒸留と空間多様性で言語モデル投入前に枝刈りする推論軽量化手法だが、アブストラクト段階では実機スループット・KV/ランタイムシステム評価の有無が未確認のため境界扱い。",
+      "first_checked_at": "2026-12-21T17:39:05+00:00",
+      "last_checked_at": "2026-12-21T17:39:05+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Ansight: Answer-Sensitive, Spatially Diverse Visual Token Pruning"
     }
   }
 }
