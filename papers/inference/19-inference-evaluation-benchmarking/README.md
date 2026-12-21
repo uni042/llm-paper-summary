@@ -136,6 +136,10 @@
   実装：✓ ・ リポジトリ内被引用：1  
   エージェントバッチのメイクスパン削減のため、ハイブリッドLLMのKVキャッシュ／再帰状態の容量モデルによる配分と参照並行度、軌跡ラベルのLBCHルーティングとルーティング-prefixスケジューリング、受付と環境実行の分離＋CAASをSGLangに実装。ライブ評価で10.4%〜65.0%のメイクスパン削減をスコア不変で達成した。
 
+- **2026-11 · [MatMoE: Matryoshka Mixture-of-Experts with Dynamic Mixed-Precision Quantization for Efficient Inference](2026-2611.01704-matmoe-matryoshka-mixture-of-experts-with-dynamic-mixed-precision-quanti.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  MoE向け動的混合精度量子化。1モデルを複数精度で実行できるマトリョーシカPTQ、丸めビットの余分な読みを消す床関数＋補償量子化、ルーティングスコアによる実行時ビット幅配分を組み合わせ、PMQ比で精度4.0〜18.3%向上、Raspberry Pi 5でllama.cpp比1.3〜3.7倍を達成した。
+
 - **2026-10 · [SieveServe: Adaptive Visual Token Pruning for Reliable and Efficient Multimodal LLM Inference](2026-b23c92ad0cfd-sieveserve-adaptive-visual-token-pruning-for-reliable-and-efficient-mult.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   視覚トークンのプルーニングをLLM投入前に完結させることで本番エンジンの不変条件を満たし、クエリ複雑さと画像の情報密度という2つの軽量ガードでリクエストごとにプルーニング強度を適応させるvLLM実装。精度保持率95%以上を保ちながらP90 TTFTを5.4倍短縮し、SLO下スループットを最大2.7倍にする。
@@ -409,10 +413,6 @@
 - **2026-11 · [Measured Coupling for Parallel Decoding in Diffusion Language Models](2026-2611.08307-measured-coupling-for-parallel-decoding-in-diffusion-language-models.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   拡散言語モデルの並列デコードで、位置間の相互作用を類似度という代理指標ではなく、確定が他位置の確信度へ与える変化として主パス内のプローブで実測し、平均場デコード比でステップ数を3分の1以上削減しつつ正解率差を平均約1.1ポイントに抑えた、学習不要の確定判定手法。
-
-- **2026-11 · [MatMoE: Matryoshka Mixture-of-Experts with Dynamic Mixed-Precision Quantization for Efficient Inference](2026-2611.01704-matmoe-matryoshka-mixture-of-experts-with-dynamic-mixed-precision-quanti.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  MoE向け動的混合精度量子化。1モデルを複数精度で実行できるマトリョーシカPTQ、丸めビットの余分な読みを消す床関数＋補償量子化、ルーティングスコアによる実行時ビット幅配分を組み合わせ、PMQ比で精度4.0〜18.3%向上、Raspberry Pi 5でllama.cpp比1.3〜3.7倍を達成した。
 
 - **2026-11 · [Matching Workloads to Blackwell: Power-Resolved Benchmarking of NVIDIA B200 and B300 across HPC and AI Workloads](2026-2610.41919-matching-workloads-to-blackwell-power-resolved-benchmarking-of-nvidia-b2.md)**  
   実装：[✓](https://github.com/MohsenZand/GPUBenchmarking) ・ リポジトリ内被引用：0  
