@@ -1,6 +1,6 @@
 # LLM論文サーベイ 稼働状況
 
-> 自動生成: **2026-12-21 07:35:37 JST**
+> 自動生成: **2026-12-21 11:12:10 JST**
 
 このページは **耐久保存された直接証拠だけ** から毎回ゼロベースで生成します。
 `run-ledger.json`、`next-jobs.json`、`discovery-state.json`、旧 `STATUS.md` の値は判定に使いません。
@@ -13,8 +13,8 @@
 |---|---:|
 | 収録候補論文数 | **2174** |
 | 未claim Research job | **2174** |
-| 直近24hのResearch処理完了 | **49** |
-| 最終Research処理完了 | **12-21 07:32:00 JST** |
+| 直近24hのResearch処理完了 | **56** |
+| 最終Research処理完了 | **12-21 08:14:00 JST** |
 | 最終Discovery探索完了 | **12-21 03:20:32 JST** |
 | 整合性異常 | **0** |
 
@@ -24,14 +24,14 @@
 
 | 指標 | 件数 |
 |---|---:|
-| **再監査残件数** | **18** |
-| 機械検査未達（FAIL） | **0** |
-| 機械検査適合・警告のみ（PASS/WARN） | **18** |
-| :00ワーカー担当残 | **6** |
-| :30ワーカー担当残 | **6** |
-| :45ワーカー担当残 | **6** |
+| **再監査残件数** | **32** |
+| 機械検査未達（FAIL） | **1** |
+| 機械検査適合・警告のみ（PASS/WARN） | **31** |
+| :00ワーカー担当残 | **11** |
+| :30ワーカー担当残 | **10** |
+| :45ワーカー担当残 | **11** |
 
-- キュー最終生成: **2026-12-16 19:30:58 JST** / 再監査版: `2026-10-07-v1`。
+- キュー最終生成: **2026-12-21 11:12:08 JST** / 再監査版: `2026-10-07-v1`。
 - 機械検査PASS/WARNでも意味内容の再監査に合格したとは限りません。合格した論文はキュー再生成時に除外されます。
 - 残件数と担当別・機械検査別件数は `entries` から再計算し、`count`・`worker_counts` の保存値は使いません。累計完了件数・完了率は現在の待機リスト単独では算出できません。
 
@@ -116,14 +116,14 @@
 | 指標 | 現在値 |
 |---|---:|
 | maintenance pending | **false** |
-| 最終maintenance完了 | **12-20 11:13:30 JST（20時間22分前）** |
+| 最終maintenance完了 | **12-21 11:12:03 JST（6秒前）** |
 | 最終maintenance status | **passed** |
 | consistency | **passed** |
 | health | **passed** |
 | health errors / warnings | **0 / 0** |
 | metadata | **passed** |
 | metadata incomplete | **0** |
-| GC削除件数 | **0** |
+| GC削除件数 | **57** |
 | queue snapshot repaired | **true** |
 | index repairs | **0** |
 | quality regressions | **0** |
@@ -136,16 +136,16 @@ maintenance固有の値は `maintenance-cycle.json` を正本とし、通常のj
 
 | 指標 | 現在値 |
 |---|---:|
-| 直近6hのResearch完了 | **24** |
-| 直近6hのDiscovery run | **2** |
-| 直近6hのDiscovery本文確認・分類 | **27** |
-| 最終Research完了 | **12-21 07:32:00 JST** |
+| 直近6hのResearch完了 | **31** |
+| 直近6hのDiscovery run | **0** |
+| 直近6hのDiscovery本文確認・分類 | **0** |
+| 最終Research完了 | **12-21 08:14:00 JST** |
 | 最終Discovery完了 | **12-21 03:20:32 JST** |
 
 ### 最新Library-first run
 
-- Research: **12-21 07:32:00 JST** / worker — / run antigravity-20261221-0732-r20 / 成果 **1件**
-  - evidence: .survey/import-inbox/results/research/2026-2612.20748-digit-budget-quantization-cheap-weights-for-hardwired-language-models.json
+- Research: **12-21 08:14:00 JST** / worker — / run antigravity-20261221-0814-r32 / 成果 **1件**
+  - evidence: .survey/import-inbox/results/research/2026-2612.27662-leveraging-collective-communication-to-relieve-straggler-situation-in-hy.json
 - Discovery: **12-21 03:20:32 JST** / worker antigravity-local / run antigravity-20261221-0245-r01::chunk-0001-of-0002
   - 本文確認・分類 **20件** / accept **8件** / unrelated+borderline **12件**
   - evidence: .survey/import-inbox/results/discovery/discovery-20261221-0245-antigravity-r01--chunk-0001-of-0002.json
@@ -316,11 +316,11 @@ maintenance固有の値は `maintenance-cycle.json` を正本とし、通常のj
 
 | 指標 | 件数 |
 |---|---:|
-| 成功result未照合のimmutable submission | **220** |
+| 成功result未照合のimmutable submission | **218** |
 | └ Research | **71** |
 | └ Audit | **2** |
 | └ Discovery | **143** |
-| └ Other/Unknown | **4** |
+| └ Other/Unknown | **2** |
 
 ### 厳格検証が未成立のcompleted job
 
