@@ -1,17 +1,301 @@
 {
-  "generated_at": "2026-12-16T10:30:58.873183+00:00",
+  "generated_at": "2026-12-21T02:12:08.107004+00:00",
   "schema_version": 1,
   "queue_kind": "under_16kb_semantic_reaudit",
   "queue_version": "2026-10-07-v1",
   "threshold_bytes_exclusive": 16000,
   "minimum_japanese_ratio": 0.8,
-  "count": 18,
+  "count": 32,
   "worker_counts": {
-    "scheduled-chat-00": 6,
-    "scheduled-chat-30": 6,
-    "scheduled-chat-45": 6
+    "scheduled-chat-00": 11,
+    "scheduled-chat-30": 10,
+    "scheduled-chat-45": 11
   },
   "entries": [
+    {
+      "path": "papers/inference/09-kernel-runtime-compilation/2026-2612.27662-leveraging-collective-communication-to-relieve-straggler-situation-in-hy.md",
+      "canonical_id": "arXiv:2612.27662",
+      "title": "Leveraging Collective Communication to Relieve Straggler Situation in Hybrid Parallel LLM Training",
+      "file_bytes": 11554,
+      "source_sha256": "67b6f95bd09c20b89c72fbd04ea2d43058fa8b029a7bfa9c5c7b036f7fe9dfb3",
+      "source_git_blob_sha": "798d37be540d71f448f629066a57986dce059c85",
+      "assigned_worker": "scheduled-chat-30",
+      "semantic_status": "pending",
+      "mechanical_status": "PASS",
+      "japanese_ratio": 0.988075,
+      "quality_metrics": {
+        "body_chars": 2450,
+        "method_chars": 755,
+        "evaluation_chars": 549,
+        "limitation_chars": 301
+      },
+      "mechanical_failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/16-weight-quantization-compression/2026-2612.23086-can-a-weight-editor-still-identify-its-target-after-quantization.md",
+      "canonical_id": "arXiv:2612.23086",
+      "title": "Can a weight editor still identify its target after quantization?",
+      "file_bytes": 13057,
+      "source_sha256": "e96664baf6b6de6e30657aaa18ffd71d5f4b6e7c12fbc97f0c01cad51a829abf",
+      "source_git_blob_sha": "ee025c37813752b7441774154553c874742b17a9",
+      "assigned_worker": "scheduled-chat-45",
+      "semantic_status": "pending",
+      "mechanical_status": "PASS",
+      "japanese_ratio": 0.855065,
+      "quality_metrics": {
+        "body_chars": 2570,
+        "method_chars": 765,
+        "evaluation_chars": 722,
+        "limitation_chars": 322
+      },
+      "mechanical_failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/09-kernel-runtime-compilation/2026-2612.21969-quantization-aware-non-linear-primitives-a-self-contained-rvv-isa-extens.md",
+      "canonical_id": "arXiv:2612.21969",
+      "title": "Quantization-Aware Non-Linear Primitives: A Self-Contained RVV ISA Extension for AI Inference",
+      "file_bytes": 13690,
+      "source_sha256": "9531e8989bf4c54aa2adbbe60d1ecce805bb90a41946a92cc36d7306cf51455f",
+      "source_git_blob_sha": "7237c0c2616727d8c658b39ac386354f0398bdb7",
+      "assigned_worker": "scheduled-chat-00",
+      "semantic_status": "pending",
+      "mechanical_status": "PASS",
+      "japanese_ratio": 0.903332,
+      "quality_metrics": {
+        "body_chars": 2735,
+        "method_chars": 705,
+        "evaluation_chars": 637,
+        "limitation_chars": 294
+      },
+      "mechanical_failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/16-weight-quantization-compression/2026-2612.20546-fisher-hessian-based-mixed-format-quantization.md",
+      "canonical_id": "arXiv:2612.20546",
+      "title": "Fisher-Hessian Based Mixed-Format Quantization",
+      "file_bytes": 13837,
+      "source_sha256": "03621430b45478c3100a4dd5b62e9da19d7e093403d0ee6cd39e536c20f598c2",
+      "source_git_blob_sha": "943b72fcf611789080f2b7ea66724b42b0489282",
+      "assigned_worker": "scheduled-chat-00",
+      "semantic_status": "pending",
+      "mechanical_status": "FAIL",
+      "japanese_ratio": 0.783023,
+      "quality_metrics": {
+        "body_chars": 3212,
+        "method_chars": 835,
+        "evaluation_chars": 767,
+        "limitation_chars": 355
+      },
+      "mechanical_failures": [
+        "16KB未満再監査: 日本語比率 78.3% < 80%"
+      ],
+      "warnings": [
+        "日本語比率 78.3% < 警告基準 80%"
+      ]
+    },
+    {
+      "path": "papers/inference/21-static-structured-pruning/2026-2612.27951-what-does-layer-pruning-remove-answer-format-and-knowledge-in-depth-prun.md",
+      "canonical_id": "arXiv:2612.27951",
+      "title": "What Does Layer Pruning Remove? Answer Format and Knowledge in Depth-Pruned Language Models",
+      "file_bytes": 14081,
+      "source_sha256": "5bc7bd971e80f05c7fa5dcd6c2d55af697620bcd00761ff901efd8318f88aa53",
+      "source_git_blob_sha": "29766940737838e1dfa0b14c81e651b550394b26",
+      "assigned_worker": "scheduled-chat-00",
+      "semantic_status": "pending",
+      "mechanical_status": "PASS",
+      "japanese_ratio": 0.868934,
+      "quality_metrics": {
+        "body_chars": 2911,
+        "method_chars": 742,
+        "evaluation_chars": 873,
+        "limitation_chars": 322
+      },
+      "mechanical_failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/14-agentic-inference-serving-runtime/2026-2612.26115-resource-compatible-elision-of-speculative-value-construction-for-semant.md",
+      "canonical_id": "arXiv:2612.26115",
+      "title": "Resource-Compatible Elision of Speculative Value Construction for Semantic JSON Decoding",
+      "file_bytes": 14095,
+      "source_sha256": "f3d0ea4c515453bd5a486bac7a64648836f7bebbe31fe6c7d371d9c230aca4de",
+      "source_git_blob_sha": "03206f4b3de4f0793ee42553b76ea9abd6c1a38f",
+      "assigned_worker": "scheduled-chat-00",
+      "semantic_status": "pending",
+      "mechanical_status": "PASS",
+      "japanese_ratio": 0.916667,
+      "quality_metrics": {
+        "body_chars": 2815,
+        "method_chars": 767,
+        "evaluation_chars": 689,
+        "limitation_chars": 307
+      },
+      "mechanical_failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/08-edge-on-device-llm-systems/2026-2612.23325-resource-constrained-llm-inference-in-edge-computing-systems-with-provab.md",
+      "canonical_id": "arXiv:2612.23325",
+      "title": "Resource-Constrained LLM Inference in Edge Computing Systems with Provable Guarantees",
+      "file_bytes": 14449,
+      "source_sha256": "453c74de524b6817c023400416146641ee6d763eaa5f18a450b3193cd42b5ede",
+      "source_git_blob_sha": "62232f67e56976516aa8e5f92b3d20e715cc09bc",
+      "assigned_worker": "scheduled-chat-00",
+      "semantic_status": "pending",
+      "mechanical_status": "PASS",
+      "japanese_ratio": 0.832102,
+      "quality_metrics": {
+        "body_chars": 3470,
+        "method_chars": 985,
+        "evaluation_chars": 853,
+        "limitation_chars": 325
+      },
+      "mechanical_failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/21-static-structured-pruning/2026-2612.25139-bandit-pruning-frozen-diffusion-transformers-once-for-any-budget.md",
+      "canonical_id": "arXiv:2612.25139",
+      "title": "BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget",
+      "file_bytes": 14684,
+      "source_sha256": "4db2ff304a2c061f7f96a34163da91d36bda3790a4148cd742bfb3aca84d2c3b",
+      "source_git_blob_sha": "4a75401ef2281370c22f5066fac3bc351527100a",
+      "assigned_worker": "scheduled-chat-45",
+      "semantic_status": "pending",
+      "mechanical_status": "PASS",
+      "japanese_ratio": 0.82757,
+      "quality_metrics": {
+        "body_chars": 2964,
+        "method_chars": 1082,
+        "evaluation_chars": 729,
+        "limitation_chars": 303
+      },
+      "mechanical_failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/16-weight-quantization-compression/2026-2612.20748-digit-budget-quantization-cheap-weights-for-hardwired-language-models.md",
+      "canonical_id": "arXiv:2612.20748",
+      "title": "Digit-Budget Quantization: Cheap Weights for Hardwired Language Models",
+      "file_bytes": 14816,
+      "source_sha256": "ead647776c8a51cade277809e81557e744cfce8883b835e4bc534832869399b4",
+      "source_git_blob_sha": "e99e9795609f2b0d5da0741ec6b3ea509b1d9016",
+      "assigned_worker": "scheduled-chat-30",
+      "semantic_status": "pending",
+      "mechanical_status": "PASS",
+      "japanese_ratio": 0.844591,
+      "quality_metrics": {
+        "body_chars": 3339,
+        "method_chars": 966,
+        "evaluation_chars": 860,
+        "limitation_chars": 287
+      },
+      "mechanical_failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/09-kernel-runtime-compilation/2026-2612.24197-cnmsearch-residency-preserving-whole-program-compilation-for-compute-nea.md",
+      "canonical_id": "arXiv:2612.24197",
+      "title": "CNMSearch: Residency-Preserving Whole-Program Compilation for Compute-Near-Memory Systems",
+      "file_bytes": 15008,
+      "source_sha256": "d44e0bc1c59889b9b70e86a26e03995ddc386d23d5bd688bf1abb4b205579c69",
+      "source_git_blob_sha": "883b4eeb019f29efd00d54e7b6f84adf28b9adb4",
+      "assigned_worker": "scheduled-chat-30",
+      "semantic_status": "pending",
+      "mechanical_status": "PASS",
+      "japanese_ratio": 0.952816,
+      "quality_metrics": {
+        "body_chars": 2921,
+        "method_chars": 813,
+        "evaluation_chars": 826,
+        "limitation_chars": 330
+      },
+      "mechanical_failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/16-weight-quantization-compression/2026-2612.23595-residual-geometry-as-a-diagnostic-for-hidden-failure-modes-in-fast-langu.md",
+      "canonical_id": "arXiv:2612.23595",
+      "title": "Residual Geometry as a Diagnostic for Hidden Failure Modes in Fast Language Model Compression",
+      "file_bytes": 15059,
+      "source_sha256": "12273be4857a326070636366fe0f579febbd04daabb0d308eda7aa38eb3bee25",
+      "source_git_blob_sha": "42993f7fa64faad0981c36be324e126ae6836ccc",
+      "assigned_worker": "scheduled-chat-45",
+      "semantic_status": "pending",
+      "mechanical_status": "PASS",
+      "japanese_ratio": 0.804384,
+      "quality_metrics": {
+        "body_chars": 3723,
+        "method_chars": 1160,
+        "evaluation_chars": 935,
+        "limitation_chars": 264
+      },
+      "mechanical_failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/99-other-inference-systems/2026-2612.28600-the-dimensional-cost-of-context-in-language-models.md",
+      "canonical_id": "arXiv:2612.28600",
+      "title": "The Dimensional Cost of Context in Language Models",
+      "file_bytes": 15531,
+      "source_sha256": "80bc4f29587afa4da4b1ee83c63ed40d9930ce34291abee8f84eed1742576080",
+      "source_git_blob_sha": "351876b2c8ee3abca9b2ee42f946710b21f0248c",
+      "assigned_worker": "scheduled-chat-45",
+      "semantic_status": "pending",
+      "mechanical_status": "PASS",
+      "japanese_ratio": 0.831424,
+      "quality_metrics": {
+        "body_chars": 3494,
+        "method_chars": 941,
+        "evaluation_chars": 1116,
+        "limitation_chars": 353
+      },
+      "mechanical_failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/14-agentic-inference-serving-runtime/2026-2612.28536-copying-verbatim-is-not-trivial-token-misalignment-in-substring-constrai.md",
+      "canonical_id": "arXiv:2612.28536",
+      "title": "Copying Verbatim Is Not Trivial: Token Misalignment in Substring-Constrained Decoding",
+      "file_bytes": 15787,
+      "source_sha256": "4a453063aa94d63bedf94ca490b32dc9a8042cc2e77df81301f99732cabb8ac4",
+      "source_git_blob_sha": "1bb416d31739b92b2dc2ea64432f1c5b7afba5b6",
+      "assigned_worker": "scheduled-chat-30",
+      "semantic_status": "pending",
+      "mechanical_status": "PASS",
+      "japanese_ratio": 0.890655,
+      "quality_metrics": {
+        "body_chars": 2904,
+        "method_chars": 757,
+        "evaluation_chars": 914,
+        "limitation_chars": 335
+      },
+      "mechanical_failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/16-weight-quantization-compression/2026-2612.20436-what-to-measure-when-allocating-precision-in-moe-models.md",
+      "canonical_id": "arXiv:2612.20436",
+      "title": "What to Measure When Allocating Precision in MoE Models",
+      "file_bytes": 15860,
+      "source_sha256": "a91dcb8434c0b41c39535243e8f381972d49ca409bd5f7dccc5ba63a267948c4",
+      "source_git_blob_sha": "7d82497d34108d1851665f47f32bd6ba9687178c",
+      "assigned_worker": "scheduled-chat-45",
+      "semantic_status": "pending",
+      "mechanical_status": "PASS",
+      "japanese_ratio": 0.875814,
+      "quality_metrics": {
+        "body_chars": 3452,
+        "method_chars": 806,
+        "evaluation_chars": 858,
+        "limitation_chars": 348
+      },
+      "mechanical_failures": [],
+      "warnings": []
+    },
     {
       "path": "papers/inference/04-conditional-computation/2026-2601.20168-efficient-token-pruning-for-llada-v.md",
       "canonical_id": "arXiv:2601.20168",
