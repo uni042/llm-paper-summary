@@ -1,24 +1,26 @@
 {
   "schema_version": 1,
-  "attempt_id": "muse-fwllm-20261220",
+  "attempt_id": "antigravity-fwllm-20261222",
   "kind": "framework_llm_update",
   "ok": true,
   "updated_paths": [
-    "llm-releases/meta-muse.md",
-    "llm-releases/nvidia.md",
+    "llm-releases/claude.md",
+    "llm-releases/gemini.md",
+    "llm-releases/openai-gpt.md",
     "llm-releases/README.md",
-    "framework-updates/inference-engines/ollama/README.md",
+    "framework-updates/inference-engines/tensorrt-llm/README.md",
     "framework-updates/inference-engines/llama-cpp/README.md",
     "framework-updates/README.md"
   ],
   "created_paths": [],
   "updated_existing_paths": [
-    "llm-releases/meta-muse.md",
-    "llm-releases/nvidia.md",
+    "llm-releases/claude.md",
+    "llm-releases/gemini.md",
+    "llm-releases/openai-gpt.md",
     "llm-releases/README.md",
-    "framework-updates/inference-engines/ollama/README.md",
+    "framework-updates/inference-engines/tensorrt-llm/README.md",
     "framework-updates/inference-engines/llama-cpp/README.md",
     "framework-updates/README.md"
   ],
-  "summary": "2026-12-19 morning to 2026-12-20 morning (JST): 2 LLM updates and 2 framework updates. LLM (1) Muse Glimmer 1.5 (announced 2026-12-18, missed in previous check, picked up): ~29.6B dense open-weight local model, text/image/video input, 1M+ context, BF16 plus QAD-trained INT4/NVFP4 and DFlash-2 drafters under Apache-2.0, muse-inference released alongside. (2) NVIDIA Nemotron-Labs Cascade-3-30B-A3B (2026-12-18, missed in previous check, picked up): ~31.6B total / ~3B active open-weight MoE for agentic coding, 1,048,576-token context, OpenMDW-1.1, NVIDIA-reported benchmarks. Frameworks: Ollama v0.40.25 (NemoChonk mlxrunner, muse-glimmer-1.5, mlxrunner draft path, llama.cpp b13494) and llama.cpp dev builds b13489-b13525 (Glimmer 1.5 vision/video, Vulkan fused MoE kernels and command-buffer reuse, KV cache recreation when flash attention resolves disabled, CUDA MMQ Q2_K requantization). No other important updates in monitored series/frameworks; Grok 4.8 remains a teaser for the week of 2026-12-21. Held decisions (MiniMax M4, SoloSpec adapter, Bienenelfe-Mini page, Hydra 1 Flash series) unchanged, no new evidence."
+  "summary": "2026-12-22 JST (FIX-20261221-1 resolution + daily FW/LLM check): Verified primary sources for FIX-20261221-1 items (vLLM v0.35.0, SGLang v1.0.0, and GPT-6.3 Astra were already recorded in repo; TensorRT-LLM v1.4 GA is not yet released—only RC5..RC8 through 2026-12-21 exist; added verified Gemini 4 Live / Live Translate [2026-12-02] and Claude Duet GA [2026-12-10, agent product on Opus 5.5]). Also added 2026-12-21 primary updates: OpenAI Voyager / GPT-Ada (invite-only partner program, not general API/ChatGPT), TensorRT-LLM v1.4.0rc5-rc8 (up to rc8 on 2026-12-21), and llama.cpp dev builds b13526-b13580 (--kv-offload-dir for sparse attention, DFlash2 view optimization, MoE cache warmup, CUDA IQ2_XS/IQ2_S Q8_0 MMQ requant)."
 }

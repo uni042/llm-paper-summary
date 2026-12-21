@@ -40,6 +40,14 @@ TensorRT-LLMの主要な機能・性能更新を継続的に記録する集約�
 
 ## 主要更新
 
+### 2026-12-21 — TensorRT-LLM v1.4.0rc8（公開候補版・rc5〜rc8累計）
+
+- **1.4系は依然として公開候補版（RC）であり、v1.4.0正式版（GA）は未リリース**（`v1.4.0rc5` 12/02 → `rc6` 12/09 → `rc7` 12/15 → `rc8` 12/21、いずれもpre-release）。
+- **新モデル・構成（rc5〜rc8）**: Kimi K3.1 Pro（MXFP4 / NVFP4 on GB300 TEP・DEP / Vera Rubin）、Qwen4-35B-A3B（GB300 Modeling V2・RTX PRO 6000構成）、Nemotron Shortcut（Rubin SM107 / SM100・SM103 TP8・NVSA sparse attention・online EPLB＋CuTe DSL NVFP4 MoE）、DeepSeek-V4.1-Flash（SM103 NVFP4 Modeling V2、attention CP + MoE EP2）、MiniMax-M3.1-Flash（NVFP4 GB300 ModelCores DEP4/16/32 + MSA v1 kernel）、Mistral Large 4（NVFP4 on GB300 / VR200）、Inkling-2-Small、Cosmos3 Nano Sim Bimanual（VisualGen）。
+- **KVキャッシュ・実行基盤**: `KVCacheManagerV2` に `GUARANTEED_NO_EVICT` ポリシー、async NIXL remote I/O pool / write-through、Mooncake store chain mode（host層経由・async prefix loading）を追加。DeepSeek-V4.1のFP8 KV cacheはSM100/SM103/SM107でPrimTS sparse MLAが既定化（BREAKING）。狭いDFlashドラフト対応、Kimi K3.1のlayer別dynamic EPLB・Rubin適応EPLB校正、Run:ai Model Streamer（`checkpoint_io_policy=model_streamer`）によるノード当たり1回読込、`aarch64 Python 3.14` wheelを追加。
+- **Known Issues（rc8時点）**: chunked prefill有効時にKVキャッシュ容量超過でデフォルト `KVCacheManagerV2` がクラッシュし全リクエスト処理が停止する問題、warmup後のKV拡張でメモリ不足時にCUDA invalid-argumentで起動失敗する問題、80GB GPU上のMTP投機的デコード初回リクエスト失敗、NGCコンテナでのMOONCAKE非対応、GLM-5.3-Flash NVFP4のTP4ロード20分超などが明記されている。release notes内に統一した公式ベンチマーク倍率は示されていない。
+- [公式rc8](https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.4.0rc8) / [rc7](https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.4.0rc7) / [rc6](https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.4.0rc6) / [rc5](https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.4.0rc5)
+
 ### 2026-11-20 — TensorRT-LLM v1.3.0（正式版）
 
 - v1.3系の正式版（1.4系RCとは別系統）。NVIDIA Rubin（SM107）のプレビュー対応を加え、Vera Rubin上で検証。DeepSeek-V4とKimi K3のRubin対応もプレビューとして含む。

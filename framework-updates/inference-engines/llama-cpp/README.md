@@ -100,6 +100,18 @@ b11888からb11912までの差分を追加。すべてpre-release開発ビルド
 
 一次資料: https://github.com/ggml-org/llama.cpp/releases/tag/b11901 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11905 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11909 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11910 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11912
 
+## 2026-12-21 — llama.cpp b13526〜b13580（開発ビルド）
+
+b13525の続き。開発ビルドは b13580（2026-12-21）まで進んだ（この帯でrelease tagの存在を公式releases APIで確認したのは b13526〜b13552・b13554〜b13563・b13565・b13566・b13568・b13569・b13571・b13572・b13574・b13576・b13578〜b13580 の48件。いずれもpre-release。正式版はv1.2.0のまま）。重要変更だけを拾う。性能倍率は各release noteに公表されていないため記録しない。
+
+- **llama: `--kv-offload-dir` を sparse attention 層へ一般化（b13576）**: `kv_rows` 経由でsparse attention層のKVキャッシュもメモリマップファイルに保持可能にし、qwen4exp固有処理からCPU raw-byte row gatherを分離した。
+- **llama: DFlash2 の冗長なコピーと反復を削減（b13578）**: DFlash2 convolutionの一時contiguous copyをstrided tensor viewへ置換し、selector演算をGGML broadcastingへ移して一時確保・メモリトラフィック・kernel launch数を削減。
+- **MoE Cache Warmup をモデルロード時に追加（b13563）**: モデルロード中にMoEキャッシュを事前warm upする経路を既定有効化（`LLAMA_MOE_CACHE_WARMUP=0` で無効化可）。
+- **CUDA: MMQ MMA経路向けに `IQ2_XS`（b13548）・`IQ2_S`（b13551）をロード時に `Q8_0` へ再量子化、および極小K向け `mul_mat` 経路追加（b13565）**。
+- **OpenCL / Vulkan**: Adreno 850向けcoopmat flash-attention prefillのint8 attention score対応（b13545・b13558）、Adreno向けon-chip global memory使用flash attention prefill（b13546）、VulkanのBF16 matmul回帰修正・fused MoE中間表現をF32に制限（b13579）。
+
+一次資料: https://github.com/ggml-org/llama.cpp/releases/tag/b13545 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13548 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13551 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13563 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13576 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13578 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13579
+
 ## 2026-12-19 — llama.cpp b13489〜b13525（開発ビルド）
 
 b13468の続き。開発ビルドは b13525（2026-12-19）まで進んだ（この帯でrelease tagの存在を公式releases APIで確認したのは b13489・b13491・b13492・b13494・b13501・b13502・b13504〜b13525 の28件。いずれもpre-release。番号の範囲であって全番号にreleaseがある意味ではない。正式版はv1.2.0のまま）。重要変更だけを拾う。性能倍率は各release noteに公表されていないため記録しない。
