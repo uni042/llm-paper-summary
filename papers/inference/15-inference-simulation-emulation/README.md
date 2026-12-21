@@ -128,6 +128,10 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
   実装：✓ ・ リポジトリ内被引用：2  
   通常の評価では、タスクの成否と終了後の消費トークン数を記録するが、実行途中のエージェント自身が残りの必要予算を理解していたかは別問題である。BAGEN（Budget-Aware Agent）は、残予算の自己推定を独立した能力として定義し、途中状態ごとに「完了に必要な資源の下限・上限」または「完了不可能」を回答させる評価枠組みを提案する。
 
+- **2026-03 · [LEXI: Lossless Exponent Coding for Efficient Inter-Chiplet Communication in Hybrid LLMs](2026-2603.15589-lexi-lossless-exponent-coding-for-efficient-inter-chiplet-communication-.md)**  
+  実装：✓ ・ リポジトリ内被引用：2  
+  BF16の指数部だけを層ごとのハフマン符号で無損失圧縮し、チップレット間の重み、活性値、ハイブリッドキャッシュの通信を細らせるハードウェア方式で、通信遅延を33から45パーセント、推論全体を30から35パーセント短縮し、面積追加は0.09パーセントにとどまる。
+
 - **2026-11 · [When Is High-Bandwidth Flash Cost-Effective for LLM Inference?](2026-2611.11036-when-is-high-bandwidth-flash-cost-effective-for-llm-inference.md)**  
   実装：[✓](https://github.com/ryeii/When-Is-High-Bandwidth-Flash-Cost-Effective-for-LLM-Inference) ・ リポジトリ内被引用：1  
   高帯域フラッシュで重み容量を肩代わりする配置を9モデル・5ワークロードでシミュレーションし、固定需要の468比較中98で必要GPU台数が減り、休止セッションと短い対話に利得が集中する一方、ツール利用では利得が皆無であることを示した。
@@ -179,10 +183,6 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - **2026-04 · [CodeQuant: Unified Clustering and Quantization for Enhanced Outlier Smoothing in Low-Precision Mixture-of-Experts](2026-2604.10496-codequant-unified-clustering-and-quantization-for-enhanced-outlier-smoot.md)**  
   実装：[✓](https://github.com/SAI-Lab-NYU/CodeQuant) ・ リポジトリ内被引用：1  
   これを低ビット化するとGPUメモリ使用量を減らせるものの、活性値や重みに少数の大きな外れ値があると、均一な量子化の刻み幅が粗くなり、特に4ビット級で精度が悪化する。主要評価はPhi-mini-MoE-Instruct、DeepSeek-V2-Lite、Qwen3-30B-A3B、Mixtral 8×7Bを対象とする。
-
-- **2026-03 · [LEXI: Lossless Exponent Coding for Efficient Inter-Chiplet Communication in Hybrid LLMs](2026-2603.15589-lexi-lossless-exponent-coding-for-efficient-inter-chiplet-communication-.md)**  
-  実装：✓ ・ リポジトリ内被引用：1  
-  BF16の指数部だけを層ごとのハフマン符号で無損失圧縮し、チップレット間の重み、活性値、ハイブリッドキャッシュの通信を細らせるハードウェア方式で、通信遅延を33から45パーセント、推論全体を30から35パーセント短縮し、面積追加は0.09パーセントにとどまる。
 
 - **2026-03 · [inference-fleet-sim: A Queueing-Theory-Grounded Fleet Capacity Planner for LLM Inference](2026-2603.16054-inference-fleet-sim-a-queueing-theory-grounded-fleet-capacity-planner-fo.md)**  
   実装：[✓](https://github.com/vllm-project/semantic-router) ・ リポジトリ内被引用：1  

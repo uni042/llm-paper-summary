@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "5a82b3f7d6932d386c7184f22b0171c7b3799129",
+  "base_commit": "df212eea812c209d665a8256153811f03f9756a3",
   "last_full_scan_at": "2026-12-18T04:42:49+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -3075,14 +3075,19 @@
     "2026-2612.29390-prefix-cache-thrashing-stability-limits-and-admission-control-in-llm-age.json",
     "2026-2612.29397-evidrl-efficient-long-video-reinforcement-learning-through-cross-stage-e.json",
     "2026-2612.29415-duplexkv-understanding-and-learning-kv-cache-eviction-in-full-duplex-spe.json",
+    "2026-2612.29567-triad-a-tri-mode-autoregressive-diffusion-language-model.json",
     "2026-2612.29803-ims-priority-a-resilient-scheduler-for-chains-of-intelligent-microservic.json",
     "2026-2612.29939-reducing-kv-cache-restoration-stalls-in-llm-serving.json",
+    "2026-2612.30101-llm-codec-energy-aware-hardware-ip-for-high-throughput-llm-kv-cache-quan.json",
     "2026-2612.30315-mappedattention-grouping-similar-keys-into-virtual-pages-for-sparse-atte.json",
+    "2026-2612.30324-sparsedflash-dynamic-context-retrieval-for-long-video-speculative-decodi.json",
     "2026-2612.30452-spec-mk-fusing-the-draft-and-target-models-of-speculative-decoding-in-on.json",
     "2026-2612.30684-omnirefill-reclaiming-audio-kv-budgets-for-active-visual-refilling-in-om.json",
     "2026-2612.30841-embedkv-scalable-kv-cache-compression-via-embedded-transform-coding.json",
     "2026-2612.31103-joint-runtime-optimization-of-expert-count-and-precision-for-efficient-o.json",
     "2026-2612.31105-padding-aware-adaptive-speculative-decoding-for-efficient-deterministic.json",
+    "2026-2612.31111-frequencies-rank-probabilities-allocate-calibrated-draft-trees-for-draft.json",
+    "2026-2612.31275-quotaaccept-exact-and-optimal-sequential-verification-for-multi-candidat.json",
     "2026-2b611e85a822-layer-wise-heterogeneity-guided-heterogeneous-pruning-an-llm-compression-method.json",
     "2026-2bee00e318cb-lodar-layered-optimization-for-distributed-adaptive-llm-routing.json",
     "2026-2f321a2441b0-streamlining-long-chain-reasoning-via-differentiable-hierarchical-fusion.json",
@@ -68306,6 +68311,51 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2612.29567": {
+      "order": [
+        "2026-12-21T18:03:59+00:00",
+        "2026-2612.29567-triad-a-tri-mode-autoregressive-diffusion-language-model.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.30101": {
+      "order": [
+        "2026-12-21T18:04:01+00:00",
+        "2026-2612.30101-llm-codec-energy-aware-hardware-ip-for-high-throughput-llm-kv-cache-quan.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.30324": {
+      "order": [
+        "2026-12-21T18:04:04+00:00",
+        "2026-2612.30324-sparsedflash-dynamic-context-retrieval-for-long-video-speculative-decodi.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.31111": {
+      "order": [
+        "2026-12-21T18:04:07+00:00",
+        "2026-2612.31111-frequencies-rank-probabilities-allocate-calibrated-draft-trees-for-draft.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.31275": {
+      "order": [
+        "2026-12-21T18:04:09+00:00",
+        "2026-2612.31275-quotaaccept-exact-and-optimal-sequential-verification-for-multi-candidat.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -85974,6 +86024,21 @@
     "arxiv:2612.31105": [
       "papers/inference/05-speculative-decoding-moe/2026-2612.31105-padding-aware-adaptive-speculative-decoding-for-efficient-deterministic-.md",
       "papers/inference/05-speculative-decoding-moe/2026-2612.31105-padding-aware-adaptive-speculative-decoding-for-efficient-deterministic-.md"
+    ],
+    "arxiv:2612.29567": [
+      "papers/inference/05-speculative-decoding-moe/2026-2612.29567-triad-a-tri-mode-autoregressive-diffusion-language-model.md"
+    ],
+    "arxiv:2612.30101": [
+      "papers/inference/07-kv-cache-optimization-compression/2026-2612.30101-llm-codec-energy-aware-hardware-ip-for-high-throughput-llm-kv-cache-quan.md"
+    ],
+    "arxiv:2612.30324": [
+      "papers/inference/05-speculative-decoding-moe/2026-2612.30324-sparsedflash-dynamic-context-retrieval-for-long-video-speculative-decodi.md"
+    ],
+    "arxiv:2612.31111": [
+      "papers/inference/05-speculative-decoding-moe/2026-2612.31111-frequencies-rank-probabilities-allocate-calibrated-draft-trees-for-draft.md"
+    ],
+    "arxiv:2612.31275": [
+      "papers/inference/05-speculative-decoding-moe/2026-2612.31275-quotaaccept-exact-and-optimal-sequential-verification-for-multi-candidat.md"
     ]
   }
 }
