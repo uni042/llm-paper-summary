@@ -24,7 +24,7 @@ MoEの専門家並列、テンソル並列との混成、all-to-all通信、専�
 - [02-adaptive-expert-computation-compression](../02-adaptive-expert-computation-compression/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（105本）
+## 自動生成の論文一覧（106本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/12-moe-parallelism-communication/)
 
@@ -57,6 +57,10 @@ MoEの専門家並列、テンソル並列との混成、all-to-all通信、専�
   実装：[✓](https://docs.flashinfer.ai/generated/flashinfer.moe_ep.NVLinkOneSidedAlltoAll.html) ・ リポジトリ内被引用：3  
   メタデータ交換なしにトークンを送信先のランク-majorバッファへ直接書き込む一方向EP 全対全。DeepEP比で通信1.2〜3.0倍、MoE層で最大2.4倍速く、融合型MegaMoEにもデコード規模のバッチでは勝つ。同期は小バッチ向けSentinelと大バッチ向けFenceの2方式。
 
+- **2026-09 · [Efficient Expert-Parallel Communication on PCIe-Connected Consumer GPUs](2026-2609.40093-efficient-expert-parallel-communication-on-pcie-connected-consumer-gpus.md)**  
+  実装：✓ ・ リポジトリ内被引用：3  
+  PCIe接続のコンシューマGPU向けに、中継を消す一段階の集合通信とDMA転送と軽い同期で専門家並列通信を再設計し、送出でNCCL比平均2.00倍、エンドツーエンドで最大1.66倍を達成する手法。
+
 - **2026-08 · [TEMPO: Makespan-Aware Expert-Parallel Load Balancing Across Memory- and Compute-Bound Regimes](2026-2608.13057-tempo-makespan-aware-expert-parallel-load-balancing-across-memory-and-co.md)**  
   実装：✓ ・ リポジトリ内被引用：3  
   エキスパートの時間が平坦領域と線形領域の最大値で決まることを実測し、トークン数でも起動数でもなく最遅装置の時間そのものを最小化する配送で、混合領域の無駄な分割と偏りを同時に避けた負荷分散方式。
@@ -85,10 +89,6 @@ MoEの専門家並列、テンソル並列との混成、all-to-all通信、専�
   実装：✓ ・ リポジトリ内被引用：2  
   ルーティングの偏りで生じるGPUの足引っ張りを、専門家の複製配置とトークンブロック割当てを実行時に計画し、複製の重み転送と勾配集約をメガカーネル内部で計算と重ねることで解消し、固定配置比で順方向1.45倍、逆方向1.28倍の幾何平均高速化を得た。
 
-- **2026-09 · [Efficient Expert-Parallel Communication on PCIe-Connected Consumer GPUs](2026-2609.40093-efficient-expert-parallel-communication-on-pcie-connected-consumer-gpus.md)**  
-  実装：✓ ・ リポジトリ内被引用：2  
-  PCIe接続のコンシューマGPU向けに、中継を消す一段階の集合通信とDMA転送と軽い同期で専門家並列通信を再設計し、送出でNCCL比平均2.00倍、エンドツーエンドで最大1.66倍を達成する手法。
-
 - **2026-08 · [EasyBalance: Cross-Layer Load Balancing in Distributed MoE Inference](2026-2608.07964-easybalance-cross-layer-load-balancing-in-distributed-moe-inference.md)**  
   実装：[✓](https://github.com/yize-wu/EasyInfra) ・ リポジトリ内被引用：2  
   EasyBalanceが対象とするのは、混合専門家モデル（Mixture-of-Experts; MoE）の専門家並列（専門家 parallelism; EP）推論で、GPU間に配った専門家の処理量が入力ごとに偏る問題である。各バッチ内の層順序は保持するため、専門家選択やモデルの数値演算を近似する方式ではない。
@@ -96,6 +96,10 @@ MoEの専門家並列、テンソル並列との混成、all-to-all通信、専�
 - **2026-07 · [OrderMoE: An expert similarity driven distributed edge MoE inference](2026-2607.17154-ordermoe-expert-similarity-distributed-edge.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
   ルータ応答から専門家の機能類似性を推定し、類似専門家をエッジ間へ分散配置して、品質予算内なら遠隔の正確な専門家を局所類似専門家で代替し通信と遅延を削減する。
+
+- **2026-06 · [Director: Accelerating Distributed MoE Serving via Online Proactive Expert Placement](2026-2607.08782-director-online-proactive-expert-placement.md)**  
+  実装：✓ ・ リポジトリ内被引用：2  
+  待ち行列の入力からMoE専門家ルーティングを先読みし、通信が空く計算区間へ専門家移動を重ね、予測負荷と実測トポロジを使う配置最適化で静的・反応型配置の遅れを減らす方式。
 
 - **2026-05 · [EnergyLens: Predictive Energy-Aware Exploration for Multi-GPU LLM Inference Optimization](2026-2605.14249-energylens-predictive-energy-aware-exploration-for-multi-gpu-llm-inferen.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
@@ -133,9 +137,9 @@ MoEの専門家並列、テンソル並列との混成、all-to-all通信、専�
   実装：✓ ・ リポジトリ内被引用：1  
   MoEのディスパッチとコンバインをスイッチ内の集合通信へ移し、トークンのバンド単位で二つの集合通信と専門家計算を1カーネル内で重ねることで、ノード間エキスパート並列の通信律速を解く推論方式。
 
-- **2026-06 · [Director: Accelerating Distributed MoE Serving via Online Proactive Expert Placement](2026-2607.08782-director-online-proactive-expert-placement.md)**  
+- **2026-09 · [VarioPath: Workload-Aware All-to-All Communication for PCIe GPU Clusters](2026-2609.34340-variopath-workload-aware-all-to-all-communication-for-pcie-gpu-clusters.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
-  待ち行列の入力からMoE専門家ルーティングを先読みし、通信が空く計算区間へ専門家移動を重ね、予測負荷と実測トポロジを使う配置最適化で静的・反応型配置の遅れを減らす方式。
+  PCIe GPUクラスタ向けに、競合しない同時転送パターンをチャネルとしてオフラインにカタログ化し、オンラインでは偏って変化するAlltoAllv需要をボトルネック優先でチャネルの列へ分解することで、リンク競合と通信の尾を抑えたスケジューリング枠組み。
 
 - **2026-06 · [Coordinated Scheduling for MoE LLM Serving](2026-2606.15177-gimbal-coordinated-moe-serving-scheduling.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -170,6 +174,10 @@ MoEの専門家並列、テンソル並列との混成、all-to-all通信、専�
 - **2026-12 · [From Vibe-Coding to Verified-Coding: A Case Study in Human-Architected, AI-Assisted, Human-Audited Verification of MoE-Inference Support in nano-vLLM](2026-2612.16993-from-vibe-coding-to-verified-coding-a-case-study-in-human-architected-ai.md)**  
   実装：[✓](https://github.com/weidotwisc/moe_inference_verify_microbench) ・ リポジトリ内被引用：0  
   人間設計の9個のマイクロベンチマーク（C1–C9）とVerus契約・構成定理によってAI生成コードの信頼性を担保し、nano-vLLM上のQwen3-30B-A3B推論において完全性・非重複・データ競合／デッドロック不在を機械検証しつつ…
+
+- **2026-12 · [Exploiting Token-Expert Affinity for Efficient Distributed DLM-MoE Inference](2026-2612.34507-exploiting-token-expert-affinity-for-efficient-distributed-dlm-moe-infer.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  分散DLM-MoE推論における並列デコード時のエキスパート爆発に対し、論理ルーティングを変えずに共起行列ベースの負荷均等化スペクトル・エキスパート配置、容量制約付きホームGPU割当、ステップ間親和性を用いた非同期更新を統合し、品質劣化なしでMoE層を最大1.36倍高速化・通信量を最大31%削減した。
 
 - **2026-12 · [DIC: Decoupling GPU-Initiated Communication from RNIC Control Interfaces](2026-2612.28874-dic-decoupling-gpu-initiated-communication-from-rnic-control-interfaces.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -222,10 +230,6 @@ MoEの専門家並列、テンソル並列との混成、all-to-all通信、専�
 - **2026-10 · [3D-MoE: Complementarity-Guided Hardware-Software Co-Design for MoE Decode on 3D-Stacked NMP](2026-2610.26991-3d-moe-complementarity-guided-hardware-software-co-design-for-moe-decode.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   エキスパート負荷が打ち消し合う相補性でグループ化と近傍配置を行い、残る集中は重みを一度読んで近傍へ一斉配信する専用経路で受け、ずれは段階的な再配置で直すことで、3次元積層ニアメモリ上のMoEデコードの局所性と均衡を両立させる協調設計。
-
-- **2026-09 · [VarioPath: Workload-Aware All-to-All Communication for PCIe GPU Clusters](2026-2609.34340-variopath-workload-aware-all-to-all-communication-for-pcie-gpu-clusters.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  PCIe GPUクラスタ向けに、競合しない同時転送パターンをチャネルとしてオフラインにカタログ化し、オンラインでは偏って変化するAlltoAllv需要をボトルネック優先でチャネルの列へ分解することで、リンク競合と通信の尾を抑えたスケジューリング枠組み。
 
 - **2026-09 · [Scaling Inference Prefill with High-Radix Photonic Interconnects](2026-2609.01821-scaling-inference-prefill-high-radix-photonic-interconnects.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

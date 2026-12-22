@@ -36,17 +36,21 @@
   実装：✓ ・ リポジトリ内被引用：8  
   生成モデルと過程評価モデルを1枚のGPUに載せる場合には、両者へのKV領域の配分も難しい。FastTTSはこの三つの資源問題に対応する配信システムである。論文の主評価は単一のRTX 4090（24GB）で、AIME2024とAMC2023の数学問題を対象に、複数の生成器・検証器の組合せと探索枝数を比較する。
 
+- **2026-01 · [Native LLM and MLLM Inference at Scale on Apple Silicon](2026-2601.19139-native-llm-and-mllm-inference-at-scale-on-apple-silicon.md)**  
+  実装：[✓](https://github.com/waybarrios/vllm-mlx) ・ リポジトリ内被引用：6  
+  Apple SiliconはCPUとGPUが同じ物理メモリを利用する統合メモリ構成を持つため、一般的な独立GPU環境とはモデル重みや中間状態の管理条件が異なる。
+
 - **2026-06 · [VLMCache: Efficient On-Device Vision-Language Model Inference](2026-35c4f3816b37-vlmcache-efficient-on-device-vision-language-model-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：5  
   VLMCacheは、UIエージェントや視覚質問応答のように連続フレームを処理する視覚言語モデルで、毎フレームの視覚入力を最初から入力処理するため初回トークン時間が長くなる問題を扱う。提案法は安定した背景ブロックと変化した前景ブロックを意味的に分離し、背景を再利用可能なKVキャッシュ接頭辞として並べ、前景だけを再計算する。
 
-- **2026-01 · [Native LLM and MLLM Inference at Scale on Apple Silicon](2026-2601.19139-native-llm-and-mllm-inference-at-scale-on-apple-silicon.md)**  
-  実装：[✓](https://github.com/waybarrios/vllm-mlx) ・ リポジトリ内被引用：5  
-  Apple SiliconはCPUとGPUが同じ物理メモリを利用する統合メモリ構成を持つため、一般的な独立GPU環境とはモデル重みや中間状態の管理条件が異なる。
-
 - **2026-09 · [mzCache: On-Device LLM Memory Management under Multitasking](2026-2609.01338-mzcache-on-device-llm-memory-management-under-multitasking.md)**  
   実装：✓ ・ リポジトリ内被引用：4  
   スマートフォンで大規模言語モデル（LLM）を端末内実行すると、モデル重みだけでなく、会話履歴を再計算せずに利用する鍵・値キャッシュ（KVキャッシュ）が長時間RAMを占有する。mzCacheはこの問題を、端末での退避後の復帰時間を最小化するメモリ管理として扱う。
+
+- **2026-09 · [BigMoMo: Efficient Inference of Large-Scale MoE with Speculative Decoding on Mobile Devices](2609.14643.md)**  
+  実装：✓ ・ リポジトリ内被引用：3  
+  投機的復号の複数トークン窓でエキスパート再利用・フラッシュ連続読出し・NPU計算との移動重畳を行い、30B級MoEのスマホ推論を平均4.83倍高速化する。
 
 - **2026-05 · [Llamas on the Web: Memory-Efficient, Performance-Portable, and Multi-Precision LLM Inference with WebGPU](2026-2605.20706-llamaweb.md)**  
   実装：[✓](https://github.com/ggml-org/llama.cpp) ・ リポジトリ内被引用：3  
@@ -56,6 +60,10 @@
   実装：✓ ・ リポジトリ内被引用：3  
   OnePlus 12上の測定では、フラッシュ常駐標的モデルの検証時間のうち約78〜93%を入出力が占める条件があり、演算高速化だけではこの待ち時間を解消できない。Leverは投機的復号（投機的復号）を「サーバGPUで標的モデルの計算回数を減らす方式」ではなく、「フラッシュ常駐モデルの呼出し回数を複数トークンへ償却する方式」として再設計する。
 
+- **2026-12 · [LOON: Efficient Self-Speculative Decoding for Looped Language Models on Mobile NPUs](2026-2612.05572-loon-efficient-self-speculative-decoding-for-looped-language-models-on-m.md)**  
+  実装：✓ ・ リポジトリ内被引用：2  
+  モバイルNPU上のループ型言語モデル向け自己投機デコーディングに対し、ステップ単位の重みパイプライン（StepPack）・ラウンド単位ネイティブKV配置（RoundKV）・タイル余剰行による早期修復（TileCheck）で最大3.94倍高速化する学習不要システム。
+
 - **2026-10 · [Stepped MoE: Segment-Level Routing with Configurable Inference Complexity](2026-2610.07348-stepped-moe-segment-level-routing-with-configurable-inference-complexity.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
   区間ごとに全層の専門家を一括選択して固定し、入れ替えの入出力を消しながら、1つのモデルから活性1Bから4Bまでを選べるようにした、端末向けの専門家混合構造。
@@ -63,10 +71,6 @@
 - **2026-09 · [PELM: Power Efficient On-Device LLM Inference with Speculative Decoding and Dynamic Voltage Frequency Scaling](2026-2609.09662-pelm-speculative-decoding-dvfs.md)**  
   実装：[✓](https://github.com/imec-nu/PELM) ・ リポジトリ内被引用：2  
   DVFS・自己投機的デコード・可変検証深度を深層強化学習で共同制御し、端末LLMで最大23.1%高速化・52.4%エネルギー削減を達成する。
-
-- **2026-09 · [BigMoMo: Efficient Inference of Large-Scale MoE with Speculative Decoding on Mobile Devices](2609.14643.md)**  
-  実装：✓ ・ リポジトリ内被引用：2  
-  投機的復号の複数トークン窓でエキスパート再利用・フラッシュ連続読出し・NPU計算との移動重畳を行い、30B級MoEのスマホ推論を平均4.83倍高速化する。
 
 - **2026-06 · [EnerInfer: Energy-Aware On-Device LLM Inference](2026-2606.23001-enerinfer-energy-aware-on-device-llm-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
@@ -165,10 +169,6 @@
 - **2026-12 · [MORE-MoE: Memory-Optimized Route Expansion for Collaborative MoE Inference at the Edge](2026-2612.20491-more-moe-memory-optimized-route-expansion-for-collaborative-moe-inferenc.md)**  
   実装：[✓](https://github.com/Lauchlan-Pan/MORE-MoE) ・ リポジトリ内被引用：0  
   基盤となるOD-MoEは、本体モデルの量子化した複製であるシャドウモデルを別ノードで先行実行し、シャドウのルーティング決定から本体が必要とする専門家を予測して先読みする枠組みを持つ。
-
-- **2026-12 · [LOON: Efficient Self-Speculative Decoding for Looped Language Models on Mobile NPUs](2026-2612.05572-loon-efficient-self-speculative-decoding-for-looped-language-models-on-m.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  モバイルNPU上のループ型言語モデル向け自己投機デコーディングに対し、ステップ単位の重みパイプライン（StepPack）・ラウンド単位ネイティブKV配置（RoundKV）・タイル余剰行による早期修復（TileCheck）で最大3.94倍高速化する学習不要システム。
 
 - **2026-12 · [Harvest Early, Cool Late: Thermal-Aware LLM Co-Serving for Tool-Calling Agents on Fanless Devices](2026-2612.28004-harvest-early-cool-late-thermal-aware-llm-co-serving-for-tool-calling-ag.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -767,7 +767,7 @@
 ### 3年前（2024-01〜2024-12）
 
 - **2024-06 · [PowerInfer-2: Fast Large Language Model Inference on a Smartphone](2024-2406.06282-powerinfer-2-fast-large-language-model-inference-on-a-smartphone.md)**  
-  実装：[✓](https://github.com/Tiiny-AI/PowerInfer) ・ リポジトリ内被引用：93  
+  実装：[✓](https://github.com/Tiiny-AI/PowerInfer) ・ リポジトリ内被引用：94  
   PowerInfer-2は、利用頻度を測った重みだけをスマホの高速メモリへ置き、残りをUFSから読みつつCPU・NPU計算と重ねて、容量不足と読出し待ちを減らす方式。
 
 - **2024-08 · [SwapMoE: Serving Off-the-shelf MoE-based Large Language Models with Tunable Memory Budget](2023-2308.15030-swapmoe-serving-off-the-shelf-moe-based-large-language-models-with-tunable-memor.md)**  

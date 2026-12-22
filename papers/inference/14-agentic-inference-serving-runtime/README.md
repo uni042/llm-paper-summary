@@ -24,7 +24,7 @@
 - [10-kv-cache-offload-recomputation](../10-kv-cache-offload-recomputation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（166本）
+## 自動生成の論文一覧（169本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/14-agentic-inference-serving-runtime/)
 
@@ -38,7 +38,7 @@
   エージェントの推論・ツール実行を独立要求ではなく永続プログラムとして追跡し、KVキャッシュの一時停止・復帰、GPU間移動、ツール環境の先行準備と回収を協調させ、配信スループットを最大3.58倍改善する。
 
 - **2026-07 · [Agentic Coding in the Wild: Characterizing GitHub Copilot Traces at Production Scale](2026-2608.00101-agentic-coding-production-scale-characterization.md)**  
-  実装：✓ ・ リポジトリ内被引用：25  
+  実装：✓ ・ リポジトリ内被引用：26  
   1350万GitHub Copilotセッションを解析し、直列的なLLM↔ツール連鎖、入力偏重、KVキャッシュの境界崩壊、長いターン間遊休を定量化してエージェント向け資源管理の設計根拠を示す。
 
 - **2026-05 · [Idleness is Relative: Exploiting Tool-Call Idle Windows for Offloading in Agentic Systems with MORI](2026-2606.00866-mori.md)**  
@@ -259,6 +259,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   検索、コード実行、テスト、外部サービスの呼び出しが動いている間、直前のモデルリクエストが作ったKVキャッシュは次のリクエストで再利用できるにもかかわらず、GPUメモリに置かれたまま使われない。CPUメモリへ退避すればGPU側は空くが、戻りの際に転送や再計算が遅延として現れる。
 
+- **2026-12 · [SymbioSys: Co-Adapting Agentic Workflows and LLM Serving Capacity](2026-2612.32668-symbiosys-co-adapting-agentic-workflows-and-llm-serving-capacity.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  エージェントワークフロー構造・努力度・モデル割当とサービング計算容量・混雑状況を協調適応させる SymbioSys により、8×B200 環境で品質 66%・平均 JCT 34 秒（最速比 2.5× 高速）および商用 API コスト 2.1× 削減を達成した。
+
 - **2026-12 · [SpecSched: A Coordinated Speculative Decoding Control Plane for Multi-Agent Workflows on Edge GPUs](2026-2612.19820-specsched-a-coordinated-speculative-decoding-control-plane-for-multi-age.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   投機的デコードの検証予算を、候補1件がワークフロー完了時間へ与える限界便益で配分し、クリティカルパス確率の推定と目的関数の重み付けにより完了時間・優先度・公平性を単一の貪欲配分器で扱う制御プレーンSpecSchedを提案した。
@@ -282,6 +286,10 @@
 - **2026-12 · [Premix: Towards Optimal Caching for Hybrid LLM Serving](2026-2612.17776-premix-towards-optimal-caching-for-hybrid-llm-serving.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   ハイブリッドLLMのKVキャッシュと線形回帰状態・窓キャッシュの間の再利用依存および価値依存を2種辺（requires／derives）のRadixGraphで統合表現し、階層メモリ追い出し・協調スケジューリング・データ並列ルート制御を統合することで再計算を最小化するPremixを提案。
+
+- **2026-12 · [ORAS: Opportunistic Runahead for Memory-Constrained Agent Serving](2026-2612.31797-oras-opportunistic-runahead-for-memory-constrained-agent-serving.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  エージェント推論のFCFS待ち中に遊休するGPUメモリと残存プレフィックスを活用し、フルヒット迂回受付＋重要セグメント限定ピン留め＋層別CPU読出し検証による部分KV投機先読み実行（Runahead）を行うORASをvLLM+LMCacheへ実装し、平均タスク完了時間を最大2.73倍短縮した。
 
 - **2026-12 · [Once Generated, Many Times Served: Characterizing and Exploiting Content Recycling in Deep Research Agent Inference](2026-2612.09298-once-generated-many-times-served-characterizing-and-exploiting-content-r.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -314,6 +322,10 @@
 - **2026-12 · [CoKV: Accelerating Multi-Agent Serving with KV Page Ownership](2026-2612.23532-cokv-accelerating-multi-agent-serving-with-kv-page-ownership.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   セッションを空いているランクへ移せば待ち行列は減るが、移行先にプリフィックスがないため、親和性を守るか負荷分散を取るかのトレードオフがスケジューラに残る。
+
+- **2026-12 · [Co-Optimizing Compute and Network for Fast KV Cache Migration Across LLM Agents](2026-2612.34363-co-optimizing-compute-and-network-for-fast-kv-cache-migration-across-llm.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  マルチLLMエージェント間の異種モデルKVキャッシュ移行において、送信側KV射影（SP）を含む4経路と3資源DAG（送信GPU・ネットワーク・受信GPU）を品質ゲート付分枝限定（CROSS）で協調スケジューリングするHandoffにより…
 
 - **2026-12 · [Build on Recall: Query-reusable Just-in-Time Construction for On-Device Agent Memory](2026-2612.21580-build-on-recall-query-reusable-just-in-time-construction-for-on-device-a.md)**  
   実装：[✓](https://github.com/N-E-E/Build-On-Recall) ・ リポジトリ内被引用：0  

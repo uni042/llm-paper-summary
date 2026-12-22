@@ -3,7 +3,7 @@
 複数requestを複数GPU / nodeで処理するLLM servingについて、request順、batch、prefill / decodeのGPU配分、KV再利用・転送、request移動などを調整し、latencyとresource効率を改善する研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（838本）
+## 自動生成の論文一覧（843本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/11-llm-serving-scheduling-disaggregation/)
 
@@ -13,7 +13,7 @@
 ### 注目：直近12か月・リポジトリ内で被引用（2026-01〜2026-12）
 
 - **2026-07 · [Kimi K3: Open Frontier Intelligence](2026-2607.24653-kimi-k3-open-frontier-intelligence.md)**  
-  実装：✓ ・ リポジトリ内被引用：77  
+  実装：✓ ・ リポジトリ内被引用：78  
   KDA状態とMLAのKVを統合する接頭辞キャッシュ、512トークン境界の再利用、クラスタ親和ルーティングを記述するKimi K3技術報告。配信機構は具体的だが、節内に比較測定はない。
 
 - **2026-01 · [LLM-42: Enabling Determinism in LLM Inference with Verified Speculation](2026-2601.17768-llm42-verified-speculation-deterministic-inference.md)**  
@@ -76,6 +76,10 @@
   実装：[✓](https://github.com/chosen-ox/dLLM-Serve) ・ リポジトリ内被引用：9  
   本論文のdLLM-Serveは、出力語彙の計算を小分けにして一時活性値の上限を固定する仕組み、更新局面と再利用局面を同じ実行回に詰め合わせるスケジューラ、注意ヘッドごとに重要なトークンを選びながら鍵・値を物理的に連続配置するキャッシュ管理を統合した。
 
+- **2026-04 · [Pythia: Exploiting Workflow Predictability for Efficient Agent-Native LLM Serving](2026-2604.25899-pythia-predictability-driven-agent-native-serving.md)**  
+  実装：✓ ・ リポジトリ内被引用：9  
+  エージェントのワークフロー構造を予測し、接頭辞キャッシュ、要求配置、優先度、モデル複製数を先回り制御して平均完了時間を最大2.9倍短縮。
+
 - **2026-04 · [Introspective Diffusion Language Models](2026-2604.11035-introspective-diffusion-language-models.md)**  
   実装：[✓](https://github.com/Introspective-Diffusion/I-DLM) ・ リポジトリ内被引用：9  
   本論文は、拡散言語モデル（diffusion language モデル; DLM）が複数トークンを同時に提案できるにもかかわらず、同規模の自己回帰言語モデル（autoregressive language モデル; ARモデル）より推論品質が低く、複数要求を処理する実運用で期待ほど高速化しない原因を、生成アルゴリズムと推論エンジンの双方から調べる。
@@ -91,10 +95,6 @@
 - **2026-04 · [Scheduling LLM Inference with Uncertainty-Aware Output Length Predictions](2026-2604.00499-scheduling-llm-inference-with-uncertainty-aware-output-length-prediction.md)**  
   実装：✓ ・ リポジトリ内被引用：8  
   本論文は、出力長を単一値ではなく確率分布として扱うTIE（Tail Inflated Expectation）スケジューラを提案する。
-
-- **2026-04 · [Pythia: Exploiting Workflow Predictability for Efficient Agent-Native LLM Serving](2026-2604.25899-pythia-predictability-driven-agent-native-serving.md)**  
-  実装：✓ ・ リポジトリ内被引用：8  
-  エージェントのワークフロー構造を予測し、接頭辞キャッシュ、要求配置、優先度、モデル複製数を先回り制御して平均完了時間を最大2.9倍短縮。
 
 - **2026-04 · [fabric-lib: RDMA Point-to-Point Communication for LLM Systems](2026-2510.27656-fabric-lib-rdma-point-to-point-communication-for-llm-systems.md)**  
   実装：[✓](https://github.com/perplexityai/pplx-garden) ・ リポジトリ内被引用：8  
@@ -176,6 +176,10 @@
   実装：[✓](https://github.com/atoniolo76/GORGO) ・ リポジトリ内被引用：6  
   接頭辞再利用率だけを最大化すると負荷が一部のサーバーへ集中し、空いているサーバーを選ぶだけでは長い接頭辞を再計算してしまう。地域間の通信遅延が数十〜数百ミリ秒以上変動する場合、二つの指標だけを考慮する方式では、最初のトークンが返るまでの時間を適切に見積もれない。
 
+- **2026-09 · [A Year in LLM Serving: Workload Evolution, Caching and Load-Balancing](2026-2608.13573-year-llm-serving-workload-evolution.md)**  
+  実装：[✓](https://github.com/HarvardMadSys/chutes_workload) ・ リポジトリ内被引用：5  
+  61.2億件・9,174モデルの1年実運用記録を解析し、LLM需要の非定常性、短時間の接頭辞再利用、キャッシュ局所性と負荷分散の競合を定量化して公開評価記録を提供する。
+
 - **2026-08 · [TokTier: Exact Stateful CPU+GPU Tokenization for Agentic LLM Serving](2026-2607.29678-toktier-stateful-agentic-tokenization.md)**  
   実装：[✓](https://github.com/asu-idi/toktier) ・ リポジトリ内被引用：5  
   長いエージェント会話の追記境界だけを安全検証付きで再トークン化し、再利用不能な大規模入力は厳密GPU経路へ送る方式。参照トークン列との一致を保ちつつ、vLLM統合で中央値TTFTを16〜34%削減する。
@@ -207,10 +211,6 @@
 - **2026-02 · [OServe: Accelerating LLM Serving via Spatial-Temporal Workload Orchestration](2026-2602.12151-oserve-spatial-temporal-workload-orchestration.md)**  
   実装：[✓](https://anonymous.4open.science/r/LiveServe_Documents-1F54/) ・ リポジトリ内被引用：5  
   要求長の空間的ばらつきと時間変動を予測し、レプリカごとに異なるGPU数・並列方式と要求割当を最大流で共同最適化し、重み再利用による高速配置切替で追随するLLMサービング方式。
-
-- **2026-09 · [A Year in LLM Serving: Workload Evolution, Caching and Load-Balancing](2026-2608.13573-year-llm-serving-workload-evolution.md)**  
-  実装：[✓](https://github.com/HarvardMadSys/chutes_workload) ・ リポジトリ内被引用：4  
-  61.2億件・9,174モデルの1年実運用記録を解析し、LLM需要の非定常性、短時間の接頭辞再利用、キャッシュ局所性と負荷分散の競合を定量化して公開評価記録を提供する。
 
 - **2026-07 · [SmartGen: Seamless Disaggregated LLM Inference with Selective KV Cache Transfer](2026-2607.28150-smartgen-selective-kv-cache-transfer.md)**  
   実装：✓ ・ リポジトリ内被引用：4  
@@ -284,6 +284,10 @@
   実装：✓ ・ リポジトリ内被引用：3  
   GPUファブリック競合を監視・通信注入制御し、vLLM+MooncakeでPD KV転送を19.4–34.4%短縮する。
 
+- **2026-09 · [Janus: Multi-LLM Serving at Production Scale](2026-922addb5dfb2-janus-multi-llm-serving-at-production-scale.md)**  
+  実装：[✓](https://github.com/Janus2026/Janus) ・ リポジトリ内被引用：3  
+  単一モデルの推論エンジンを速くしても、多数の異なるLLMを同時提供するサービスでは設備効率と応答期限の両立が難しい。Janusはサービス層（Service）と推論エンジン層（Engine）を協調設計した、多モデル向けサービングシステムである。
+
 - **2026-09 · [Disaggregated Quantization: Specializing LLM Prefill and Decode](2026-2609.26333-disaggregated-quantization-prefill-decode.md)**  
   実装：✓ ・ リポジトリ内被引用：3  
   分離量子化（Disaggregated Quantization; DQ）は、両段階に同じ量子化形式を強制せず、プリフィルには演算器が高速に扱えるNVFP4等、復号には2〜3ビット級の重みのみ量子化を割り当てる。
@@ -299,6 +303,10 @@
 - **2026-08 · [Routing LLM Inference to the Cleanest Grid in Real Time](2026-2608.06188-carbon-aware-realtime-inference-routing.md)**  
   実装：✓ ・ リポジトリ内被引用：3  
   本番の負荷圧力ルータへ絶対MOER由来の可逆な配置補正を重ね、実機二地域で配送失敗なく負荷を移動できることを確認し、19地域・1年再生では仮定依存ながら約23〜51%のGPU運用排出削減余地を示す。
+
+- **2026-07 · [Serving Agentic Workflows with a Physical-Plan Compiler and Adaptive Runtime](2026-2607.02942-dyserve-agentic-physical-plan-runtime.md)**  
+  実装：✓ ・ リポジトリ内被引用：3  
+  モデル・検証・実行先をワークフロー全体で共同選択し、混雑度別の事前計画を未送信部分だけ切り替えることで、品質を保ちながらエージェント処理の遅延と有効スループットを改善する。
 
 - **2026-07 · [Online Linear Programming for Multi-Objective Routing in LLM Serving](2026-2607.03948-online-linear-programming-multi-objective-routing.md)**  
   実装：✓ ・ リポジトリ内被引用：3  
@@ -420,10 +428,6 @@
   実装：✓ ・ リポジトリ内被引用：2  
   投機的デコードのドラフト表現から残り出力長を予測し、短く終わる要求をキュー順序とワーカー割当で先に進めて、長い要求による先頭待ちとP99遅延を減らす。
 
-- **2026-09 · [Janus: Multi-LLM Serving at Production Scale](2026-922addb5dfb2-janus-multi-llm-serving-at-production-scale.md)**  
-  実装：[✓](https://github.com/Janus2026/Janus) ・ リポジトリ内被引用：2  
-  単一モデルの推論エンジンを速くしても、多数の異なるLLMを同時提供するサービスでは設備効率と応答期限の両立が難しい。Janusはサービス層（Service）と推論エンジン層（Engine）を協調設計した、多モデル向けサービングシステムである。
-
 - **2026-09 · [Decoupling Readiness from Release for Tail-Aware Scheduling of Agentic LLM Workflows](2026-2609.10964-decoupling-readiness-from-release-tail-aware-agentic-llm-scheduling.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
   エージェント型LLMワークフローで準備完了ターンの即時投入をやめ、尾部リスク/推定仕事量による優先度と適応投入予算でP95完了時間を最大3.50倍改善するスケジューリング方式。
@@ -455,10 +459,6 @@
 - **2026-08 · [CacheRoute: Planned Prefix-Affinity Routing for Large-Scale LLM Serving](2026-2608.19677-cacheroute-prefix-affinity-routing.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
   キー別要求率から温存対象と安定配置を周期計画し、プレフィックス局所性と負荷均衡を両立して、60基H100の70B評価で3.5秒p99 SLO容量をPreble比2.3倍へ高めるが、親和性が効かない負荷では逆効果になる。
-
-- **2026-07 · [Serving Agentic Workflows with a Physical-Plan Compiler and Adaptive Runtime](2026-2607.02942-dyserve-agentic-physical-plan-runtime.md)**  
-  実装：✓ ・ リポジトリ内被引用：2  
-  モデル・検証・実行先をワークフロー全体で共同選択し、混雑度別の事前計画を未送信部分だけ切り替えることで、品質を保ちながらエージェント処理の遅延と有効スループットを改善する。
 
 - **2026-07 · [Metronome: Bound the Cache, Keep the Beat for Real-Time Interaction Model Serving](2026-2607.02640-metronome.md)**  
   実装：[✓](https://github.com/19PINE-AI/metronome) ・ リポジトリ内被引用：2  
@@ -580,6 +580,10 @@
   実装：✓ ・ リポジトリ内被引用：1  
   ハイブリッドLLMの実行中再帰状態は毎トークン誤差累積を防ぐためFP32・1スロットに保ち、プレフィックス用待機状態は再帰の縮小性と値軸INT8量子化により無校正で4分の1へ圧縮して単一弾性プールで共有するサービング基盤。
 
+- **2026-12 · [LoopServe: Efficient Serving of Looped Language Models at Loop-Step Granularity](2026-2612.20507-loopserve-efficient-serving-of-looped-language-models-at-loop-step-granu.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  トークン層の下にループステップ粒度のStep 層を設け、宣言的仕様LoopSpec、単一コア制御（18〜24μs）、幅バケット波グラフ、ゼロコピー2D KV変換で制御・実行・メモリの結合停滞を解消し、4種のLoopLMでloop-sglang比2.0倍・patched vLLM比2.7倍の容量を達成した。
+
 - **2026-12 · [ChronoServe: High-Throughput Serving for Block-Diffusion Large Language Models](2026-2612.21600-chronoserve-high-throughput-serving-for-block-diffusion-large-language-m.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   ブロック拡散LLMの頻繁な非同期ブロック遷移をホストのバッチスケジューラから切り離し、統一CUDAグラフ混載・事前リースKVページ上のGPUインプレース遷移・GPU状態テーブルで多ステップ連続実行して、ピークスループットをLMDeploy・vLLM比平均2.23倍へ高めた。
@@ -595,6 +599,10 @@
 - **2026-11 · [Introducing Cluster Efficiency to LLM Serving: Pooling Economical Accelerators over Fast Interconnects](2026-2611.02975-introducing-cluster-efficiency-to-llm-serving-pooling-economical-acceler.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   ドル当たりとジュール当たりのトークンで測るクラスタ効率を物差しに、安価なチップ三十二個を高速リンクで束ねたクラスタが、高性能装置八台のサーバーを全三十六条件で上回り、遅い通信の模擬では優位が全て消えることを示した。
+
+- **2026-10 · [Zepp: Accelerating Distributed MoE Serving under Relaxed Balance Constraints](2026-2610.11158-zepp-accelerating-distributed-moe-serving-under-relaxed-balance-constrai.md)**  
+  実装：[✓](https://github.com/andronius-yang/zepp) ・ リポジトリ内被引用：1  
+  負荷均衡を目的から制約へ格下げし、複製配置・通信の分割とマージ・3ストリームの重ね合わせでノード間通信そのものを最小化する分散MoEサービング基盤。
 
 - **2026-10 · [SAKURA: Serving Attention Key-Value State Under Rate Adaptation for Private Image Editing on Phones](2026-2610.29733-sakura-serving-attention-key-value-state-under-rate-adaptation-for-priva.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -779,6 +787,10 @@
 - **2026-06 · [RouteBalance: Fused Model Routing and Load Balancing for Heterogeneous LLM Serving](2026-2606.17949-routebalance-fused-routing-load-balancing.md)**  
   実装：[✓](https://github.com/AKafakA/route-balance) ・ リポジトリ内被引用：1  
   モデル選択と実体負荷分散を統合し、要求ごとの品質・予測遅延・費用を同時評価して具体的なモデル実体へ割り当て、異種GPU上の多モデルクラスタで品質と負荷集中を両立して抑える方式。
+
+- **2026-06 · [OrigaMI: An LLM Serving System with First-Class Interpretability Apps](2026-2607.22595-origami-an-llm-serving-system-with-first-class-interpretability-apps.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  MIアプリをCUDAグラフ対応のTritonカーネルと共有スクラッチ空間へコンパイルし、閾値付き注意スコア抽出カーネルFlashInspectおよびCUDA仮想メモリによる無停止の動的有効化・KVキャッシュ回収を実装したvLLM基盤OrigaMIを提案した。
 
 - **2026-06 · [LUMEN: Coordinated Failure Recovery for Distributed LLM Serving](2026-2606.17787-lumen-coordinated-failure-recovery.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -966,6 +978,10 @@
   実装：[✓](https://doi.org/10.6084/m9.figshare.35009725) ・ リポジトリ内被引用：0  
   消費者向けGPU 1台のLLMサービング57回測定で、トークンあたりエネルギーの最小点が遅延目標を満たせない過負荷域にあり、目標適合には長いワークロードで2.34倍のエネルギーが要ること、接続再利用の有無で基盤比較が変わり得ることを示し、達成率と目標適合トークンあたりエネルギーの併記を求めた計測論文。
 
+- **2026-12 · [Urgency: Slack-Based Request Scheduling for LLM Serving with Heterogeneous Latency SLOs](2026-2612.33869-urgency-slack-based-request-scheduling-for-llm-serving-with-heterogeneou.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  異種TTFT/E2E遅延SLOが混在するLLM推論向けに、プリフィル/デコード別閉形式O(1)実行時間予測（誤差9%以内）に基づくスラック優先・3レーン有界エイジング・被害E2E保証付き先制プリエンプション（Deadline Rescue）をvLLMへ統合したUrgencyにより…
+
 - **2026-12 · [Unison: SLO-Driven Bandwidth Scheduling for Elastic LLM Serving](2026-2612.16457-unison-slo-driven-bandwidth-scheduling-for-elastic-llm-serving.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   スケーリング時の帯域配分を推論保護ではなく共同SLO達成の予測純増で決めるスケジューラ。到着と残り出力長を推定し、定数配分と切替プランを共通時間軸で模擬して配分を選び、未完了RDMAを制限してミリ秒で帯域を回収することで、厳密優先比で共同SLO達成を最大1.59倍にする。
@@ -989,6 +1005,10 @@
 - **2026-12 · [Refit: Model- and Workload-Driven Reconfiguration of Cross-Vendor Clusters for Cost-Efficient LLM Serving](2026-2612.15982-refit-model-and-workload-driven-reconfiguration-of-cross-vendor-clusters.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   モデル配置ではなくクラスタ自体を、対象モデルとワークロードに合わせて組み替える方式。チップの追加・除去とリンクのRDMA化を生涯コストで同じ土俵に載せ、シミュレータと利用率誘導の2レベル探索で再構成と配置を同時決定し、コスト効率を平均45パーセント、最大70パーセント改善する。
+
+- **2026-12 · [RackRelay: Dynamic, High-Density Multi-LLM Serving on Rack-Scale GPUs](2026-2612.32713-rackrelay-dynamic-high-density-multi-llm-serving-on-rack-scale-gpus.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  多数のLLMが高速に流行交替する環境向けに、CUDA仮想メモリによる5階層重み共有（rrmgr）、KV保持休止・7.5〜68.2 msライブ移行（rrengine）、後退ホライズン干渉考慮スケジューラを統合したRackRelayにより、8GPU上で32モデルの結合SLO達成率96.16%（Prism比+8.39pt）を達成した。
 
 - **2026-12 · [Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving](2026-2612.29390-prefix-cache-thrashing-stability-limits-and-admission-control-in-llm-age.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -1014,10 +1034,6 @@
   実装：[✓](https://github.com/MAC-AutoML/Awesome-LLM-Compression-and-Acceleration) ・ リポジトリ内被引用：0  
   モデル圧縮（5 系統）と推論高速化（4 系統＋配信基盤）を統一リクエスト遅延式（Eq. 1）で統合整理し、3 つの End-to-End 配信境界・6 粒度スキル保護・20 ペア相互作用行列・4 段階デプロイ指針を体系化したサーベイ。
 
-- **2026-12 · [LoopServe: Efficient Serving of Looped Language Models at Loop-Step Granularity](2026-2612.20507-loopserve-efficient-serving-of-looped-language-models-at-loop-step-granu.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  トークン層の下にループステップ粒度のStep 層を設け、宣言的仕様LoopSpec、単一コア制御（18〜24μs）、幅バケット波グラフ、ゼロコピー2D KV変換で制御・実行・メモリの結合停滞を解消し、4種のLoopLMでloop-sglang比2.0倍・patched vLLM比2.7倍の容量を達成した。
-
 - **2026-12 · [KVStripe: Load-Balanced Execution of Decode Attention in LLM Serving](2026-2612.20395-kvstripe-load-balanced-execution-of-decode-attention-in-llm-serving.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   デコードは、選ばれた全リクエストを1トークンずつ進める処理の繰り返しである。つまりバッチは、最も長い行がステップの遅延を決める間、注意の計算能力の大半を遊ばせている。標準的な対策は、長い履歴を範囲へ分割し、部分的な注意結果を正規化して合併することである。
@@ -1033,6 +1049,14 @@
 - **2026-12 · [Hybrid Inference: Serving LLMs on Local GPUs with SLO-Aware Remote Offloading](2026-2612.26123-hybrid-inference-serving-llms-on-local-gpus-with-slo-aware-remote-offloa.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   ローカルGPUが混んだときだけ遠隔推論へ逃がす判断を、較正済みタイミングモデルによる将来計画の認証で決めるルーターで、違反率と遠隔費用を同時に下げた研究。
+
+- **2026-12 · [How Inference Changes LLMs from Black Box to White Box: Unified-Memory Prototyping, Zero-Patch vLLM and SGLang Plug-ins, and Cross-Engine Equivalence](2026-2612.33896-how-inference-changes-llms-from-black-box-to-white-box-unified-memory-pr.md)**  
+  実装：[✓](https://github.com/ziozzang/livectl) ・ リポジトリ内被引用：0  
+  残差流の 2 出口標準タップと内容識別 Salted-KV 隔離を軸に、mlxcel での統合メモリ試作と無改変 vLLM/SGLang プラグイン livectl の CUDA グラフ内誘導・無課税層ループを統合し、3 エンジン等価性（r=0.9998）と Lean 4 検証を完遂した。
+
+- **2026-12 · [Hierarchical Adaptive Token Offloading for Device-Edge Collaborative LLM Inference with Speculative Decoding](2026-2612.34111-hierarchical-adaptive-token-offloading-for-device-edge-collaborative-llm.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  端末 SLM とエッジ LLM の協調投機推論向けに、負荷連動 P/D 配分・チャンク経路制御を行うタスク層と、仮想エネルギー管理・エントロピー打切り・パイプラインバッチ検証を行うトークン層を結合した HATO を提案し、高スループットと長期省電力達成（予算比 0.895）を示した。
 
 - **2026-12 · [HeteroLLM: Efficient Deployment Framework for Fine-grained Disaggregated LLM Inference](2026-2612.15731-heterollm-efficient-deployment-framework-for-fine-grained-disaggregated-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -1073,6 +1097,10 @@
 - **2026-12 · [CP-KV Sharding: Breaking the KV Capacity Wall in Context Parallelism for Long-Context LLM Serving](2026-2612.26616-cp-kv-sharding-breaking-the-kv-capacity-wall-in-context-parallelism-for-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   対象モデルGLM-5.3は78層のうち21層に索引付け層を持ち、上位2048件だけへ注意する設計でも、索引スコアの計算は文脈長の二乗で増える。クエリトークンを複数GPUへ分けるコンテキスト並列はこの重複計算を解き、128K文脈のプリフィルを純粋なテンソル並列比で2.26倍速くする。
+
+- **2026-12 · [CoordFlow: Taming PCIe Contention Collapse via Time-Shared Link Scheduling for LLM Serving](2026-2612.33453-coordflow-taming-pcie-contention-collapse-via-time-shared-link-schedulin.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  PCIeマルチGPU環境で並列集団通信（D2D）とオフロード転送（H2D/D2H）の衝突が引き起こす帯域劣化・飢餓（競合崩壊）を解明し、BvN無競合ラウンド分解・排他ゲート・適応チャンク先取り・Zero-Idle DMAパイプラインを統合した時分割PCIeスケジューラCoordFlowをvLLM/SGLangへ実装し…
 
 - **2026-12 · [ConServe: Decoupled Prefill-Decode Power Management as Load-Adaptive Orchestrator for High Throughput LLM Serving](2026-2612.21567-conserve-decoupled-prefill-decode-power-management-as-load-adaptive-orch.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -1221,10 +1249,6 @@
 - **2026-11 · [AegisKV: Runtime Headroom Control for Online LLM Serving via Adaptive Attention Offloading](2026-a945caef7200-aegiskv-runtime-headroom-control-for-online-llm-serving-via-adaptive-att.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   補助GPUへの注意オフロードを常時全量ではなく、両GPUのKV圧力を見るフィードバック制御で必要な分だけ有効化し、実行時のKVヘッドルームを保つvLLM統合システム。静的全オフロードの過剰・不足の両方の失敗を避け、正規化遅延をベースライン比最大1.23倍改善、コスト効率も向上させた。
-
-- **2026-10 · [Zepp: Accelerating Distributed MoE Serving under Relaxed Balance Constraints](2026-2610.11158-zepp-accelerating-distributed-moe-serving-under-relaxed-balance-constrai.md)**  
-  実装：[✓](https://github.com/andronius-yang/zepp) ・ リポジトリ内被引用：0  
-  負荷均衡を目的から制約へ格下げし、複製配置・通信の分割とマージ・3ストリームの重ね合わせでノード間通信そのものを最小化する分散MoEサービング基盤。
 
 - **2026-10 · [Unlocking Structured Pruning for Reasoning Language Models via Attention-Preserving MLP Trimming](2026-2610.19121-unlocking-structured-pruning-for-reasoning-language-models-via-attention.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -1670,10 +1694,6 @@
   実装：✓ ・ リポジトリ内被引用：0  
   ページ化KV表を作り直さず長い系列を区間へ分割し、必要な区間だけ作業キューへ詰めてGPUを埋め、長文デコードの遊休と不要なカーネル起動を減らす。
 
-- **2026-06 · [OrigaMI: An LLM Serving System with First-Class Interpretability Apps](2026-2607.22595-origami-an-llm-serving-system-with-first-class-interpretability-apps.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  MIアプリをCUDAグラフ対応のTritonカーネルと共有スクラッチ空間へコンパイルし、閾値付き注意スコア抽出カーネルFlashInspectおよびCUDA仮想メモリによる無停止の動的有効化・KVキャッシュ回収を実装したvLLM基盤OrigaMIを提案した。
-
 - **2026-06 · [OpenPCC: Open and Confidential LLM Serving on Commodity TEEs](2026-2606.11145-openpcc-open-and-confidential-llm-serving-on-commodity-tees.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   市販Intel TDXとH100 CCモード上で複合構成証明トークンにノード公開鍵を直接束縛し、トークンキャッシュによる負荷償却のもとLlama-3 8B vLLM配信で純保護オーバーヘッド中央値6.73%を達成したオープン機密推論基盤。
@@ -1985,15 +2005,15 @@
   Mooncakeは、大規模言語モデル（Large Language モデル、LLM）の推論サービスで、GPUの計算能力とメモリを同時に効率よく使うための分散サービング基盤である。中心にあるのは、KVの所在と移動費用を知る全体スケジューラ（Global Scheduler）であるConductorである。
 
 - **2025-11 · [Continnum: Efficient and Robust Multi-Turn LLM Agent Scheduling with KV Cache Time-to-Live](2025-2511.02230-continuum-agent-kv-cache-ttl-scheduling.md)**  
-  実装：[✓](https://github.com/Hanchenli/vllm-continuum) ・ リポジトリ内被引用：84  
+  実装：[✓](https://github.com/Hanchenli/vllm-continuum) ・ リポジトリ内被引用：85  
   ツール呼出しを挟む多ターンLLMエージェントで、ツール待ち時間・KV再構築費用・残りターンを見てKVキャッシュの保持期限を動的に決め、短い待ちではGPUに固定し長い待ちでは解放してターン間待ちを減らすスケジューラ。
 
 - **2025-08 · [InternVL3.5: Advancing Open-Source Multimodal Models in Versatility, Reasoning, and Efficiency](2025-2508.18265-internvl3-5-advancing-open-source-multimodal-models-in-versatility-reaso.md)**  
-  実装：[✓](https://github.com/OpenGVLab/InternVL) ・ リポジトリ内被引用：79  
+  実装：[✓](https://github.com/OpenGVLab/InternVL) ・ リポジトリ内被引用：81  
   推論効率に直接関係する二つの提案は、視覚解像度ルータ（Visual Resolution Router; ViR）と視覚・言語分離配置（Decoupled Vision-Language Deployment; DvD）である。最後の値は通常配置の4.05倍である。
 
 - **2025-02 · [Autellix: An Efficient Serving Engine for LLM Agents as General Programs](2025-2502.13965-autellix-agent-program-serving.md)**  
-  実装：✓ ・ リポジトリ内被引用：76  
+  実装：✓ ・ リポジトリ内被引用：77  
   エージェントのLLM呼び出しをプログラム単位で追跡し、累積サービス時間と動的DAGの重要経路近似で優先順位を付け、KV局所性を保つ複数GPUルーティングまで組み合わせてプログラム全体の待ち時間を削減する。
 
 - **2025-04 · [MegaScale-Infer: Serving Mixture-of-Experts at Scale with Disaggregated Expert Parallelism](2025-2504.02263-megascale-infer-disaggregated-expert-parallelism.md)**  
@@ -2012,16 +2032,16 @@
   実装：[✓](https://github.com/mit-han-lab/omniserve) ・ リポジトリ内被引用：42  
   長文LLMでは、プリフィルでは系列長に対して二乗で増える注意計算、デコードでは過去KVを毎トークン読み直すメモリ帯域が別々の律速になる。LServeは両者をブロック疎注意（block-sparse 注意機構）という共通の実行形式へ落とし、オフラインで決めるストリーミングヘッドと、実行時に選ぶ重要KVページを同じカーネル群で処理する。
 
+- **2025-10 · [Aegaeon: Effective GPU Pooling for Concurrent LLM Serving on the Market](2025-3731569.3764815-aegaeon-gpu-pooling.md)**  
+  実装：✓ ・ リポジトリ内被引用：39  
+  トークン単位の先取り自動スケーリングと高速モデル切替で多数LLMをGPUプールへ集約し、実運用でGPU数を82%削減したマルチモデル推論基盤。
+
 - **2025-05 · [Prism: Unleashing GPU Sharing for Cost-Efficient Multi-LLM Serving](2025-2505.04021-prism-gpu-sharing-multi-llm-serving.md)**  
   実装：[✓](https://github.com/ovg-project/kvcached) ・ リポジトリ内被引用：39  
   GPU物理メモリをモデル横断で動的再配分し、空間共有と時間共有を負荷に応じて切り替える多モデル提供基盤。
 
-- **2025-10 · [Aegaeon: Effective GPU Pooling for Concurrent LLM Serving on the Market](2025-3731569.3764815-aegaeon-gpu-pooling.md)**  
-  実装：✓ ・ リポジトリ内被引用：38  
-  トークン単位の先取り自動スケーリングと高速モデル切替で多数LLMをGPUプールへ集約し、実運用でGPU数を82%削減したマルチモデル推論基盤。
-
 - **2025-04 · [SLOs-Serve: Optimized Serving of Multi-SLO LLMs](2025-2504.08784-slos-serve-multi-slo-llm-serving.md)**  
-  実装：✓ ・ リポジトリ内被引用：35  
+  実装：✓ ・ リポジトリ内被引用：36  
   段階別SLOを動的計画法で扱い、チャンク化プリフィル・投機的デコード・入場制御・レプリカルーティングを統合してGPU当たり容量を平均2.2倍改善する。
 
 - **2025-02 · [SageServe: Optimizing LLM Serving on Cloud Data Centers with Forecast Aware Auto-Scaling](2025-2502.14617-sageserve-multi-timescale-cloud-autoscaling.md)**  
@@ -2048,6 +2068,10 @@
   実装：✓ ・ リポジトリ内被引用：28  
   新LLMを代表プロンプト群へのクラスタ別誤差ベクトルで表現し、ルータ再学習なしで動的モデルプールへ追加するUniRouteが、30超の未観測LLMを含む評価でK-NN/ZeroRouterを上回る。
 
+- **2025-04 · [Optimizing LLM Inference: Fluid-Guided Online Scheduling with Memory Constraints](2025-2504.11320-fluid-guided-online-scheduling.md)**  
+  実装：✓ ・ リポジトリ内被引用：27  
+  流体平衡からデコード進捗区間ごとのGPU常駐構成を見積もり、WAIT/Nested WAITで制御する。未知の出力長は予測せず、生成を継続する残存要求を段階分類してKV追い出し連鎖を抑えるスケジューラ。
+
 - **2025-02 · [ModServe: Modality- and Stage-Aware Resource Disaggregation for Scalable Multimodal Model Serving](2025-2502.00937-modserve.md)**  
   実装：✓ ・ リポジトリ内被引用：27  
   画像処理・画像符号化とテキスト生成を独立プールへ分離し、モダリティ別ルーティングと自動拡縮でLMMの末尾遅延とGPU費用を削減する。
@@ -2059,10 +2083,6 @@
 - **2025-05 · [AReaL: A Large-Scale Asynchronous Reinforcement Learning System for Language Reasoning](2025-2505.24298-areal-a-large-scale-asynchronous-reinforcement-learning-system-for-langu.md)**  
   実装：[✓](https://github.com/inclusionAI/AReaL) ・ リポジトリ内被引用：26  
   AReaLは、長い推論列を生成する大規模推論モデル（大規模推論モデル（Large Reasoning モデル; LRM））の強化学習（強化学習（reinforcement learning; RL））で、ロールアウト生成とパラメータ更新を同じバッチ障壁で交互実行する同期方式をやめ、生成GPU群と学習GPU群を完全に分離する学習システムである。
-
-- **2025-04 · [Optimizing LLM Inference: Fluid-Guided Online Scheduling with Memory Constraints](2025-2504.11320-fluid-guided-online-scheduling.md)**  
-  実装：✓ ・ リポジトリ内被引用：26  
-  流体平衡からデコード進捗区間ごとのGPU常駐構成を見積もり、WAIT/Nested WAITで制御する。未知の出力長は予測せず、生成を継続する残存要求を段階分類してKV追い出し連鎖を抑えるスケジューラ。
 
 - **2025-10 · [Pie: A Programmable Serving System for Emerging LLM Applications](2025-2510.24051-pie-a-programmable-serving-system-for-emerging-llm-applications.md)**  
   実装：[✓](https://github.com/pie-project/pie) ・ リポジトリ内被引用：24  
@@ -2096,17 +2116,21 @@
   実装：[✓](https://github.com/ykcombat/sglang/tree/slo_config) ・ リポジトリ内被引用：20  
   前者は大きな行列積を実行しやすい一方、後者は各反復で重みとキャッシュを読み出すためメモリ帯域の制約を受けやすい。両段階を別々のGPUへ割り当てる分離配信は干渉を避けられるが、要求が片方に偏ると計算資源が遊休し、キャッシュの保存先も分かれる。
 
+- **2025-04 · [LLM推論とAIエージェント向けスループット最適スケジューリング](2025-2504.07347-throughput-optimal-scheduling-llm-inference-ai-agents.md)**  
+  実装：✓ ・ リポジトリ内被引用：20  
+  混合バッチを仕事で埋める方式がいつ最大処理量を達成するかを待ち行列理論で証明し、AIエージェントの分岐処理網への拡張と、成立しない経路構造・運用制約も示す。
+
 - **2025-05 · [PrefillOnly: An Inference Engine for Prefill-only Workloads in Large Language Model Applications](2025-2505.07203-prefillonly-an-inference-engine-for-prefill-only-workloads-in-large-language-model-applications.md)**  
   実装：✓ ・ リポジトリ内被引用：19  
   PrefillOnlyはこの出力が一トークンで終了する要求を別の負荷クラスとして定義し、通常の生成要求と同じエンジンで処理する無駄を削減する。提案は大きく二つある。結果として、比較方式より1.4～4.0倍の要求到着率を、平均遅延と99パーセンタイル遅延を悪化させずに処理できる領域があった。
 
-- **2025-04 · [LLM推論とAIエージェント向けスループット最適スケジューリング](2025-2504.07347-throughput-optimal-scheduling-llm-inference-ai-agents.md)**  
-  実装：✓ ・ リポジトリ内被引用：19  
-  混合バッチを仕事で埋める方式がいつ最大処理量を達成するかを待ち行列理論で証明し、AIエージェントの分岐処理網への拡張と、成立しない経路構造・運用制約も示す。
-
 - **2025-02 · [λScale: Enabling Fast Scaling for Serverless Large Language Model Inference](2025-2502.09922-lambdascale-serverless-fast-scaling.md)**  
   実装：[✓](https://github.com/lambda-scale/lambda-scale) ・ リポジトリ内被引用：19  
   モデル重みをRDMAで多段配信し、全重みの到着を待たず受信済み層から分散推論を始めるサーバレス拡張方式。実負荷トレースで末尾TTFTを最大5倍改善し、累積GPU資源を最大31.3%削減する。
+
+- **2025-08 · [LLM Serving Optimization with Variable Prefill and Decode Lengths](2025-2508.06133-llm-serving-optimization-variable-prefill-decode-lengths.md)**  
+  実装：✓ ・ リポジトリ内被引用：18  
+  要求ごとのプリフィル長とデコード長を考慮し、KV容量を守るバッチをF指標で選ぶスケジューラ。Vidur時間モデルでは混合2000要求の平均遅延をFCFS比4.87倍改善した。
 
 - **2025-03 · [Injecting Adrenaline into LLM Serving: Boosting Resource Utilization and Throughput via Attention Disaggregation](2025-2503.20552-adrenaline.md)**  
   実装：[✓](https://github.com/ASISys/Adrenaline) ・ リポジトリ内被引用：18  
@@ -2123,10 +2147,6 @@
 - **2025-09 · [Parallax: Efficient LLM Inference Service over Decentralized Environment](2025-2509.26182-parallax-decentralized-heterogeneous-serving.md)**  
   実装：[✓](https://github.com/GradientHQ/parallax) ・ リポジトリ内被引用：17  
   地理的に離れた異種GPUでモデル層を地域・VRAM・計算性能に合わせて配置し、GPUごとの処理時間と通信遅延から要求ごとの層経路を選ぶことで、遅いGPU・低速回線によるパイプライン待ちを減らす分散LLMサービング。
-
-- **2025-08 · [LLM Serving Optimization with Variable Prefill and Decode Lengths](2025-2508.06133-llm-serving-optimization-variable-prefill-decode-lengths.md)**  
-  実装：✓ ・ リポジトリ内被引用：17  
-  要求ごとのプリフィル長とデコード長を考慮し、KV容量を守るバッチをF指標で選ぶスケジューラ。Vidur時間モデルでは混合2000要求の平均遅延をFCFS比4.87倍改善した。
 
 - **2025-06 · [WindServe: Efficient Phase-Disaggregated LLM Serving with Stream-based Dynamic Scheduling](2025-8e0fd88d7ddc-windserve-efficient-phase-disaggregated-llm-serving-with-stream-based-dy.md)**  
   実装：✓ ・ リポジトリ内被引用：17  
@@ -2899,7 +2919,7 @@
   言語モデルの接頭辞キャッシュ（Prefix Caching）は、複数要求が共有するシステム指示や会話履歴の前半部分について、過去に計算した内部状態を再利用して初回トークン生成までの時間を短縮する。主要評価では、拡張vLLMに対するトークン命中率がLMSysで平均4.5倍、ShareGPTで7.3倍、SWEBenchで34.4倍となる。
 
 - **2024-06 · [TurboSpec: Closed-loop Speculation Control System for Optimizing LLM Serving Goodput](2024-2406.14066-turbospec-closed-loop-speculation-control-system-for-optimizing-llm-serv.md)**  
-  実装：✓ ・ リポジトリ内被引用：58  
+  実装：✓ ・ リポジトリ内被引用：60  
   TurboSpecは、大規模言語モデル（LLM）の複数要求をまとめる連続バッチ処理と、単一要求内で複数候補を先読みする投機的復号（投機的復号）を、現在の負荷に応じて切り替える制御システムである。
 
 - **2024-07 · [Queue Management for SLO-Oriented Large Language Model Serving](2024-2407.00047-qlm-queue-management-slo-oriented-llm-serving.md)**  
@@ -2911,7 +2931,7 @@
   LLM人気度を考慮した配置と事前充填・復号の動的共配置、共有KVキャッシュ管理を組み合わせ、複数LLM配信のGPU計算・メモリ利用率を同時に高める。
 
 - **2024-04 · [Andes: Defining and Enhancing Quality-of-Experience in LLM-Based Text Streaming Services](2024-2404.16283-andes-qoe-text-streaming-serving.md)**  
-  実装：✓ ・ リポジトリ内被引用：47  
+  実装：✓ ・ リポジトリ内被引用：48  
   提案は、理想的なトークン消費時系列と実際の消費時系列の差から体感品質（Quality of Experience、QoE）を定義し、各要求に今GPU時間を割り当てた場合のQoE改善量を予測してトークン単位で実行要求を入れ替えるもの。
 
 - **2024-06 · [Helix: Distributed Serving of Large Language Models via Max-Flow on Heterogeneous GPUs](2024-2406.01566-helix-maxflow-heterogeneous-gpu-serving.md)**  
@@ -2935,7 +2955,7 @@
   BatchLLMは、検索結果の説明文生成、広告文書の変換、推薦候補の採点など、数千件以上のプロンプトをまとめて処理する大規模言語モデル（LLM）の一括推論を対象とするシステムである。原著のMLSys 2026産業部門版は、NVIDIA A100とAMD MI200上で、vLLMやSGLangに対して1.3～10.8倍の端点処理率改善を報告する。
 
 - **2024-08 · [P/D-Serve: Serving Disaggregated Large Language Model at Scale](2024-2408.08147-pd-serve-disaggregated-llm-at-scale.md)**  
-  実装：✓ ・ リポジトリ内被引用：37  
+  実装：✓ ・ リポジトリ内被引用：38  
   P/D-Serveは、事前充填と復号を別インスタンス群へ分け、シナリオごとにP/D比を調整し、混雑ノードを待たず要求を再送し、KV転送をまとめることで数万NPUクラスタの待ち行列と通信固定費を減らす商用基盤。
 
 - **2024-12 · [BLITZSCALE: Fast and Live Large Model Autoscaling with O(1) Host Caching](2024-2412.17246-blitzscale-fast-and-live-large-model-autoscaling-with-o-1-host-caching.md)**  
@@ -2982,13 +3002,13 @@
   実装：✓ ・ リポジトリ内被引用：19  
   分離型推論（disaggregated inference）は、長い入力列を処理する入力処理（プリフィル）と、一トークンずつ出力する復号（デコード）を別のGPUワーカーに担当させる。最大4台のH100サーバを使った実験では、vLLMの一体型推論に対してarXiv論文要約負荷で要求遅延55%減、ShareGPT対話負荷で24%減を報告した。
 
+- **2024-02 · [FlexLLM: Token-Level Co-Serving of LLM Inference and Finetuning with SLO Guarantees](2024-2402.18789-flexllm-token-level-co-serving-of-llm-inference-and-finetuning.md)**  
+  実装：[✓](https://github.com/FlexLLM/artifact) ・ リポジトリ内被引用：17  
+  推論要求を優先しながら、パラメータ効率微調整（PEFT）の順伝播と逆伝播をトークン窓へ分解し、同じ基盤モデルを使うGPU反復へ混載する。推論の遅延制約を満たす範囲で学習トークン数を動的に選び、分離クラスタ方式より学習処理量を増やすシステムである。
+
 - **2024-01 · [CaraServe: CPU-Assisted and Rank-Aware LoRA Serving for Generative LLM Inference](2024-2401.11240-caraserve-cpu-assisted-lora-serving.md)**  
   実装：✓ ・ リポジトリ内被引用：17  
   LoRA読込中にCPUでプリフィル計算を先行し、ランク依存のバッチ遅延を予測してSLO違反が少ないサーバへ配分することで、多数アダプタ提供のコールドスタートを隠す。
-
-- **2024-02 · [FlexLLM: Token-Level Co-Serving of LLM Inference and Finetuning with SLO Guarantees](2024-2402.18789-flexllm-token-level-co-serving-of-llm-inference-and-finetuning.md)**  
-  実装：[✓](https://github.com/FlexLLM/artifact) ・ リポジトリ内被引用：16  
-  推論要求を優先しながら、パラメータ効率微調整（PEFT）の順伝播と逆伝播をトークン窓へ分解し、同じ基盤モデルを使うGPU反復へ混載する。推論の遅延制約を満たす範囲で学習トークン数を動的に選び、分離クラスタ方式より学習処理量を増やすシステムである。
 
 - **2024-03 · [LLM-PQ: Serving LLM on Heterogeneous Clusters with Phase-Aware Partition and Adaptive Quantization](2024-2403.01136-llm-pq-serving-llm-on-heterogeneous-clusters-with-phase-aware-partition-.md)**  
   実装：[✓](https://github.com/tonyzhao-jt/LLM-PQ) ・ リポジトリ内被引用：14  
@@ -3209,11 +3229,11 @@
 ### 4年前（2023-01〜2023-12）
 
 - **2023-09 · [Efficient Memory Management for Large Language Model Serving with PagedAttention](2023-2309.06180-vllm-pagedattention-efficient-memory-management.md)**  
-  実装：[✓](https://github.com/vllm-project/vllm) ・ リポジトリ内被引用：2360  
+  実装：[✓](https://github.com/vllm-project/vllm) ・ リポジトリ内被引用：2363  
   vLLMは、要求ごとに大きな連続領域を予約していたKVキャッシュを固定長ブロックへ分解し、論理的な並びとGPU上の物理配置を分離する。必要なブロックだけ動的に割り当て、同じ接頭辞のKVを共有することで、限られたGPUメモリへより多くの要求を同時に載せる。
 
 - **2023-12 · [SGLang: Efficient Execution of Structured Language Model Programs](2023-2312.07104-sglang-efficient-execution-structured-language-model-programs.md)**  
-  実装：[✓](https://github.com/sgl-project/sglang) ・ リポジトリ内被引用：1103  
+  実装：[✓](https://github.com/sgl-project/sglang) ・ リポジトリ内被引用：1107  
   複数のLLM呼び出しや条件分岐をランタイムが1つのプログラムとして理解し、共有接頭辞のKV再利用・並列実行・構造化出力生成をまとめて効率化する推論システム。
 
 - **2023-11 · [Splitwise: Efficient Generative LLM Inference Using Phase Splitting](2023-2311.18677-splitwise-efficient-generative-llm-inference-phase-splitting.md)**  
@@ -3221,7 +3241,7 @@
   プリフィルとデコードを別の計算機群へ分け、それぞれに向くGPU世代・電力設定・台数を使い分けて、クラスタ全体のスループット・コスト・消費電力を改善するサービング設計。
 
 - **2023-08 · [SARATHI: Efficient LLM Inference by Piggybacking Decodes with Chunked Prefills](2023-2308.16369-sarathi.md)**  
-  実装：✓ ・ リポジトリ内被引用：223  
+  実装：✓ ・ リポジトリ内被引用：224  
   プリフィル分割とデコード最大化混合バッチでデコードを重み読込みへ相乗りさせ、単一GPUとパイプライン並列の双方で推論スループットを改善する。
 
 - **2023-02 · [AlpaServe: Statistical Multiplexing with Model Parallelism for Deep Learning Serving](2023-2302.11665-alpaserve.md)**  
@@ -3229,7 +3249,7 @@
   複数モデルへ届くリクエスト数が時間ごとに偏る環境で、モデルを複数GPUへ分割して置き、空いているGPUをモデル間で共有しやすくすることで、特定モデルだけ待ち行列が伸びるのを抑えるサービング配置手法。
 
 - **2023-05 · [FastServe: Iteration-Level Preemptive Scheduling for Large Language Model Inference](2023-2305.05920-fastserve-iteration-level-preemptive-scheduling.md)**  
-  実装：[✓](https://github.com/LLMServe/FastServe) ・ リポジトリ内被引用：181  
+  実装：[✓](https://github.com/LLMServe/FastServe) ・ リポジトリ内被引用：182  
   出力トークンを1つ生成する区切りで要求（リクエスト）を一時停止・再開できるようにし、短い要求を優先しながらKVキャッシュ（KV キャッシュ）をCPUへ退避・先読みして待ち時間を減らすLLMサービングスケジューラ（serving スケジューラ）。
 
 - **2023-12 · [Fairness in Serving Large Language Models](2024-2401.00588-fairness-in-serving-large-language-models-vtc.md)**  
@@ -3245,7 +3265,7 @@
   Pensieveは、会話型の大規模言語モデルを複数往復にわたって提供するとき、前回までの履歴を毎回最初から入力処理する重複計算を減らす状態保持型の推論提供システムである。
 
 - **2023-10 · [Punica: Multi-Tenant LoRA Serving](2023-2310.18547-punica-multitenant-lora-serving.md)**  
-  実装：[✓](https://github.com/punica-ai/punica) ・ リポジトリ内被引用：81  
+  実装：[✓](https://github.com/punica-ai/punica) ・ リポジトリ内被引用：82  
   異なるLoRAアダプタの要求をSGMVカーネルで同一バッチ処理し、基盤LLMを共有したまま多テナント推論を集約するサービング基盤。固定GPU資源で最大12倍のスループットを報告。
 
 - **2023-12 · [Towards Efficient Generative Large Language Model Serving: A Survey from Algorithms to Systems](2023-2312.15234-towards-efficient-generative-large-language-model-serving-a-survey-from-.md)**  

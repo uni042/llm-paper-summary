@@ -52,6 +52,10 @@
   実装：✓ ・ リポジトリ内被引用：3  
   視覚トランスフォーマーの手前で再構成可能な最小の複数尺度パッチを自己回帰的に選ぶ軽量な注視モジュールにより、視覚トークンを最大100分の1へ減らし、長尺・4K動画への拡張と精度向上を両立する。
 
+- **2026-12 · [Speculative Loop: An Empirical Analysis of Draft Depth for Loop Transformers](2026-2612.00989-speculative-loop-an-empirical-analysis-of-draft-depth-for-loop-transform.md)**  
+  実装：✓ ・ リポジトリ内被引用：2  
+  Loop Transformerにおける追加訓練不要の浅層自己投機デコーディングについて、ループ深さと窓幅の結合コスト解析・状態再利用条件・vLLM実測およびEAGLE比較を行った実証研究。
+
 - **2026-10 · [Measuring the Energy Cost of Completing Tasks with Quantized Language-Model Agents](2026-2610.32417-measuring-the-energy-cost-of-completing-tasks-with-quantized-language-mo.md)**  
   実装：[✓](https://github.com/stephen122204/mantra-energy/tree/paper-1) ・ リポジトリ内被引用：2  
   量子化エージェントのエネルギーをトークン単位ではなく完了タスク単位で測り直し、4ビットがトークン当たりでは安くても課題によっては完了当たり最大3.5倍高くなることと、その主因が余分なトークンであることを実機測定で示した。
@@ -128,13 +132,17 @@
   実装：✓ ・ リポジトリ内被引用：2  
   拡張バークレーパケットフィルタの動的プローブで推論エンジンを書き換えずに四つの粒度で計測し、演算子・時系列・統計の三つの図へ変換する、速度低下4パーセント未満の細粒度プロファイラ。
 
-- **2026-12 · [Speculative Loop: An Empirical Analysis of Draft Depth for Loop Transformers](2026-2612.00989-speculative-loop-an-empirical-analysis-of-draft-depth-for-loop-transform.md)**  
+- **2026-12 · [LoopSeer: Budgeted Forest Verification for Looped Mixture-of-Experts Language Models](2026-2612.10513-loopseer-budgeted-forest-verification-for-looped-mixture-of-experts-lang.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
-  Loop Transformerにおける追加訓練不要の浅層自己投機デコーディングについて、ループ深さと窓幅の結合コスト解析・状態再利用条件・vLLM実測およびEAGLE比較を行った実証研究。
+  LoopSeerはこの条件専用に設計された、学習不要で無損失な投機的デコーディング枠組みである。
 
 - **2026-11 · [Reducing Batch Makespan for LLM Agent Workloads through Inference-Environment Coordination](2026-2611.16661-reducing-batch-makespan-for-llm-agent-workloads-through-inference-enviro.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   エージェントバッチのメイクスパン削減のため、ハイブリッドLLMのKVキャッシュ／再帰状態の容量モデルによる配分と参照並行度、軌跡ラベルのLBCHルーティングとルーティング-prefixスケジューリング、受付と環境実行の分離＋CAASをSGLangに実装。ライブ評価で10.4%〜65.0%のメイクスパン削減をスコア不変で達成した。
+
+- **2026-11 · [MixMoMo: Accelerating Extra-Large MoE Inference with Mixed-Precision GPU-NPU Execution on Mobile Devices](2026-2611.33981-mixmomo-accelerating-extra-large-moe-inference-with-mixed-precision-gpu-.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  エキスパートの量子化感度を活性値の重要次元から実行時に見積もり、品質予算内でビット幅を動的に割り当て、同精度グループ単位でGPUとNPUへ実行時間ベースに振り分け、NPUではタイルをまたいで逆量子化をバッチ化することで、モバイルSoC上の超大規模MoE推論を高速化する。
 
 - **2026-11 · [MatMoE: Matryoshka Mixture-of-Experts with Dynamic Mixed-Precision Quantization for Efficient Inference](2026-2611.01704-matmoe-matryoshka-mixture-of-experts-with-dynamic-mixed-precision-quanti.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -326,10 +334,6 @@
   実装：✓ ・ リポジトリ内被引用：0  
   視覚とテキストで重要なチャネルが異なることと、重要なチャネル同士が局所保持枠を取り合うことに着目し、モダリティを意識した重要度でチャネルを並べ替えて分散させ、注意出力はヘッド跨ぎにグループ化する活性値スパース化。4モデル9ベンチマークで保持率が既存方式を上回り、プリフィルは最大1.62倍高速になった。
 
-- **2026-12 · [LoopSeer: Budgeted Forest Verification for Looped Mixture-of-Experts Language Models](2026-2612.10513-loopseer-budgeted-forest-verification-for-looped-mixture-of-experts-lang.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  LoopSeerはこの条件専用に設計された、学習不要で無損失な投機的デコーディング枠組みである。
-
 - **2026-12 · [Evaluating Parallelism Strategies in LLM Inference via Performance Modeling and Benchmarking](2026-2612.17570-evaluating-parallelism-strategies-in-llm-inference-via-performance-model.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   Perlmutter（最大64×A100）上のLlama-3.1-70BとAlps（最大32×GH200）上のGPT-OSS-120B（MoE）を対象に、vLLMのTP/PP/DP/EP数千構成を15万GPU時間超で実測し、実行同時数 Nrun = min(D, KVcap) により「KV容量律速」と「需要律速」を判別する解析モデルと…
@@ -405,10 +409,6 @@
 - **2026-11 · [MultiTurnRoute: A Platform for Building and Evaluating Multi-Turn LLM Routers](2026-2611.10848-multiturnroute-a-platform-for-building-and-evaluating-multi-turn-llm-rou.md)**  
   実装：[✓](https://github.com/loopleap-lab/MultiTurnRoute) ・ リポジトリ内被引用：0  
   複数ターン会話向けに、対話状態と各モデルのキャッシュ済みプレフィックスをルーターへ渡す基盤と評価Arenaを構築し、ゲート付き対話状態とキャッシュ割引で品質と費用を別々に見積もるルーターが最強モデルの品質に届く費用を最大20.3パーセント削減する。
-
-- **2026-11 · [MixMoMo: Accelerating Extra-Large MoE Inference with Mixed-Precision GPU-NPU Execution on Mobile Devices](2026-2611.33981-mixmomo-accelerating-extra-large-moe-inference-with-mixed-precision-gpu-.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  エキスパートの量子化感度を活性値の重要次元から実行時に見積もり、品質予算内でビット幅を動的に割り当て、同精度グループ単位でGPUとNPUへ実行時間ベースに振り分け、NPUではタイルをまたいで逆量子化をバッチ化することで、モバイルSoC上の超大規模MoE推論を高速化する。
 
 - **2026-11 · [Measured Coupling for Parallel Decoding in Diffusion Language Models](2026-2611.08307-measured-coupling-for-parallel-decoding-in-diffusion-language-models.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -1165,7 +1165,7 @@
   本論文は、推論に特化した大規模言語モデルが長い思考連鎖（Chain-of-Thought; CoT）を生成することで正答率を高める一方、単純な質問にも冗長な検証や反復を行ってしまう「過剰思考」を減らす研究を整理したサーベイである。
 
 - **2025-02 · [Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach](2025-2502.05171-scaling-up-test-time-compute-with-latent-reasoning-a-recurrent-depth-app.md)**  
-  実装：[✓](https://github.com/seal-rg/recurrent-pretraining) ・ リポジトリ内被引用：73  
+  実装：[✓](https://github.com/seal-rg/recurrent-pretraining) ・ リポジトリ内被引用：74  
   本論文は代わりに、保存パラメータを増やさず、共有された中核ブロックを潜在状態へ繰り返し適用することで深さ方向の計算量だけを推論時に可変化する。
 
 - **2025-05 · [ServeGen: Workload Characterization and Generation of Large Language Model Serving in Production](2026-2505.09999-servegen-workload-characterization-and-generation-of-large-language-mode.md)**  
@@ -1300,6 +1300,10 @@
   実装：✓ ・ リポジトリ内被引用：1  
   半構造化N:M疎性は、各M要素のうちN要素を残す制約を設ける。2:4、4:8、8:16、16:32はいずれも50%の要素をゼロ化するが、ブロックが大きいほど、どの要素を残すかの組合せが増える。したがって本研究は「半構造化活性疎性が現時点で実用上安全」と結論するより、将来ハードウェアの設計選択を促す精度とコストの基礎ベンチマークとして読むべきである。
 
+- **2025-09 · [HIVTP: A Training-Free Method to Improve VLMs Efficiency via Hierarchical Visual Token Pruning Using Middle-Layer-Based Importance Score](2025-2509.23663-hivtp-a-training-free-method-to-improve-vlms-efficiency-via-hierarchical.md)**  
+  実装：[✓](https://github.com/Blacktower27/HIVTP) ・ リポジトリ内被引用：1  
+  視覚エンコーダ中間層の注意で視覚トークンの重要度を測り、領域単位の大域保持と窓単位の局所保持の二段で間引く学習不要の枝刈りで、LLaVA系の初回トークン時間を最大で約半分にしスループットを最大6割上げる。
+
 - **2025-08 · [TPLA: Tensor Parallel Latent Attention for Efficient Disaggregated Prefill and Decode Inference](2025-2508.15881-tpla-tensor-parallel-latent-attention-for-efficient-disaggregated-prefil.md)**  
   実装：[✓](https://github.com/fxmeng/TransMLA) ・ リポジトリ内被引用：1  
   TPLA（テンソル-Parallel Latent 注意機構）は、DeepSeek系列などで使われるMulti-Head Latent 注意機構（MLA）のKVキャッシュをGPUごとに複製する問題を解消するテンソル parallel（TP）方式である。
@@ -1416,10 +1420,6 @@
   実装：✓ ・ リポジトリ内被引用：0  
   PLaMo 2 Technical Reportは、Preferred Networksが開発した日本語向け大規模言語モデル系列のアーキテクチャ、学習・蒸留、長文脈対応、推論実装と量子化をまとめた技術報告である。推論側では、31BモデルのBF16重みが約63GB、KVキャッシュが約110KB/トークンであり、32K文脈だけで約3.6GBのKVを使う。
 
-- **2025-09 · [HIVTP: A Training-Free Method to Improve VLMs Efficiency via Hierarchical Visual Token Pruning Using Middle-Layer-Based Importance Score](2025-2509.23663-hivtp-a-training-free-method-to-improve-vlms-efficiency-via-hierarchical.md)**  
-  実装：[✓](https://github.com/Blacktower27/HIVTP) ・ リポジトリ内被引用：0  
-  視覚エンコーダ中間層の注意で視覚トークンの重要度を測り、領域単位の大域保持と窓単位の局所保持の二段で間引く学習不要の枝刈りで、LLaVA系の初回トークン時間を最大で約半分にしスループットを最大6割上げる。
-
 - **2025-09 · [EG-MLA: Embedding-Gated Multi-head Latent Attention for Scalable and Efficient LLMs](2025-2509.16686-eg-mla-embedding-gated-multi-head-latent-attention-for-scalable-and-effi.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   圧縮した潜在ベクトルへトークン埋め込み由来のゲートを要素ごとに掛け、キャッシュへ入らない情報で表現力を補う潜在注意の拡張。基本構成でキャッシュ要素数を多頭注意比91.6%、潜在注意比59.9%減らしながら12課題平均精度を維持した。
@@ -1515,7 +1515,7 @@
   Azure OpenAI GPTサービスの1031万件・213日分の実トレースと再生基盤BurstGPT-Perfを公開し、平均RPSだけを揃えた合成負荷では見えないバースト、会話間隔、応答長、失敗がサービング評価の結論を変えることを示す。
 
 - **2024-03 · [The Unreasonable Ineffectiveness of the Deeper Layers](2024-2403.17887-the-unreasonable-ineffectiveness-of-the-deeper-layers.md)**  
-  実装：✓ ・ リポジトリ内被引用：73  
+  実装：✓ ・ リポジトリ内被引用：74  
   削除したい層数を決め、入力・出力間の角距離が最小の連続ブロックを選択し、実際に層を除去する。Llama-2系列の5-shot MMLUでは削除率45〜55%付近で急落するが、Qwen系列では約20%付近で急落する。
 
 - **2024-04 · [Characterizing Power Management Opportunities for LLMs in the Cloud](2024-ad611bbc0cdc-characterizing-power-management-opportunities-for-llms-in-the-cloud.md)**  

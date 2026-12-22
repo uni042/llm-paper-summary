@@ -69,6 +69,10 @@
   実装：✓ ・ リポジトリ内被引用：1  
   キー側はオジャ則、値側はデルタ則で、共有スロットを持つ2段階メモリの両側を誤差修正し、線形注意の想起性能を高めた回帰型アーキテクチャ。
 
+- **2026-10 · [Dual-Slot: From Serial Loops to Parallel Slots in Language Models](2026-2610.25086-dual-slot-from-serial-loops-to-parallel-slots-in-language-models.md)**  
+  実装：[✓](https://github.com/LUMIA-Group/Dual-Slot) ・ リポジトリ内被引用：1  
+  ループ型LMのトークン内直列依存を隣接トークン間の並列潜在・予測2スロットへ組み替え、訓練時のみ2〜3回ヤコビ反復精錬するDual-Slotにより、1B密モデルでGSM8K +5.83ポイント改善とVanilla比93–96.5%の推論速度を両立した。
+
 - **2026-09 · [Kalman Delta Networks: Uncertainty-aware Associative Memory](2026-2609.07816-kalman-delta-networks-associative-memory.md)**  
   実装：[✓](https://github.com/ngocbh/kalman-delta-networks) ・ リポジトリ内被引用：1  
   固定サイズの線形注意メモリに推定不確実性を持たせ、蓄積証拠に応じて上書き強度をカルマン利得から決めることで、長文脈検索と生成精度を改善する。
@@ -126,10 +130,6 @@
 - **2026-10 · [Dynamical Memory Transformer: Selective Recurrent Memories with Constant Cost Attention](2026-2610.41850-dynamical-memory-transformer-selective-recurrent-memories-with-constant-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   過去を複数の力学的な記憶単位の固定長状態へ圧縮し、注意はトークン履歴ではなく記憶の出力へ向ける分離型の仕組みで、選択的複写で九十八・六八パーセントと最良の精度と強い長さ外挿を示す一方、大規模な言語モデルではMambaに劣り、生成は一トークン約一・六ミリ秒で状態六十八キロバイト一定だったと報告した。
-
-- **2026-10 · [Dual-Slot: From Serial Loops to Parallel Slots in Language Models](2026-2610.25086-dual-slot-from-serial-loops-to-parallel-slots-in-language-models.md)**  
-  実装：[✓](https://github.com/LUMIA-Group/Dual-Slot) ・ リポジトリ内被引用：0  
-  ループ型LMのトークン内直列依存を隣接トークン間の並列潜在・予測2スロットへ組み替え、訓練時のみ2〜3回ヤコビ反復精錬するDual-Slotにより、1B密モデルでGSM8K +5.83ポイント改善とVanilla比93–96.5%の推論速度を両立した。
 
 - **2026-10 · [Dual DeltaNet: Value-Side Memory Reorganization for Linear Attention](2026-2610.38578-dual-deltanet-value-side-memory-reorganization-for-linear-attention.md)**  
   実装：[✓](https://github.com/ReichtumQian/DualDeltaNet) ・ リポジトリ内被引用：0  
@@ -240,7 +240,7 @@
 ### 3年前（2024-01〜2024-12）
 
 - **2024-12 · [Gated Delta Networks: Improving Mamba2 with Delta Rule](2024-2412.06464-gated-delta-networks-improving-mamba2-with-delta-rule.md)**  
-  実装：[✓](https://github.com/NVlabs/GatedDeltaNet) ・ リポジトリ内被引用：251  
+  実装：[✓](https://github.com/NVlabs/GatedDeltaNet) ・ リポジトリ内被引用：252  
   本論文は、長文脈を固定容量の状態へ圧縮する線形再帰言語モデルが、記憶の保持と更新を両立しにくい問題を扱う。
 
 - **2024-05 · [Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality](2024-2405.21060-transformers-are-ssms-generalized-models-and-efficient-algorithms-throug.md)**  
