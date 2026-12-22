@@ -1,6 +1,6 @@
 # LLM論文サーベイ 稼働状況
 
-> 自動生成: **2026-12-23 03:17:14 JST**
+> 自動生成: **2026-12-23 03:27:52 JST**
 
 このページは **耐久保存された直接証拠だけ** から毎回ゼロベースで生成します。
 `run-ledger.json`、`next-jobs.json`、`discovery-state.json`、旧 `STATUS.md` の値は判定に使いません。
@@ -13,8 +13,8 @@
 |---|---:|
 | 収録候補論文数 | **2174** |
 | 未claim Research job | **2174** |
-| 直近24hのResearch処理完了 | **0** |
-| 最終Research処理完了 | **12-22 03:02:00 JST** |
+| 直近24hのResearch処理完了 | **25** |
+| 最終Research処理完了 | **12-23 03:07:53 JST** |
 | 最終Discovery探索完了 | **12-22 04:00:00 JST** |
 | 整合性異常 | **0** |
 
@@ -51,10 +51,10 @@
 
 | 指標 | 件数 |
 |---|---:|
-| 探索候補総数 | **161078** |
-| 処理済み | **64096** |
-| 未処理Discovery候補 | **96982** |
-| 収録済み | **6789** |
+| 探索候補総数 | **161119** |
+| 処理済み | **64121** |
+| 未処理Discovery候補 | **96998** |
+| 収録済み | **6814** |
 | Research / Audit候補へ昇格済み | **11** |
 | 無関係として除外 | **41076** |
 | 微妙として除外 | **16220** |
@@ -63,18 +63,18 @@
 
 | 判定段階 | 件数 |
 |---|---:|
-| 未処理候補（フィルタ前） | **96982** |
+| 未処理候補（フィルタ前） | **96998** |
 | 機械規則による暫定隔離 | **2242** |
 | 拡張機械規則による追加隔離 | **1466** |
-| 機械規則通過後 | **93274** |
-| 系統内前方引用スコアによる選抜保留 | **23318** |
-| 暫定隔離合計 | **27026** |
-| **読解可能候補（隔離後）** | **69956** |
+| 機械規則通過後 | **93290** |
+| 系統内前方引用スコアによる選抜保留 | **23322** |
+| 暫定隔離合計 | **27030** |
+| **読解可能候補（隔離後）** | **69968** |
 | 前方引用が同一系統で2本以上の候補 | **417** |
 | 前方引用が同一系統で3本以上の候補 | **78** |
 
 - 選抜順: **同一系統の前方引用本数（最多系統）→系統内引用合計→技術的関連語→従来の優先度**。
-- 可逆選抜: **quarantine** / 機械規則通過候補から **75.0%** / 目標 **69956件**（監査復活枠なし）。
+- 可逆選抜: **quarantine** / 機械規則通過候補から **75.0%** / 目標 **69968件**（監査復活枠なし）。
 
 ### 拡張規則の判定と適用状況
 
@@ -88,8 +88,8 @@
 - 全数との差は暫定隔離数。元候補・引用プール・relevance判定台帳は削除せず、現在の候補identityから再計算する。
 
 - 消化率: **39.8%**
-- 現在の生在庫: 後方references **67034件** / 前方引用 **31268件**。後方候補を優先し、前方プールは後方プールに存在する同一identityを保持しません。
-- 前方・後方を統合してidentity重複を除いた未処理面は **97595件**。そこから既にResearch / Audit候補へ昇格したidentityを除いた値が上表の未処理Discovery候補です。
+- 現在の生在庫: 後方references **67052件** / 前方引用 **31268件**。後方候補を優先し、前方プールは後方プールに存在する同一identityを保持しません。
+- 前方・後方を統合してidentity重複を除いた未処理面は **97611件**。そこから既にResearch / Audit候補へ昇格したidentityを除いた値が上表の未処理Discovery候補です。
 - 処理済み = 収録済み + Research / Audit候補へ昇格済み + 無関係 + 微妙。前方引用・後方referencesの出自は区別せず、DOI/arXiv/title aliasを統合して数えます。
 - STATUS生成時にpaper実体、Research/Audit job、relevance台帳、現在の前方/後方候補からゼロベースで再計算します。
 
@@ -116,7 +116,7 @@
 | 指標 | 現在値 |
 |---|---:|
 | maintenance pending | **false** |
-| 最終maintenance完了 | **12-22 13:18:26 JST（13時間58分前）** |
+| 最終maintenance完了 | **12-22 13:18:26 JST（14時間9分前）** |
 | 最終maintenance status | **passed** |
 | consistency | **passed** |
 | health | **passed** |
@@ -136,16 +136,16 @@ maintenance固有の値は `maintenance-cycle.json` を正本とし、通常のj
 
 | 指標 | 現在値 |
 |---|---:|
-| 直近6hのResearch完了 | **0** |
+| 直近6hのResearch完了 | **25** |
 | 直近6hのDiscovery run | **0** |
 | 直近6hのDiscovery本文確認・分類 | **0** |
-| 最終Research完了 | **12-22 03:02:00 JST** |
+| 最終Research完了 | **12-23 03:07:53 JST** |
 | 最終Discovery完了 | **12-22 04:00:00 JST** |
 
 ### 最新Library-first run
 
-- Research: **12-22 03:02:00 JST** / worker — / run antigravity-20261222-0304-r15 / 成果 **1件**
-  - evidence: .survey/import-inbox/results/research/2026-2612.29567-triad-a-tri-mode-autoregressive-diffusion-language-model.json
+- Research: **12-23 03:07:53 JST** / worker — / run antigravity-20261223-0505-r25 / 成果 **1件**
+  - evidence: .survey/import-inbox/results/research/2026-2612.32668-symbiosys-co-adapting-agentic-workflows-and-llm-serving-capacity.json
 - Discovery: **12-22 04:00:00 JST** / worker antigravity-local / run antigravity-20261222-0242-r01
   - 本文確認・分類 **16件** / accept **13件** / unrelated+borderline **3件**
   - evidence: .survey/import-inbox/results/discovery/discovery-20261222-0242-antigravity-r01.json
@@ -308,7 +308,7 @@ maintenance固有の値は `maintenance-cycle.json` を正本とし、通常のj
 
 | 指標 | 件数 |
 |---|---:|
-| inference/training/survey配下の論文Markdown実体 | **6797** |
+| inference/training/survey配下の論文Markdown実体 | **6822** |
 
 ### immutable submissionの未照合
 
