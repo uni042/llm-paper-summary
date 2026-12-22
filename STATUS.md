@@ -1,6 +1,6 @@
 # LLM論文サーベイ 稼働状況
 
-> 自動生成: **2026-12-23 02:52:02 JST**
+> 自動生成: **2026-12-23 03:05:05 JST**
 
 このページは **耐久保存された直接証拠だけ** から毎回ゼロベースで生成します。
 `run-ledger.json`、`next-jobs.json`、`discovery-state.json`、旧 `STATUS.md` の値は判定に使いません。
@@ -13,9 +13,9 @@
 |---|---:|
 | 収録候補論文数 | **2174** |
 | 未claim Research job | **2174** |
-| 直近24hのResearch処理完了 | **9** |
+| 直近24hのResearch処理完了 | **0** |
 | 最終Research処理完了 | **12-22 03:02:00 JST** |
-| 最終Discovery探索完了 | **12-23 02:33:17 JST** |
+| 最終Discovery探索完了 | **12-22 04:00:00 JST** |
 | 整合性異常 | **0** |
 
 ## 16KB未満論文サマリーの再監査
@@ -116,7 +116,7 @@
 | 指標 | 現在値 |
 |---|---:|
 | maintenance pending | **false** |
-| 最終maintenance完了 | **12-22 13:18:26 JST（13時間33分前）** |
+| 最終maintenance完了 | **12-22 13:18:26 JST（13時間46分前）** |
 | 最終maintenance status | **passed** |
 | consistency | **passed** |
 | health | **passed** |
@@ -137,18 +137,18 @@ maintenance固有の値は `maintenance-cycle.json` を正本とし、通常のj
 | 指標 | 現在値 |
 |---|---:|
 | 直近6hのResearch完了 | **0** |
-| 直近6hのDiscovery run | **2** |
-| 直近6hのDiscovery本文確認・分類 | **37** |
+| 直近6hのDiscovery run | **0** |
+| 直近6hのDiscovery本文確認・分類 | **0** |
 | 最終Research完了 | **12-22 03:02:00 JST** |
-| 最終Discovery完了 | **12-23 02:33:17 JST** |
+| 最終Discovery完了 | **12-22 04:00:00 JST** |
 
 ### 最新Library-first run
 
 - Research: **12-22 03:02:00 JST** / worker — / run antigravity-20261222-0304-r15 / 成果 **1件**
   - evidence: .survey/import-inbox/results/research/2026-2612.29567-triad-a-tri-mode-autoregressive-diffusion-language-model.json
-- Discovery: **12-23 02:33:17 JST** / worker antigravity-local / run antigravity-20261223-0235-r01::chunk-0001-of-0002
-  - 本文確認・分類 **20件** / accept **12件** / unrelated+borderline **8件**
-  - evidence: .survey/import-inbox/waiting/discovery/discovery-20261223-0235-antigravity-r01--chunk-0001-of-0002.json
+- Discovery: **12-22 04:00:00 JST** / worker antigravity-local / run antigravity-20261222-0242-r01
+  - 本文確認・分類 **16件** / accept **13件** / unrelated+borderline **3件**
+  - evidence: .survey/import-inbox/results/discovery/discovery-20261222-0242-antigravity-r01.json
 
 ### Codex探索成果の反映状況
 
