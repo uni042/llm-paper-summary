@@ -1523,6 +1523,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/01-offload-hierarchical-memory/2026-2612.29939-reducing-kv-cache-restoration-stalls-in-llm-serving.md",
+      "status": "PASS",
+      "summary": "CPU退避KV復元に潜むCPUキュー詰まり・DMA先頭ブロッキング・SMメモリ競合の3要因を解明し、1 SMのUVA直接入力転送（DMA-bypass）と二重バッファ一括DMA＋全SM高速散在（stage-then-scatter）で調和させたPerryを提案し、H100上でvLLM比TTFT最大96%・Strata比最大95%削減とPCIe帯域95%活用を達成した。",
+      "char_count": 185,
+      "japanese_ratio": 0.9560439560439561,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/01-offload-hierarchical-memory/2026-58b45f0ef5d5-kairox-adaptive-gpu-cpu-hybrid-llm-inference-via-online-neuron-balancing.md",
       "status": "PASS",
       "summary": "FFNの次層活性化予測、時間的活性化モメンタム、CPU/I/O負荷帰還でGPU常駐ニューロンを更新し、消費者向けPCのLLM推論を高速化する。",
@@ -11499,6 +11508,60 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/05-speculative-decoding-moe/2026-2612.29567-triad-a-tri-mode-autoregressive-diffusion-language-model.md",
+      "status": "PASS",
+      "summary": "凍結ARバックボーン上に切替式LoRAと独立正規化コピーだけを追加し、通常AR・単独拡散・浅型自己投機デコード（後半16層＋交互FFNスキップ＋AR KV再利用）の3モードを1モデルで両立するTriADを提案し、Qwen3-8B上でT=0時5.47×・T=1時4.38×（DFlashやEAGLE-3超え）を達成した。",
+      "char_count": 159,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/05-speculative-decoding-moe/2026-2612.30324-sparsedflash-dynamic-context-retrieval-for-long-video-speculative-decodi.md",
+      "status": "PASS",
+      "summary": "ブロック拡散ドラフターDFlashの全コンテキストKVを破棄せず保持したまま、接頭辞重み付きGQAブロック選択・3D Gilbert時空間インデックス順編成・収集バッファ不要の融合Tritonカーネルを追加学習ゼロで導入するSparseDFlashを提案し、B200長尺動画推論で全4動画ベンチ最速・DFlash比最大1.6倍超高速化を達成した。",
+      "char_count": 173,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/05-speculative-decoding-moe/2026-2612.30452-spec-mk-fusing-the-draft-and-target-models-of-speculative-decoding-in-on.md",
+      "status": "PASS",
+      "summary": "単一GPU上の1つの永続MegaKernel起動内にターゲット検証・判定・KV修正・EAGLE3ドラフトを融合し、SM待機ウィンドウへのスライス並列充填とクリティカルパス分離により挿入遅延を1.8%へ抑えたSpec-MKを提案し、B200上でSGLang比1.24〜1.33倍・vLLM比1.32〜1.55倍を達成した。",
+      "char_count": 160,
+      "japanese_ratio": 0.9574468085106383,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/05-speculative-decoding-moe/2026-2612.31105-padding-aware-adaptive-speculative-decoding-for-efficient-deterministic-.md",
+      "status": "PASS",
+      "summary": "決定性保証のため固定形状Mを保つCoRun等で42%超が空費されるパディング位置へ投機的検証を相乗りさせ、受理確率とラウンド費用予測でドラフト深さDとリクエスト別検証長K_rを動的配分して再現性不変のまま大幅高速化を実現するシステムを提案し、H200上Qwen3-32BでCoRun比E2E最大59.6%・BI-SD比最大78.9%削減を達成した。",
+      "char_count": 174,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/05-speculative-decoding-moe/2026-2612.31111-frequencies-rank-probabilities-allocate-calibrated-draft-trees-for-draft.md",
+      "status": "PASS",
+      "summary": "ドラフター不要投機木でn-gram頻度等の順位付け尺度が木予算割当を誤る理由（冪乗同値定理とソース・深さ未較正）を解明し、接尾辞オートマトン特徴等29パラメータをターゲット自己リプレイで較正するCalTree-LRを提案してSpec-Bench 5モデルτ+2.6〜6.5%・SGLangコード編集+2.4〜4.5%高速化を達成した。",
+      "char_count": 167,
+      "japanese_ratio": 0.9484536082474226,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/05-speculative-decoding-moe/2026-2612.31275-quotaaccept-exact-and-optimal-sequential-verification-for-multi-candidat.md",
+      "status": "PASS",
+      "summary": "多候補投機的デコードでターゲット分布を厳密保存しつつ1次元求根のみで各位置の予約確率枠を最適配分する逐次検証器QuotaAcceptを提案し、履歴依存を含む全逐次検証器中の最適性を証明した上で、SpecBench 3組でSpecInfer比+6.2〜13.8%受理増とK-SEQ比最大3.89%高速化を達成した。",
+      "char_count": 156,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/05-speculative-decoding-moe/2026-2ad70212cfe6-training-free-adaptive-speculative-decoding-via-linguistic-priors.md",
       "status": "PASS",
       "summary": "品詞別の予想驚き度で草稿木の追加展開を選び、内容語と機能語で検証窓を切り替えることで、EAGLE-3を超える実測復号速度を狙う学習不要の投機的復号方式。",
@@ -12046,6 +12109,15 @@
       "summary": "全MoEエキスパートの低精度ベースをメモリ常駐させてSSD読出しを差分精度昇格のみに限定し、ゲート重み蓄積で高精度集合を選ぶことで16並列出力スループットを最大19.75倍高速化したAPRO-MoEを提案した。",
       "char_count": 105,
       "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/06-moe-quantization-compression/2026-2612.31103-joint-runtime-optimization-of-expert-count-and-precision-for-efficient-o.md",
+      "status": "PASS",
+      "summary": "オンデバイスMoEオフロードのI/O律速を削るため、エキスパートを実行せず校正後誤差を予測して共有ビット予算下で活性エキスパート数Kと個別ビット精度を実行時に同時最適化する推論基盤をllama.cpp+AnyBCQ上に実装し、Jetson Orin NanoとPixel 11で均一4ビット比2.45〜4.15倍の高速化を達成した。",
+      "char_count": 166,
+      "japanese_ratio": 0.9298245614035088,
       "failures": [],
       "warnings": []
     },
@@ -19562,6 +19634,33 @@
       "summary": "全二重音声対話モデルの KV キャッシュを種別・話者別に解剖し、L_0 ゲートと 2 パス共同学習による DuplexKV および生成応答の LLM ジャッジ判定で境界トークンを微調整する JET を提案し、M=32/64 の極小予算でも割り込み応答率 0.98〜1.00 と最高ジャッジスコアを維持しつつ 20 分長尺対話の VRAM 増加を 0.042 GB 以内に抑えた。",
       "char_count": 189,
       "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/07-kv-cache-optimization-compression/2026-2612.30101-llm-codec-energy-aware-hardware-ip-for-high-throughput-llm-kv-cache-quan.md",
+      "status": "PASS",
+      "summary": "オンチップメモリとHBMの間に挟み、乗算器レス多段Hadamard回転とK/V非対称対応の主・残差分離コードブック量子化を行うエネルギー最適化ハードウェアIP「LLM-Codec」を設計空間探索（12,005候補）から構築し、H100で3.23×高速・55.0%省エネ、TPU v4で2.46×高速・46.6%省エネを達成した。",
+      "char_count": 164,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/07-kv-cache-optimization-compression/2026-2612.30684-omnirefill-reclaiming-audio-kv-budgets-for-active-visual-refilling-in-om.md",
+      "status": "PASS",
+      "summary": "オムニモーダル動画LLMで密な音声トークンがKVの62〜78%を占め視覚注意を圧迫する機構を解明し、低重要度音声スロットをその場で回収して高密度な局所視覚フレームへ単調RoPE追記するOmniRefillを提案し、0.835×KV以下でFull-KV超え・4比較法に全勝・30B MoE 1.73倍高速化を達成した。",
+      "char_count": 158,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/07-kv-cache-optimization-compression/2026-2612.30841-embedkv-scalable-kv-cache-compression-via-embedded-transform-coding.md",
+      "status": "PASS",
+      "summary": "事前RoPE除去全層KLT・トークンDCT・出力KL実測感度重み付け・GPUビットプレーンrANS符号とPCRD-opt傾き順配列により、1つのKVキャッシュ符号から任意長の接頭辞復号で全レートを賄うEmbedKVを提案し、LongBenchでKVTC比46〜62%のレート削減と0.13〜0.24 bpeでの95%精度保持を達成した。",
+      "char_count": 168,
+      "japanese_ratio": 0.93,
       "failures": [],
       "warnings": []
     },
@@ -38606,6 +38705,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/13-sparse-attention/2026-2612.30315-mappedattention-grouping-similar-keys-into-virtual-pages-for-sparse-atte.md",
+      "status": "PASS",
+      "summary": "因果的オンライン受入則によりKVキャッシュを動かさず類似ブロックを仮想ページへ束ね、NoPE/低速回転の分割周期NVFP4ページKeyでルーター読込みを12.64倍削減するMappedAttentionを提案し、Qwen4 1Mトークンでルーター7.88倍・デコード1.39倍高速化と精度維持を達成した。",
+      "char_count": 152,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/13-sparse-attention/2026-29d5f35ac05a-evolving-sparsity-leveraging-token-importance-dynamics-for-efficient-llm.md",
       "status": "PASS",
       "summary": "デコード中の注意スコアを減衰付きで蓄積して長期的に重要なトークンを残し、少数の検索特化ヘッドが見つけた位置を後続層へ伝播させることで、毎ステップ全キャッシュを測り直さずにスパース注意の精度と速度を両立させる方式。",
@@ -40172,6 +40280,15 @@
       "summary": "KV キャッシュや隠れ状態を受け渡す潜在マルチエージェント通信を 3 プローブ監査指標 LCU で再検証し、学習不要チャネルが Δ≈0・アテンション 0.6〜0.8% で実質機能せず、学習済み C2C もタスク間不安定かつ CoT 付き単体モデルに劣ることを示した（AAAI 2027 採択）。",
       "char_count": 147,
       "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/14-agentic-inference-serving-runtime/2026-2612.29803-ims-priority-a-resilient-scheduler-for-chains-of-intelligent-microservic.md",
+      "status": "PASS",
+      "summary": "エージェント内の部分実行DAGとKV共有率からメタ訓練GCNが計算リズムを識別し、ハザードラダーMLFQと100 ms帯域外サイドカー上の有界TD3残差（±1段補正）でHoLブロッキングを防ぐiMSスケジューラを提案し、Qwen3-4B N-300負荷でAutellix比13.1%・vLLM比15.2%の平均遅延削減とラベルなし10.8%超改善を達成した。",
+      "char_count": 179,
+      "japanese_ratio": 0.9181818181818182,
       "failures": [],
       "warnings": []
     },
@@ -45990,8 +46107,8 @@
     {
       "path": "papers/inference/16-weight-quantization-compression/2026-2612.20546-fisher-hessian-based-mixed-format-quantization.md",
       "status": "PASS",
-      "summary": "INT4とFP4の相補性を活かすため、パラメータ間依存（Hessian）と損失感度（Fisher対角）を統合したチャネル単位の重要度指標でフォーマットを適応選択するFH-MFQを提案し、RTN/GPTQ/QuaRotおよびNVFP4/MXFP4で一貫してPPLとMMLUを改善した。",
-      "char_count": 141,
+      "summary": "チャネル単位の分布不均一性と出力損失への感度を同時に捉えるフィッシャー重み付きヘシアン指標でINT4とFP4を適応選択するFH-MFQを提案し、RTN・GPTQ・QuaRotおよびNVFP4・MXFP4のパープレキシティとMMLUを一貫して改善した。",
+      "char_count": 125,
       "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
@@ -61260,8 +61377,8 @@
   ],
   "coverage": {
     "mode": "changed_plus_rotation_merged",
-    "audited_today": 977,
-    "carried_forward": 5807,
-    "total": 6784
+    "audited_today": 992,
+    "carried_forward": 5805,
+    "total": 6797
   }
 }
