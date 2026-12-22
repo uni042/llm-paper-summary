@@ -2,9 +2,9 @@
   "schema_version": 2,
   "artifact_type": "discovery_run",
   "worker_id": "antigravity-local",
-  "run_key": "antigravity-20261223-0235-r01::chunk-0001-of-0002",
+  "run_key": "antigravity-20261223-0235-r01::provider-gap",
   "reference_main_sha": "9eb7a2e2e46e774df55b965bbd6ad739b78ec6da",
-  "record_count": 20,
+  "record_count": 12,
   "records": [
     {
       "classification": "accept",
@@ -16,22 +16,6 @@
       "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
       "reason": "StrideKV: バッチ化長文脈デコードでCPUオフロード済みKVキャッシュを固定周期sステップごとにバッチ共有取得し、FreeKV/ShadowKVの非整合な再計算・転送露出を抑制するKVキャッシュ取得最適化研究。",
       "source_url": "https://arxiv.org/abs/2612.35527",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-23T02:33:17+09:00",
-      "last_checked_at": "2026-12-23T02:33:17+09:00",
-      "linked_from": [],
-      "origin": "discovery_latest_search"
-    },
-    {
-      "classification": "borderline",
-      "canonical_id": "arXiv:2612.35525",
-      "identity_tokens": [
-        "id:arXiv:2612.35525",
-        "url:https://arxiv.org/abs/2612.35525"
-      ],
-      "title": "TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models",
-      "reason": "TRACER: 因果動画拡散ワールドモデル(DiT)のKVキャッシュ量子化におけるチャンク間誤差伝播を抑える量子化後較正手法。KV量子化の着眼点は近いが対象が動画生成でありLLM推論基盤本流からは境界領域。",
-      "source_url": "https://arxiv.org/abs/2612.35525",
       "body_check": "abstract_screen_only; body_not_read",
       "first_checked_at": "2026-12-23T02:33:17+09:00",
       "last_checked_at": "2026-12-23T02:33:17+09:00",
@@ -80,22 +64,6 @@
       "title": "Enabling DRAM- and Energy-Efficient Pipelined Self-Speculative Decoding of Looped Transformers on an Edge GPU",
       "reason": "Looped Transformerのループ反復間で単一KVキャッシュを共有し、早期終了・KVビット削減・エネルギー認識型投機制御を組み合わせJetson AGX Thor上でDRAMアクセスと消費電力を削減するエッジLLM推論研究。",
       "source_url": "https://arxiv.org/abs/2612.34918",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-23T02:33:17+09:00",
-      "last_checked_at": "2026-12-23T02:33:17+09:00",
-      "linked_from": [],
-      "origin": "discovery_latest_search"
-    },
-    {
-      "classification": "borderline",
-      "canonical_id": "arXiv:2612.34778",
-      "identity_tokens": [
-        "id:arXiv:2612.34778",
-        "url:https://arxiv.org/abs/2612.34778"
-      ],
-      "title": "On the Interaction of Tokens in a Dynamic Field",
-      "reason": "Potato (PFD-Net v2.0): P3M多体力学に着想を得たO(1)メモリ動的場アーキテクチャ提案だが、35M規模での基礎系列モデリング評価に留まりLLM推論・学習システム最適化ではないため境界扱い。",
-      "source_url": "https://arxiv.org/abs/2612.34778",
       "body_check": "abstract_screen_only; body_not_read",
       "first_checked_at": "2026-12-23T02:33:17+09:00",
       "last_checked_at": "2026-12-23T02:33:17+09:00",
@@ -167,38 +135,6 @@
       "origin": "discovery_latest_search"
     },
     {
-      "classification": "unrelated",
-      "canonical_id": "arXiv:2612.34053",
-      "identity_tokens": [
-        "id:arXiv:2612.34053",
-        "url:https://arxiv.org/abs/2612.34053"
-      ],
-      "title": "Unlocking Prefix Sharing in Time Series Foundation Models",
-      "reason": "FlashBranch: 時系列基盤モデル(Chronos-T5/TimesFM 3.0)の共変量シナリオ予測におけるプレフィックス共有手法であり、LLM推論・学習システム対象外。",
-      "source_url": "https://arxiv.org/abs/2612.34053",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-23T02:33:17+09:00",
-      "last_checked_at": "2026-12-23T02:33:17+09:00",
-      "linked_from": [],
-      "origin": "discovery_latest_search"
-    },
-    {
-      "classification": "unrelated",
-      "canonical_id": "arXiv:2612.33897",
-      "identity_tokens": [
-        "id:arXiv:2612.33897",
-        "url:https://arxiv.org/abs/2612.33897"
-      ],
-      "title": "Shared Maps, Thin Veneers, and Pinpoint Switches: The Internal Geometry of Meaning, Alignment, and Surgical Control in Language Models",
-      "reason": "言語モデルの内部概念幾何・安全性アライメントの解釈性研究であり、LLM推論・学習の計算効率やシステム最適化を扱うものではない。",
-      "source_url": "https://arxiv.org/abs/2612.33897",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-23T02:33:17+09:00",
-      "last_checked_at": "2026-12-23T02:33:17+09:00",
-      "linked_from": [],
-      "origin": "discovery_latest_search"
-    },
-    {
       "classification": "accept",
       "canonical_id": "arXiv:2612.33896",
       "identity_tokens": [
@@ -224,38 +160,6 @@
       "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
       "reason": "OmegaLoop: Looped LLM向けにCross-Loop Residualと確率的ループ学習を導入し、中間状態再利用によるデコード高速化とループ深度スケーリングを両立する研究。",
       "source_url": "https://arxiv.org/abs/2612.35519",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-23T02:33:17+09:00",
-      "last_checked_at": "2026-12-23T02:33:17+09:00",
-      "linked_from": [],
-      "origin": "discovery_latest_search"
-    },
-    {
-      "classification": "borderline",
-      "canonical_id": "arXiv:2612.35234",
-      "identity_tokens": [
-        "id:arXiv:2612.35234",
-        "url:https://arxiv.org/abs/2612.35234"
-      ],
-      "title": "Keep Moving, Robot",
-      "reason": "AsyncRUA: ロボット操作VLAの非同期実行フレームワークで投機的コマンド予測・修正を用いるが、主目的はロボット運動連続性制御であり汎用LLM推論基盤とは境界領域。",
-      "source_url": "https://arxiv.org/abs/2612.35234",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-23T02:33:17+09:00",
-      "last_checked_at": "2026-12-23T02:33:17+09:00",
-      "linked_from": [],
-      "origin": "discovery_latest_search"
-    },
-    {
-      "classification": "borderline",
-      "canonical_id": "arXiv:2612.35041",
-      "identity_tokens": [
-        "id:arXiv:2612.35041",
-        "url:https://arxiv.org/abs/2612.35041"
-      ],
-      "title": "Speculative Decoding Already Knows Where Your Model Is Unsure",
-      "reason": "投機的デコード(vLLM)の受理フラグを不確実性・ハルシネーション推定に転用する分析研究であり、推論高速化やリソース削減自体を目的としないため境界扱い。",
-      "source_url": "https://arxiv.org/abs/2612.35041",
       "body_check": "abstract_screen_only; body_not_read",
       "first_checked_at": "2026-12-23T02:33:17+09:00",
       "last_checked_at": "2026-12-23T02:33:17+09:00",
@@ -293,42 +197,25 @@
       "last_checked_at": "2026-12-23T02:33:17+09:00",
       "linked_from": [],
       "origin": "discovery_latest_search"
-    },
-    {
-      "classification": "unrelated",
-      "canonical_id": "arXiv:2612.34437",
-      "identity_tokens": [
-        "id:arXiv:2612.34437",
-        "url:https://arxiv.org/abs/2612.34437"
-      ],
-      "title": "REPLAIER: Investigation of Cross-platform Isolation and Monitoring Mechanisms for AI Agents",
-      "reason": "REPLAIER: AIエージェントのシステムコール監視と隔離機構のセキュリティオーバーヘッド評価であり、LLM推論・学習システム効率化の対象外。",
-      "source_url": "https://arxiv.org/abs/2612.34437",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-23T02:33:17+09:00",
-      "last_checked_at": "2026-12-23T02:33:17+09:00",
-      "linked_from": [],
-      "origin": "discovery_latest_search"
-    },
-    {
-      "classification": "unrelated",
-      "canonical_id": "arXiv:2612.34195",
-      "identity_tokens": [
-        "id:arXiv:2612.34195",
-        "url:https://arxiv.org/abs/2612.34195"
-      ],
-      "title": "Improving LLM-Based Hierarchical Text Classification via Class Profiling and Disambiguation",
-      "reason": "HCPD: クラスプロファイリングによるゼロショット階層テキスト分類プロンプト手法であり、LLM推論・学習システム研究ではない。",
-      "source_url": "https://arxiv.org/abs/2612.34195",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-23T02:33:17+09:00",
-      "last_checked_at": "2026-12-23T02:33:17+09:00",
-      "linked_from": [],
-      "origin": "discovery_latest_search"
     }
   ],
   "parent_run_key": "antigravity-20261223-0235-r01",
   "chunk_index": 1,
   "chunk_count": 2,
-  "source_record_count": 37
+  "source_record_count": 37,
+  "provider_gap_from": ".survey/import-inbox/waiting/discovery/discovery-20261223-0235-antigravity-r01--chunk-0001-of-0002.json",
+  "provider_gap_ids": [
+    "arXiv:2612.33896",
+    "arXiv:2612.33910",
+    "arXiv:2612.34111",
+    "arXiv:2612.34146",
+    "arXiv:2612.34363",
+    "arXiv:2612.34404",
+    "arXiv:2612.34850",
+    "arXiv:2612.34918",
+    "arXiv:2612.35191",
+    "arXiv:2612.35240",
+    "arXiv:2612.35519",
+    "arXiv:2612.35527"
+  ]
 }
