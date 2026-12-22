@@ -100,6 +100,17 @@ b11888からb11912までの差分を追加。すべてpre-release開発ビルド
 
 一次資料: https://github.com/ggml-org/llama.cpp/releases/tag/b11901 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11905 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11909 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11910 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11912
 
+## 2026-12-22 — llama.cpp b13581〜b13614（開発ビルド）
+
+b13580の続き。開発ビルドは b13614（2026-12-22）まで進んだ（この帯でrelease tagの存在を公式releases APIで確認したのは b13581・b13583・b13584・b13586・b13588〜b13591・b13593〜b13595・b13597〜b13599・b13602〜b13605・b13608・b13611・b13614 の21件。いずれもpre-release。正式版はv1.2.0のまま）。重要変更だけを拾う。性能倍率は各release noteに公表されていないため記録しない。
+
+- **fit: `--moe-cache-fit` でDFlash等ペア型draft文脈を実測し、draftのubatchサイズ拡大を抑止（b13608）**: ターゲット文脈に依存するDFlash/EAGLE3/Gemma4 assistant等のdraft文脈測定失敗を解消し、`--moe-cache-fit` がMoEキャッシュを持たないdraft文脈のubatchまで引き上げて計算バッファがMoEキャッシュ用VRAMを圧迫する問題を修正（`#35189`）。
+- **CUDA: dp4a MMQでMMAデータ配置を統合（b13605）／promptバッチ向け `ssm_conv_state` 融合のトークン軸タイリング（b13597）／非連続src0のIM2COL対応（b13611）**。
+- **Apple / MoEキャッシュ**: Apple環境での投機的ページ二重計上を回避（b13583）。
+- **Vulkan / OpenCL**: Alchemist dGPU向けXe flash attention prefill有効化（b13599）、RTE fp16非対応環境での `multi_add` 融合有効化（b13604）、OpenCL flash-attentionプログラムのディスクキャッシュ（b13591）とAdreno向けMoE dp4aカーネル/view処理更新（b13593〜b13595、b13614）。
+
+一次資料: https://github.com/ggml-org/llama.cpp/releases/tag/b13583 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13591 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13597 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13599 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13604 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13605 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13608
+
 ## 2026-12-21 — llama.cpp b13526〜b13580（開発ビルド）
 
 b13525の続き。開発ビルドは b13580（2026-12-21）まで進んだ（この帯でrelease tagの存在を公式releases APIで確認したのは b13526〜b13552・b13554〜b13563・b13565・b13566・b13568・b13569・b13571・b13572・b13574・b13576・b13578〜b13580 の48件。いずれもpre-release。正式版はv1.2.0のまま）。重要変更だけを拾う。性能倍率は各release noteに公表されていないため記録しない。

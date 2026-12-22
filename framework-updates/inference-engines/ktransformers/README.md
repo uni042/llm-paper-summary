@@ -25,6 +25,13 @@ KTransformersでは、attentionなどGPUが得意な処理をGPUへ残し、容�
 
 ## 主要更新
 
+### 2026-12-22 — v0.7.3（released）
+
+- **BF16 full fine-tuningのon-demand GPU expert loading既定有効化**: 複数GPUサーバー上で条件を満たすBF16 full fine-tuningに対し、転送コストを上回る時間短縮が見込める層の高負荷expertを自動でGPUへ移動し、master weight・勾配・optimizer stateはCPUへ残す設定を既定化（`KT_GPU_EXPERTS=0`で無効化可、LoRAおよびHybridの既定は不変）。公式PR報告ではGLM-4.5-Air（EPYC 9355 + 8×RTX 5090、4K tokens、global batch 8）で **328 → 1,432 tokens/s**、32-step検証損失は1.33594（無効時1.32947、差+0.00647）。[#2297](https://github.com/kvcache-ai/ktransformers/pull/2297) [#2365](https://github.com/kvcache-ai/ktransformers/pull/2365)
+- **Qwen4-35B-A3B単一GPU推論**: BF16またはblock-FP8 checkpointを単一GPUでテキスト推論可能化（CPUがrouted experts、GPUがshared expertを担当、batch size 1/2/4/8でCUDA Graph適用、`--disable-radix-cache`併用必須）。RTX 5090・batch 1（36トークン生成中央値）の報告値はBF16で **15.73 → 37.57 output tok/s**、FP8で **15.03 → 36.69 output tok/s**（SGLang-KT #108連携）。
+- **Intel Panther Lake / Arm・Ascend対応（source build）**: Panther Lake内蔵GPUのXMX expertバックエンドおよびIntel NPUへのprefill部分オフロード、Armホスト上のMXFP4/BF16 expert学習およびAscend NPUでのon-demand expertスケジューリングを追加。
+- [release](https://github.com/kvcache-ai/ktransformers/releases/tag/v0.7.3)
+
 ### 2026-07-23 — v0.6.4（released）
 
 - **CPU/GPU異種full-parameter / LoRA SFT**: model全parameterを更新するfull fine-tuningと、低rank adapterだけ更新するLoRAの両方で、CPUとGPUへ計算・stateを分散できるようにした。

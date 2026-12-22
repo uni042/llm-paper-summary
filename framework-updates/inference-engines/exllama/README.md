@@ -26,6 +26,12 @@ ExLlamaV2には期間内の本質的更新がなく、後継のExLlamaV3を同�
 
 固定的に「このlayerは全部CPU」と決めるのではなく、GPU memory残量や利用状況に合わせて一部expert・cacheをCPUへ移すため、VRAM容量とPCIe / CPU RAM bandwidthのtrade-offを細かく調整できる。
 
+## 2026-12-19 — ExLlamaV3 v1.7.5（正式版）
+
+- **sparse-MLAモデルのsysmem（CPU RAM）K/Vオフロード**: sparse-MLA系モデルでK/Vキャッシュをシステムメモリへ退避する経路を追加。
+- **SoloSpecドラフトモデル対応・量子化高速化**: SoloSpecのdraft model対応、NemoChonk（Mistral 5）対応、LoRAサポート修正、量子化処理の高速化を含む。release noteに定量的な速度倍率は公表されていない。
+- [公式release](https://github.com/turboderp-org/exllamav3/releases/tag/v1.7.5)
+
 ## 2026-12-13 — ExLlamaV3 v1.7.4（正式版）
 
 - **QSA / DSA sysmem offloadのmulti-GPU対応**: v1.7.3で追加したQSA / DSA cacheのsysmem（CPU RAM）offloadingを、multi-GPU構成でも動作するよう修正した。前版のoffload経路が効くhardware構成の範囲を広げる変更。

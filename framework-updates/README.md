@@ -2,7 +2,7 @@
 
 主要LLMフレームワークで起きた、**推論速度・学習速度・memory使用量・GPU間通信・offload方式を実質的に変える更新**を、このページから追えるように継続管理する。
 
-- フレームワーク差分の最終確認: **2026-12-22**
+- フレームワーク差分の最終確認: **2026-12-23**
 - 用語・可読性の最終監査: **2026-09-07**
 
 この2つは分けて扱う。2026-10-02の差分確認で、TensorRT Edge-LLMとvLLM-Omniを独立した継続監視対象へ追加した。TensorRT-LLM / vLLM本体とは別ページで、edge / physical-AI推論とomni-modality multi-stage serving固有の主要更新を追跡する。
@@ -68,6 +68,16 @@
 ---
 
 ## 最新更新
+
+### 2026-12-23 — Claude Opus 5.6 / Sonnet 5.6／SGLang v1.0.1／KTransformers v0.7.3／TorchTitan v0.5.0／ExLlamaV3 v1.7.5／llama.cpp開発ビルド b13614まで
+
+- **モデル新規公開2件（2026-12-21発表、今回一次情報確認で収録）**: Claude Opus 5.6（`claude-opus-5-6`、1M-token context / 128K output、入力$4 / 出力$20、Google Cloud fast mode $8 / $40最大2.5倍速、FrontierCode 2.0 Main 57.6% Xhigh、Terminal-Bench 4.1 73.0%、BenchCAD 2.1 91.4%、いずれもAnthropic報告値）および Claude Sonnet 5.6（`claude-sonnet-5-6`、1M-token context / 128K output、入力$2 / 出力$10、claude.ai Free既定、FrontierCode 2.0 Main 52.1%、同社報告値）。adaptive thinking常時ON、生物CB-2・暗号/数学・LLM事前学習研究（Opus 5.6）のsafeguardを導入。詳細はLLMリリース一覧側（llm-releases/claude.md）。
+- **SGLang v1.0.1（正式版、2026-12-22 UTC）**: 2,256 PRs。`--training-free-loop`（推論時中間層ループ）、denseモデル向け `--quantization nvfp4_online`、`--shared-experts-dwdp-size` / `--dense-dwdp-size`、FlashInfer CuTe DSL/MegaMoE prefill Breakable CUDA Graph、Qwen4 DMTP・paged-experts次層先読み、HiCache KVCRピア共有・SupernodeLinker、Mooncake Elastic EP・HBM貸出、sgl-router適応型 `load_based` スケジューリングを収録。PyTorch 2.15 (CUDA 13.4) 必須化とDocker Hub repository分離を伴う。[SGLang](inference-engines/sglang/)
+- **KTransformers v0.7.3（正式版、2026-12-22 UTC）**: 複数GPU上のBF16 full fine-tuningでon-demand GPU expert loadingを既定有効化（GLM-4.5-Air 8×RTX 5090で328→1,432 tok/s、32-step検証損失1.33594 vs 1.32947、公式PR報告値）、Qwen4-35B-A3B単一GPU推論＋CUDA Graph対応、Intel Panther Lake XMX/NPUおよびArm/Ascend向けsource build拡張。[KTransformers](inference-engines/ktransformers/)
+- **TorchTitan v0.5.0（正式版、2026-12-22 UTC）**: PyTorch 2.16.0整合。`torch_remat` 基盤activation offloading、pinned host memory上のzero-copy Fused Adam/AdamW、KDA/GDN Ulysses CP・fused MLA CP、`ModelStateDictTransport`/Monarch RDMA既定化、TitanRLへのSGLang generation engine統合とCPU KV offload（vLLM/Mooncake）を収録。[TorchTitan](training-frameworks/torchtitan/)
+- **ExLlamaV3 v1.7.5（正式版、2026-12-19 UTC、前回確認漏れ補完）**: sparse-MLAモデルのsysmem K/Vオフロード、SoloSpec draftモデル、NemoChonk対応、量子化高速化。[ExLlama](inference-engines/exllama/)
+- **llama.cpp開発ビルド b13581〜b13614（2026-12-21〜22 UTC、21件）**: `--moe-cache-fit` でのDFlash等ペア型draft文脈測定・draft ubatch抑止（b13608）、CUDA dp4a MMQ MMA配置統合（b13605）・`ssm_conv_state` 融合タイリング（b13597）、Apple投機的ページ二重計上修正（b13583）、Vulkan Xe flash attention・OpenCLディスクキャッシュ。いずれもpre-releaseで、正式版はv1.2.0のまま。[llama.cpp](inference-engines/llama-cpp/)
+- その他の監視対象フレームワーク（vLLM v0.35.0 / vLLM-Omni v0.35.0rc1 / TensorRT-LLM正式版v1.3.0（1.4系はv1.4.0rc8まででGA未リリース） / TensorRT Edge-LLM v0.12.2 / Ollama v0.40.25 / LightLLM v1.2.0 / LMDeploy v0.18.0 / MLX v0.33.0・MLX-LM v0.32.2 / ROCm rocm-7.14.0 / DeepSpeed v0.20.3 / Megatron系 core_v0.21.0 / Modular MAX v26.8.0 / HF Transformers v5.27.1 / mistral.rs v0.9.5 / ONNX Runtime GenAI v0.20.0 / OpenVINO GenAI 2026.5.1.0 / TGI v3.3.7 / Accelerate v1.16.0）および上記以外の収録済みLLM系列に新規GA更新なし。
 
 ### 2026-12-20 — Muse Glimmer 1.5／Nemotron-Labs Cascade-3／Ollama v0.40.25／llama.cpp開発ビルド b13525まで
 

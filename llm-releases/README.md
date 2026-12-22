@@ -3,7 +3,7 @@
 主要LLMの新規公開・一般提供を**model family別**に整理する。
 
 - 初回バックフィル対象: **2026-03-04〜2026-09-05**
-- リリース情報の最終確認: **2026-12-22**
+- リリース情報の最終確認: **2026-12-23**
 - 用語・可読性の最終監査: **2026-09-07**
 
 2026-09-24に主要提供元の公式公開を再確認し、OpenAIのGPT-6 Sol / LunaとAnthropicのClaude Opus 5.5を追加した。GPT-6 Sol / LunaはAstra世代の能力をより低cost帯へ展開し、Claude Opus 5.5はOpus 5比の性能・効率・安全性を更新する。トップ表は各model familyの最新リリースを示す。
@@ -45,6 +45,7 @@ modelを比較するときは「flagship」「frontier」のような宣伝上�
 | 2026-11-16 | Qwen4-Max | Qwen | Qwen4世代flagshipの一般提供。最大1M-token context、text / image / video入力。重み非公開・fine-tuning不可のAPI専用。 | [Qwen系](qwen.md) |
 | 2026-11-16 | Liquid AI d1.2 / d1.2-ultra | Liquid AI | 判断モデルの新版。音声入力と新task 5種を追加したhostedモデル（重み非公開）。旧d1系は非推奨化。 | [Liquid AI系](liquid-ai.md) |
 | 2026-11-12 | Gemini 4 Hydrogen | Gemini | 高速・実行tierの新モデル。最大1M-token context、一律価格$1.50 / $7.50。SearchのAI Modeで3.8 Flashのデフォルトを置換。 | [Gemini系](gemini.md) |
+| 2026-12-21 | Claude Opus 5.6 / Sonnet 5.6 | Claude | 長時間coding・分析・視覚/空間推論を強化した更新。1M-token context、max output 128K、Opus $4 / $20（fast mode $8 / $40）、Sonnet $2 / $10（claude.ai Free既定）。adaptive thinking常時ON、LLM事前学習研究・暗号等のsafeguardを導入。 | [Claude系](claude.md) |
 | 2026-12-10 | Claude Duet（agent製品・GA） | Claude | Claude Opus 5.5基盤のproactive agent製品（waitlist撤廃でGA、150超の国・地域）。Pro/Max/Ultra/Teamに同梱し既存枠を共有、cloud VMで朝ブリーフ・バックグラウンド作業を実行。 | [Claude系](claude.md) |
 | 2026-11-09 | Claude Fable 5.2 / Mythos 5.2 | Claude | 同一基盤の2構成。Fableは一般提供、Mythosは審査済み組織向け。$8 / $40へ値下げし出力は最大30%高速（Anthropic報告）。 | [Claude系](claude.md) |
 | 2026-11-09 | Muse Ember | Meta Muse | Muse系最小のclosedモデル。agentの反復作業向けで、1,048,576-token context、$0.10 / $0.50。 | [Meta Muse系](meta-muse.md) |

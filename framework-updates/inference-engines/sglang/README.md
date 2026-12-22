@@ -29,6 +29,15 @@ SGLangの主要な機能・性能更新を継続的に記録する集約ペー�
 
 以下の更新履歴は、**cache階層、長文処理、MoE負荷分散、speculative path、GPU同期削減**の拡張を追う。
 
+## 2026-12-22 — v1.0.1（正式版）
+
+- 2,256 PRs / 485 contributors。PyTorch 2.15（CUDA 13.4）必須へ移行し、Docker Hub構成をplatform別repository（`lmsysorg/sglang-rocm`、`sglang-xpu`、`sglang-npu`、`sglang-cpu`、`sglang-nightly`）へ分離。Python gRPC bridge削除、FlashInfer AllReduce FusionはHopper上での回帰回避のため既定offへ変更（Blackwellは維持）。
+- **推論時ループ・denseオンラインNVFP4量子化・DWDP**: `--training-free-loop` により再学習なしで推論時に中間層を反復実行可能化（`gpt-oss-20b` low effort・H100でAIME 2025 37.3%→44.9%、推論token約+40%；ただしQwen3では明確な改善なしと注記）。`--quantization nvfp4_online` をdense線形層へ拡張（`Qwen3.6-27B` B300 batch 1 decode 99.99→182.57 tok/s、重み51.05→19.12 GB）。`--shared-experts-dwdp-size`（Kimi-K3.1 GB300 prefill +12%）および `--dense-dwdp-size`（1GPU当たり11.23 GB解放しKV収容+9.1%）を追加。
+- **CUDA Graph・Speculative Decoding・MoE**: FlashInfer CuTe DSL MoEおよびMegaMoEのprefill向けBreakable CUDA Graphに対応（`#50684`）、20〜35 GiB GPUのdecode graph上限既定を128へ引上げ（RTX 4090 Qwen2.5-7B 20 rpsでp95 TTFT 8001→131.7 ms・output +41%）。Qwen4向けDMTP（native MTP T1 + dual-anchor DFlash2、`#55468`）とpaged-experts NEXTN draft（`#55682`）、DFlash2 candidate selectionのSM100融合カーネル（GB300カーネル2.9〜3.1倍）、paged-expertsの次層予測expert先行コピー（Qwen3-Next-80B NVFP4 RTX 5070 Ti 16 GBで103.1→116.2 tok/s、`#51279`）、Mooncake Elastic EP scale-down/up（`#33111`/`#47859`）、EPLBのgreedyバランス化ベクトル化（26.2→3.97 ms）を収録。
+- **KV階層・Sparse Attention・Router**: HiCacheにKVCRピア再利用バックエンド（`#51381`）とSWA/Mamba状態のpeer hint取得（`#56835`）、SupernodeLinker（`#56963`）、Mooncakeへの未使用HBM貸出（`#53975`）、HiSparseのDSA index-K重複削減（8×RTX PRO 6000Dで160.88→43.31 GiB、-73.1%）を追加。Qwen4 QSA向けに`fp4_e4m3_block16` KV cacheとin-place paged sparse prefill（16Kで1.51倍、32Kで1.48倍）、sgl-routerに適応型TTFT認識`load_based`スケジューリング（queue待ち-56.3%、TTFT P95 -10.2%）を追加。いずれも公式release記載の条件付き報告値であり他環境へ一般外挿しない。
+- **新モデル**: Qwen4-35B-A3B、Mistral-Large-4、Inkling-2-Small/Mini、Hy4/Hy4-flash、Amazon Ergo、Step-5-Preview、GigaChat4、Ling-3.2、MiniCPM5-15B-A2.5B、Nemotron 3.5 Decision/Parse/Rerank等に対応。
+- [v1.0.1 release](https://github.com/sgl-project/sglang/releases/tag/v1.0.1)
+
 ## 2026-12-05 — v1.0.0（正式版）
 
 - 1,835 PRs / 418 contributors。0.5系で開発した能力を統合し、1.x系を開始する初の正式版。1.xの方針として「明示した設定を黙って上書きするのはバグ」「文書化されたflag・環境変数・route・Engine APIは、先行する1.xで非推奨警告なしに削除・改名しない」「実験的機能は明示する」を掲げる（書面の互換性ポリシーは今後）。

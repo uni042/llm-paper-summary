@@ -35,6 +35,14 @@ TorchTitanの主要な機能・性能更新を継続的に記録する集約ペ�
 
 ## 主要更新
 
+### 2026-12-22 — v0.5.0（released）
+
+- **PyTorch 2.16.0（CUDA 13.2）/ TorchAO nightly整合**: 大規模学習とTitanRLをPyTorch 2.16系列へ更新。
+- **Activation Offloading・Host Optimizer・Context Parallelism**: activation offloadingを `torch_remat` saved-tensor hooks基盤へ移行しブロック単位rematポリシーを設定可能化（`#6020`等）。Fused Adam/AdamWがmomentをpinned host memoryへzero-copy保持しGPUメモリ消費をゼロ化する経路を追加（`#5881`）。KDA・GDN向けUlysses CP、KVヘッド数超のUlysses CP、線形注意のhead-chunk実行およびfused MLA CPを追加。`local_compile` の既定適用範囲を拡大し、FSDP all-gatherのcompute stream実行とall-to-all permute/unpermute高速化を収録。
+- **TitanRLのSGLang対応・KVオフロード・RDMA搬送**: vLLMに加え **SGLangをgeneration engineとして統合**（MoE/Dist-MoE EP、MLA、GDN/KDA、full prefill CUDA graphs、Mooncake Store経由KV共有）。`ModelStateDictTransport` を既定のtrainer→generator重み同期、Monarch RDMAを既定のmicrobatch搬送へ移行。vLLM connector経由のローカルCPU KV offloadおよびMooncake Store経由の分散CPU KV offload、LoRA/マルチモーダルRLに対応。
+- **新規モデル・破壊的変更**: Qwen3.8-Flash-Next（125B-A6B PLE）、Kimi K3.1 Pro（Gated DSA、Dist-MoE）、DeepSeek V4（decoder PP、DistMuon）、Muse Spark（DeepEP/HybridEP、64-GPU Dist-MoE）を追加。`PrecisionConfig` / `ParallelismConfig` への設定再編、Loss API再設計、`helion` 依存削除、remote code既定信頼停止を伴う。release noteに統一的なE2E速度倍率は示されていない。
+- [release](https://github.com/pytorch/torchtitan/releases/tag/v0.5.0)
+
 ### 2026-09-03 — v0.3.0（released）
 
 #### unified token dispatcher
