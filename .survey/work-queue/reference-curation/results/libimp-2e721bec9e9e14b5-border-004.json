@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-2e721bec9e9e14b5-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2612.32061",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2612.32061",
+    "identity_tokens": [
+      "arXiv:2612.32061",
+      "id:arXiv:2612.32061",
+      "url:https://arxiv.org/abs/2612.32061"
+    ],
+    "reason": "MobiDraft-DiT: モバイルSoCでのGPU+NPU並列による拡散トランスフォーマー(DiT)画像生成向け投機的デコード手法であり、LLM推論ではないため境界扱い。",
+    "first_checked_at": "2026-12-22T17:35:20+00:00",
+    "last_checked_at": "2026-12-22T17:35:20+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "MobiDraft-DiT: Speculative Decoding for Diffusion Transformers on Mobile SoCs"
+  },
+  "processed_at": "2026-12-22T17:35:20+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-2e721bec9e9e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

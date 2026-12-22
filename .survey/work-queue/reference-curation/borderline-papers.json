@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-21T17:39:09+00:00",
-  "record_count": 16575,
+  "updated_at": "2026-12-22T17:35:26+00:00",
+  "record_count": 16582,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -261831,6 +261831,111 @@
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "Ansight: Answer-Sensitive, Spatially Diverse Visual Token Pruning"
+    },
+    "arXiv:2612.34098": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.34098",
+      "identity_tokens": [
+        "arXiv:2612.34098",
+        "id:arXiv:2612.34098",
+        "url:https://arxiv.org/abs/2612.34098"
+      ],
+      "reason": "INT4 Is All You Need: INT4ビットプレーン演算による汎用計算の理論モノグラフでLLM推論・学習にも言及するが、実機LLMカーネルやサービング評価が中心ではないため境界扱い。",
+      "first_checked_at": "2026-12-22T17:35:19+00:00",
+      "last_checked_at": "2026-12-22T17:35:19+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "INT4 Is All You Need: A Unified Theory of Computing"
+    },
+    "arXiv:2612.32213": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.32213",
+      "identity_tokens": [
+        "arXiv:2612.32213",
+        "id:arXiv:2612.32213",
+        "url:https://arxiv.org/abs/2612.32213"
+      ],
+      "reason": "SparseSpec: ロボット操作VLAの推論フィールド縮約と接尾辞ベース投機的デコードを提案するが、具現化ロボティクス(LIBERO-90)特化インターフェースのため境界扱い。",
+      "first_checked_at": "2026-12-22T17:35:20+00:00",
+      "last_checked_at": "2026-12-22T17:35:20+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Which Embodied Reasoning Fields Matter? An Intervention-Guided Compact Textual Interface for VLAs"
+    },
+    "arXiv:2612.32061": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.32061",
+      "identity_tokens": [
+        "arXiv:2612.32061",
+        "id:arXiv:2612.32061",
+        "url:https://arxiv.org/abs/2612.32061"
+      ],
+      "reason": "MobiDraft-DiT: モバイルSoCでのGPU+NPU並列による拡散トランスフォーマー(DiT)画像生成向け投機的デコード手法であり、LLM推論ではないため境界扱い。",
+      "first_checked_at": "2026-12-22T17:35:20+00:00",
+      "last_checked_at": "2026-12-22T17:35:20+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "MobiDraft-DiT: Speculative Decoding for Diffusion Transformers on Mobile SoCs"
+    },
+    "arXiv:2612.35525": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.35525",
+      "identity_tokens": [
+        "arXiv:2612.35525",
+        "id:arXiv:2612.35525",
+        "url:https://arxiv.org/abs/2612.35525"
+      ],
+      "reason": "TRACER: 因果動画拡散ワールドモデル(DiT)のKVキャッシュ量子化におけるチャンク間誤差伝播を抑える量子化後較正手法。KV量子化の着眼点は近いが対象が動画生成でありLLM推論基盤本流からは境界領域。",
+      "first_checked_at": "2026-12-22T17:35:22+00:00",
+      "last_checked_at": "2026-12-22T17:35:22+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models"
+    },
+    "arXiv:2612.34778": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.34778",
+      "identity_tokens": [
+        "arXiv:2612.34778",
+        "id:arXiv:2612.34778",
+        "url:https://arxiv.org/abs/2612.34778"
+      ],
+      "reason": "Potato (PFD-Net v2.0): P3M多体力学に着想を得たO(1)メモリ動的場アーキテクチャ提案だが、35M規模での基礎系列モデリング評価に留まりLLM推論・学習システム最適化ではないため境界扱い。",
+      "first_checked_at": "2026-12-22T17:35:22+00:00",
+      "last_checked_at": "2026-12-22T17:35:22+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "On the Interaction of Tokens in a Dynamic Field"
+    },
+    "arXiv:2612.35234": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.35234",
+      "identity_tokens": [
+        "arXiv:2612.35234",
+        "id:arXiv:2612.35234",
+        "url:https://arxiv.org/abs/2612.35234"
+      ],
+      "reason": "AsyncRUA: ロボット操作VLAの非同期実行フレームワークで投機的コマンド予測・修正を用いるが、主目的はロボット運動連続性制御であり汎用LLM推論基盤とは境界領域。",
+      "first_checked_at": "2026-12-22T17:35:22+00:00",
+      "last_checked_at": "2026-12-22T17:35:22+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Keep Moving, Robot"
+    },
+    "arXiv:2612.35041": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.35041",
+      "identity_tokens": [
+        "arXiv:2612.35041",
+        "id:arXiv:2612.35041",
+        "url:https://arxiv.org/abs/2612.35041"
+      ],
+      "reason": "投機的デコード(vLLM)の受理フラグを不確実性・ハルシネーション推定に転用する分析研究であり、推論高速化やリソース削減自体を目的としないため境界扱い。",
+      "first_checked_at": "2026-12-22T17:35:22+00:00",
+      "last_checked_at": "2026-12-22T17:35:22+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Speculative Decoding Already Knows Where Your Model Is Unsure"
     }
   }
 }
