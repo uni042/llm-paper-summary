@@ -24,7 +24,7 @@
 - [10-kv-cache-offload-recomputation](../10-kv-cache-offload-recomputation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（169本）
+## 自動生成の論文一覧（170本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/14-agentic-inference-serving-runtime/)
 
@@ -254,6 +254,10 @@
 - **2026-12 · [When to Remember: Working-Set Scheduling for Agentic RL Rollouts](2026-2612.22039-when-to-remember-working-set-scheduling-for-agentic-rl-rollouts.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   本論文のQwenKeepは、この問題を2つの決定に分ける2フェーズのワーキングセットスケジューラである。
+
+- **2026-12 · [TreeChunk: Memory-Efficient Prefix-Tree Training via Chunked Backpropagation](2026-2612.35191-treechunk-memory-efficient-prefix-tree-training-via-chunked-backpropagat.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  分岐接頭辞木を動的計画法で可変長 DFS スパンへ分割し逆順チャンク逆伝播で共有祖先 KV を再利用・枝活性化を即解放する TreeChunk により、Qwen3（0.6B〜8B）エージェント強化学習で密配置比 7.76×〜9.19×・SplitTree 比最大 1.24× の学習高速化を達成した。
 
 - **2026-12 · [ToolKV: Turning Tool Waits into Scheduling Opportunities for Programmatic Tool-Calling Agents](2026-2612.27994-toolkv-turning-tool-waits-into-scheduling-opportunities-for-programmatic.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -669,6 +673,10 @@
   実装：[✓](https://github.com/tjbai/choreo) ・ リポジトリ内被引用：2  
   文章ごとの鍵と値の符号化を全体で共有し、各呼び出しが任意の文章を任意の順序で参照できるようにして、追加学習でずれを直すことで、最初のトークンまでの時間を二・〇倍から六・二倍、全体でも二・二倍超速くしたと報告した。
 
+- **2025-11 · [Tree Training: Accelerating Agentic LLMs Training via Shared Prefix Reuse](2025-2511.00413-tree-training-accelerating-agentic-llms-training-via-shared-prefix-reuse.md)**  
+  実装：✓ ・ リポジトリ内被引用：2  
+  エージェント型大規模言語モデルの学習軌跡が共有接頭辞を持つ木になることを利用し、各枝を独立学習する際の順伝播・逆伝播の重複を除く。深さ優先直列化、木に沿った注意・状態伝播、枝数に応じた損失重み付け、微分可能な分割境界を組み合わせ、学習目的を保ちながら計算を一度にする。
+
 - **2025-09 · [Nova: Real-Time Agentic Vision-Language Model Serving with Adaptive Cross-Stage Parallelization](2025-2509.21301-nova-real-time-agentic-vision-language-model-serving-with-adaptive-cross.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
   Novaは、画面画像を見て操作命令を生成する視覚言語エージェント（Vision-Language モデル agent、VLMエージェント）を、単一のGPUで低遅延に提供する推論基盤である。さらに、画像符号器の全重みをGPUへ常駐させず、CPUメモリから層ごとに先読みする。
@@ -688,10 +696,6 @@
 - **2025-12 · [A Plan Reuse Mechanism for LLM-Driven Agent](2025-2512.21309-a-plan-reuse-mechanism-for-llm-driven-agent.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   意図分類と重要パラメータ抽出でパラメータを除いた文面の類似度を測り、構造化計画へ現在のパラメータを差し込む再利用で、エージェントの計画生成遅延を93パーセント減らす計画キャッシュ方式。
-
-- **2025-11 · [Tree Training: Accelerating Agentic LLMs Training via Shared Prefix Reuse](2025-2511.00413-tree-training-accelerating-agentic-llms-training-via-shared-prefix-reuse.md)**  
-  実装：✓ ・ リポジトリ内被引用：1  
-  エージェント型大規模言語モデルの学習軌跡が共有接頭辞を持つ木になることを利用し、各枝を独立学習する際の順伝播・逆伝播の重複を除く。深さ優先直列化、木に沿った注意・状態伝播、枝数に応じた損失重み付け、微分可能な分割境界を組み合わせ、学習目的を保ちながら計算を一度にする。
 
 - **2025-10 · [Staircase Streaming for Low-Latency Multi-Agent Inference](2025-2510.05059-staircase-streaming-for-low-latency-multi-agent-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
