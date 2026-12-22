@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-21T02:12:08.107004+00:00",
+  "generated_at": "2026-12-22T01:38:35.651342+00:00",
   "schema_version": 1,
   "queue_kind": "under_16kb_semantic_reaudit",
   "queue_version": "2026-10-07-v1",
   "threshold_bytes_exclusive": 16000,
   "minimum_japanese_ratio": 0.8,
-  "count": 32,
+  "count": 31,
   "worker_counts": {
-    "scheduled-chat-00": 11,
+    "scheduled-chat-00": 10,
     "scheduled-chat-30": 10,
     "scheduled-chat-45": 11
   },
@@ -71,30 +71,6 @@
       },
       "mechanical_failures": [],
       "warnings": []
-    },
-    {
-      "path": "papers/inference/16-weight-quantization-compression/2026-2612.20546-fisher-hessian-based-mixed-format-quantization.md",
-      "canonical_id": "arXiv:2612.20546",
-      "title": "Fisher-Hessian Based Mixed-Format Quantization",
-      "file_bytes": 13837,
-      "source_sha256": "03621430b45478c3100a4dd5b62e9da19d7e093403d0ee6cd39e536c20f598c2",
-      "source_git_blob_sha": "943b72fcf611789080f2b7ea66724b42b0489282",
-      "assigned_worker": "scheduled-chat-00",
-      "semantic_status": "pending",
-      "mechanical_status": "FAIL",
-      "japanese_ratio": 0.783023,
-      "quality_metrics": {
-        "body_chars": 3212,
-        "method_chars": 835,
-        "evaluation_chars": 767,
-        "limitation_chars": 355
-      },
-      "mechanical_failures": [
-        "16KB未満再監査: 日本語比率 78.3% < 80%"
-      ],
-      "warnings": [
-        "日本語比率 78.3% < 警告基準 80%"
-      ]
     },
     {
       "path": "papers/inference/21-static-structured-pruning/2026-2612.27951-what-does-layer-pruning-remove-answer-format-and-knowledge-in-depth-prun.md",
