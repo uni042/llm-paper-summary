@@ -1,6 +1,6 @@
 # LLM論文サーベイ 稼働状況
 
-> 自動生成: **2026-12-22 10:32:36 JST**
+> 自動生成: **2026-12-22 10:43:28 JST**
 
 このページは **耐久保存された直接証拠だけ** から毎回ゼロベースで生成します。
 `run-ledger.json`、`next-jobs.json`、`discovery-state.json`、旧 `STATUS.md` の値は判定に使いません。
@@ -24,14 +24,14 @@
 
 | 指標 | 件数 |
 |---|---:|
-| **再監査残件数** | **32** |
-| 機械検査未達（FAIL） | **1** |
+| **再監査残件数** | **31** |
+| 機械検査未達（FAIL） | **0** |
 | 機械検査適合・警告のみ（PASS/WARN） | **31** |
-| :00ワーカー担当残 | **11** |
+| :00ワーカー担当残 | **10** |
 | :30ワーカー担当残 | **10** |
 | :45ワーカー担当残 | **11** |
 
-- キュー最終生成: **2026-12-21 11:12:08 JST** / 再監査版: `2026-10-07-v1`。
+- キュー最終生成: **2026-12-22 10:38:35 JST** / 再監査版: `2026-10-07-v1`。
 - 機械検査PASS/WARNでも意味内容の再監査に合格したとは限りません。合格した論文はキュー再生成時に除外されます。
 - 残件数と担当別・機械検査別件数は `entries` から再計算し、`count`・`worker_counts` の保存値は使いません。累計完了件数・完了率は現在の待機リスト単独では算出できません。
 
@@ -116,15 +116,15 @@
 | 指標 | 現在値 |
 |---|---:|
 | maintenance pending | **false** |
-| 最終maintenance完了 | **12-21 11:41:51 JST（22時間50分前）** |
+| 最終maintenance完了 | **12-22 10:38:30 JST（4分前）** |
 | 最終maintenance status | **passed** |
 | consistency | **passed** |
 | health | **passed** |
 | health errors / warnings | **0 / 0** |
 | metadata | **passed** |
 | metadata incomplete | **0** |
-| GC削除件数 | **0** |
-| queue snapshot repaired | **false** |
+| GC削除件数 | **112** |
+| queue snapshot repaired | **true** |
 | index repairs | **0** |
 | quality regressions | **0** |
 
@@ -316,11 +316,10 @@ maintenance固有の値は `maintenance-cycle.json` を正本とし、通常のj
 
 | 指標 | 件数 |
 |---|---:|
-| 成功result未照合のimmutable submission | **218** |
+| 成功result未照合のimmutable submission | **216** |
 | └ Research | **71** |
 | └ Audit | **2** |
 | └ Discovery | **143** |
-| └ Other/Unknown | **2** |
 
 ### 厳格検証が未成立のcompleted job
 
