@@ -206,6 +206,10 @@
   実装：✓ ・ リポジトリ内被引用：2  
   外部の判定模型を使わず、小さい模型のロジット最大値から段ごとの確信度を測り、混合正規分布の事後確率で次の段を小さい模型に任せるか大きい模型へ回すかを決める段単位の振り分けで、難関数学課題では大きい模型だけより正解率が二割上がり計算量が四八パーセント減ったと報告した。
 
+- **2025-09 · [IPR: Intelligent Prompt Routing with User-Controlled Quality-Cost Trade-offs](2025-2509.06274-ipr-intelligent-prompt-routing-with-user-controlled-quality-cost-trade-o.md)**  
+  実装：✓ ・ リポジトリ内被引用：2  
+  入力文だけから各候補モデルの応答品質を連続値で予測し、利用者が許容度で決める閾値以上の候補から最も安いものを選ぶ振り分けで、クロード系列で最強モデルと品質同等を保ちながら費用を四十三・九パーセント削減し、新モデル追加も凍結した符号器への軽い適合だけで済むようにしたと報告した。
+
 - **2025-06 · [SPECS: Faster Test-Time Scaling through Speculative Drafts and Dynamic Switching](2025-2506.15733-specs-faster-test-time-scaling-through-speculative-drafts-and-dynamic-sw.md)**  
   実装：[✓](https://github.com/mert-cemri/SPECS) ・ リポジトリ内被引用：2  
   第二に、最初は大型モデルで推論経路を確立し、途中報酬が十分高くなった時点で小型モデルへ切り替えることで、難しい初期推論と比較的容易な続きを分担する。原著v2のQwen2.5モデル対によるMATH500・ビーム幅8の評価では、大型モデルのみのビーム探索が正答率71.3%、平均13.6秒に対し、SPECSは79.5%、11.3秒であった。
@@ -221,10 +225,6 @@
 - **2025-11 · [PRISM: Privacy-Aware Routing for Adaptive Cloud-Edge LLM Inference via Semantic Sketch Collaboration](2025-2511.22788-prism-privacy-aware-routing-for-adaptive-cloud-edge-llm-inference-via-se.md)**  
   実装：[✓](https://github.com/Junfei-Z/PRISM) ・ リポジトリ内被引用：1  
   エッジのエンティティ感度解析と3経路ルーティング、重み適応2層LDP、および平文の意味スケッチを介したクラウド・エッジ再構成を統合し、従来LDP協調推論比で遅延・電力を半減しつつ品質を向上させた枠組み。
-
-- **2025-09 · [IPR: Intelligent Prompt Routing with User-Controlled Quality-Cost Trade-offs](2025-2509.06274-ipr-intelligent-prompt-routing-with-user-controlled-quality-cost-trade-o.md)**  
-  実装：✓ ・ リポジトリ内被引用：1  
-  入力文だけから各候補モデルの応答品質を連続値で予測し、利用者が許容度で決める閾値以上の候補から最も安いものを選ぶ振り分けで、クロード系列で最強モデルと品質同等を保ちながら費用を四十三・九パーセント削減し、新モデル追加も凍結した符号器への軽い適合だけで済むようにしたと報告した。
 
 - **2025-05 · [Automatic Transmission for LLM Tiers: Optimizing Cost and Accuracy in Large Language Models](2025-2505.20921-automatic-transmission-for-llm-tiers-optimizing-cost-and-accuracy-in-lar.md)**  
   実装：[✓](https://github.com/hyudsl/LLM-AT) ・ リポジトリ内被引用：1  
