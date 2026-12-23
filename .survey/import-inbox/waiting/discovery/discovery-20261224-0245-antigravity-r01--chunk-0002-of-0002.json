@@ -1,0 +1,190 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "antigravity-local",
+  "run_key": "antigravity-20261224-0245-r01::chunk-0002-of-0002",
+  "reference_main_sha": "fcddcb99a003987565e4f747cd510f053ea2da36",
+  "record_count": 11,
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.37445",
+      "identity_tokens": [
+        "id:arXiv:2612.37445",
+        "url:https://arxiv.org/abs/2612.37445"
+      ],
+      "title": "Learning Bundle Auctions for KV-Cache Trading Across Handovers in Vehicular Edge LLM Services",
+      "reason": "HA-KVA: 車載エッジLLMサービングのハンドオーバ跨ぎKVキャッシュ割当・価格付けをバンドルオークションで解く経済学的資源配分研究であり、推論エンジン実装ではないため境界。",
+      "source_url": "https://arxiv.org/abs/2612.37445",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-24T02:38:06+09:00",
+      "last_checked_at": "2026-12-24T02:38:06+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.37173",
+      "identity_tokens": [
+        "id:arXiv:2612.37173",
+        "url:https://arxiv.org/abs/2612.37173"
+      ],
+      "title": "KV Thickets: Task Experts from Random Prefix-Cache Perturbations",
+      "reason": "KV Thickets: 固定プレフィックスKV状態の近傍を摂動探索しバッチ投票でタスク精度を上げる手法で、推論高速化・メモリ削減よりテスト時探索寄りなため境界。",
+      "source_url": "https://arxiv.org/abs/2612.37173",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-24T02:38:06+09:00",
+      "last_checked_at": "2026-12-24T02:38:06+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.36899",
+      "identity_tokens": [
+        "id:arXiv:2612.36899",
+        "url:https://arxiv.org/abs/2612.36899"
+      ],
+      "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+      "reason": "WorkX: オンデバイスとクラウドの協調デスクトップエージェントで混合精度量子化・投機的デコード・階層状態キャッシュを統合するが、クライアントUX・ルーティング主体で境界。",
+      "source_url": "https://arxiv.org/abs/2612.36899",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-24T02:38:06+09:00",
+      "last_checked_at": "2026-12-24T02:38:06+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.36890",
+      "identity_tokens": [
+        "id:arXiv:2612.36890",
+        "url:https://arxiv.org/abs/2612.36890"
+      ],
+      "title": "RAPID: Relaxed Acceptance for KL-Bounded Speculative Decoding with Target-Trajectory Distillation in Text-to-Speech",
+      "reason": "RAPID: KL制約付き緩和受理と目標軌跡蒸留を用いた投機的デコードだが、LLMベースの音声合成（TTS）特化であるため境界扱い。",
+      "source_url": "https://arxiv.org/abs/2612.36890",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-24T02:38:06+09:00",
+      "last_checked_at": "2026-12-24T02:38:06+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.35234",
+      "identity_tokens": [
+        "id:arXiv:2612.35234",
+        "url:https://arxiv.org/abs/2612.35234"
+      ],
+      "title": "Keep Moving, Robot",
+      "reason": "AsyncRUA: ロボット操作VLA向けに投機的先読みとコマンド修正で動作連続性を高める枠組みであり、ロボティクス制御ループ主体のため境界扱い。",
+      "source_url": "https://arxiv.org/abs/2612.35234",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-24T02:38:06+09:00",
+      "last_checked_at": "2026-12-24T02:38:06+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.34053",
+      "identity_tokens": [
+        "id:arXiv:2612.34053",
+        "url:https://arxiv.org/abs/2612.34053"
+      ],
+      "title": "Unlocking Prefix Sharing in Time Series Foundation Models",
+      "reason": "FlashBranch: 時系列基盤モデル（TSFM）向けに共有履歴KVプレフィックスと融合アテンションカーネルを導入するが、対象がLLMではなく時系列モデルのため境界扱い。",
+      "source_url": "https://arxiv.org/abs/2612.34053",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-24T02:38:06+09:00",
+      "last_checked_at": "2026-12-24T02:38:06+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.36341",
+      "identity_tokens": [
+        "id:arXiv:2612.36341",
+        "url:https://arxiv.org/abs/2612.36341"
+      ],
+      "title": "Visual Memory as Evidence: Persistent Task-State Reasoning in World-Action Models",
+      "reason": "State-WAM: ロボット制御World-Action Modelにおける視覚記憶と再帰的タスク状態推論の論文であり、LLM推論・学習システム基盤の範囲外。",
+      "source_url": "https://arxiv.org/abs/2612.36341",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-24T02:38:06+09:00",
+      "last_checked_at": "2026-12-24T02:38:06+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.35823",
+      "identity_tokens": [
+        "id:arXiv:2612.35823",
+        "url:https://arxiv.org/abs/2612.35823"
+      ],
+      "title": "BRIDGE: Brain Regional Identity-Guided Expert Routing for Adaptive Graph Learning with Large Language Models",
+      "reason": "BRIDGE: 脳グラフ学習におけるLLM事前知識生成とグラフ専門家ルーティングの精神疾患解析応用であり、LLMシステム基盤の範囲外。",
+      "source_url": "https://arxiv.org/abs/2612.35823",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-24T02:38:06+09:00",
+      "last_checked_at": "2026-12-24T02:38:06+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.34437",
+      "identity_tokens": [
+        "id:arXiv:2612.34437",
+        "url:https://arxiv.org/abs/2612.34437"
+      ],
+      "title": "REPLAIER: Investigation of Cross-platform Isolation and Monitoring Mechanisms for AI Agents",
+      "reason": "REPLAIER: AIエージェント向けOSサンドボックスとシステムコール監視のオーバーヘッドをLLM推論なしで再生計測するセキュリティ機構調査であり対象外。",
+      "source_url": "https://arxiv.org/abs/2612.34437",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-24T02:38:06+09:00",
+      "last_checked_at": "2026-12-24T02:38:06+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.34195",
+      "identity_tokens": [
+        "id:arXiv:2612.34195",
+        "url:https://arxiv.org/abs/2612.34195"
+      ],
+      "title": "Improving LLM-Based Hierarchical Text Classification via Class Profiling and Disambiguation",
+      "reason": "HCPD: LLMを用いたゼロショット階層テキスト分類のプロンプト・曖昧性解消手法であり、推論・学習システム最適化ではないため対象外。",
+      "source_url": "https://arxiv.org/abs/2612.34195",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-24T02:38:06+09:00",
+      "last_checked_at": "2026-12-24T02:38:06+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.35924",
+      "identity_tokens": [
+        "id:arXiv:2612.35924",
+        "url:https://arxiv.org/abs/2612.35924"
+      ],
+      "title": "Asterism: 3D Parallel Sparse Attention for Large-Scale Graph Transformers",
+      "reason": "Asterism: 数百万ノードの科学グラフ向け大規模Graph Transformerの3D並列疎アテンション学習ライブラリであり、LLMシステムの範囲外。",
+      "source_url": "https://arxiv.org/abs/2612.35924",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-24T02:38:06+09:00",
+      "last_checked_at": "2026-12-24T02:38:06+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    }
+  ],
+  "parent_run_key": "antigravity-20261224-0245-r01",
+  "chunk_index": 2,
+  "chunk_count": 2,
+  "source_record_count": 31
+}
