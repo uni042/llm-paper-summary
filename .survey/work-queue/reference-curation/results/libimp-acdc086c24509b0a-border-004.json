@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-acdc086c24509b0a-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2510.01367",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2510.01367",
+    "identity_tokens": [
+      "arXiv:2510.01367",
+      "id:arXiv:2510.01367",
+      "url:https://arxiv.org/abs/2510.01367"
+    ],
+    "reason": "推論モデルの報酬ハッキングを推論工数で検出する安全性評価研究であり性能最適化とは主軸が異なる",
+    "first_checked_at": "2026-12-23T18:21:19+00:00",
+    "last_checked_at": "2026-12-23T18:21:19+00:00",
+    "linked_from": [
+      "papers/inference/04-conditional-computation/2025-2504.05419-reasoning-models-know-when-they-re-right-probing-hidden-states-for-self-.md",
+      "papers/inference/19-inference-evaluation-benchmarking/2026-2602.13517-think-deep-not-just-long-measuring-llm-reasoning-effort-via-deep-thinkin.md",
+      "papers/inference/99-other-inference-systems/2025-2504.05419-reasoning-models-know-when-they-re-right-probing-hidden-states-for-self-.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Is It Thinking or Cheating? Detecting Implicit Reward Hacking by Measuring Reasoning Effort"
+  },
+  "processed_at": "2026-12-23T18:21:19+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-acdc086c2450",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

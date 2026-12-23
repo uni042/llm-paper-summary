@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-acdc086c24509b0a-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2509.18428",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2509.18428",
+    "identity_tokens": [
+      "arXiv:2509.18428",
+      "id:arXiv:2509.18428",
+      "url:https://arxiv.org/abs/2509.18428"
+    ],
+    "reason": "ロボットVLA向け世界モデル経由の潜在行動事前学習でありLLMシステム対象外",
+    "first_checked_at": "2026-12-23T18:21:20+00:00",
+    "last_checked_at": "2026-12-23T18:21:20+00:00",
+    "linked_from": [
+      "papers/inference/21-static-structured-pruning/2025-2506.01844-smolvla-a-vision-language-action-model-for-affordable-and-efficient-robo.md",
+      "papers/inference/99-other-inference-systems/2025-2506.01844-smolvla-a-vision-language-action-model-for-affordable-and-efficient-robo.md"
+    ],
+    "title": "Latent Action Pretraining Through World Modeling"
+  },
+  "processed_at": "2026-12-23T18:21:20+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-acdc086c2450",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

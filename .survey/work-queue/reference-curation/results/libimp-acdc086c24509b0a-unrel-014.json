@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-acdc086c24509b0a-unrel-014",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2401.02317",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2401.02317",
+    "identity_tokens": [
+      "arXiv:2401.02317",
+      "id:arXiv:2401.02317",
+      "url:https://arxiv.org/abs/2401.02317"
+    ],
+    "reason": "画像セグメンテーションSAM向けアテンションマスクでありビジョン特化",
+    "first_checked_at": "2026-12-23T18:21:20+00:00",
+    "last_checked_at": "2026-12-23T18:21:20+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2019-1904.10509-generating-long-sequences-with-sparse-transformers.md"
+    ],
+    "title": "BA-SAM: Scalable Bias-Mode Attention Mask for Segment Anything Model"
+  },
+  "processed_at": "2026-12-23T18:21:20+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-acdc086c2450",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
