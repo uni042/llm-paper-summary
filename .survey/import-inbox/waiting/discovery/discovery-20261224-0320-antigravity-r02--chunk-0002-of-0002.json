@@ -1,0 +1,199 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "antigravity-local",
+  "run_key": "antigravity-20261224-0320-r02::chunk-0002-of-0002",
+  "reference_main_sha": "00194aa4878b383127702822bc19d57883b6d8bb",
+  "record_count": 10,
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.18307",
+      "identity_tokens": [
+        "id:arXiv:2604.18307",
+        "url:https://arxiv.org/abs/2604.18307"
+      ],
+      "title": "Reasoning Models Know What's Important, and Encode It in Their Activations",
+      "reason": "推論モデルの活性状態プローブによる重要ステップ事前予測の研究。ステップ剪定や条件付き計算の基礎知見だが実行時最適化未実装のため保留。",
+      "source_url": "https://arxiv.org/abs/2604.18307",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-24T03:01:08+09:00",
+      "last_checked_at": "2026-12-24T03:01:08+09:00",
+      "linked_from": [
+        "papers/inference/04-conditional-computation/2025-2504.05419-reasoning-models-know-when-they-re-right-probing-hidden-states-for-self-.md",
+        "papers/inference/19-inference-evaluation-benchmarking/2026-2602.13517-think-deep-not-just-long-measuring-llm-reasoning-effort-via-deep-thinkin.md",
+        "papers/inference/99-other-inference-systems/2025-2504.05419-reasoning-models-know-when-they-re-right-probing-hidden-states-for-self-.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2610.22556",
+      "identity_tokens": [
+        "id:arXiv:2610.22556",
+        "url:https://arxiv.org/abs/2610.22556"
+      ],
+      "title": "When Plans Change, Remember: Replanning-Guided Visual Memory for Vision-Language-Action Models",
+      "reason": "RePlanMem-VLA: ポリシーの計画不一致を契機に境界付き視覚キーフレーム記憶を更新し、冗長履歴保持の計算・メモリ負担を抑えるVLA実行メモリ管理。",
+      "source_url": "https://arxiv.org/abs/2610.22556",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-24T03:01:08+09:00",
+      "last_checked_at": "2026-12-24T03:01:08+09:00",
+      "linked_from": [
+        "papers/inference/07-kv-cache-optimization-compression/2026-2602.03983-efficient-long-horizon-vision-language-action-models-via-static-dynamic-.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.14001",
+      "identity_tokens": [
+        "id:arXiv:2604.14001",
+        "url:https://arxiv.org/abs/2604.14001"
+      ],
+      "title": "Diffusion Language Models for Speech Recognition",
+      "reason": "MDLM/USDM拡散言語モデルをASR仮説リスコアリングへ適用する評価研究。並列双方向評価の応用事例として保留。",
+      "source_url": "https://arxiv.org/abs/2604.14001",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-24T03:01:08+09:00",
+      "last_checked_at": "2026-12-24T03:01:08+09:00",
+      "linked_from": [
+        "papers/inference/22-diffusion-decoding-efficiency/2026-2601.17902-dllm-asr-a-faster-diffusion-llm-based-framework-for-speech-recognition.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2610.00972",
+      "identity_tokens": [
+        "id:arXiv:2610.00972",
+        "url:https://arxiv.org/abs/2610.00972"
+      ],
+      "title": "VeriHarness: Scaling Agentic Verification for Long-Horizon Tasks",
+      "reason": "VeriHarness: テスト時の反復サンプリング結果から正解基準なしでエージェント検証能力をスケールさせる検証実行フレームワーク。",
+      "source_url": "https://arxiv.org/abs/2610.00972",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-24T03:01:08+09:00",
+      "last_checked_at": "2026-12-24T03:01:08+09:00",
+      "linked_from": [
+        "papers/inference/04-conditional-computation/2026-2602.03485-self-verification-dilemma-experience-driven-suppression-of-overused-chec.md",
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2509.25140-reasoningbank-scaling-agent-self-evolving-with-reasoning-memory.md",
+        "papers/inference/99-other-inference-systems/2025-2509.25140-reasoningbank-scaling-agent-self-evolving-with-reasoning-memory.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.08216",
+      "identity_tokens": [
+        "id:arXiv:2602.08216",
+        "url:https://arxiv.org/abs/2602.08216"
+      ],
+      "title": "Entropy-Generated Attention Beyond Softmax and Entmax: Kaniadakis and Reciprocal-Symmetric Abe Operators",
+      "reason": "一般化統計エントロピーから導出した注意演算子の理論解析であり、LLM推論システム対象外。",
+      "source_url": "https://arxiv.org/abs/2602.08216",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-24T03:01:08+09:00",
+      "last_checked_at": "2026-12-24T03:01:08+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2026-2601.15380-you-need-better-attention-priors.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.28256",
+      "identity_tokens": [
+        "id:arXiv:2611.28256",
+        "url:https://arxiv.org/abs/2611.28256"
+      ],
+      "title": "FlowPAC: Flow-Guided Visual Pruning and Action Caching for Efficient VLA Inference",
+      "reason": "FlowPAC: エッジVLA推論に向け、フロー誘導の動的視覚トークン剪定とアクションキャッシングを統合して低遅延・省メモリ化を図る学習不要加速手法。",
+      "source_url": "https://arxiv.org/abs/2611.28256",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-24T03:01:08+09:00",
+      "last_checked_at": "2026-12-24T03:01:08+09:00",
+      "linked_from": [
+        "papers/inference/13-sparse-attention/2026-2601.20267-sata-sparsity-aware-scheduling-for-selective-token-attention.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.13575",
+      "identity_tokens": [
+        "id:arXiv:2612.13575",
+        "url:https://arxiv.org/abs/2612.13575"
+      ],
+      "title": "Many Sites, Rich Gates: Scaling LLMs with Per-Layer N-gram Embeddings",
+      "reason": "N-gram PLE: アクセラレータメモリ容量制約の緩和に向け、局所N-gramで索引付けされたオフロード可能な層別埋め込み構造をLLMへ導入する研究。",
+      "source_url": "https://arxiv.org/abs/2612.13575",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-24T03:01:08+09:00",
+      "last_checked_at": "2026-12-24T03:01:08+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2026-2602.03359-meki-memory-based-expert-knowledge-injection-for-efficient-llm-scaling.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.01472",
+      "identity_tokens": [
+        "id:arXiv:2611.01472",
+        "url:https://arxiv.org/abs/2611.01472"
+      ],
+      "title": "Causal Optimal-Transport Attention: Positional Priors and Length Extrapolation",
+      "reason": "因果不均衡最適輸送注意（Causal OT Attention）の位置事前分布と文脈長外挿性の解析。長文脈推論への接続はあるが理論解析中心のため保留。",
+      "source_url": "https://arxiv.org/abs/2611.01472",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-24T03:01:08+09:00",
+      "last_checked_at": "2026-12-24T03:01:08+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2026-2601.15380-you-need-better-attention-priors.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.04855",
+      "identity_tokens": [
+        "id:arXiv:2604.04855",
+        "url:https://arxiv.org/abs/2604.04855"
+      ],
+      "title": "The Role of Generator Access in Autoregressive Post-Training",
+      "reason": "自己回帰後学習における生成器アクセス制約の理論解析であり、学習理論の対象外。",
+      "source_url": "https://arxiv.org/abs/2604.04855",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-24T03:01:08+09:00",
+      "last_checked_at": "2026-12-24T03:01:08+09:00",
+      "linked_from": [
+        "papers/inference/04-conditional-computation/2026-2602.01698-restoring-exploration-after-post-training-latent-exploration-decoding-fo.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.17255",
+      "identity_tokens": [
+        "id:arXiv:2606.17255",
+        "url:https://arxiv.org/abs/2606.17255"
+      ],
+      "title": "MLLP-VRAIN UPV system for the IWSLT 2026 Simultaneous Speech Translation task",
+      "reason": "IWSLT 2026同時音声翻訳における適応ポリシーの品質・遅延トレードオフシステム報告。特定競技パイプライン中心のため保留。",
+      "source_url": "https://arxiv.org/abs/2606.17255",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-24T03:01:08+09:00",
+      "last_checked_at": "2026-12-24T03:01:08+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2402.04251-linear-time-minimum-bayes-risk-decoding-with-reference-aggregation.md",
+        "papers/inference/99-other-inference-systems/2024-2408.04167-mbrs-a-library-for-minimum-bayes-risk-decoding.md"
+      ],
+      "origin": "worklist_discovery_review"
+    }
+  ],
+  "parent_run_key": "antigravity-20261224-0320-r02",
+  "chunk_index": 2,
+  "chunk_count": 2,
+  "source_record_count": 30
+}
