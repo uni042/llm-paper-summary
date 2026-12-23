@@ -1532,6 +1532,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/01-offload-hierarchical-memory/2026-2612.32217-moe-suika-reusing-quantized-draft-weights-for-lossless-moe-expert-offloa.md",
+      "status": "PASS",
+      "summary": "GPU常駐の量子化ドラフト重みを副情報として再利用し、ホストから差分残差のみを転送して16ビットMoEエキスパートをビット完全復元するとともに、PCIe帯域とキャッシュ容量に応じてコンパクト配置と並列配置を起動時選択するMoE-Suikaを提案し、3モデル×3GPUで最速ベースライン比1.07〜1.51倍を達成した。",
+      "char_count": 159,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/01-offload-hierarchical-memory/2026-58b45f0ef5d5-kairox-adaptive-gpu-cpu-hybrid-llm-inference-via-online-neuron-balancing.md",
       "status": "PASS",
       "summary": "FFNの次層活性化予測、時間的活性化モメンタム、CPU/I/O負荷帰還でGPU常駐ニューロンを更新し、消費者向けPCのLLM推論を高速化する。",
@@ -2875,6 +2884,15 @@
       "summary": "MoEの代替ルーティングによるEP負荷分散の理論限界と実測柔軟性を分析し、任意複製下での因子分解ルート集合の多項式時間最大流判定（定理1A）、結合ルートのNP完全性とLP-CE-LS丸め保証（定理1B・1C）、静的厳密配置ではGPU数に依存しないモデル固有の常駐複製メモリ下限 [N/(k*rho_max)]*m_E が不可避であること（定理2A）を証明したうえで、凍結OLMoE-1B-7Bの4層742万回監査により、単一層|dp|<=0.01フィルタが4層合成時に80.21%（単一層TVでも17.71%）で4層TV<=0.01を破り、4層同時TV保証下では活性8個中6.48〜7.09個のエキスパートが必須化して負荷分散余地が極小化する（Certificate-Core Dilemma）ことを示した。",
       "char_count": 354,
       "japanese_ratio": 0.9516908212560387,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/02-adaptive-expert-computation-compression/2026-2612.33424-m-3moe-multi-level-routing-capacity-allocation-for-extremely-sparse-mult.md",
+      "status": "PASS",
+      "summary": "マルチモーダルMoEの層別JS感度差と視覚トークン間の重み集中差に着目し、ラベル不要校正の感度比例・層容量配分（SLA）と層内大域トークン-エキスパート上位選抜（TAR）を統合したM3MoEにより、視覚エキスパート活性化を91%超削減しながら96〜97%台の精度維持とプリフィル最大1.41倍高速化（ICLR 2027採択）を達成した。",
+      "char_count": 168,
+      "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
     },
@@ -11557,6 +11575,69 @@
       "status": "PASS",
       "summary": "多候補投機的デコードでターゲット分布を厳密保存しつつ1次元求根のみで各位置の予約確率枠を最適配分する逐次検証器QuotaAcceptを提案し、履歴依存を含む全逐次検証器中の最適性を証明した上で、SpecBench 3組でSpecInfer比+6.2〜13.8%受理増とK-SEQ比最大3.89%高速化を達成した。",
       "char_count": 156,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/05-speculative-decoding-moe/2026-2612.32117-loop-xpu-efficient-looped-language-model-inference-on-heterogeneous-mobi.md",
+      "status": "PASS",
+      "summary": "スマホ SoC 上のループ型モデル自己投機向けに CPU 遅延連動採用・NPU 作業域共有グラフ＆末尾分岐 KV・GPU 非同期 KV 選別を協調させる異種推論基盤 Loop.xpu を設計し、Snapdragon 実機で無損失 1.41×〜2.75×、対 LOON 最大 2.04× の高速化と最大 1.2 GB のメモリ削減を達成した。",
+      "char_count": 170,
+      "japanese_ratio": 0.9666666666666667,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/05-speculative-decoding-moe/2026-2612.32635-routing-the-speculation-expert-activation-footprint-as-a-missing-dimensi.md",
+      "status": "PASS",
+      "summary": "MoEの投機的デコード検証コストはトークン数ではなく棄却候補を含むバッチ全体が活性化する異なるエキスパート数（活性化フットプリント E）に支配されることをSGLang上で解明し、C_e E 項と負荷合流予測器によるツリー形状選択で高負荷時の有効スループットを静的設定比最大2倍・トークン予算比63%向上させた。",
+      "char_count": 155,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/05-speculative-decoding-moe/2026-2612.33353-pipelining-the-loop-lattice-exact-block-speculative-decoding-for-looped-.md",
+      "status": "PASS",
+      "summary": "既存ブロック型ドラフタを再学習なしでパイプライン化する LoopLattice により、最深到達済み KV 供給・確信度ゲートとスタンバイ保護・負荷適応切替を統合し、5 モデル横断で単一要求最速（Ouro 比 +16〜+26%、Huginn +86%）と無損失順序確定を達成した。",
+      "char_count": 140,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/05-speculative-decoding-moe/2026-2612.33910-making-self-drafting-fast-on-a-hybrid-model-a-study-of-uno-on-qwen3-8-27.md",
+      "status": "PASS",
+      "summary": "アテンションと再帰層が混在するハイブリッドモデル Qwen3.8-27B 向けに、再帰状態境界再構築学習とステートレス vLLM 検証、および中間 32 層線形ブリッジ化＋負荷別低精度切替（Uno-Half）を開発し、単一リクエストで DFlash2 比 +9.6%（AR 比 3.63×）と高並列時の限界要因を実証した。",
+      "char_count": 161,
+      "japanese_ratio": 0.9603960396039604,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/05-speculative-decoding-moe/2026-2612.34850-fewer-tokens-fewer-layers-efficient-vision-token-pruning-and-on-policy-d.md",
+      "status": "PASS",
+      "summary": "注意マップ不要・FlashAttention 互換の軽量視覚トークン選別器 FlashPruner と、自己投機受理率下界を保証する方策上教師橋渡し蒸留 LoFT により、Qwen2.5-VL-7B（10% 残存）で言語プリフィル 5.3×・デコード 1.96× の高速化と 96.8% の精度維持を達成した。",
+      "char_count": 155,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/05-speculative-decoding-moe/2026-2612.34918-enabling-dram-and-energy-efficient-pipelined-self-speculative-decoding-o.md",
+      "status": "PASS",
+      "summary": "エッジ GPU 向けにループ型モデルの全反復で単一キー値キャッシュを共有する蒸留微調整と、早期終了併用低ビット化・共有ページ選別・エネルギー認識投機制御を統合し、Jetson AGX Thor で LoopCache 比 2.0×〜3.5× の省電力化と 2.4×〜3.1× の DRAM 削減を達成した。",
+      "char_count": 153,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/05-speculative-decoding-moe/2026-2612.35519-omegaloop-towards-scalable-deep-looping-in-language-models.md",
+      "status": "PASS",
+      "summary": "クロスループ残差 CLR・計算量固定の確率的学習 SLT・単一ループ MTP 投機 ASD（4.41×）・シフト残差並列 SRP（2.837×）を統合した OmegaLoop により、4 ループ深層ループ型 LatentMoE の学習コスト膨張と逐次デコード遅延を一挙に解消した。",
+      "char_count": 140,
       "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
@@ -27552,6 +27633,44 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/10-kv-cache-offload-recomputation/2026-2612.33383-nexkv-cost-efficient-long-context-llm-serving-with-smartnic-based-contex.md",
+      "status": "PASS",
+      "summary": "スマートネットワークカード直結フラッシュ筐体を用いた文脈メモリ基盤 NexKV により、省メモリなハイブリッド基数ハッシュ索引と帯域需要に応じたカード内ページ選別転送を統合し、全量転送比最大 6.6× の初回応答高速化と 1.90× のコスト効率向上を達成した。",
+      "char_count": 131,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/10-kv-cache-offload-recomputation/2026-2612.34146-reprise-efficient-long-context-diffusion-inference-via-distillation-thro.md",
+      "status": "PASS",
+      "summary": "長文拡散言語モデルの疎注意＋プロンプト KV 長期再利用による品質劣化と全履歴逆伝播の OOM 壁を、更新周期分離＋上書き依存性を利用した選択的リプレイ蒸留（REPRISE）で解決し、UltraLLaDA-8B（RULER 32K）で Dual Cache 比 5.05× 高速化・+8.59 点向上を達成した。",
+      "char_count": 156,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/10-kv-cache-offload-recomputation/2026-2612.34404-zipback-agentic-llm-serving-with-lossless-kv-compression-and-write-back.md",
+      "status": "WARN",
+      "summary": "エージェント推論で既定write-throughが包含階層ゆえ早期に再計算崩壊する構造を解明し、write-back＋64チャネルクラス別固定長BF16指数部可逆圧縮＋GPU遊休時圧縮＆256ブロック上限制限UVA復号カーネルを組み合わせたZipBackにより、write-through比2〜2.9倍（write-back比1.4倍）少ないホストメモリで同一SLOを達成した。",
+      "char_count": 189,
+      "japanese_ratio": 0.7518796992481203,
+      "failures": [],
+      "warnings": [
+        "日本語比率 75.2% < 警告基準 80.0%"
+      ]
+    },
+    {
+      "path": "papers/inference/10-kv-cache-offload-recomputation/2026-2612.35527-stridekv-accelerating-batched-long-context-decoding-via-periodic-reuse-o.md",
+      "status": "PASS",
+      "summary": "同期バッチ処理で破綻する適応的KV検索再利用（バッチ補正率89%増幅・投機重複率3.6%崩壊）を定量的プロファイリングで解明し、全リクエスト共通の固定ストライドsでCPUオフロードKVを周期検索・一斉再利用するStrideKVにより、精度劣化0.6pt以内でShadowKV比34.4〜66.0%・既存再利用手法比4.5〜26.2倍の高速化を達成した。",
+      "char_count": 176,
+      "japanese_ratio": 0.9901960784313726,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/10-kv-cache-offload-recomputation/2026-4820586f504d-polarkv-tier-locally-serve-globally-a-kv-cache-over-cloud-memory-and-storage.md",
       "status": "PASS",
       "summary": "分散メモリを帯域層、クラウドブロックストレージを容量層とし、対応シャードを同一VMへ共置してKVの階層移動をローカル化することで、クラウドのネットワーク帯域と費用の制約を抑えるKVキャッシュ基盤。",
@@ -34902,6 +35021,60 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2612.32713-rackrelay-dynamic-high-density-multi-llm-serving-on-rack-scale-gpus.md",
+      "status": "PASS",
+      "summary": "多数のLLMが高速に流行交替する環境向けに、CUDA仮想メモリによる5階層重み共有（rrmgr）、KV保持休止・7.5〜68.2 msライブ移行（rrengine）、後退ホライズン干渉考慮スケジューラを統合したRackRelayにより、8GPU上で32モデルの結合SLO達成率96.16%（Prism比+8.39pt）を達成した。",
+      "char_count": 165,
+      "japanese_ratio": 0.9767441860465116,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2612.33453-coordflow-taming-pcie-contention-collapse-via-time-shared-link-schedulin.md",
+      "status": "PASS",
+      "summary": "PCIeマルチGPU環境で並列集団通信（D2D）とオフロード転送（H2D/D2H）の衝突が引き起こす帯域劣化・飢餓（競合崩壊）を解明し、BvN無競合ラウンド分解・排他ゲート・適応チャンク先取り・Zero-Idle DMAパイプラインを統合した時分割PCIeスケジューラCoordFlowをvLLM/SGLangへ実装し、TTFTを1.11〜2.16倍・TBTを最大1.12〜1.48倍高速化した。",
+      "char_count": 198,
+      "japanese_ratio": 0.9626168224299065,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2612.33869-urgency-slack-based-request-scheduling-for-llm-serving-with-heterogeneou.md",
+      "status": "PASS",
+      "summary": "異種TTFT/E2E遅延SLOが混在するLLM推論向けに、Prefill/Decode別閉形式O(1)実行時間予測（誤差9%以内）に基づくスラック優先・3レーン有界エイジング・被害E2E保証付き先制プリエンプション（Deadline Rescue）をvLLMへ統合したUrgencyにより、平均TTFT SLO達成率最大+12pt・p99 E2E違反時間76.6〜100%削減を達成した。",
+      "char_count": 194,
+      "japanese_ratio": 0.8411214953271028,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2612.33896-how-inference-changes-llms-from-black-box-to-white-box-unified-memory-pr.md",
+      "status": "PASS",
+      "summary": "残差流の 2 出口標準タップと内容識別 Salted-KV 隔離を軸に、mlxcel での統合メモリ試作と無改変 vLLM/SGLang プラグイン livectl の CUDA グラフ内誘導・無課税層ループを統合し、3 エンジン等価性（r=0.9998）と Lean 4 検証を完遂した。",
+      "char_count": 145,
+      "japanese_ratio": 0.8111111111111111,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2612.34111-hierarchical-adaptive-token-offloading-for-device-edge-collaborative-llm.md",
+      "status": "PASS",
+      "summary": "端末 SLM とエッジ LLM の協調投機推論向けに、負荷連動 P/D 配分・チャンク経路制御を行うタスク層と、仮想エネルギー管理・エントロピー打切り・パイプラインバッチ検証を行うトークン層を結合した HATO を提案し、高スループットと長期省電力達成（予算比 0.895）を示した。",
+      "char_count": 142,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2612.35240-starinfer-pooling-memory-at-rack-scale-for-inference-in-large-scale-up-d.md",
+      "status": "PASS",
+      "summary": "ラック規模スケールアップドメイン（NVL16/NVL72）の超高速NVLink帯域を活用し、独立レプリカ間で重複するKV・線形状態・モデル層重みを統合プーリングしつつDeadline-Aware Chunkingで通信競合を抑える推論エンジンStarInferにより、4種のフロンティアMoEモデルで最良ホストオフロード基盤比最大6.5倍（NarrativeQA）・3.5倍（SWE-bench Pro）のスループットを達成した。",
+      "char_count": 215,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/11-llm-serving-scheduling-disaggregation/2026-3d4df1e5f969-leaf-a-low-latency-evaluation-architecture-for-feedforward-block-in-priv.md",
       "status": "PASS",
       "summary": "秘匿Transformer推論のフィードフォワードブロックを、係数符号化の行列積と刷新込みの非多項式評価で再構成し、BERT-baseで5378秒から53.4秒へ約100倍高速化する完全準同型暗号の評価アーキテクチャ。",
@@ -36094,6 +36267,15 @@
       "status": "PASS",
       "summary": "Cov-EPLBは、MoEのエキスパート並列で同期遅延を生む2次的なステップ間共活性化分散を抑えるため、ロード時に全層ルーター重みの共通部分空間から共活性化相関を予測してエキスパートを別GPUへ分散配置し、実行時にはタイルコストに基づくO(E^2)グラム行列と雑音閾値付きペア交換で動的再均衡することで、8基のNVIDIA B200上で追加複製メモリなしにInkling-FP8のプリフィルを1.050倍（Oracleギャップ75.7%回復）、DeepSeek-V4.1-Flashを1.033倍へ高速化した。",
       "char_count": 255,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/12-moe-parallelism-communication/2026-2612.34507-exploiting-token-expert-affinity-for-efficient-distributed-dlm-moe-infer.md",
+      "status": "PASS",
+      "summary": "分散DLM-MoE推論における並列デコード時のエキスパート爆発に対し、論理ルーティングを変えずに共起行列ベースの負荷均等化スペクトル・エキスパート配置、容量制約付きホームGPU割当、ステップ間親和性を用いた非同期更新を統合し、品質劣化なしでMoE層を最大1.36倍高速化・通信量を最大31%削減した。",
+      "char_count": 150,
       "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
@@ -40289,6 +40471,42 @@
       "summary": "エージェント内の部分実行DAGとKV共有率からメタ訓練GCNが計算リズムを識別し、ハザードラダーMLFQと100 ms帯域外サイドカー上の有界TD3残差（±1段補正）でHoLブロッキングを防ぐiMSスケジューラを提案し、Qwen3-4B N-300負荷でAutellix比13.1%・vLLM比15.2%の平均遅延削減とラベルなし10.8%超改善を達成した。",
       "char_count": 179,
       "japanese_ratio": 0.9181818181818182,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/14-agentic-inference-serving-runtime/2026-2612.31797-oras-opportunistic-runahead-for-memory-constrained-agent-serving.md",
+      "status": "PASS",
+      "summary": "エージェント推論のFCFS待ち中に遊休するGPUメモリと残存プレフィックスを活用し、フルヒット迂回受付＋重要セグメント限定ピン留め＋層別CPU読出し検証による部分KV投機先読み実行（Runahead）を行うORASをvLLM+LMCacheへ実装し、平均タスク完了時間を最大2.73倍短縮した。",
+      "char_count": 147,
+      "japanese_ratio": 0.9615384615384616,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/14-agentic-inference-serving-runtime/2026-2612.32668-symbiosys-co-adapting-agentic-workflows-and-llm-serving-capacity.md",
+      "status": "PASS",
+      "summary": "エージェントワークフロー構造・努力度・モデル割当とサービング計算容量・混雑状況を協調適応させる SymbioSys により、8×B200 環境で品質 66%・平均 JCT 34 秒（最速比 2.5× 高速）および商用 API コスト 2.1× 削減を達成した。",
+      "char_count": 130,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/14-agentic-inference-serving-runtime/2026-2612.34363-co-optimizing-compute-and-network-for-fast-kv-cache-migration-across-llm.md",
+      "status": "PASS",
+      "summary": "マルチLLMエージェント間の異種モデルKVキャッシュ移行において、送信側KV射影（SP）を含む4経路と3資源DAG（送信GPU・ネットワーク・受信GPU）を品質ゲート付分枝限定（CROSS）で協調スケジューリングするHandoffにより、100 Gbps時TTFT最大86.7%削減（DroidSpeak比最大80.7%削減）とスコア低下2.1%以内（IEEE INFOCOM 2027採択）を達成した。",
+      "char_count": 202,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/14-agentic-inference-serving-runtime/2026-2612.35191-treechunk-memory-efficient-prefix-tree-training-via-chunked-backpropagat.md",
+      "status": "PASS",
+      "summary": "分岐接頭辞木を動的計画法で可変長 DFS スパンへ分割し逆順チャンク逆伝播で共有祖先 KV を再利用・枝活性化を即解放する TreeChunk により、Qwen3（0.6B〜8B）エージェント強化学習で密配置比 7.76×〜9.19×・SplitTree 比最大 1.24× の学習高速化を達成した。",
+      "char_count": 150,
+      "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
     },
@@ -60781,6 +60999,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/99-other-inference-systems/2026-2612.33574-mxgemmini-hardware-software-co-design-of-fused-multi-format-microscaling.md",
+      "status": "PASS",
+      "summary": "25 種の MXFP4/6/8 ペアを 4 基の 2b×2b 演算単位共有で処理する融合 PE（面積最大 6.4× 減）と命令タグ型無停止形式切替・LUT 射影・可変スケール再量子化を備えた加速器生成器 MxGemmini により、混合精度 LLM で理想比 95〜97% 速度と最大 19% の精度改善を達成した。",
+      "char_count": 158,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/99-other-inference-systems/2026-2b611e85a822-layer-wise-heterogeneity-guided-heterogeneous-pruning-an-llm-compression.md",
       "status": "PASS",
       "summary": "層ごとのフィッシャー重要度で感度を測り、層・チャネル・重みという三つの枝刈り粒度とスパース率を層ごとに割り当て、サロゲート関数で探索を高速化することで、精度と推論速度の調整可能な両立を狙う異種混合の枝刈り方式。",
@@ -61377,8 +61604,8 @@
   ],
   "coverage": {
     "mode": "changed_plus_rotation_merged",
-    "audited_today": 980,
-    "carried_forward": 5817,
-    "total": 6797
+    "audited_today": 958,
+    "carried_forward": 5864,
+    "total": 6822
   }
 }
