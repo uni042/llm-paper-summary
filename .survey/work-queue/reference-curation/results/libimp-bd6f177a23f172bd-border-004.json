@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-bd6f177a23f172bd-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2605.28456",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2605.28456",
+    "identity_tokens": [
+      "arXiv:2605.28456",
+      "id:arXiv:2605.28456",
+      "url:https://arxiv.org/abs/2605.28456"
+    ],
+    "reason": "DLLM-VSR: 拡散LLMを視覚音声認識の柔軟順序復号に適用する研究。領域特化タスク適用が主軸だが拡散復号の応用検証を含むため保留。",
+    "first_checked_at": "2026-12-23T18:03:00+00:00",
+    "last_checked_at": "2026-12-23T18:03:00+00:00",
+    "linked_from": [
+      "papers/inference/22-diffusion-decoding-efficiency/2026-2602.07546-improving-variable-length-generation-in-diffusion-language-models-via-le.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Diffusion Large Language Models for Visual Speech Recognition"
+  },
+  "processed_at": "2026-12-23T18:03:00+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-bd6f177a23f1",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

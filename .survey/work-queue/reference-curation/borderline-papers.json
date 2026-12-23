@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-23T17:39:56+00:00",
-  "record_count": 16588,
+  "updated_at": "2026-12-23T18:03:02+00:00",
+  "record_count": 16595,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -262026,6 +262026,128 @@
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "PipeKV: Low-Latency Inference for Flow-Matching Robot Policies via Progressive KV Refresh"
+    },
+    "arXiv:2604.18307": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.18307",
+      "identity_tokens": [
+        "arXiv:2604.18307",
+        "id:arXiv:2604.18307",
+        "url:https://arxiv.org/abs/2604.18307"
+      ],
+      "reason": "推論モデルの活性状態プローブによる重要ステップ事前予測の研究。ステップ剪定や条件付き計算の基礎知見だが実行時最適化未実装のため保留。",
+      "first_checked_at": "2026-12-23T18:02:57+00:00",
+      "last_checked_at": "2026-12-23T18:02:57+00:00",
+      "linked_from": [
+        "papers/inference/04-conditional-computation/2025-2504.05419-reasoning-models-know-when-they-re-right-probing-hidden-states-for-self-.md",
+        "papers/inference/19-inference-evaluation-benchmarking/2026-2602.13517-think-deep-not-just-long-measuring-llm-reasoning-effort-via-deep-thinkin.md",
+        "papers/inference/99-other-inference-systems/2025-2504.05419-reasoning-models-know-when-they-re-right-probing-hidden-states-for-self-.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Reasoning Models Know What's Important, and Encode It in Their Activations"
+    },
+    "arXiv:2604.14001": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.14001",
+      "identity_tokens": [
+        "arXiv:2604.14001",
+        "id:arXiv:2604.14001",
+        "url:https://arxiv.org/abs/2604.14001"
+      ],
+      "reason": "MDLM/USDM拡散言語モデルをASR仮説リスコアリングへ適用する評価研究。並列双方向評価の応用事例として保留。",
+      "first_checked_at": "2026-12-23T18:02:58+00:00",
+      "last_checked_at": "2026-12-23T18:02:58+00:00",
+      "linked_from": [
+        "papers/inference/22-diffusion-decoding-efficiency/2026-2601.17902-dllm-asr-a-faster-diffusion-llm-based-framework-for-speech-recognition.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Diffusion Language Models for Speech Recognition"
+    },
+    "arXiv:2611.01472": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.01472",
+      "identity_tokens": [
+        "arXiv:2611.01472",
+        "id:arXiv:2611.01472",
+        "url:https://arxiv.org/abs/2611.01472"
+      ],
+      "reason": "因果不均衡最適輸送注意（Causal OT Attention）の位置事前分布と文脈長外挿性の解析。長文脈推論への接続はあるが理論解析中心のため保留。",
+      "first_checked_at": "2026-12-23T18:02:58+00:00",
+      "last_checked_at": "2026-12-23T18:02:58+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2026-2601.15380-you-need-better-attention-priors.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Causal Optimal-Transport Attention: Positional Priors and Length Extrapolation"
+    },
+    "arXiv:2606.17255": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.17255",
+      "identity_tokens": [
+        "arXiv:2606.17255",
+        "id:arXiv:2606.17255",
+        "url:https://arxiv.org/abs/2606.17255"
+      ],
+      "reason": "IWSLT 2026同時音声翻訳における適応ポリシーの品質・遅延トレードオフシステム報告。特定競技パイプライン中心のため保留。",
+      "first_checked_at": "2026-12-23T18:02:58+00:00",
+      "last_checked_at": "2026-12-23T18:02:58+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2402.04251-linear-time-minimum-bayes-risk-decoding-with-reference-aggregation.md",
+        "papers/inference/99-other-inference-systems/2024-2408.04167-mbrs-a-library-for-minimum-bayes-risk-decoding.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "MLLP-VRAIN UPV system for the IWSLT 2026 Simultaneous Speech Translation task"
+    },
+    "arXiv:2605.28456": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.28456",
+      "identity_tokens": [
+        "arXiv:2605.28456",
+        "id:arXiv:2605.28456",
+        "url:https://arxiv.org/abs/2605.28456"
+      ],
+      "reason": "DLLM-VSR: 拡散LLMを視覚音声認識の柔軟順序復号に適用する研究。領域特化タスク適用が主軸だが拡散復号の応用検証を含むため保留。",
+      "first_checked_at": "2026-12-23T18:03:00+00:00",
+      "last_checked_at": "2026-12-23T18:03:00+00:00",
+      "linked_from": [
+        "papers/inference/22-diffusion-decoding-efficiency/2026-2602.07546-improving-variable-length-generation-in-diffusion-language-models-via-le.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Diffusion Large Language Models for Visual Speech Recognition"
+    },
+    "arXiv:2603.26993": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.26993",
+      "identity_tokens": [
+        "arXiv:2603.26993",
+        "id:arXiv:2603.26993",
+        "url:https://arxiv.org/abs/2603.26993"
+      ],
+      "reason": "マルチエージェント計画における有限レポート通信と元情報再参照の理論的信頼性限界の解析。計算資源・参照制約を扱うがシステム実装ではなく保留。",
+      "first_checked_at": "2026-12-23T18:03:00+00:00",
+      "last_checked_at": "2026-12-23T18:03:00+00:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2026-2601.12307-rethinking-the-value-of-multi-agent-workflow-a-strong-single-agent-basel.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "On the Reliability Limits of LLM-Based Multi-Agent Planning"
+    },
+    "arXiv:2607.28674": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2607.28674",
+      "identity_tokens": [
+        "arXiv:2607.28674",
+        "id:arXiv:2607.28674",
+        "url:https://arxiv.org/abs/2607.28674"
+      ],
+      "reason": "SARE: CoT各ステップの隠れ状態幾何エネルギーを定量化し誤推論検出に用いる解析手法。適応推論・早期停止信号への応用余地はあるが解析中心のため保留。",
+      "first_checked_at": "2026-12-23T18:03:00+00:00",
+      "last_checked_at": "2026-12-23T18:03:00+00:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2026-2602.13517-think-deep-not-just-long-measuring-llm-reasoning-effort-via-deep-thinkin.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "How Hard Does It Think? Analyzing Step-Aware Reasoning Energy in LLM Chain-of-Thought Trajectories"
     }
   }
 }

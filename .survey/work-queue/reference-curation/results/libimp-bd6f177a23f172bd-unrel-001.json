@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-bd6f177a23f172bd-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2605.10921",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2605.10921",
+    "identity_tokens": [
+      "arXiv:2605.10921",
+      "id:arXiv:2605.10921",
+      "url:https://arxiv.org/abs/2605.10921"
+    ],
+    "reason": "ロボット長期記憶のマルチモーダル評価データセット・ベンチマークであり、LLM推論システムやメモリ最適化手法は提案しないため対象外。",
+    "first_checked_at": "2026-12-23T18:03:00+00:00",
+    "last_checked_at": "2026-12-23T18:03:00+00:00",
+    "linked_from": [
+      "papers/inference/07-kv-cache-optimization-compression/2026-2602.03983-efficient-long-horizon-vision-language-action-models-via-static-dynamic-.md"
+    ],
+    "title": "RoboMemArena: A Comprehensive and Challenging Robotic Memory Benchmark"
+  },
+  "processed_at": "2026-12-23T18:03:00+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-bd6f177a23f1",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

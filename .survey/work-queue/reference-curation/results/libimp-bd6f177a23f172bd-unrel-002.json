@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-bd6f177a23f172bd-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2604.06819",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2604.06819",
+    "identity_tokens": [
+      "arXiv:2604.06819",
+      "id:arXiv:2604.06819",
+      "url:https://arxiv.org/abs/2604.06819"
+    ],
+    "reason": "エッジ端末向けフェデレーテッド微調整（学習時アダプタ順次更新によるメモリ削減）であり、推論・サービング最適化ではないため対象外。",
+    "first_checked_at": "2026-12-23T18:03:00+00:00",
+    "last_checked_at": "2026-12-23T18:03:00+00:00",
+    "linked_from": [
+      "papers/inference/08-edge-on-device-llm-systems/2026-2602.14302-floe-federated-specialization-for-real-time-llm-slm-inference.md"
+    ],
+    "title": "Beyond End-to-End: Dynamic Chain Optimization for Private LLM Adaptation on the Edge"
+  },
+  "processed_at": "2026-12-23T18:03:00+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-bd6f177a23f1",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

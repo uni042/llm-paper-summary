@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-bd6f177a23f172bd-unrel-015",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2602.09703",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2602.09703",
+    "identity_tokens": [
+      "arXiv:2602.09703",
+      "id:arXiv:2602.09703",
+      "url:https://arxiv.org/abs/2602.09703"
+    ],
+    "reason": "アラビア語方言向けLoRA微調整・マージ・MBR復号の適用報告であり、推論システム効率化の対象外。",
+    "first_checked_at": "2026-12-23T18:03:00+00:00",
+    "last_checked_at": "2026-12-23T18:03:00+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2024-2408.04167-mbrs-a-library-for-minimum-bayes-risk-decoding.md"
+    ],
+    "title": "Maastricht University at AMIYA: Adapting LLMs for Dialectal Arabic using Fine-tuning and MBR Decoding"
+  },
+  "processed_at": "2026-12-23T18:03:00+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-bd6f177a23f1",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "unrelated",
   "purpose": "Durable exclusions for papers judged unrelated during structured-reference Discovery curation.",
-  "updated_at": "2026-12-23T17:39:56+00:00",
-  "record_count": 41314,
+  "updated_at": "2026-12-23T18:03:02+00:00",
+  "record_count": 41329,
   "records": {
     "arXiv:2303.08774": {
       "classification": "unrelated",
@@ -602266,6 +602266,250 @@
       "last_checked_at": "2026-12-23T17:39:51+00:00",
       "linked_from": [],
       "title": "Asterism: 3D Parallel Sparse Attention for Large-Scale Graph Transformers"
+    },
+    "arXiv:2602.08216": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.08216",
+      "identity_tokens": [
+        "arXiv:2602.08216",
+        "id:arXiv:2602.08216",
+        "url:https://arxiv.org/abs/2602.08216"
+      ],
+      "reason": "一般化統計エントロピーから導出した注意演算子の理論解析であり、LLM推論システム対象外。",
+      "first_checked_at": "2026-12-23T18:02:58+00:00",
+      "last_checked_at": "2026-12-23T18:02:58+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2026-2601.15380-you-need-better-attention-priors.md"
+      ],
+      "title": "Entropy-Generated Attention Beyond Softmax and Entmax: Kaniadakis and Reciprocal-Symmetric Abe Operators"
+    },
+    "arXiv:2604.04855": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.04855",
+      "identity_tokens": [
+        "arXiv:2604.04855",
+        "id:arXiv:2604.04855",
+        "url:https://arxiv.org/abs/2604.04855"
+      ],
+      "reason": "自己回帰後学習における生成器アクセス制約の理論解析であり、学習理論の対象外。",
+      "first_checked_at": "2026-12-23T18:02:58+00:00",
+      "last_checked_at": "2026-12-23T18:02:58+00:00",
+      "linked_from": [
+        "papers/inference/04-conditional-computation/2026-2602.01698-restoring-exploration-after-post-training-latent-exploration-decoding-fo.md"
+      ],
+      "title": "The Role of Generator Access in Autoregressive Post-Training"
+    },
+    "arXiv:2605.10921": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.10921",
+      "identity_tokens": [
+        "arXiv:2605.10921",
+        "id:arXiv:2605.10921",
+        "url:https://arxiv.org/abs/2605.10921"
+      ],
+      "reason": "ロボット長期記憶のマルチモーダル評価データセット・ベンチマークであり、LLM推論システムやメモリ最適化手法は提案しないため対象外。",
+      "first_checked_at": "2026-12-23T18:03:00+00:00",
+      "last_checked_at": "2026-12-23T18:03:00+00:00",
+      "linked_from": [
+        "papers/inference/07-kv-cache-optimization-compression/2026-2602.03983-efficient-long-horizon-vision-language-action-models-via-static-dynamic-.md"
+      ],
+      "title": "RoboMemArena: A Comprehensive and Challenging Robotic Memory Benchmark"
+    },
+    "arXiv:2604.06819": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.06819",
+      "identity_tokens": [
+        "arXiv:2604.06819",
+        "id:arXiv:2604.06819",
+        "url:https://arxiv.org/abs/2604.06819"
+      ],
+      "reason": "エッジ端末向けフェデレーテッド微調整（学習時アダプタ順次更新によるメモリ削減）であり、推論・サービング最適化ではないため対象外。",
+      "first_checked_at": "2026-12-23T18:03:00+00:00",
+      "last_checked_at": "2026-12-23T18:03:00+00:00",
+      "linked_from": [
+        "papers/inference/08-edge-on-device-llm-systems/2026-2602.14302-floe-federated-specialization-for-real-time-llm-slm-inference.md"
+      ],
+      "title": "Beyond End-to-End: Dynamic Chain Optimization for Private LLM Adaptation on the Edge"
+    },
+    "arXiv:2606.04436": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.04436",
+      "identity_tokens": [
+        "arXiv:2606.04436",
+        "id:arXiv:2606.04436",
+        "url:https://arxiv.org/abs/2606.04436"
+      ],
+      "reason": "VLAの3D空間推論能力を高める協調学習手法であり、推論高速化・メモリ圧縮・システム実行最適化ではないため対象外。",
+      "first_checked_at": "2026-12-23T18:03:00+00:00",
+      "last_checked_at": "2026-12-23T18:03:00+00:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2026-2601.19634-ac-2-vla-action-context-aware-adaptive-computation-in-vision-language-ac.md"
+      ],
+      "title": "3DThinkVLA: Endowing Vision-Language-Action Models with Latent 3D Priors via 3D-Thinking-Guided Co-training"
+    },
+    "arXiv:2605.29336": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.29336",
+      "identity_tokens": [
+        "arXiv:2605.29336",
+        "id:arXiv:2605.29336",
+        "url:https://arxiv.org/abs/2605.29336"
+      ],
+      "reason": "ConSUM: 要約の事実性向上を目的としたMBR復号リランキング手法であり、推論システム効率化の対象外。",
+      "first_checked_at": "2026-12-23T18:03:00+00:00",
+      "last_checked_at": "2026-12-23T18:03:00+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2408.04167-mbrs-a-library-for-minimum-bayes-risk-decoding.md"
+      ],
+      "title": "Enhancing Factuality through Consensus and Consistency in Summarization Using Minimum Bayes Risk Decoding"
+    },
+    "arXiv:2605.15764": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.15764",
+      "identity_tokens": [
+        "arXiv:2605.15764",
+        "id:arXiv:2605.15764",
+        "url:https://arxiv.org/abs/2605.15764"
+      ],
+      "reason": "非言語社会的推論のための大規模動画QAデータセットGRASPの構築であり、推論システム対象外。",
+      "first_checked_at": "2026-12-23T18:03:00+00:00",
+      "last_checked_at": "2026-12-23T18:03:00+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2025-2508.18265-internvl3-5-advancing-open-source-multimodal-models-in-versatility-reaso.md",
+        "papers/inference/19-inference-evaluation-benchmarking/2026-2602.13517-think-deep-not-just-long-measuring-llm-reasoning-effort-via-deep-thinkin.md"
+      ],
+      "title": "GRASP: Learning to Ground Social Reasoning in Multi-Person Non-Verbal Interactions"
+    },
+    "arXiv:2603.06095": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.06095",
+      "identity_tokens": [
+        "arXiv:2603.06095",
+        "id:arXiv:2603.06095",
+        "url:https://arxiv.org/abs/2603.06095"
+      ],
+      "reason": "監視映像等の静的シーン向けニューラル動画圧縮PICであり、LLM推論対象外。",
+      "first_checked_at": "2026-12-23T18:03:00+00:00",
+      "last_checked_at": "2026-12-23T18:03:00+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2601.11577-computation-bandwidth-memory-trade-offs-a-unified-paradigm-for-ai-infras.md"
+      ],
+      "title": "Enhancing Neural Video Compression of Static Scenes with Positive-Incentive Noise"
+    },
+    "arXiv:2608.05080": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2608.05080",
+      "identity_tokens": [
+        "arXiv:2608.05080",
+        "id:arXiv:2608.05080",
+        "url:https://arxiv.org/abs/2608.05080"
+      ],
+      "reason": "RAIL: 強化学習後学習時のロールアウト生成配分を学習する手法であり、学習工程の対象外。",
+      "first_checked_at": "2026-12-23T18:03:00+00:00",
+      "last_checked_at": "2026-12-23T18:03:00+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2026-2604.05149-evolverouter-co-evolving-routing-and-prompt-for-multi-agent-question-ans.md",
+        "papers/inference/99-other-inference-systems/2026-2601.15296-entropy-tree-tree-based-decoding-with-entropy-guided-exploration.md"
+      ],
+      "title": "Optimizing What Policies Learn From: Recoverability-aware Rollout Intervention Learning"
+    },
+    "arXiv:2607.17482": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2607.17482",
+      "identity_tokens": [
+        "arXiv:2607.17482",
+        "id:arXiv:2607.17482",
+        "url:https://arxiv.org/abs/2607.17482"
+      ],
+      "reason": "弱回線環境向け生成動画伝送GenTransであり、LLM推論対象外。",
+      "first_checked_at": "2026-12-23T18:03:00+00:00",
+      "last_checked_at": "2026-12-23T18:03:00+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2601.11577-computation-bandwidth-memory-trade-offs-a-unified-paradigm-for-ai-infras.md"
+      ],
+      "title": "Generative Transmission: Rethinking Computation, Bandwidth, and Memory in Communication"
+    },
+    "arXiv:2605.01694": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.01694",
+      "identity_tokens": [
+        "arXiv:2605.01694",
+        "id:arXiv:2605.01694",
+        "url:https://arxiv.org/abs/2605.01694"
+      ],
+      "reason": "世界モデルの潜在状態設計に関する機能分類と診断枠組みであり、LLM推論対象外。",
+      "first_checked_at": "2026-12-23T18:03:00+00:00",
+      "last_checked_at": "2026-12-23T18:03:00+00:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2026-2602.13517-think-deep-not-just-long-measuring-llm-reasoning-effort-via-deep-thinkin.md",
+        "papers/inference/99-other-inference-systems/2023-2312.00752-mamba-selective-state-space-linear-time-inference.md"
+      ],
+      "title": "Latent State Design for World Models under Sufficiency Constraints"
+    },
+    "arXiv:2605.20922": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.20922",
+      "identity_tokens": [
+        "arXiv:2605.20922",
+        "id:arXiv:2605.20922",
+        "url:https://arxiv.org/abs/2605.20922"
+      ],
+      "reason": "Winfree振動ダイナミクスに基づく視覚・論理推論向け汎用ニューラル構成であり、LLM推論システム対象外。",
+      "first_checked_at": "2026-12-23T18:03:00+00:00",
+      "last_checked_at": "2026-12-23T18:03:00+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2026-2602.11534-krause-synchronization-transformers.md"
+      ],
+      "title": "Winfree Oscillatory Neural Network"
+    },
+    "arXiv:2605.25524": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.25524",
+      "identity_tokens": [
+        "arXiv:2605.25524",
+        "id:arXiv:2605.25524",
+        "url:https://arxiv.org/abs/2605.25524"
+      ],
+      "reason": "VLM空間推論CoTの強化学習プロセス整形手法ProSRであり、学習時正則化が主目的のため対象外。",
+      "first_checked_at": "2026-12-23T18:03:00+00:00",
+      "last_checked_at": "2026-12-23T18:03:00+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2025-2508.18265-internvl3-5-advancing-open-source-multimodal-models-in-versatility-reaso.md",
+        "papers/inference/19-inference-evaluation-benchmarking/2026-2601.22617-entrocut-entropy-guided-adaptive-truncation-for-efficient-chain-of-thoug.md"
+      ],
+      "title": "ProSR: Process-Shaped Spatial Reasoning for Reliable Chain-of-Thought in VLMs"
+    },
+    "arXiv:2604.01702": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.01702",
+      "identity_tokens": [
+        "arXiv:2604.01702",
+        "id:arXiv:2604.01702",
+        "url:https://arxiv.org/abs/2604.01702"
+      ],
+      "reason": "長鎖CoT教師あり微調整データにおける推論分岐傾向の汎化差分析とデータ選別であり、学習手法のため対象外。",
+      "first_checked_at": "2026-12-23T18:03:00+00:00",
+      "last_checked_at": "2026-12-23T18:03:00+00:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2026-2602.13517-think-deep-not-just-long-measuring-llm-reasoning-effort-via-deep-thinkin.md"
+      ],
+      "title": "On the Role of Reasoning Patterns in the Generalization Discrepancy of Long Chain-of-Thought Supervised Fine-Tuning"
+    },
+    "arXiv:2602.09703": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.09703",
+      "identity_tokens": [
+        "arXiv:2602.09703",
+        "id:arXiv:2602.09703",
+        "url:https://arxiv.org/abs/2602.09703"
+      ],
+      "reason": "アラビア語方言向けLoRA微調整・マージ・MBR復号の適用報告であり、推論システム効率化の対象外。",
+      "first_checked_at": "2026-12-23T18:03:00+00:00",
+      "last_checked_at": "2026-12-23T18:03:00+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2408.04167-mbrs-a-library-for-minimum-bayes-risk-decoding.md"
+      ],
+      "title": "Maastricht University at AMIYA: Adapting LLMs for Dialectal Arabic using Fine-tuning and MBR Decoding"
     }
   }
 }

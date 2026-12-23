@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-bd6f177a23f172bd-unrel-014",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2604.01702",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2604.01702",
+    "identity_tokens": [
+      "arXiv:2604.01702",
+      "id:arXiv:2604.01702",
+      "url:https://arxiv.org/abs/2604.01702"
+    ],
+    "reason": "長鎖CoT教師あり微調整データにおける推論分岐傾向の汎化差分析とデータ選別であり、学習手法のため対象外。",
+    "first_checked_at": "2026-12-23T18:03:00+00:00",
+    "last_checked_at": "2026-12-23T18:03:00+00:00",
+    "linked_from": [
+      "papers/inference/19-inference-evaluation-benchmarking/2026-2602.13517-think-deep-not-just-long-measuring-llm-reasoning-effort-via-deep-thinkin.md"
+    ],
+    "title": "On the Role of Reasoning Patterns in the Generalization Discrepancy of Long Chain-of-Thought Supervised Fine-Tuning"
+  },
+  "processed_at": "2026-12-23T18:03:00+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-bd6f177a23f1",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
