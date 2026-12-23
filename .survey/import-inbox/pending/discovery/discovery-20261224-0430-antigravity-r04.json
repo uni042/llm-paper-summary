@@ -1,0 +1,430 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "antigravity-local",
+  "run_key": "antigravity-20261224-0430-r04",
+  "reference_main_sha": "27010683094ce937e93e63cdffd6ab9b38b6a5d2",
+  "record_count": 23,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2206.06662",
+      "identity_tokens": [
+        "id:arXiv:2206.06662",
+        "url:https://arxiv.org/abs/2206.06662"
+      ],
+      "title": "Learning Best Combination for Efficient N: M Sparsity",
+      "reason": "GPUハードウェア向けN:Mスパース性の効率的学習・推論組み合わせ探索手法でありLLM効率化に直結する",
+      "source_url": "https://arxiv.org/abs/2206.06662",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-24T03:19:02+09:00",
+      "last_checked_at": "2026-12-24T03:19:02+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2021-2102.08124-accelerated-sparse-neural-training-a-provable-and-efficient-method-to-fi.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2401.09356",
+      "identity_tokens": [
+        "id:arXiv:2401.09356",
+        "url:https://arxiv.org/abs/2401.09356"
+      ],
+      "title": "Swing: Short-cutting Rings for Higher Bandwidth Allreduce",
+      "reason": "分散学習向けAllreduce集団通信のスイングトポロジによる広帯域化手法であり分散LLM基盤に直結する",
+      "source_url": "https://arxiv.org/abs/2401.09356",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-24T03:19:02+09:00",
+      "last_checked_at": "2026-12-24T03:19:02+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-e4ac6d84ba9c-efficient-sparse-collective-communication-and-its-application-to-acceler.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2110.11346",
+      "identity_tokens": [
+        "id:arXiv:2110.11346",
+        "url:https://arxiv.org/abs/2110.11346"
+      ],
+      "title": "Data-Driven Offline Optimization For Architecting Hardware Accelerators",
+      "reason": "一般的アクセラレータ向けデータ駆動オフライン設計空間探索でLLMシステム特化ではない",
+      "source_url": "https://arxiv.org/abs/2110.11346",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-24T03:19:02+09:00",
+      "last_checked_at": "2026-12-24T03:19:02+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2017-1701.06538-outrageously-large-neural-networks-the-sparsely-gated-mixture-of-experts.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:1805.10387",
+      "identity_tokens": [
+        "id:arXiv:1805.10387",
+        "url:https://arxiv.org/abs/1805.10387"
+      ],
+      "title": "Mixed-Precision Training for NLP and Speech Recognition with OpenSeq2Seq",
+      "reason": "初期OpenSeq2Seq混合精度学習ツールキットであり現代LLM基盤からは世代が異なる",
+      "source_url": "https://arxiv.org/abs/1805.10387",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-24T03:19:02+09:00",
+      "last_checked_at": "2026-12-24T03:19:02+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2018-1802.05799-horovod-fast-and-easy-distributed-deep-learning-in-tensorflow.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2011.12719",
+      "identity_tokens": [
+        "id:arXiv:2011.12719",
+        "url:https://arxiv.org/abs/2011.12719"
+      ],
+      "title": "RLlib Flow: Distributed Reinforcement Learning is a Dataflow Problem",
+      "reason": "分散RL向けデータフロー実行基盤でありLLM推論・学習系統へは周辺的",
+      "source_url": "https://arxiv.org/abs/2011.12719",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-24T03:19:02+09:00",
+      "last_checked_at": "2026-12-24T03:19:02+09:00",
+      "linked_from": [
+        "papers/inference/15-inference-simulation-emulation/2017-1712.05889-ray-a-distributed-framework-for-emerging-ai-applications.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.01367",
+      "identity_tokens": [
+        "id:arXiv:2510.01367",
+        "url:https://arxiv.org/abs/2510.01367"
+      ],
+      "title": "Is It Thinking or Cheating? Detecting Implicit Reward Hacking by Measuring Reasoning Effort",
+      "reason": "推論モデルの報酬ハッキングを推論工数で検出する安全性評価研究であり性能最適化とは主軸が異なる",
+      "source_url": "https://arxiv.org/abs/2510.01367",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-24T03:19:02+09:00",
+      "last_checked_at": "2026-12-24T03:19:02+09:00",
+      "linked_from": [
+        "papers/inference/04-conditional-computation/2025-2504.05419-reasoning-models-know-when-they-re-right-probing-hidden-states-for-self-.md",
+        "papers/inference/19-inference-evaluation-benchmarking/2026-2602.13517-think-deep-not-just-long-measuring-llm-reasoning-effort-via-deep-thinkin.md",
+        "papers/inference/99-other-inference-systems/2025-2504.05419-reasoning-models-know-when-they-re-right-probing-hidden-states-for-self-.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2402.11197",
+      "identity_tokens": [
+        "id:arXiv:2402.11197",
+        "url:https://arxiv.org/abs/2402.11197"
+      ],
+      "title": "Centroid-Based Efficient Minimum Bayes Risk Decoding",
+      "reason": "重心ベース計算によりMinimum Bayes Riskデコードの2乗計算量を削減する高速推論手法",
+      "source_url": "https://arxiv.org/abs/2402.11197",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-24T03:19:02+09:00",
+      "last_checked_at": "2026-12-24T03:19:02+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2402.04251-linear-time-minimum-bayes-risk-decoding-with-reference-aggregation.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2509.10852",
+      "identity_tokens": [
+        "id:arXiv:2509.10852",
+        "url:https://arxiv.org/abs/2509.10852"
+      ],
+      "title": "Pre-Storage Reasoning for Episodic Memory: Shifting Inference Burden to Memory for Personalized Dialogue",
+      "reason": "長期対話LLMの推論負荷を記憶前処理へ前倒しするエピソード記憶・推論効率化手法",
+      "source_url": "https://arxiv.org/abs/2509.10852",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-24T03:19:02+09:00",
+      "last_checked_at": "2026-12-24T03:19:02+09:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2502.12110-a-mem-agentic-memory-for-llm-agents.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2510.01265",
+      "identity_tokens": [
+        "id:arXiv:2510.01265",
+        "url:https://arxiv.org/abs/2510.01265"
+      ],
+      "title": "RLP: Reinforcement as a Pretraining Objective",
+      "reason": "事前学習段階から強化学習的探索・推論を組み込むLLM新規学習目的設計",
+      "source_url": "https://arxiv.org/abs/2510.01265",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-24T03:19:02+09:00",
+      "last_checked_at": "2026-12-24T03:19:02+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1909.08053-megatron-lm-training-multi-billion-parameter-language-models-using-model.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2406.06594",
+      "identity_tokens": [
+        "id:arXiv:2406.06594",
+        "url:https://arxiv.org/abs/2406.06594"
+      ],
+      "title": "Stock movement prediction with multimodal stable fusion via gated cross-attention mechanism",
+      "reason": "株価予測向けマルチモーダル融合モデルであり対象領域外",
+      "source_url": "https://arxiv.org/abs/2406.06594",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-24T03:19:02+09:00",
+      "last_checked_at": "2026-12-24T03:19:02+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2202.10447-transformer-quality-in-linear-time.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2208.12392",
+      "identity_tokens": [
+        "id:arXiv:2208.12392",
+        "url:https://arxiv.org/abs/2208.12392"
+      ],
+      "title": "DiVa: An Accelerator for Differentially Private Machine Learning",
+      "reason": "差分プライバシー学習専用ハードウェアアクセラレータでありLLM推論・学習直結は限定的",
+      "source_url": "https://arxiv.org/abs/2208.12392",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-24T03:19:02+09:00",
+      "last_checked_at": "2026-12-24T03:19:02+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2017-1701.06538-outrageously-large-neural-networks-the-sparsely-gated-mixture-of-experts.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2401.02749",
+      "identity_tokens": [
+        "id:arXiv:2401.02749",
+        "url:https://arxiv.org/abs/2401.02749"
+      ],
+      "title": "Hyperparameter-Free Approach for Faster Minimum Bayes Risk Decoding",
+      "reason": "ハイパーパラメータ不要の枝刈りでMinimum Bayes Riskデコードを高速化する推論最適化手法",
+      "source_url": "https://arxiv.org/abs/2401.02749",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-24T03:19:02+09:00",
+      "last_checked_at": "2026-12-24T03:19:02+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2402.04251-linear-time-minimum-bayes-risk-decoding-with-reference-aggregation.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2502.18113",
+      "identity_tokens": [
+        "id:arXiv:2502.18113",
+        "url:https://arxiv.org/abs/2502.18113"
+      ],
+      "title": "Accelerating Graph Indexing for ANNS on Modern CPUs",
+      "reason": "現代CPU上のHNSWグラフ構築高速化でありRAG基盤寄りでLLM本体推論外",
+      "source_url": "https://arxiv.org/abs/2502.18113",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-24T03:19:02+09:00",
+      "last_checked_at": "2026-12-24T03:19:02+09:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2406.12385-fast-graph-vector-search-via-hardware-acceleration-and-delayed-synchroni.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2509.18428",
+      "identity_tokens": [
+        "id:arXiv:2509.18428",
+        "url:https://arxiv.org/abs/2509.18428"
+      ],
+      "title": "Latent Action Pretraining Through World Modeling",
+      "reason": "ロボットVLA向け世界モデル経由の潜在行動事前学習でありLLMシステム対象外",
+      "source_url": "https://arxiv.org/abs/2509.18428",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-24T03:19:02+09:00",
+      "last_checked_at": "2026-12-24T03:19:02+09:00",
+      "linked_from": [
+        "papers/inference/21-static-structured-pruning/2025-2506.01844-smolvla-a-vision-language-action-model-for-affordable-and-efficient-robo.md",
+        "papers/inference/99-other-inference-systems/2025-2506.01844-smolvla-a-vision-language-action-model-for-affordable-and-efficient-robo.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2112.05277",
+      "identity_tokens": [
+        "id:arXiv:2112.05277",
+        "url:https://arxiv.org/abs/2112.05277"
+      ],
+      "title": "Skeletal Graph Self-Attention: Embedding a Skeleton Inductive Bias into Sign Language Production",
+      "reason": "手話生成向け骨格グラフ自己注意でありドメイン外",
+      "source_url": "https://arxiv.org/abs/2112.05277",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-24T03:19:02+09:00",
+      "last_checked_at": "2026-12-24T03:19:02+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1904.10509-generating-long-sequences-with-sparse-transformers.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2103.06231",
+      "identity_tokens": [
+        "id:arXiv:2103.06231",
+        "url:https://arxiv.org/abs/2103.06231"
+      ],
+      "title": "Quantization-Guided Training for Compact TinyML Models",
+      "reason": "TinyML向け8bit未満量子化誘導学習であり主にCNN圧縮対象",
+      "source_url": "https://arxiv.org/abs/2103.06231",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-24T03:19:02+09:00",
+      "last_checked_at": "2026-12-24T03:19:02+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2004.07320-training-with-quantization-noise-for-extreme-model-compression.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2401.06270",
+      "identity_tokens": [
+        "id:arXiv:2401.06270",
+        "url:https://arxiv.org/abs/2401.06270"
+      ],
+      "title": "SCARIF: Towards Carbon Modeling of Cloud Servers with Accelerators",
+      "reason": "アクセラレータ搭載クラウドサーバの組込炭素モデリングで環境評価寄り",
+      "source_url": "https://arxiv.org/abs/2401.06270",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-24T03:19:02+09:00",
+      "last_checked_at": "2026-12-24T03:19:02+09:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.14393-llmcarbon-modeling-the-end-to-end-carbon-footprint-of-large-language-mod.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2106.04516",
+      "identity_tokens": [
+        "id:arXiv:2106.04516",
+        "url:https://arxiv.org/abs/2106.04516"
+      ],
+      "title": "Launchpad: A Programming Model for Distributed Machine Learning Research",
+      "reason": "汎用分散機械学習向けプログラミングモデルでありLLMシステム直結ではない",
+      "source_url": "https://arxiv.org/abs/2106.04516",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-24T03:19:02+09:00",
+      "last_checked_at": "2026-12-24T03:19:02+09:00",
+      "linked_from": [
+        "papers/inference/15-inference-simulation-emulation/2017-1712.05889-ray-a-distributed-framework-for-emerging-ai-applications.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2409.12550",
+      "identity_tokens": [
+        "id:arXiv:2409.12550",
+        "url:https://arxiv.org/abs/2409.12550"
+      ],
+      "title": "Robust State Estimation from Partial Out-Core Measurements with Shallow Recurrent Decoder for Nuclear Reactors",
+      "reason": "原子炉状態推定向けデコーダであり対象領域外",
+      "source_url": "https://arxiv.org/abs/2409.12550",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-24T03:19:02+09:00",
+      "last_checked_at": "2026-12-24T03:19:02+09:00",
+      "linked_from": [
+        "papers/inference/09-kernel-runtime-compilation/2024-d5ec11366816-pytorch-2-faster-machine-learning-through-dynamic-python-bytecode-transf.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2401.02317",
+      "identity_tokens": [
+        "id:arXiv:2401.02317",
+        "url:https://arxiv.org/abs/2401.02317"
+      ],
+      "title": "BA-SAM: Scalable Bias-Mode Attention Mask for Segment Anything Model",
+      "reason": "画像セグメンテーションSAM向けアテンションマスクでありビジョン特化",
+      "source_url": "https://arxiv.org/abs/2401.02317",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-24T03:19:02+09:00",
+      "last_checked_at": "2026-12-24T03:19:02+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1904.10509-generating-long-sequences-with-sparse-transformers.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2404.08233",
+      "identity_tokens": [
+        "id:arXiv:2404.08233",
+        "url:https://arxiv.org/abs/2404.08233"
+      ],
+      "title": "Generalized Population-Based Training for Hyperparameter Optimization in Reinforcement Learning",
+      "reason": "一般強化学習のハイパーパラメータ最適化手法であり対象外",
+      "source_url": "https://arxiv.org/abs/2404.08233",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-24T03:19:02+09:00",
+      "last_checked_at": "2026-12-24T03:19:02+09:00",
+      "linked_from": [
+        "papers/inference/15-inference-simulation-emulation/2017-1712.05889-ray-a-distributed-framework-for-emerging-ai-applications.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2407.21488",
+      "identity_tokens": [
+        "id:arXiv:2407.21488",
+        "url:https://arxiv.org/abs/2407.21488"
+      ],
+      "title": "Breaking the Hourglass Phenomenon of Residual Quantization: Enhancing the Upper Bound of Generative Retrieval",
+      "reason": "生成的推薦検索向け残差量子化ID設計であり推論基盤との関連は周辺的",
+      "source_url": "https://arxiv.org/abs/2407.21488",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-24T03:19:02+09:00",
+      "last_checked_at": "2026-12-24T03:19:02+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2403.06988-guiding-llms-the-right-way-fast-non-invasive-constrained-generation.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2505.16162",
+      "identity_tokens": [
+        "id:arXiv:2505.16162",
+        "url:https://arxiv.org/abs/2505.16162"
+      ],
+      "title": "KNN-SSD: Enabling Dynamic Self-Speculative Decoding via Nearest Neighbor Layer Set Optimization",
+      "reason": "近傍層集合選択による動的自己投機的デコーディング高速化手法でありLLM推論高速化に直結する",
+      "source_url": "https://arxiv.org/abs/2505.16162",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-24T03:19:02+09:00",
+      "last_checked_at": "2026-12-24T03:19:02+09:00",
+      "linked_from": [
+        "papers/inference/04-conditional-computation/2024-layerskip-enabling-early-exit-inference-and-self-speculative-decoding.md",
+        "papers/inference/05-speculative-decoding-moe/2022-2203.16487-speculative-decoding-exploiting-speculative-execution-for-accelerating-s.md",
+        "papers/inference/05-speculative-decoding-moe/2022-2211.17192-speculative-decoding.md",
+        "papers/inference/05-speculative-decoding-moe/2023-2302.01318-speculative-sampling.md"
+      ],
+      "origin": "worklist_discovery_review"
+    }
+  ]
+}
