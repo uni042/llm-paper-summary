@@ -2,9 +2,9 @@
   "schema_version": 2,
   "artifact_type": "discovery_run",
   "worker_id": "antigravity-local",
-  "run_key": "antigravity-20261224-0245-r01::chunk-0001-of-0002",
+  "run_key": "antigravity-20261224-0245-r01::provider-gap",
   "reference_main_sha": "fcddcb99a003987565e4f747cd510f053ea2da36",
-  "record_count": 20,
+  "record_count": 19,
   "records": [
     {
       "classification": "accept",
@@ -309,26 +309,32 @@
       "last_checked_at": "2026-12-24T02:38:06+09:00",
       "linked_from": [],
       "origin": "discovery_latest_search"
-    },
-    {
-      "classification": "borderline",
-      "canonical_id": "arXiv:2612.37657",
-      "identity_tokens": [
-        "id:arXiv:2612.37657",
-        "url:https://arxiv.org/abs/2612.37657"
-      ],
-      "title": "PipeKV: Low-Latency Inference for Flow-Matching Robot Policies via Progressive KV Refresh",
-      "reason": "PipeKV: ロボティクスFlow-Matching VLA/WAM方策向けに過去・現在観測の層別KVキャッシュを段階更新しエンコードと行動生成を重ねる手法だが、ロボット制御特化のため境界扱い。",
-      "source_url": "https://arxiv.org/abs/2612.37657",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-24T02:38:06+09:00",
-      "last_checked_at": "2026-12-24T02:38:06+09:00",
-      "linked_from": [],
-      "origin": "discovery_latest_search"
     }
   ],
   "parent_run_key": "antigravity-20261224-0245-r01",
   "chunk_index": 1,
   "chunk_count": 2,
-  "source_record_count": 31
+  "source_record_count": 31,
+  "provider_gap_from": ".survey/import-inbox/waiting/discovery/discovery-20261224-0245-antigravity-r01--chunk-0001-of-0002.json",
+  "provider_gap_ids": [
+    "arXiv:2612.35041",
+    "arXiv:2612.35756",
+    "arXiv:2612.35758",
+    "arXiv:2612.35846",
+    "arXiv:2612.35933",
+    "arXiv:2612.36074",
+    "arXiv:2612.36106",
+    "arXiv:2612.36251",
+    "arXiv:2612.36316",
+    "arXiv:2612.36450",
+    "arXiv:2612.36686",
+    "arXiv:2612.36911",
+    "arXiv:2612.36934",
+    "arXiv:2612.37091",
+    "arXiv:2612.37426",
+    "arXiv:2612.37482",
+    "arXiv:2612.37545",
+    "arXiv:2612.37607",
+    "arXiv:2612.37709"
+  ]
 }

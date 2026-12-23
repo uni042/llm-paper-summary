@@ -1,0 +1,39 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "antigravity-local",
+  "run_key": "antigravity-20261224-0430-r04::provider-gap",
+  "reference_main_sha": "27010683094ce937e93e63cdffd6ab9b38b6a5d2",
+  "record_count": 1,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2505.16162",
+      "identity_tokens": [
+        "id:arXiv:2505.16162",
+        "url:https://arxiv.org/abs/2505.16162"
+      ],
+      "title": "KNN-SSD: Enabling Dynamic Self-Speculative Decoding via Nearest Neighbor Layer Set Optimization",
+      "reason": "近傍層集合選択による動的自己投機的デコーディング高速化手法でありLLM推論高速化に直結する",
+      "source_url": "https://arxiv.org/abs/2505.16162",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-24T03:19:02+09:00",
+      "last_checked_at": "2026-12-24T03:19:02+09:00",
+      "linked_from": [
+        "papers/inference/04-conditional-computation/2024-layerskip-enabling-early-exit-inference-and-self-speculative-decoding.md",
+        "papers/inference/05-speculative-decoding-moe/2022-2203.16487-speculative-decoding-exploiting-speculative-execution-for-accelerating-s.md",
+        "papers/inference/05-speculative-decoding-moe/2022-2211.17192-speculative-decoding.md",
+        "papers/inference/05-speculative-decoding-moe/2023-2302.01318-speculative-sampling.md"
+      ],
+      "origin": "worklist_discovery_review"
+    }
+  ],
+  "parent_run_key": "antigravity-20261224-0430-r04",
+  "chunk_index": 2,
+  "chunk_count": 2,
+  "source_record_count": 23,
+  "provider_gap_from": ".survey/import-inbox/waiting/discovery/discovery-20261224-0430-antigravity-r04--chunk-0002-of-0002.json",
+  "provider_gap_ids": [
+    "arXiv:2505.16162"
+  ]
+}

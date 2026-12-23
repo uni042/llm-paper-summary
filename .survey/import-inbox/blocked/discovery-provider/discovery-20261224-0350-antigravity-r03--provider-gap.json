@@ -2,28 +2,10 @@
   "schema_version": 2,
   "artifact_type": "discovery_run",
   "worker_id": "antigravity-local",
-  "run_key": "antigravity-20261224-0350-r03",
+  "run_key": "antigravity-20261224-0350-r03::provider-gap",
   "reference_main_sha": "277ca184bb3dd66b25e4d63f668e38a1f135832d",
-  "record_count": 8,
+  "record_count": 5,
   "records": [
-    {
-      "classification": "unrelated",
-      "canonical_id": "arXiv:2611.13146",
-      "identity_tokens": [
-        "id:arXiv:2611.13146",
-        "url:https://arxiv.org/abs/2611.13146"
-      ],
-      "title": "Everything in its right place: attention is a radio head",
-      "reason": "蔵本同期モデルとの数理的対応によるAttention理論解析であり、推論システム・実行高速化手法ではないため対象外。",
-      "source_url": "https://arxiv.org/abs/2611.13146",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-24T03:10:54+09:00",
-      "last_checked_at": "2026-12-24T03:10:54+09:00",
-      "linked_from": [
-        "papers/inference/99-other-inference-systems/2026-2602.11534-krause-synchronization-transformers.md"
-      ],
-      "origin": "worklist_discovery_review"
-    },
     {
       "classification": "accept",
       "canonical_id": "arXiv:2612.18824",
@@ -39,44 +21,6 @@
       "last_checked_at": "2026-12-24T03:10:54+09:00",
       "linked_from": [
         "papers/inference/99-other-inference-systems/2026-2602.18292-decoding-as-optimisation-on-the-probability-simplex-from-top-k-to-top-p-.md"
-      ],
-      "origin": "worklist_discovery_review"
-    },
-    {
-      "classification": "borderline",
-      "canonical_id": "arXiv:2606.28732",
-      "identity_tokens": [
-        "id:arXiv:2606.28732",
-        "url:https://arxiv.org/abs/2606.28732"
-      ],
-      "title": "CTC-Seeded Token Edit Refinement for Non-Autoregressive Speech Recognition",
-      "reason": "CTC仮説を起点とする2ステップ並列Edit Flowデコーダによる非自己回帰音声認識。並列編集復号の事例だがASR領域特化のため保留。",
-      "source_url": "https://arxiv.org/abs/2606.28732",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-24T03:10:54+09:00",
-      "last_checked_at": "2026-12-24T03:10:54+09:00",
-      "linked_from": [
-        "papers/inference/22-diffusion-decoding-efficiency/2026-2601.17902-dllm-asr-a-faster-diffusion-llm-based-framework-for-speech-recognition.md",
-        "papers/inference/99-other-inference-systems/2019-0bc18ef37a7d-mask-predict-parallel-decoding-of-conditional-masked-language-models.md"
-      ],
-      "origin": "worklist_discovery_review"
-    },
-    {
-      "classification": "borderline",
-      "canonical_id": "arXiv:2607.00482",
-      "identity_tokens": [
-        "id:arXiv:2607.00482",
-        "url:https://arxiv.org/abs/2607.00482"
-      ],
-      "title": "Know When to Stop: Segment-Level Credit Assignment for Reducing Overthinking",
-      "reason": "DASH: 推論モデル過思考抑制のためのセグメント単位強化学習クレジット割当手法。出力長削減に寄与するが学習時最適化のため保留。",
-      "source_url": "https://arxiv.org/abs/2607.00482",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-24T03:10:54+09:00",
-      "last_checked_at": "2026-12-24T03:10:54+09:00",
-      "linked_from": [
-        "papers/inference/04-conditional-computation/2026-2602.03485-self-verification-dilemma-experience-driven-suppression-of-overused-chec.md",
-        "papers/inference/99-other-inference-systems/2024-2409.19256-hybridflow-a-flexible-and-efficient-rlhf-framework.md"
       ],
       "origin": "worklist_discovery_review"
     },
@@ -152,5 +96,14 @@
       ],
       "origin": "worklist_discovery_review"
     }
+  ],
+  "parent_run_key": "antigravity-20261224-0350-r03",
+  "provider_gap_from": ".survey/import-inbox/waiting/discovery/discovery-20261224-0350-antigravity-r03.json",
+  "provider_gap_ids": [
+    "arXiv:2610.15993",
+    "arXiv:2611.24234",
+    "arXiv:2611.33893",
+    "arXiv:2612.18824",
+    "arXiv:2612.23018"
   ]
 }
