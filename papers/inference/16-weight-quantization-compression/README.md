@@ -218,6 +218,10 @@
   実装：✓ ・ リポジトリ内被引用：1  
   低ビット PTQ で校正再構成損失の低下が評価時・校正時モデル精度を悪化させる逆転現象を解明し、推論フォーマット不変のまま入力分布変動下の最悪再構成損失を最小化する事後整数コード洗練法 DRQ により、密モデルと MoE（Qwen3-30B-A3B）で追加推論負荷ゼロの精度改善を達成した。
 
+- **2026-10 · [SACQ: Structure-Aware Codebook Quantization for Ultra-Low-Bit Vision-Language-Action Models](2026-2610.41408-sacq-structure-aware-codebook-quantization-for-ultra-low-bit-vision-lang.md)**  
+  実装：[✓](https://github.com/haesunglee116/SACQ) ・ リポジトリ内被引用：1  
+  射影の役割別の尺度で符号帳を合わせ最終行動の誤差で精度を配分し二段の仕上げを行う重みのみの符号帳量子化で、一点五ビットでも成功率の低下を零点二五ポイントに抑えメモリを四点八三倍削減し活性八ビット併用で一点五一倍高速化したと報告した。
+
 - **2026-10 · [RapidMoE: Exploiting Cross-Asymmetry via Adaptive Residual Offloading for Large-Scale MoE Inference](2026-2610.01265-rapidmoe-exploiting-cross-asymmetry-via-adaptive-residual-offloading-for.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   たとえばDeepSeek-R1は671Bパラメータのうち約37Bを活性化するが、FP16重みをGPU VRAMへ格納するには700GB超を要する。単一ノードのCPU–GPU混在機では、GPUに置けない専門家をPCIe経由で都度転送する方式は転送遅延が律速になり、専門家計算自体をCPUへ寄せる方式はCPU側へ仕事が集中してGPUを十分使えない。
@@ -230,6 +234,10 @@
   実装：✓ ・ リポジトリ内被引用：1  
   重みの格子を半オクターブの分数冪へ細かくし、活性値は一様整数のまま、ルート2倍を加算器1個で近似して誤差を較正で吸収することで、乗算器なしのシフト加算実行を保ったまま4ビットで一様整数に近い精度を得る量子化。
 
+- **2026-10 · [Extreme Compression of Per-Layer Embeddings via Cross-Layer Latent Vector Quantization](2026-2610.31309-extreme-compression-of-per-layer-embeddings-via-cross-layer-latent-vecto.md)**  
+  実装：[✓](https://github.com/VILA-Lab/optic) ・ リポジトリ内被引用：1  
+  Gemma 4の層別埋め込みを、トークン共有のコードと層別アフィンデコーダで表し、ゲートと出力射影の先で誤差を測るfittingにより約100倍圧縮で7タスク保持率97.8パーセントを達成し、圧縮したままの推論でGPUメモリを29.7パーセント減らす手法。
+
 - **2026-10 · [Advancing SVD-based LLM Compression via Layer-Wise Error Model Search](2026-2610.32878-advancing-svd-based-llm-compression-via-layer-wise-error-model-search.md)**  
   実装：[✓](https://lems-svd.github.io) ・ リポジトリ内被引用：1  
   層ごとの誤差を形・較正・伝播バイアスでモデル化して整数線形計画で最適なランク配分を解き、フィッシャー因子はトークン単位の統計で推定してランク崩壊を防ぐSVD圧縮で、同じ予算でも精度を大きく保てるようにした。
@@ -237,6 +245,10 @@
 - **2026-09 · [Vortex: Bridging Extreme Compression and Efficient LLM Inference](2026-2609.12208-vortex-bridging-extreme-compression-and-efficient-llm-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   超低ビットベクトル量子化と入力依存疎性を二種類の実行流へ合わせ、圧縮率を実際の推論高速化へ変換する加速器。
+
+- **2026-09 · [VLAQuantBench: Closed-Loop Evaluation of Post-Training Quantization for Vision-Language-Action Models](2026-2609.25376-vlaquantbench.md)**  
+  実装：[✓](https://github.com/jiuyixu25/VLAQuantBench) ・ リポジトリ内被引用：1  
+  VLAQuantBenchは、視覚・言語・行動モデル（Vision-Language-Action モデル、VLA）の学習後量子化（Post-学習 量子化、PTQ）を、重みの再構成誤差だけでなく、ロボットが環境を動かし続けた結果のタスク成功率で検証する評価基盤である。
 
 - **2026-09 · [ThinQuant: Scalable Rotation Learning for Weight and Activation Quantization of LLMs](2026-2609.36120-thinquant-scalable-rotation-learning-for-weight-and-activation-quantizat.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -536,10 +548,6 @@
   実装：[✓](https://github.com/Zincwolf/sage) ・ リポジトリ内被引用：0  
   球面ベクトル量子化のチャネル grouping と方向・半径のビット配分を活性統計で決め直し、2ビット級でも生成ベンチマークの実用精度を保つ重み量子化手法。
 
-- **2026-10 · [SACQ: Structure-Aware Codebook Quantization for Ultra-Low-Bit Vision-Language-Action Models](2026-2610.41408-sacq-structure-aware-codebook-quantization-for-ultra-low-bit-vision-lang.md)**  
-  実装：[✓](https://github.com/haesunglee116/SACQ) ・ リポジトリ内被引用：0  
-  射影の役割別の尺度で符号帳を合わせ最終行動の誤差で精度を配分し二段の仕上げを行う重みのみの符号帳量子化で、一点五ビットでも成功率の低下を零点二五ポイントに抑えメモリを四点八三倍削減し活性八ビット併用で一点五一倍高速化したと報告した。
-
 - **2026-10 · [RoleQ: Role-Aligned Scales for Converting Language Models to Ternary](2026-2610.21808-roleq-role-aligned-scales-for-converting-language-models-to-ternary.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   量子化スケールを残差ストリームへの読み取り・書き込みという機能的役割で割り当てる規則と、数GPU時間の三値変換パイプラインにより、学習後三値変換でパープレキシティとMMLUを従来手法から大きく改善し、感度の高いユニットへの疎な第2プレーンで知識の損失を追加ビットで回復した。
@@ -579,10 +587,6 @@
 - **2026-10 · [GateTrim: Adaptive-Rank Quantization for Large Language Models](2026-2611.00654-gatetrim-adaptive-rank-quantization-for-large-language-models.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   ゲート学習と共有閾値で低ランク枝の保持ランクを行列ごとに自動決定し、選択後に再構成するW4A8量子化の手順。閾値0.7では保持ランクが最大67.89%減ってもパープレキシティは最大5.17%改善したが、保存量の削減は1.50〜4.25%にとどまり、実行はQDQ模擬で高速化の実測はない。
-
-- **2026-10 · [Extreme Compression of Per-Layer Embeddings via Cross-Layer Latent Vector Quantization](2026-2610.31309-extreme-compression-of-per-layer-embeddings-via-cross-layer-latent-vecto.md)**  
-  実装：[✓](https://github.com/VILA-Lab/optic) ・ リポジトリ内被引用：0  
-  Gemma 4の層別埋め込みを、トークン共有のコードと層別アフィンデコーダで表し、ゲートと出力射影の先で誤差を測るfittingにより約100倍圧縮で7タスク保持率97.8パーセントを達成し、圧縮したままの推論でGPUメモリを29.7パーセント減らす手法。
 
 - **2026-10 · [E8-QAT: Efficient 2-Bit Quantization-Aware Training with Implicit Lattice Codebooks](2026-2610.27699-e8-qat-efficient-2-bit-quantization-aware-training-with-implicit-lattice.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -639,10 +643,6 @@
 - **2026-09 · [WaterKron and FlipFlop Hessian: Information-Theoretically Grounded Quantization with Kronecker-factored Hessians](2026-2609.14706-waterkron-and-flipflop-hessian-information-theoretically-grounded-quanti.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   両側GPTQの格子スケールを行列両側のウォーターフィリングで配分し、クロネッカー近似の歪み倍率を最小化するフリップフロップ反復でヘッセ近似を選ぶことで、2ビット量子化の品質を従来の近似選択より一貫して改善した。
-
-- **2026-09 · [VLAQuantBench: Closed-Loop Evaluation of Post-Training Quantization for Vision-Language-Action Models](2026-2609.25376-vlaquantbench.md)**  
-  実装：[✓](https://github.com/jiuyixu25/VLAQuantBench) ・ リポジトリ内被引用：0  
-  VLAQuantBenchは、視覚・言語・行動モデル（Vision-Language-Action モデル、VLA）の学習後量子化（Post-学習 量子化、PTQ）を、重みの再構成誤差だけでなく、ロボットが環境を動かし続けた結果のタスク成功率で検証する評価基盤である。
 
 - **2026-09 · [Tetra: Serving Leech-Lattice Quantized LLMs at 2.7 Bits per Parameter](2026-2609.35465-tetra-serving-leech-lattice-quantized-llms-at-2-7-bits-per-parameter.md)**  
   実装：[✓](https://github.com/pjmalandrino/llvq) ・ リポジトリ内被引用：0  
@@ -1493,7 +1493,7 @@
 ### 3年前（2024-01〜2024-12）
 
 - **2024-03 · [QuaRot: Outlier-Free 4-Bit Inference in Rotated LLMs](2024-2404.00456-quarot-outlier-free-4-bit-inference-in-rotated-llms.md)**  
-  実装：[✓](https://github.com/spcl/QuaRot) ・ リポジトリ内被引用：389  
+  実装：[✓](https://github.com/spcl/QuaRot) ・ リポジトリ内被引用：390  
   クアロットは、大規模言語モデルの重み、活性化、キー・バリューキャッシュをすべて4ビットへ落とす際に最大の障害となる活性化の外れ値を、例外チャネルとして高精度に残すのではなく、モデルの出力を変えない直交回転で多数の次元へ分散させる量子化手法である。
 
 - **2024-02 · [QuIP#: Even Better LLM Quantization with Hadamard Incoherence and Lattice Codebooks](2024-2402.04396-quip-even-better-llm-quantization-with-hadamard-incoherence-and-lattice-.md)**  
@@ -1501,7 +1501,7 @@
   QuIP#は、学習済みの大規模言語モデルを再学習せずに2〜4ビット/重みへ圧縮する事後学習量子化（Post-学習 量子化、PTQ）である。試作推論実装はRTX 4090上で70Bの2ビット重みを32.74トークン/秒で生成し、実効メモリ帯域利用率56.84%を記録した（表5）。
 
 - **2024-01 · [SliceGPT: Compress Large Language Models by Deleting Rows and Columns](2024-2401.15024-slicegpt-compress-large-language-models-by-deleting-rows-and-columns.md)**  
-  実装：[✓](https://github.com/microsoft/TransformerCompression) ・ リポジトリ内被引用：190  
+  実装：[✓](https://github.com/microsoft/TransformerCompression) ・ リポジトリ内被引用：191  
   SliceGPTは、学習済みTransformerの埋め込み次元を減らす学習後圧縮である。代表的なLLaMA-2 70Bの25%削減では、A100 40GBで1トークン生成時間が125ミリ秒から110ミリ秒へ、必要GPUが4台から3台へ減った。
 
 - **2024-05 · [QServe: W4A8KV4 Quantization and System Co-design for Efficient LLM Serving](2024-2405.04532-qserve.md)**  
@@ -1688,6 +1688,10 @@
   実装：[✓](https://github.com/YupengSu/LLM-Barber) ・ リポジトリ内被引用：1  
   枝刈り後のモデルで重みの重要度が変わることに着目し、ブロック単位の再構成誤差の勾配と重みの積でマスクを作り直して、重要になった重みを復活させ不要になった重みを落とす、再学習なしの一括マスク再構築。
 
+- **2024-07 · [SmartQuant: CXL-based AI Model Store in Support of Runtime Configurable Weight Quantization](2024-2407.15866-smartquant-cxl-based-ai-model-store-in-support-of-runtime-configurable-w.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  CXLメモリコントローラ側で重み量子化の形式変換を行うモデルストアSmartQuant。重みをビットプレーン単位に分解して配置し、必要なビットだけを読んで低精度の重みを構成することで、ロード遅延とDRAMアクセスエネルギーを精度低下に比例して下げられるようにした。論理メモリ空間の膨張により、CXL.memへ新規コマンドを足さずにホストが形式を指定できる。
+
 - **2024-07 · [Compensate Quantization Errors+: Quantized Models Are Inquisitive Learners](2024-2407.15508-compensate-quantization-errors-quantized-models-are-inquisitive-learners.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   Compensate Quantization Errors+（CQE+）は、学習済み大規模言語モデルの重みを2〜4ビットへ量子化する際、量子化の整数格子に適した重み分布へ調整する方法を提案する。
@@ -1748,10 +1752,6 @@
   実装：✓ ・ リポジトリ内被引用：0  
   この論文が対象とするのは、量子化後の重み・活性化値を掛け合わせる演算ではなく、その積を多数足し込む累積器（accumulator）のビット幅である。
 
-- **2024-07 · [SmartQuant: CXL-based AI Model Store in Support of Runtime Configurable Weight Quantization](2024-2407.15866-smartquant-cxl-based-ai-model-store-in-support-of-runtime-configurable-w.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  CXLメモリコントローラ側で重み量子化の形式変換を行うモデルストアSmartQuant。重みをビットプレーン単位に分解して配置し、必要なビットだけを読んで低精度の重みを構成することで、ロード遅延とDRAMアクセスエネルギーを精度低下に比例して下げられるようにした。論理メモリ空間の膨張により、CXL.memへ新規コマンドを足さずにホストが形式を指定できる。
-
 - **2024-06 · [TRAWL: Tensor Reduced and Approximated Weights for Large Language Models](2024-2406.17261-trawl-tensor-reduced-and-approximated-weights-for-large-language-models.md)**  
   実装：[✓](https://github.com/) ・ リポジトリ内被引用：0  
   複数の重み行列をテンソルとして積み重ね、CP分解／Tucker分解でまとめて低ランク近似する学習後圧縮TRAWL。単一行列の分解では捉えられない行列間の構造を使ってノイズを除去し、追加学習なしで正解率を最大で約16ポイント改善した。ただし効果は層ごとの分解と最終層側のFC行列に集中し、全層一括では逆効果になる。推論速度やメモリの実測はない。
@@ -1779,7 +1779,7 @@
 ### 4年前（2023-01〜2023-12）
 
 - **2023-01 · [SparseGPT: Massive Language Models Can Be Accurately Pruned in One-Shot](2023-2301.00774-sparsegpt-massive-language-models-can-be-accurately-pruned-in-one-shot.md)**  
-  実装：[✓](https://github.com/IST-DASLab/sparsegpt) ・ リポジトリ内被引用：446  
+  実装：[✓](https://github.com/IST-DASLab/sparsegpt) ・ リポジトリ内被引用：447  
   重みの絶対値が小さい順に削除する単純な枝刈りでは、巨大モデルであっても削除による層出力誤差が累積し、50%の疎化で性能が崩壊し得る。
 
 - **2023-06 · [AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration](2023-2306.00978-awq.md)**  
@@ -1787,7 +1787,7 @@
   活性の大きい入力チャネルに対応する重みを等価スケーリングで保護し、全重みを均一な低ビット形式のまま高精度化する重み専用量子化とTinyChat実装。
 
 - **2023-06 · [A Simple and Effective Pruning Approach for Large Language Models](2023-2306.11695-a-simple-and-effective-pruning-approach-for-large-language-models.md)**  
-  実装：[✓](https://github.com/locuslab/wanda) ・ リポジトリ内被引用：406  
+  実装：[✓](https://github.com/locuslab/wanda) ・ リポジトリ内被引用：407  
   Wanda（重みと活性による枝刈り、枝刈り by 重み and 活性値）は、大規模言語モデルの線形層を追加学習も残存重みの更新も行わず疎化する方法である。LLaMA-7Bを50%非構造疎化したとき、WikiTextの困惑度は単純大きさ枝刈り17.29、Wanda 7.26、SparseGPT 7.22であり、軽い処理でも品質を大幅に保てる。
 
 - **2023-08 · [OmniQuant: Omnidirectionally Calibrated Quantization for Large Language Models](2023-2308.13137-omniquant-omnidirectionally-calibrated-quantization-for-large-language-m.md)**  
@@ -1807,7 +1807,7 @@
   高感度な少数重みだけを十六ビット疎表現に逃がし、残りと量子化尺度を三〜四ビット化してほぼ無損失圧縮する混合重み表現。
 
 - **2023-05 · [LLM-QAT: Data-Free Quantization Aware Training for Large Language Models](2023-2305.17888-llm-qat-data-free-quantization-aware-training-for-large-language-models.md)**  
-  実装：[✓](https://github.com/facebookresearch/LLM-QAT) ・ リポジトリ内被引用：206  
+  実装：[✓](https://github.com/facebookresearch/LLM-QAT) ・ リポジトリ内被引用：207  
   LLM-QATは、学習後量子化（Post-学習 量子化: PTQ）では精度が大きく低下する低ビット領域に対し、量子化誤差を学習中に経験させる量子化対応学習（Quantization-Aware 学習: QAT）を大規模言語モデルへ適用する研究である。
 
 - **2023-10 · [Atom: Low-bit Quantization for Efficient and Accurate LLM Serving](2023-2310.19102-atom-low-bit-quantization-for-efficient-and-accurate-llm-serving.md)**  
@@ -1827,7 +1827,7 @@
   重みを一律1ビット化するのではなく、ヘッセ行列で選んだ少数の顕著重みを高精度で残し、それ以外だけを±1へ二値化する。LLaMA-7Bでは顕著重み30%を残す量子化対応学習版が7つのゼロショット常識推論で平均66.9を達成し、10%まで減らしても60.6を保つ。
 
 - **2023-06 · [OliVe: Accelerating Large Language Models via Hardware-friendly Outlier-Victim Pair Quantization](2023-olive-accelerating-large-language-models-via-hardware-friendly-outlier-victim-pair-quantization.md)**  
-  実装：[✓](https://github.com/clevercool/ANT-Quantization) ・ リポジトリ内被引用：60  
+  実装：[✓](https://github.com/clevercool/ANT-Quantization) ・ リポジトリ内被引用：61  
   外れ値を別の疎データ構造へ逃がすのではなく、隣接する低重要度の通常値を「犠牲値（victim）」として使い、外れ値を同じ固定幅ペアの中へ埋め込む。これにより外れ値対応量子化で問題になる座標リストと別演算経路をなくし、4ビットの整列アクセスをテンソルコアやシストリック配列へ直接載せる。
 
 - **2023-04 · [Outlier Suppression+: Accurate quantization of large language models by equivalent and optimal shifting and scaling](2023-2304.09145-outlier-suppression-accurate-quantization-of-large-language-models-by-eq.md)**  
@@ -1925,7 +1925,7 @@
   特徴次元の外れ値を16-bitへ分離し、残る99.9%以上をベクトル単位INT8で計算する。175B級モデルの品質とほぼ半減の重み容量を両立する一方、小さい行列では量子化費用が速度改善を打ち消す。
 
 - **2022-06 · [ZeroQuant: Efficient and Affordable Post-Training Quantization for Large-Scale Transformers](2022-2206.01861-zeroquant-efficient-and-affordable-post-training-quantization-for-large-.md)**  
-  実装：[✓](https://github.com/microsoft/DeepSpeed) ・ リポジトリ内被引用：234  
+  実装：[✓](https://github.com/microsoft/DeepSpeed) ・ リポジトリ内被引用：235  
   大規模言語モデルの量子化では、重みを16ビットから8ビットへ減らすだけでメモリ転送量は小さくなる。INT8では追加の学習や校正なしでBERT・GPT系の品質をほぼ保ち、NVIDIA A100上のBERT-baseで最大5.19倍、GPT-3 350Mで4.16倍の速度向上を示した。
 
 - **2022-12 · [The case for 4-bit precision: k-bit Inference Scaling Laws](2022-2212.09720-the-case-for-4-bit-precision-k-bit-inference-scaling-laws.md)**  
@@ -1951,7 +1951,7 @@
   Block Pruningは移動量に基づく枝刈り（movement 枝刈り）を重みブロック単位へ拡張し、フィードフォワード層の次元や注意ヘッドを構造的に除去できる形へ誘導する。
 
 - **2021-02 · [Accelerated Sparse Neural Training: A Provable and Efficient Method to Find N:M Transposable Masks](2021-2102.08124-accelerated-sparse-neural-training-a-provable-and-efficient-method-to-fi.md)**  
-  実装：[✓](https://github.com/papers-submission/structured_transposable_masks) ・ リポジトリ内被引用：21  
+  実装：[✓](https://github.com/papers-submission/structured_transposable_masks) ・ リポジトリ内被引用：22  
   本研究は、この非対称性を解消する転置可能細粒度疎マスク（transposable fine-grained sparsity mask）を提案する。論文が示す「2倍」は主として疎テンソルコアの適用可能な行列積の範囲の比較であり、全学習時間の2倍高速化を実測したものと読み替えない。
 
 ### 7年前（2020-01〜2020-12）

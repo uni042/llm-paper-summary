@@ -128,9 +128,17 @@
   実装：[✓](https://github.com/scale-snu/DyLLM) ・ リポジトリ内被引用：2  
   マスク拡散型の言語モデルは、応答系列をマスクから始め、複数トークンを並列に埋めながら反復的に復号する。salient位置ではFFNを再計算し、注意も正確に更新する。DyLLMは速度だけでなく品質を維持する運用点を探す方式である。
 
+- **2026-01 · [Rethinking the Value of Multi-Agent Workflow: A Strong Single Agent Baseline](2026-2601.12307-rethinking-the-value-of-multi-agent-workflow-a-strong-single-agent-basel.md)**  
+  実装：✓ ・ リポジトリ内被引用：2  
+  同質なマルチエージェントワークフローを単一エージェントの多ターン会話で実行し、共有KVキャッシュで重なる文脈の再入力を消すことで性能を保ったまま推論費用を下げ、さらに性能と費用を同時に狙う自動設計OneFlowでその利得を広げられることを示した研究。
+
 - **2026-01 · [ProfInfer: An eBPF-based Fine-Grained LLM Inference Profiler](2026-2601.20755-profinfer-an-ebpf-based-fine-grained-llm-inference-profiler.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
   拡張バークレーパケットフィルタの動的プローブで推論エンジンを書き換えずに四つの粒度で計測し、演算子・時系列・統計の三つの図へ変換する、速度低下4パーセント未満の細粒度プロファイラ。
+
+- **2026-01 · [L³: Large Lookup Layers](2026-2601.21461-l-large-lookup-layers.md)**  
+  実装：✓ ・ リポジトリ内被引用：2  
+  このため、CPUに退避した専門家をGPUへ移す場合は、選択後の転送が計算の待ち時間になりやすい。推論速度はL³の配置に依存し、2.6B稼働モデルで最初のL³を第5層後に置くと、原著表2のバッチ1速度は密モデル776に対して772トークン/秒/系列だった。
 
 - **2026-12 · [LoopSeer: Budgeted Forest Verification for Looped Mixture-of-Experts Language Models](2026-2612.10513-loopseer-budgeted-forest-verification-for-looped-mixture-of-experts-lang.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -147,6 +155,10 @@
 - **2026-11 · [MatMoE: Matryoshka Mixture-of-Experts with Dynamic Mixed-Precision Quantization for Efficient Inference](2026-2611.01704-matmoe-matryoshka-mixture-of-experts-with-dynamic-mixed-precision-quanti.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   MoE向け動的混合精度量子化。1モデルを複数精度で実行できるマトリョーシカPTQ、丸めビットの余分な読みを消す床関数＋補償量子化、ルーティングスコアによる実行時ビット幅配分を組み合わせ、PMQ比で精度4.0〜18.3%向上、Raspberry Pi 5でllama.cpp比1.3〜3.7倍を達成した。
+
+- **2026-10 · [VLA-HWBench: Where the Time Goes When VLA Models Run on Edge Hardware](2026-2610.34717-vla-hwbench-where-the-time-goes-when-vla-models-run-on-edge-hardware.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  開放モデル18種を2種の縁端計算機で7段階に分解して測り、遅延はモデル規模ではなく行動生成の反復回数で決まること、融合と4ビット化が最大の利得だが適用範囲が狭いこと、最適化後はソフトウェア律速が残ることを明らかにした。
 
 - **2026-10 · [SieveServe: Adaptive Visual Token Pruning for Reliable and Efficient Multimodal LLM Inference](2026-b23c92ad0cfd-sieveserve-adaptive-visual-token-pruning-for-reliable-and-efficient-mult.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -288,6 +300,10 @@
   実装：✓ ・ リポジトリ内被引用：1  
   vLLM、H2O、InfiniGenをH100実機で比較し、GPUメモリを最大約70%減らすH2O、初期事実を保ちやすいInfiniGen、速度に優れるvLLMの条件別の使い分けを明らかにする。
 
+- **2026-04 · [Agentic Aggregation for Parallel Scaling of Long-Horizon Agentic Tasks](2026-2604.11753-agentic-aggregation-for-parallel-scaling-of-long-horizon-agentic-tasks.md)**  
+  実装：[✓](https://github.com/princeton-pli/AggAgent) ・ リポジトリ内被引用：1  
+  並列生成した長いエージェント軌跡を、集約専用エージェントが解の取得・検索・区間読解のツールで必要な箇所だけ読み、単一文脈窓のコストで軌跡横断に統合する並列テスト時スケーリングの集約法で、最強の既存集約から平均最大5.3ポイント改善した。
+
 - **2026-03 · [Wattchmen: Watching the Wattchers -- High Fidelity, Flexible GPU Energy Modeling](2026-2603.26435-wattchmen-watching-the-wattchers-high-fidelity-flexible-gpu-energy-model.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   一方、従来の細粒度モデルは一部の命令だけを対象にするか、別のGPU・冷却条件への移植性が不足していた。これはLLM専用推論の速度を改善する方式ではなく、GPUを使う学習・推論・科学計算のエネルギーを分析し最適化箇所を見つける基盤である。
@@ -307,10 +323,6 @@
 - **2026-02 · [Adaptive Test-Time Compute Allocation for Block Diffusion Language Models in Complex Reasoning](2026-2602.09555-adaptive-test-time-compute-allocation-for-block-diffusion-language-model.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   ブロック拡散言語モデルのテスト時計算配分として、信頼度の平均で閾値を上下限つきで適応させるデコードと、探索は大きいブロック・推敲は小さいブロックで生成する2段階方式を提案し、高速化と精度向上を両立させた研究。
-
-- **2026-01 · [Rethinking the Value of Multi-Agent Workflow: A Strong Single Agent Baseline](2026-2601.12307-rethinking-the-value-of-multi-agent-workflow-a-strong-single-agent-basel.md)**  
-  実装：✓ ・ リポジトリ内被引用：1  
-  同質なマルチエージェントワークフローを単一エージェントの多ターン会話で実行し、共有KVキャッシュで重なる文脈の再入力を消すことで性能を保ったまま推論費用を下げ、さらに性能と費用を同時に狙う自動設計OneFlowでその利得を広げられることを示した研究。
 
 ### 直近12か月・未被引用（2026-01〜2026-12）
 
@@ -477,10 +489,6 @@
 - **2026-11 · [A Controlled Experimental Evaluation of Configuration and Cache Architecture in LLM Serving Engines](2026-2611.05991-a-controlled-experimental-evaluation-of-configuration-and-cache-architec.md)**  
   実装：[✓](https://github.com/FaizanAnwar01/llm-serving-config-eval) ・ リポジトリ内被引用：0  
   vLLMとSGLangの既定設定どうしの大きな性能差の大半はキャッシュではなく、長い入力処理を分割する既定の違いで説明できることを、片方だけを変える統制実験と待ち行列モデルで分解して示した評価研究。
-
-- **2026-10 · [VLA-HWBench: Where the Time Goes When VLA Models Run on Edge Hardware](2026-2610.34717-vla-hwbench-where-the-time-goes-when-vla-models-run-on-edge-hardware.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  開放モデル18種を2種の縁端計算機で7段階に分解して測り、遅延はモデル規模ではなく行動生成の反復回数で決まること、融合と4ビット化が最大の利得だが適用範囲が狭いこと、最適化後はソフトウェア律速が残ることを明らかにした。
 
 - **2026-10 · [VisionWeave: Weaving Elastic Visual Representations as a Native Capability of MLLMs](2026-2610.07987-visionweave-weaving-elastic-visual-representations-as-a-native-capabilit.md)**  
   実装：[✓](https://github.com/FFY0/VisionWeave) ・ リポジトリ内被引用：0  
@@ -1054,10 +1062,6 @@
   実装：[✓](https://github.com/ZhaiYanbo/CoR) ・ リポジトリ内被引用：0  
   眠った専門エキスパートを反事実影響で起こし、総活性数を変えずに層間予算を知識層へ移すことで、事実性平均を約2ポイント上げ静的増量を上回る学習なしのルーティング是正。
 
-- **2026-04 · [Agentic Aggregation for Parallel Scaling of Long-Horizon Agentic Tasks](2026-2604.11753-agentic-aggregation-for-parallel-scaling-of-long-horizon-agentic-tasks.md)**  
-  実装：[✓](https://github.com/princeton-pli/AggAgent) ・ リポジトリ内被引用：0  
-  並列生成した長いエージェント軌跡を、集約専用エージェントが解の取得・検索・区間読解のツールで必要な箇所だけ読み、単一文脈窓のコストで軌跡横断に統合する並列テスト時スケーリングの集約法で、最強の既存集約から平均最大5.3ポイント改善した。
-
 - **2026-03 · [When Perplexity Lies: Generation-Focused Distillation of Hybrid Sequence Models](2026-2603.26556-when-perplexity-lies-generation-focused-distillation-of-hybrid-sequence-.md)**  
   実装：[✓](https://github.com/juankost/gen-distill) ・ リポジトリ内被引用：0  
   Transformerから線形時間のHybrid-KDAモデルへの蒸留で、困惑度評価が生成品質の差を隠し設計選択の順位まで逆転させることを示し、生成ベース評価で選んだ蒸留レシピにより教師の86〜90%の知識系正解率を保ちつつKVキャッシュを最大75%削減した研究。
@@ -1125,10 +1129,6 @@
 - **2026-01 · [Pay for Hints, Not Answers: LLM Shepherding for Cost-Efficient Inference](2026-2601.22132-pay-for-hints-not-answers-llm-shepherding-for-cost-efficient-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   大規模モデルの応答全体ではなく先頭の接頭辞だけをヒントとして買い、小規模モデルに最終応答を書かせる費用配分で、目標精度を保ちながら推論費用を33から65パーセント削減した。
-
-- **2026-01 · [L³: Large Lookup Layers](2026-2601.21461-l-large-lookup-layers.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  このため、CPUに退避した専門家をGPUへ移す場合は、選択後の転送が計算の待ち時間になりやすい。推論速度はL³の配置に依存し、2.6B稼働モデルで最初のL³を第5層後に置くと、原著表2のバッチ1速度は密モデル776に対して772トークン/秒/系列だった。
 
 - **2026-01 · [Late Breaking Results: Quamba-SE: Soft-edge Quantizer for Activations in State Space Models](2026-2601.09451-late-breaking-results-quamba-se-soft-edge-quantizer-for-activations-in-s.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -1531,7 +1531,7 @@
   この観測を使い、優先度別の二段階電力制御を行うPOLCAを提案する。著者らは本番トレースから生成した合成負荷を用いた離散事象シミュレーションで、既存の電力予算のままサーバーを30%多く配置しても、設定した遅延SLOを満たし、通常条件で電力ブレーキを起こさない結果を示した。
 
 - **2024-01 · [Escape Sky-high Cost: Early-stopping Self-Consistency for Multi-step Reasoning](2024-2401.10480-escape-sky-high-cost-early-stopping-self-consistency-for-multi-step-reas.md)**  
-  実装：[✓](https://github.com/Yiwei98/ESC) ・ リポジトリ内被引用：35  
+  実装：[✓](https://github.com/Yiwei98/ESC) ・ リポジトリ内被引用：36  
   多段階推論では、単一の思考連鎖（Chain-of-Thought、CoT）だけで回答すると、途中の偶然の誤りがそのまま最終回答に伝わる。自己整合性（自己整合性、SC）は同一問題から複数の思考連鎖を独立に標本化し、最終回答を多数決してこの変動を抑える。しかしSCは難しい問題にも簡単な問題にも、事前に決めた最大標本数を一律に使う。
 
 - **2024-02 · [A Comprehensive Evaluation of Quantization Strategies for Large Language Models](2024-2402.16775-a-comprehensive-evaluation-of-quantization-strategies-for-large-language.md)**  

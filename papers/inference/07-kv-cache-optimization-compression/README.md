@@ -1009,6 +1009,10 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
   実装：✓ ・ リポジトリ内被引用：1  
   完全に再計算すると入力処理が何度も必要になる。一方、先行エージェントのキャッシュを無修正で使うと、注意機構が本来と異なる内部状態を参照して回答品質が大きく落ちる。著者のvLLM実装によるA100 80GBの同時要求試験では、共有文脈32Kトークン、毎秒8要求、キャッシュ再利用率約0.8で、初回トークン待ち時間（TTFT）の中央値が61.95秒であった。
 
+- **2026-09 · [Hardware Acceleration of Block-Diffusion LLM for Edge Devices](2026-2609.01084-hardware-acceleration-of-block-diffusion-llm-for-edge-devices.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  ブロック拡散LLMの精緻化が毎ステップ読み直すKVとFFN重みの交通を、精度タグつき広帯域LPDDRと精度階層つきKV・FFN方針の協調設計で減らし、モデル化評価でエネルギー最大3.96倍削減と遅延最大4.44倍高速化、品質低下1ポイント未満を示した研究。
+
 - **2026-09 · [Grouped Value Attention: Efficient KV Caching via On-Demand Key Reconstruction](2026-2609.13285-grouped-value-attention-efficient-kv-caching.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   値だけをKVキャッシュへ保存し、内容キーを値から再構成してクエリ側へ吸収することで、GQAに近い精度を保ちながら永続キャッシュを約45〜47%削減する注意機構。
@@ -2070,10 +2074,6 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 - **2026-09 · [HeadGuard: Selective Head Protection for Low-Bit VLM KV-Cache Quantization](2026-2609.35800-headguard-selective-head-protection-for-low-bit-vlm-kv-cache-quantizatio.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   キャッシュを一様に2～3ビットへ量子化すると容量は小さくなるが、視覚情報に強く依存するヘッドの表現まで丸められ、画像質問応答や選択問題の正答率が急落する場合がある。
-
-- **2026-09 · [Hardware Acceleration of Block-Diffusion LLM for Edge Devices](2026-2609.01084-hardware-acceleration-of-block-diffusion-llm-for-edge-devices.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  ブロック拡散LLMの精緻化が毎ステップ読み直すKVとFFN重みの交通を、精度タグつき広帯域LPDDRと精度階層つきKV・FFN方針の協調設計で減らし、モデル化評価でエネルギー最大3.96倍削減と遅延最大4.44倍高速化、品質低下1ポイント未満を示した研究。
 
 - **2026-09 · [GrowPage: On-Demand KV Budgeting for Efficient LLM Reasoning Serving](2026-2609.03494-growpage-on-demand-kv-budgeting-for-efficient-llm-reasoning-serving.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

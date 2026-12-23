@@ -310,6 +310,10 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
   実装：[✓](https://github.com/intcomp/SegPruner) ・ リポジトリ内被引用：1  
   顕著性で物体の証拠を確保し、3次元幾何の多様性で空間の広がりを補う二段の視覚トークン削減で、トークン予算91パーセント削減と遅延86パーセント削減を3次元質問応答の精度を保ちながら達成した。
 
+- **2026-03 · [CurveStream: Boosting Streaming Video Understanding in MLLMs via Curvature-Aware Hierarchical Visual Memory Management](2026-2603.19571-curvestream-boosting-streaming-video-understanding-in-mllms-via-curvatur.md)**  
+  実装：[✓](https://github.com/streamingvideos/CurveStream) ・ リポジトリ内被引用：1  
+  映像特徴軌跡の1次変化と2次幾何曲率から意味遷移強度を実時間測り、オンラインK-Sigma二重閾値で高解像・圧縮・破棄の3階層へ固定容量ルーティングすることでOOMを防ぎつつストリーミングMLLM精度を10%超向上するCurveStreamを提案した。
+
 - **2026-03 · [ASAP: Attention-Shift-Aware Pruning for Efficient LVLM Inference](2026-2603.14549-asap-attention-shift-aware-pruning-for-efficient-lvlm-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   ASAPはこの注意の位置偏り（注意機構 shift）を緩和するため、視覚トークン同士に限り、重要度の高い未来位置への注意を段階的に許可する。
@@ -321,6 +325,10 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
 - **2026-02 · [SwiftVLM: Efficient Vision-Language Model Inference via Cross-Layer Token Bypass](2026-2602.03134-swiftvlm-efficient-vision-language-model-inference-via-cross-layer-token.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   落選した視覚トークンを捨てずに迂回させ、次の枝刈り層で表現を補正して再評価する学習不要の枝刈りで、トークンを3分の1に減らしても位置特定の精度を無枝刈りの約87パーセントに保った。
+
+- **2026-02 · [Self-Verification Dilemma: Experience-Driven Suppression of Overused Checking in LLM Reasoning](2026-2602.03485-self-verification-dilemma-experience-driven-suppression-of-overused-chec.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  推論モデルの反省のうち40〜58%を占める自己検算の85〜95%が結論を変えない過剰確認である実態を解明し、過去の検算成否を蓄積した経験プールへのBM25検索と強い抑制プロンプト挿入により戦略転換を守りつつ冗長検算だけを抑える学習不要の推論時制御（EDS）を提案した。
 
 - **2026-02 · [PETS: A Principled Framework Towards Optimal Trajectory Allocation for Efficient Test-Time Self-Consistency](2026-2602.16745-pets-a-principled-framework-towards-optimal-trajectory-allocation-for-ef.md)**  
   実装：[✓](https://github.com/ZDCSlab/PETS) ・ リポジトリ内被引用：1  
@@ -832,10 +840,6 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
   実装：✓ ・ リポジトリ内被引用：0  
   VLA推論で深度マップを外部構造事前知識として利用し、意味・幾何境界を保護しつつ遠景ほど高率に、かつ複数フレームに分散して視覚トークンを漸進統合する訓練不要手法DepthCacheを提案し、3種VLAで成功率低下1%未満のまま最大1.28倍（実機1.33倍）の高速化を実現した。
 
-- **2026-03 · [CurveStream: Boosting Streaming Video Understanding in MLLMs via Curvature-Aware Hierarchical Visual Memory Management](2026-2603.19571-curvestream-boosting-streaming-video-understanding-in-mllms-via-curvatur.md)**  
-  実装：[✓](https://github.com/streamingvideos/CurveStream) ・ リポジトリ内被引用：0  
-  映像特徴軌跡の1次変化と2次幾何曲率から意味遷移強度を実時間測り、オンラインK-Sigma二重閾値で高解像・圧縮・破棄の3階層へ固定容量ルーティングすることでOOMを防ぎつつストリーミングMLLM精度を10%超向上するCurveStreamを提案した。
-
 - **2026-03 · [BEAVER: A Training-Free Hierarchical Prompt Compression Method via Structure-Aware Page Selection](2026-2603.19635-beaver-a-training-free-hierarchical-prompt-compression-method-via-struct.md)**  
   実装：[✓](https://cslikai.cn/BEAVER/) ・ リポジトリ内被引用：0  
   長文脈プロンプトを自然境界つきの2次元ページテンソルへ構造化し、文脈内ITF付き二経路プーリングと意味・語彙・構造事前分布を組み合わせた学習不要の選択によって、128k文脈を1.20秒（LongLLMLingua比26.4倍高速）で圧縮しつつRULER平均83.7を記録するBEAVER。
@@ -847,10 +851,6 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
 - **2026-02 · [TiFRe: Text-guided Video Frame Reduction for Efficient Video Multi-modal Large Language Models](2026-2602.08861-tifre-text-guided-video-frame-reduction-for-efficient-video-multi-modal-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   質問から対象物を抽出してCLIP類似度で関連フレームだけを選び、残りのフレーム情報を類似度重み付き平均でキーフレームへ融合することで、動画入力フレームを84.4%減らしながら精度を上げる前処理フレームワークを提案した研究。
-
-- **2026-02 · [Self-Verification Dilemma: Experience-Driven Suppression of Overused Checking in LLM Reasoning](2026-2602.03485-self-verification-dilemma-experience-driven-suppression-of-overused-chec.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  推論モデルの反省のうち40〜58%を占める自己検算の85〜95%が結論を変えない過剰確認である実態を解明し、過去の検算成否を蓄積した経験プールへのBM25検索と強い抑制プロンプト挿入により戦略転換を守りつつ冗長検算だけを抑える学習不要の推論時制御（EDS）を提案した。
 
 - **2026-02 · [Restoring Exploration after Post-Training: Latent Exploration Decoding for Large Reasoning Models](2026-2602.01698-restoring-exploration-after-post-training-latent-exploration-decoding-fo.md)**  
   実装：[✓](https://github.com/AlbertTan404/LED) ・ リポジトリ内被引用：0  
@@ -1181,7 +1181,7 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
 ### 3年前（2024-01〜2024-12）
 
 - **2024-03 · [An Image is Worth 1/2 Tokens After Layer 2: Plug-and-Play Inference Acceleration for Large Vision-Language Models](2024-2403.06764-an-image-is-worth-1-2-tokens-after-layer-2-plug-and-play-inference-accel.md)**  
-  実装：[✓](https://github.com/pkunlp-icler/FastV) ・ リポジトリ内被引用：355  
+  実装：[✓](https://github.com/pkunlp-icler/FastV) ・ リポジトリ内被引用：356  
   LLaVA-1.5では一枚の336×336画像が576トークンになり、高解像度化や動画の複数フレーム処理では数千トークンへ増える。初期層では画像情報が広く注意される一方、深い層では少数のシステム指示や文章トークンへ注意が集中し、画像トークン一個当たりの注意効率が非常に低くなる。代表設定は二層後に視覚トークンの50%を削除する方式である。
 
 - **2024-10 · [SparseVLM: Visual Token Sparsification for Efficient Vision-Language Model Inference](2024-2410.04417-sparsevlm-visual-token-sparsification-for-efficient-vision-language-mode.md)**  
@@ -1189,7 +1189,7 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
   SparseVLMは、視覚言語モデル（VLM）の入力画像から生じる大量の視覚トークンを、現在の質問に必要な情報をできるだけ残しながら削減する追加学習不要の方式である。
 
 - **2024-08 · [LayerSkip: Enabling Early Exit Inference and Self-Speculative Decoding](2024-layerskip-enabling-early-exit-inference-and-self-speculative-decoding.md)**  
-  実装：[✓](https://github.com/facebookresearch/LayerSkip) ・ リポジトリ内被引用：218  
+  実装：[✓](https://github.com/facebookresearch/LayerSkip) ・ リポジトリ内被引用：219  
   LayerSkipは、大規模言語モデルの全ての層を毎トークン実行する代わりに、浅い層から次トークンを予測できるよう学習し、その予測を同じモデルの残りの層で検証する方式である。下書きモデルの生成結果を大きなモデルで一括検証することで生成時間を短縮できるが、二つのモデルの重みや鍵・値キャッシュを管理する必要がある。
 
 - **2024-03 · [LLaVA-PruMerge: Adaptive Token Reduction for Efficient Large Multimodal Models](2024-2403.15388-llava-prumerge-adaptive-token-reduction-for-efficient-large-multimodal-m.md)**  
@@ -1273,7 +1273,7 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
   高関連クラスタだけを再分割して細部を調べるため、動画全体を均一に密な説明文へ変換する方式より、不要なフレーム説明や冗長な言語入力を減らせる。原著の主な根拠は、EgoSchema検証部分集合で66.2%の正答率、LLoVi-bestの61.2%に対して20.1秒対24.8秒という比較である。
 
 - **2024-04 · [Accelerating Inference in Large Language Models with a Unified Layer Skipping Strategy](2024-2404.06954-accelerating-inference-in-large-language-models-with-a-unified-layer-ski.md)**  
-  実装：[✓](https://github.com/Adaxry/Unified_Layer_Skipping) ・ リポジトリ内被引用：9  
+  実装：[✓](https://github.com/Adaxry/Unified_Layer_Skipping) ・ リポジトリ内被引用：10  
   大規模言語モデル（LLM）の自動回帰生成では、次トークンを作るたびに多数のTransformer層を通る。したがって、論文は無劣化の高速化ではなく、実行層数・生成処理量・翻訳や要約の品質の交換関係を改善する方式を提案している。
 
 - **2024-10 · [MoH: Multi-Head Attention as Mixture-of-Head Attention](2024-2410.11842-moh-mixture-of-head-attention.md)**  
@@ -1411,7 +1411,7 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
   MovieChatは、固定長の短期記憶を逐次更新し、古いフレームを類似度に応じて統合した長期記憶へ送ることで、この問題を扱う。原著図1は、224×224画素のフレームを標本抽出なしで処理する視覚側の条件で、24GB GPU上で10,000フレーム超を扱えると報告する。
 
 - **2023-05 · [Let's Sample Step by Step: Adaptive-Consistency for Efficient Reasoning and Coding with LLMs](2023-2305.11860-let-s-sample-step-by-step-adaptive-consistency-for-efficient-reasoning-a.md)**  
-  実装：[✓](https://sample-step-by-step.info) ・ リポジトリ内被引用：31  
+  実装：[✓](https://sample-step-by-step.info) ・ リポジトリ内被引用：32  
   大規模言語モデル（LLM）で多段階推論の精度を上げる自己整合性（自己整合性）は、同じ質問に対して複数の思考連鎖を標本化し、最終回答を多数決する方式である。最大7.9倍の節約は個別条件の値であり、全条件平均ではない。
 
 - **2023-03 · [CoLT5: Faster Long-Range Transformers with Conditional Computation](2023-2303.09752-colt5-faster-long-range-transformers-with-conditional-computation.md)**  

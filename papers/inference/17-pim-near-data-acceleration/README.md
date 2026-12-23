@@ -45,6 +45,14 @@
   実装：[✓](https://github.com/zhongkaiyu/AMMA) ・ リポジトリ内被引用：3  
   計算ダイを近傍処理付きメモリキューブへ置き換え、二段の並列化と集合通信の組み替えで帯域を使い切るメモリ中心の注意加速器で、エイチ百比で遅延一五・五分の一とエネルギー六・九分の一をシミュレーション中心の評価で示した。
 
+- **2026-07 · [StreamDQ: Near-Memory Weight DeQuantization in Custom HBM for Scalable AI Inference Acceleration](2026-2607.08993-streamdq-near-memory-weight-dequantization-custom-hbm.md)**  
+  実装：✓ ・ リポジトリ内被引用：2  
+  HBMベースダイ上で重みを読み出しながら逆量子化し、GPU側CUDA逆量子化と中間重みの余分なHBM往復を除去する近メモリ推論機構。
+
+- **2026-01 · [CD-PIM: A High-Bandwidth and Compute-Efficient LPDDR5-Based PIM for Low-Batch LLM Acceleration on Edge-Device](2026-2601.12298-cd-pim-a-high-bandwidth-and-compute-efficient-lpddr5-based-pim-for-low-b.md)**  
+  実装：✓ ・ リポジトリ内被引用：2  
+  LPDDR5の各バンクを4疑似バンクへ分割して内部帯域を広げ、行列ベクトル積と行列積の同時実行モードと非対称なKVキャッシュ配置を組み合わせ、端末の低バッチ推論のデコードを高速化するメモリ内計算アーキテクチャ。
+
 - **2026-08 · [NOVA: Technology-Architecture Co-Design of Near-Memory Processing for Attention-SSM-MoE Hybrid LLM Inference](2026-2608.22613-nova-technology-architecture-co-design-near-memory-hybrid-llm-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   4F² DRAMと近メモリ演算器を組み合わせ、注意・SSM・MoEごとに実行層を選び並列化して、GPU比較で平均4.5倍のデコードスループットを報告する推論アクセラレータ。
@@ -53,17 +61,9 @@
   実装：✓ ・ リポジトリ内被引用：1  
   メモリ内演算（processing-in-メモリ、PIM）は重みや中間値の移動を抑えるが、DRAM上のPIMだけでは高バッチ時の行列演算性能が不足し、SRAM上のPIMだけではモデル重みを収める容量が足りない。さらにSoftmax、回転位置埋め込み、正規化のような非線形演算を中央の処理器へ集める方式では、長い文脈でバンク間の移動が増える。
 
-- **2026-07 · [StreamDQ: Near-Memory Weight DeQuantization in Custom HBM for Scalable AI Inference Acceleration](2026-2607.08993-streamdq-near-memory-weight-dequantization-custom-hbm.md)**  
-  実装：✓ ・ リポジトリ内被引用：1  
-  HBMベースダイ上で重みを読み出しながら逆量子化し、GPU側CUDA逆量子化と中間重みの余分なHBM往復を除去する近メモリ推論機構。
-
 - **2026-06 · [PALUTE: Processing-In-Memory Acceleration via Lookup Table for Edge LLM Inference](2026-2606.08891-palute-processing-in-memory-acceleration-via-lookup-table-for-edge-llm-i.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   モノリシック3次元DRAMの中でルックアップテーブルを大規模並列に照会し、逆量子化なしの低ビット推論を行うメモリ内処理加速器。毎秒1264トークンを0.16ワットで処理し、既存の表引き・近接メモリ方式より高いエネルギー効率を示す。
-
-- **2026-01 · [CD-PIM: A High-Bandwidth and Compute-Efficient LPDDR5-Based PIM for Low-Batch LLM Acceleration on Edge-Device](2026-2601.12298-cd-pim-a-high-bandwidth-and-compute-efficient-lpddr5-based-pim-for-low-b.md)**  
-  実装：✓ ・ リポジトリ内被引用：1  
-  LPDDR5の各バンクを4疑似バンクへ分割して内部帯域を広げ、行列ベクトル積と行列積の同時実行モードと非対称なKVキャッシュ配置を組み合わせ、端末の低バッチ推論のデコードを高速化するメモリ内計算アーキテクチャ。
 
 ### 直近12か月・未被引用（2026-01〜2026-12）
 
@@ -262,7 +262,7 @@
 ### 4年前（2023-01〜2023-12）
 
 - **2023-08 · [Samsung PIM/PNM for Transformer based AI: Energy Efficiency on PIM/PNM Cluster](2023-0a1390643d73-samsung-pim-pnm-for-transformer-based-ai-energy-efficiency-on-pim-pnm-cl.md)**  
-  実装：✓ ・ リポジトリ内被引用：5  
+  実装：✓ ・ リポジトリ内被引用：6  
   この研究は、SamsungがHot Chips 35で公開した、メモリ内処理（processing-in-メモリ、PIM）とメモリ近傍処理（processing-near-メモリ、PNM）のシステム実装報告である。
 
 ### 5年前（2022-01〜2022-12）

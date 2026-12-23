@@ -45,7 +45,7 @@
   各層で繰り返す疎注意のトークン選択を一部の層だけで計算し、後続層に再利用する。30B DSAモデルの200K文脈でインデクサ計算を75%削減し、プリフィルを1.82倍、デコードを1.48倍高速化した。
 
 - **2026-08 · [On the Design of Qwen3.8-Next Architecture: Evaluation, Efficiency, and Training Stability](2026-2608.30320-on-the-design-of-qwen3-8-next-architecture-evaluation-efficiency-and-tra.md)**  
-  実装：[✓](https://github.com/QwenLM/FlashQLA) ・ リポジトリ内被引用：34  
+  実装：[✓](https://github.com/QwenLM/FlashQLA) ・ リポジトリ内被引用：35  
   Qwen3.8-Flash-Nextは履歴を再帰状態へ要約し、圧縮した疎注意機構で長文脈を検索する。論文は1M文脈で注意機構の計算時間を短縮し、検索品質も比較する。
 
 - **2026-06 · [MiniMax Sparse Attention](2026-2606.13392-minimax-sparse-attention.md)**  
@@ -403,6 +403,10 @@
 - **2026-02 · [HyLRA: Hybrid Layer Reuse Attention for Efficient Long-Context Inference](2026-2602.00777-hylra-hybrid-layer-reuse-attention-for-efficient-long-context-inference.md)**  
   実装：[✓](https://anonymous.4open.science/r/unified-cache-management-CF80/) ・ リポジトリ内被引用：1  
   HyLRA（Hybrid 層 Reuse 注意機構）は、長い入力を参照しながら一語ずつ生成する際に、各Transformer層が毎回すべての過去トークンへ注意を計算する費用を減らす手法である。系列長60Kの総合処理量は全注意比1.45倍だが、8Kでは0.93倍に低下する。
+
+- **2026-01 · [SATA: Sparsity-Aware Scheduling for Selective Token Attention](2026-2601.20267-sata-sparsity-aware-scheduling-for-selective-token-attention.md)**  
+  実装：[✓](https://github.com/SenFFF/SATA) ・ リポジトリ内被引用：1  
+  TopK選択的アテンションの疎なQ-Kアクセスをヘッド内KeyソートとQuery分類（HEAD/TAIL/GLOB）で局所化し、ヘッド間のQロードとK積和を重ね合わせて早期リタイアを行う動的スケジューラSATAを提案し、CIM上で最大1.76倍高速化・2.94倍省電力化を達成した。
 
 ### 直近12か月・未被引用（2026-01〜2026-12）
 
@@ -781,10 +785,6 @@
 - **2026-01 · [Sparse Attention as Compact Kernel Regression](2026-2601.22766-sparse-attention-as-compact-kernel-regression.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   一方、sparsemaxやα-entmaxなどの疎注意は、関連性の低いトークンへ正確にゼロの重みを割り当てる。
-
-- **2026-01 · [SATA: Sparsity-Aware Scheduling for Selective Token Attention](2026-2601.20267-sata-sparsity-aware-scheduling-for-selective-token-attention.md)**  
-  実装：[✓](https://github.com/SenFFF/SATA) ・ リポジトリ内被引用：0  
-  TopK選択的アテンションの疎なQ-Kアクセスをヘッド内KeyソートとQuery分類（HEAD/TAIL/GLOB）で局所化し、ヘッド間のQロードとK積和を重ね合わせて早期リタイアを行う動的スケジューラSATAを提案し、CIM上で最大1.76倍高速化・2.94倍省電力化を達成した。
 
 - **2026-01 · [S3-Attention:Attention-Aligned Endogenous Retrieval for Memory-Bounded Long-Context Inference](2026-2601.17702-s3-attention-attention-aligned-endogenous-retrieval-for-memory-bounded-l.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
