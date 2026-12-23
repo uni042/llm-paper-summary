@@ -26,11 +26,11 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 ### 注目：直近12か月・リポジトリ内で被引用（2026-01〜2026-12）
 
 - **2026-07 · [Gemma 4 Technical Report](2026-2607.02770-gemma-4-technical-report.md)**  
-  実装：✓ ・ リポジトリ内被引用：77  
+  実装：✓ ・ リポジトリ内被引用：78  
   密モデルと混合専門家モデルを含むGemma 4の技術報告。局所・大域注意の配置、キー・値キャッシュ共有、キーの値への再利用、部分回転位置符号化、量子化対応学習、複数トークン予測ドラフタ、12Bの符号化器不要構成を組み合わせ、推論時の重み容量・KV容量・復号費用をそれぞれ減らす。数値はモデル系列・量子化形式・文脈長ごとに区別して読む必要がある。
 
 - **2026-09 · [DeepSeek-V4.1-Flash: Pushing the Limits of KV Cache Compression](2026-2609.19969-deepseek-v4.1-flash-kv-cache-compression.md)**  
-  実装：✓ ・ リポジトリ内被引用：49  
+  実装：✓ ・ リポジトリ内被引用：50  
   CED・CSA2の層間KV再利用・FP4 KV・SWA限定再実行を統合し、100万トークン対応552B MoEのグローバルKVを890 bytes/トークン、永続KVを前世代比約1/8へ圧縮する。
 
 - **2026-03 · [Sparse-dLLM: Accelerating Diffusion LLMs with Dynamic Cache Eviction](2025-2508.02558-sparse-dllm-dynamic-cache-eviction.md)**  
@@ -753,6 +753,14 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
   実装：[✓](https://github.com/uYanJX/QCFuse-Demo) ・ リポジトリ内被引用：2  
   チャンク要約アンカーで文脈を持たせたクエリと重要層1層の注意分析で再計算トークンを選び、KVキャッシュ融合をパイプライン化することで、全計算比で最大2倍のTTFT高速化と同等精度での40%の遅延削減を得たRAG推論システム。
 
+- **2026-02 · [Efficient Long-Horizon Vision-Language-Action Models via Static-Dynamic Disentanglement](2026-2602.03983-efficient-long-horizon-vision-language-action-models-via-static-dynamic-.md)**  
+  実装：✓ ・ リポジトリ内被引用：2  
+  画像トークンを多段階の静的トークンと動的トークンへ分離し、静的側は文脈に1部だけ置いてキャッシュも再利用することで、長い履歴を取り込みながら視覚言語行動モデルの推論を約2倍速くする方式。
+
+- **2026-02 · [Dynamic Mixed-Precision Routing for Efficient Multi-step LLM Interaction](2026-2602.02711-dynamic-mixed-precision-routing-for-efficient-multi-step-llm-interaction.md)**  
+  実装：✓ ・ リポジトリ内被引用：2  
+  エージェントの臨界ステップが約1パーセントしかないという観測に基づき、最高精度のKVキャッシュを共有しながらステップごとにデコード精度を切り替えるDMRの研究。
+
 - **2026-02 · [ARKV: Adaptive and Resource-Efficient KV Cache Management under Limited Memory Budget for Long-Context Inference in LLMs](2026-2603.08727-arkv-adaptive-and-resource-efficient-kv-cache-management-under-limited-m.md)**  
   実装：[✓](https://github.com/Large-scale-Sustainable-Computing-LSC/ARKV) ・ リポジトリ内被引用：2  
   ARKVは、長文脈の自己回帰言語モデルで増大するキー・値キャッシュ（KVキャッシュ）を、原精度で保持するトークン、低精度へ量子化するトークン、破棄するトークンの三種類へ動的に割り当てる推論時の管理方式である。原精度の基準モデルに対する生成速度は平均86.1%であり、圧縮が無条件に高速化をもたらすわけではない。
@@ -904,6 +912,10 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 - **2026-10 · [Look Back, Think Ahead: Visual Memory on Demand for Efficient Multimodal Reasoning](2026-2610.12060-look-back-think-ahead-visual-memory-on-demand-for-efficient-multimodal-r.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   画像の内容を一度だけ要約して視覚トークンを削減すると、生成する文章の最初の段階では十分でも、後の推論段階で必要な細部が削除済みという問題が起こる。固定的な重要度で一回だけ残す方式は、この変化を事前にすべて予測する必要がある。
+
+- **2026-10 · [Let the Gate Decide: Per-Lookup Precision for Quantized Conditional Memory in LLMs](2026-2610.35985-let-the-gate-decide-per-lookup-precision-for-quantized-conditional-memor.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  条件付きメモリ表の量子化でビットを配る基準は参照頻度ではなく、その参照に掛かるゲートであることを突き止め、1ビット残差符号のはしごの第1段でゲートを計算して重要な参照だけ深く読む方式で、GPU表メモリを7.8倍削りながらPopQAの低下を0.2点に抑えた量子化方式。
 
 - **2026-10 · [LatentRemedy: Efficient Remedy For Non-Prefix KV Cache Reuse in Multi-Agent Systems](2026-2610.18014-latentremedy-efficient-remedy-for-non-prefix-kv-cache-reuse-in-multi-age.md)**  
   実装：[✓](https://github.com/chenzhwsysu57/kvreuse) ・ リポジトリ内被引用：1  
@@ -1232,10 +1244,6 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 - **2026-02 · [Q Cache: Visual Attention is Valuable in Less than Half of Decode Layers for Multimodal Large Language Model](2026-2602.01901-q-cache-visual-attention-is-valuable-in-less-than-half-of-decode-layers-.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   MLLMで隣接デコード層のアテンションが半数以上の層で類似する観測に基づき、層をまたいでクエリとキーを共有するレイジーアテンションとQキャッシュでKVキャッシュを35パーセント以上削減しスループットを1.5倍にした研究。
-
-- **2026-02 · [Dynamic Mixed-Precision Routing for Efficient Multi-step LLM Interaction](2026-2602.02711-dynamic-mixed-precision-routing-for-efficient-multi-step-llm-interaction.md)**  
-  実装：✓ ・ リポジトリ内被引用：1  
-  エージェントの臨界ステップが約1パーセントしかないという観測に基づき、最高精度のKVキャッシュを共有しながらステップごとにデコード精度を切り替えるDMRの研究。
 
 - **2026-02 · [Dual-Signal Adaptive KV-Cache Optimization for Long-Form Video Understanding in Vision-Language Models](2026-2602.14236-dual-signal-adaptive-kv-cache-optimization-for-long-form-video-understan.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -1790,10 +1798,6 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 - **2026-10 · [Linear-Time Context Compression with State-Space Encoding](2026-2610.33006-linear-time-context-compression-with-state-space-encoding.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   状態空間モデルで文脈を線形時間に読みKVキャッシュへ注入するオンライン圧縮器で、従来のオフライン圧縮と同等以上の忠実度を、圧縮率16倍でもほぼ保ちながら、圧縮自体の遅延を1桁下げる手法。
-
-- **2026-10 · [Let the Gate Decide: Per-Lookup Precision for Quantized Conditional Memory in LLMs](2026-2610.35985-let-the-gate-decide-per-lookup-precision-for-quantized-conditional-memor.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  条件付きメモリ表の量子化でビットを配る基準は参照頻度ではなく、その参照に掛かるゲートであることを突き止め、1ビット残差符号のはしごの第1段でゲートを計算して重要な参照だけ深く読む方式で、GPU表メモリを7.8倍削りながらPopQAの低下を0.2点に抑えた量子化方式。
 
 - **2026-10 · [LearnPrunerV2: Learnable Progressive Token Pruning for Vision-Language Models](2026-2610.36986-learnprunerv2-learnable-progressive-token-pruning-for-vision-language-mo.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -2534,10 +2538,6 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 - **2026-02 · [Hierarchical Adaptive Eviction for KV Cache Management in Multimodal Language Models](2026-2602.02197-hierarchical-adaptive-eviction-for-kv-cache-management-in-multimodal-lan.md)**  
   実装：[✓](https://github.com/maxindian/HAE_for_VLMs) ・ リポジトリ内被引用：0  
   視覚と言語を同じ自己注意機構で処理するマルチモーダル大規模言語モデルでは、画像から展開された視覚トークンが大量の鍵・値キャッシュ（KVキャッシュ）を消費する。
-
-- **2026-02 · [Efficient Long-Horizon Vision-Language-Action Models via Static-Dynamic Disentanglement](2026-2602.03983-efficient-long-horizon-vision-language-action-models-via-static-dynamic-.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  画像トークンを多段階の静的トークンと動的トークンへ分離し、静的側は文脈に1部だけ置いてキャッシュも再利用することで、長い履歴を取り込みながら視覚言語行動モデルの推論を約2倍速くする方式。
 
 - **2026-01 · [TableCache: Primary Foreign Key Guided KV Cache Precomputation for Low Latency Text-to-SQL](2026-2601.08743-tablecache-primary-foreign-key-guided-kv-cache-precomputation-for-low-la.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

@@ -424,6 +424,10 @@
   実装：✓ ・ リポジトリ内被引用：2  
   分担を事前に決めず、両端キューからCPUとGPUが完了順にエキスパートを取り合う自己適応スケジューリングで、共有PCのCPU競合に分担自体を追随させるMoEハイブリッド推論方式。
 
+- **2026-10 · [N-Gram Memories at Two Bits: Quantizing Lookup Tables in Large Language Models](2026-2610.21810-n-gram-memories-at-two-bits-quantizing-lookup-tables-in-large-language-m.md)**  
+  実装：✓ ・ リポジトリ内被引用：2  
+  条件付きメモリの参照テーブルを、行ごとの2ビットコードと局所スケール、テーブル共有のガウス型トレリス復元で表すことで、要求行だけを復元する選択的ルックアップを保ったまま容量を4〜8分の1にし、サービングで扱えるワークロードを広げた量子化手法。
+
 - **2026-10 · [Efficient CPU-GPU collaborative MoE inference via Adaptive Expert Assignment](2026-2610.23006-efficient-cpu-gpu-collaborative-moe-inference-via-adaptive-expert-assign.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
   GPUに無いエキスパートについて、トークン負荷の大きいものだけをGPUへ転送し小さいものはCPUで計算する割り当てを、実測速度で2経路のバランスを取りながら層ごとに決め、次層の先読み転送と組み合わせるMoEオフロード推論システム。
@@ -643,10 +647,6 @@
 - **2026-10 · [RadixFlow: Filling Execution Bubbles in Prefix-Cached Hybrid LLM Serving](2026-2610.18143-radixflow-filling-execution-bubbles-in-prefix-cached-hybrid-llm-serving.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   混成モデルの接頭辞再利用で、状態待ちの分岐だけを次ラウンドへ回して走査を続けることでバッチの泡を埋め、再利用率を保ったまま遅延を最大24パーセント、ラウンド数を最大44パーセント削減した。
-
-- **2026-10 · [N-Gram Memories at Two Bits: Quantizing Lookup Tables in Large Language Models](2026-2610.21810-n-gram-memories-at-two-bits-quantizing-lookup-tables-in-large-language-m.md)**  
-  実装：✓ ・ リポジトリ内被引用：1  
-  条件付きメモリの参照テーブルを、行ごとの2ビットコードと局所スケール、テーブル共有のガウス型トレリス復元で表すことで、要求行だけを復元する選択的ルックアップを保ったまま容量を4〜8分の1にし、サービングで扱えるワークロードを広げた量子化手法。
 
 - **2026-10 · [Flide: Accelerating Decision Inference with Exact State Forking](2026-2610.42148-flide-accelerating-decision-inference-with-exact-state-forking.md)**  
   実装：[✓](https://github.com/OmniJev/flide) ・ リポジトリ内被引用：1  

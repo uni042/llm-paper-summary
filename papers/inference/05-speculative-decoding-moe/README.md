@@ -5,7 +5,7 @@ Speculative decodingで1回のtarget LLM実行から複数tokenを確定し、�
 MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexpert数や重み転送量も増えやすいため、受理されそうなdraftだけを選ぶ、必要expertを先読みする、GPU常駐expertを優先する等の研究も含める。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（592本）
+## 自動生成の論文一覧（593本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/05-speculative-decoding-moe/)
 
@@ -2049,6 +2049,10 @@ MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexp
 - **2025-06 · [S4C: Speculative Sampling with Syntactic and Semantic Coherence for Efficient Inference of Large Language Models](2025-2506.14158-s4c-speculative-sampling-with-syntactic-and-semantic-coherence-for-effic.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   S4C（投機的 Sampling with Syntactic and Semantic Coherence）は、自己回帰型大規模言語モデルの逐次生成を高速化する投機的復号方式である。軽量なドラフト側で複数の将来トークンを予測し、元の大規模モデルがまとめて検証するという基本構造を維持しながら、ドラフト系列の作り方と検証時の候補木を変更する。
+
+- **2025-05 · [KNN-SSD: Enabling Dynamic Self-Speculative Decoding via Nearest Neighbor Layer Set Optimization](2025-2505.16162-knn-ssd-enabling-dynamic-self-speculative-decoding-via-nearest-neighbor-.md)**  
+  実装：[✓](https://github.com/mbsong/KNN-SSD) ・ リポジトリ内被引用：0  
+  これに対し自己投機的デコーディング（層スキップ方式）は、対象モデル自身の中間層（注意機構やフィードフォワード層の一部）を二値マスクで間引いてドラフト生成を行い、フルモデルで並列検証することでパラメータ増ゼロ・再学習不要な高速化を実現する。
 
 - **2025-05 · [Automatic Task Detection and Heterogeneous LLM Speculative Decoding](2025-2505.08600-automatic-task-detection-and-heterogeneous-llm-speculative-decoding.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

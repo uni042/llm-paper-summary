@@ -3,7 +3,7 @@
 スマートフォン、個人PC、edge deviceなど、**VRAM・RAM・memory bandwidth・電力に厳しい制約がある環境でLLMを実行する**ためのsystem研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（216本）
+## 自動生成の論文一覧（217本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/08-edge-on-device-llm-systems/)
 
@@ -449,6 +449,10 @@
 - **2026-04 · [Hardware-Efficient Softmax and Layer Normalization with Guaranteed Normalization for Edge Devices](2026-2604.23647-hardware-efficient-softmax-and-layer-normalization-with-guaranteed-norma.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   正規化（Σp=1、σ=1）を崩さないことを設計条件に組み込んだ、エッジ向けSoftmax／LayerNormハードウェア。指数の2テーブル分解と固定小数点除算、圧縮Newton逆平方根で面積を先行研究比最大11倍／14倍削減し、スコア指向タスクの精度劣化を0.1%未満に抑えた。
+
+- **2026-04 · [FSFM: A Biologically-Inspired Framework for Selective Forgetting of Agent Memory](2026-2604.20300-fsfm-a-biologically-inspired-framework-for-selective-forgetting-of-agent.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  大規模言語モデル（LLM）エージェントの長期運用では、対話履歴や嗜好・業務知識をベクトルデータベース等の外部記憶へ蓄積する設計が一般的である。
 
 - **2026-04 · [EdgeFM: Efficient Edge Inference for Vision-Language Models](2026-2604.27476-edgefm-efficient-edge-inference-for-vision-language-models.md)**  
   実装：[✓](https://github.com/windog-labs/edge-fm-x) ・ リポジトリ内被引用：0  

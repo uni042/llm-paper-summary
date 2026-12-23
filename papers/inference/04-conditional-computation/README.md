@@ -322,6 +322,10 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
   実装：✓ ・ リポジトリ内被引用：1  
   落選した視覚トークンを捨てずに迂回させ、次の枝刈り層で表現を補正して再評価する学習不要の枝刈りで、トークンを3分の1に減らしても位置特定の精度を無枝刈りの約87パーセントに保った。
 
+- **2026-02 · [PETS: A Principled Framework Towards Optimal Trajectory Allocation for Efficient Test-Time Self-Consistency](2026-2602.16745-pets-a-principled-framework-towards-optimal-trajectory-allocation-for-ef.md)**  
+  実装：[✓](https://github.com/ZDCSlab/PETS) ・ リポジトリ内被引用：1  
+  無限予算多数決との一致率を最大化する軌跡配分最適化フレームワーク PETS を提案し、クラウドソーシング帰着型のオフラインOKG配分と4サンプル事前判定によるオンライン一括配分により、GPQAで完全自己一貫性に要する軌跡数を最大75%（オフライン）・55%（オンライン）削減した。
+
 - **2026-02 · [Focus-Scan-Refine: From Human Visual Perception to Efficient Visual Token Pruning](2026-2602.05809-focus-scan-refine-from-human-visual-perception-to-efficient-visual-token.md)**  
   実装：[✓](https://github.com/ILOT-code/FSR) ・ リポジトリ内被引用：1  
   高解像度画像や複数フレームの動画ではトークン数が増え、事前充填の演算量、注意機構に必要な記憶量、鍵・値キャッシュ（KV キャッシュ）の容量が増加する。LLaVA-1.5-7Bで視覚トークンを576個から64個へ削減すると、9種類の評価を正規化した平均性能保持率は96.1%であり、比較対象のCDPrunerは95.7%、VisPrunerは93.5%だった。
@@ -859,10 +863,6 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
 - **2026-02 · [POP: Online Structural Pruning Enables Efficient Inference of Large Foundation Models](2026-2602.06822-pop-online-structural-pruning-enables-efficient-inference-of-large-found.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   入力処理でチャネルを保持・候補・削除へ三分割し、生成中は候補の中だけでマスクを作り直す学習なしの動的構造枝刈りで、Llama2-7Bを密比1.14倍（削減20%）から1.38倍（削減40%）へ速くし、追加計算は全結合の2.85%、事前準備はゼロを実現した。
-
-- **2026-02 · [PETS: A Principled Framework Towards Optimal Trajectory Allocation for Efficient Test-Time Self-Consistency](2026-2602.16745-pets-a-principled-framework-towards-optimal-trajectory-allocation-for-ef.md)**  
-  実装：[✓](https://github.com/ZDCSlab/PETS) ・ リポジトリ内被引用：0  
-  無限予算多数決との一致率を最大化する軌跡配分最適化フレームワーク PETS を提案し、クラウドソーシング帰着型のオフラインOKG配分と4サンプル事前判定によるオンライン一括配分により、GPQAで完全自己一貫性に要する軌跡数を最大75%（オフライン）・55%（オンライン）削減した。
 
 - **2026-02 · [Hierarchical Embedding Fusion for Retrieval-Augmented Code Generation](2026-2603.06593-hierarchical-embedding-fusion-for-retrieval-augmented-code-generation.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

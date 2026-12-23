@@ -1,5 +1,5 @@
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（415本）
+## 自動生成の論文一覧（417本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/19-inference-evaluation-benchmarking/)
 
@@ -308,6 +308,10 @@
   実装：✓ ・ リポジトリ内被引用：1  
   ブロック拡散言語モデルのテスト時計算配分として、信頼度の平均で閾値を上下限つきで適応させるデコードと、探索は大きいブロック・推敲は小さいブロックで生成する2段階方式を提案し、高速化と精度向上を両立させた研究。
 
+- **2026-01 · [Rethinking the Value of Multi-Agent Workflow: A Strong Single Agent Baseline](2026-2601.12307-rethinking-the-value-of-multi-agent-workflow-a-strong-single-agent-basel.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  同質なマルチエージェントワークフローを単一エージェントの多ターン会話で実行し、共有KVキャッシュで重なる文脈の再入力を消すことで性能を保ったまま推論費用を下げ、さらに性能と費用を同時に狙う自動設計OneFlowでその利得を広げられることを示した研究。
+
 ### 直近12か月・未被引用（2026-01〜2026-12）
 
 - **2026-12 · [Which vLLM? Baseline Identity and Version Sensitivity in Multi-LoRA Serving Evaluations](2026-2612.25800-which-vllm-baseline-identity-and-version-sensitivity-in-multi-lora-servi.md)**  
@@ -481,6 +485,10 @@
 - **2026-10 · [VisionWeave: Weaving Elastic Visual Representations as a Native Capability of MLLMs](2026-2610.07987-visionweave-weaving-elastic-visual-representations-as-a-native-capabilit.md)**  
   実装：[✓](https://github.com/FFY0/VisionWeave) ・ リポジトリ内被引用：0  
   視覚ブロックごとに細粒度4トークンと粗粒度1トークンを学習済みルーターで織り替える弾性表現を自己蒸留で基盤モデルに植え付け、Qwen3.8-27Bで平均43.0パーセントのトークン削減と本来性能の98.9パーセント維持、SGLangで2.30倍のスループットを両立する。
+
+- **2026-10 · [VeriHarness: Scaling Agentic Verification for Long-Horizon Tasks](2026-2610.00972-veriharness-scaling-agentic-verification-for-long-horizon-tasks.md)**  
+  実装：[✓](https://github.com/google-research/veriharness.) ・ リポジトリ内被引用：0  
+  さらに推論システム面でも、単一ワークスペース上での段階的ターン実行により入力トークンの86〜91%をKVプロンプトキャッシュから供給できるため、Flash選択費用を$1.44/課題（LLM-as-a-Verifierの1/10費用で2倍の改善幅）へ抑え込んだ。
 
 - **2026-10 · [Uncertainty-Aware Budget Allocation for Efficient LLM Tree Search](2026-2610.22858-uncertainty-aware-budget-allocation-for-efficient-llm-tree-search.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -1114,10 +1122,6 @@
   実装：[✓](https://doi.org/10.5281/zenodo.17638076) ・ リポジトリ内被引用：0  
   テンソルプログラムを記号実行で数式化し、スケッチ合成と実測コストモデルの分枝限定法で等価な高速プログラムを自動発見する超最適化器STENSO。NumPyで幾何平均3.8倍、JAXとPyTorchで1.6倍の高速化を報告する。
 
-- **2026-01 · [Rethinking the Value of Multi-Agent Workflow: A Strong Single Agent Baseline](2026-2601.12307-rethinking-the-value-of-multi-agent-workflow-a-strong-single-agent-basel.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  同質なマルチエージェントワークフローを単一エージェントの多ターン会話で実行し、共有KVキャッシュで重なる文脈の再入力を消すことで性能を保ったまま推論費用を下げ、さらに性能と費用を同時に狙う自動設計OneFlowでその利得を広げられることを示した研究。
-
 - **2026-01 · [Pay for Hints, Not Answers: LLM Shepherding for Cost-Efficient Inference](2026-2601.22132-pay-for-hints-not-answers-llm-shepherding-for-cost-efficient-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   大規模モデルの応答全体ではなく先頭の接頭辞だけをヒントとして買い、小規模モデルに最終応答を書かせる費用配分で、目標精度を保ちながら推論費用を33から65パーセント削減した。
@@ -1408,6 +1412,10 @@
   実装：[✓](https://anonymous.4open.science/r/CLEAR-D487) ・ リポジトリ内被引用：0  
   部品だけを多数回繰り返し実行して消費電力を割り出す測定手法CLEARにより、15モデルの部品別消費をばらつき9.5%未満で測り、捕捉率90%以上を達成した研究。
 
+- **2025-09 · [RLP: Reinforcement as a Pretraining Objective](2025-2510.01265-rlp-reinforcement-as-a-pretraining-objective.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  本論文では、事前学習の終盤段階において強化学習の本質である「探索」を直接組み込む新たな事前学習目的関数 RLP（Reinforcement as a Pretraining Objective）を提案する。
+
 - **2025-09 · [Retrieval-of-Thought: Efficient Reasoning via Reusing Thoughts](2025-2509.21743-retrieval-of-thought-efficient-reasoning-via-reusing-thoughts.md)**  
   実装：[✓](https://github.com/ahme0599/Retrieval-of-Thought) ・ リポジトリ内被引用：0  
   過去の推論ステップを逐次辺と意味辺の思考グラフへ整理し、推論時に報酬誘導の走査で問題固有のテンプレートを動的に組み立てて生成を誘導することで、正解率を保ちながら出力トークンを最大約40%、遅延を最大82%、コストを最大59%削減する推論時効率化の枠組み。
@@ -1645,7 +1653,7 @@
   困惑度（perplexity）がほぼ維持されても、圧縮モデルの事実知識や指示追従は失われ得る。知識をモデル内部から答える課題と、外部文脈を与える検索・要約を分けて評価することで、枝刈りと量子化の能力別の弱点を可視化する。
 
 - **2023-09 · [Large Language Model Routing with Benchmark Datasets](2023-2309.15789-large-language-model-routing-with-benchmark-datasets.md)**  
-  実装：[✓](https://github.com/UMich-FATML/llm-routing) ・ リポジトリ内被引用：28  
+  実装：[✓](https://github.com/UMich-FATML/llm-routing) ・ リポジトリ内被引用：29  
   しかし実際のサービスでは、数学問題、法務文書、要約、常識質問など、タスクごとに得意なモデルが異なる。常に最も大きいモデルを呼ぶ方式は品質を得やすい反面、必要以上の推論計算を消費する。これらは品質と必要なモデル呼出し回数の評価であり、実際のGPU実行時間・請求金額の削減倍率を測定したものではない（原著§5、表1・2）。
 
 - **2023-05 · [Cheaply Evaluating Inference Efficiency Metrics for Autoregressive Transformer APIs](2023-2305.02440-cheaply-evaluating-inference-efficiency-metrics-for-autoregressive-trans.md)**  

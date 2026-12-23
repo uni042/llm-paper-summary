@@ -3,7 +3,7 @@
 GPUメモリに収まらないLLMを動かすため、主に**model weightやMoE expert**をCPU memory、peer GPU HBM、SSD / Flashなどへ置き、必要な部分だけGPUへ移す、CPU/GPUで分担して計算する、storage側で計算する研究をまとめる。KV cache固有のoffloadは [KV Cache Offload / Recomputation](../10-kv-cache-offload-recomputation/) に分離する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（172本）
+## 自動生成の論文一覧（173本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/01-offload-hierarchical-memory/)
 
@@ -261,6 +261,10 @@ GPUメモリに収まらないLLMを動かすため、主に**model weightやMoE
 - **2026-12 · [MoE-Suika: Reusing Quantized Draft Weights for Lossless MoE Expert Offloading](2026-2612.32217-moe-suika-reusing-quantized-draft-weights-for-lossless-moe-expert-offloa.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   GPU常駐の量子化ドラフト重みを副情報として再利用し、ホストから差分残差のみを転送して16ビットMoEエキスパートをビット完全復元するとともに、PCIe帯域とキャッシュ容量に応じてコンパクト配置と並列配置を起動時選択するMoE-Suikaを提案し、3モデル×3GPUで最速ベースライン比1.07〜1.51倍を達成した。
+
+- **2026-12 · [Many Sites, Rich Gates: Scaling LLMs with Per-Layer N-gram Embeddings](2026-2612.13575-many-sites-rich-gates-scaling-llms-with-per-layer-n-gram-embeddings.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  一方、入力トークンIDのみで索引付けできる埋め込み表はフォワード計算前に読み出し位置が確定し、1トークン当たりの転送量も数KB程度と極めて小さいため、ホストRAMやSSDへオフロードして事前フェッチできる第2の疎性軸として実運用モデルにも取り入れられつつある。
 
 - **2026-12 · [Latency Tolerant Integration of High-Bandwidth Flash for Capacity-Intensive LLM Inference on a Single GPU](2026-2612.17137-latency-tolerant-integration-of-high-bandwidth-flash-for-capacity-intens.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
