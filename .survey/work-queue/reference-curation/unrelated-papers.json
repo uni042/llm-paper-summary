@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "unrelated",
   "purpose": "Durable exclusions for papers judged unrelated during structured-reference Discovery curation.",
-  "updated_at": "2026-12-22T17:35:27+00:00",
-  "record_count": 41312,
+  "updated_at": "2026-12-23T17:39:56+00:00",
+  "record_count": 41314,
   "records": {
     "arXiv:2303.08774": {
       "classification": "unrelated",
@@ -602183,20 +602183,6 @@
       "linked_from": [],
       "title": "PathMambaVLM: Mamba-Driven Token Compression for Whole-Slide Pathology Vision-Language Models"
     },
-    "arXiv:2612.34053": {
-      "classification": "unrelated",
-      "canonical_id": "arXiv:2612.34053",
-      "identity_tokens": [
-        "arXiv:2612.34053",
-        "id:arXiv:2612.34053",
-        "url:https://arxiv.org/abs/2612.34053"
-      ],
-      "reason": "FlashBranch: 時系列基盤モデル(Chronos-T5/TimesFM 3.0)の共変量シナリオ予測におけるプレフィックス共有手法であり、LLM推論・学習システム対象外。",
-      "first_checked_at": "2026-12-22T17:35:22+00:00",
-      "last_checked_at": "2026-12-22T17:35:22+00:00",
-      "linked_from": [],
-      "title": "Unlocking Prefix Sharing in Time Series Foundation Models"
-    },
     "arXiv:2612.33897": {
       "classification": "unrelated",
       "canonical_id": "arXiv:2612.33897",
@@ -602219,9 +602205,9 @@
         "id:arXiv:2612.34437",
         "url:https://arxiv.org/abs/2612.34437"
       ],
-      "reason": "REPLAIER: AIエージェントのシステムコール監視と隔離機構のセキュリティオーバーヘッド評価であり、LLM推論・学習システム効率化の対象外。",
+      "reason": "REPLAIER: AIエージェント向けOSサンドボックスとシステムコール監視のオーバーヘッドをLLM推論なしで再生計測するセキュリティ機構調査であり対象外。",
       "first_checked_at": "2026-12-22T17:35:22+00:00",
-      "last_checked_at": "2026-12-22T17:35:22+00:00",
+      "last_checked_at": "2026-12-23T17:39:51+00:00",
       "linked_from": [],
       "title": "REPLAIER: Investigation of Cross-platform Isolation and Monitoring Mechanisms for AI Agents"
     },
@@ -602233,11 +602219,53 @@
         "id:arXiv:2612.34195",
         "url:https://arxiv.org/abs/2612.34195"
       ],
-      "reason": "HCPD: クラスプロファイリングによるゼロショット階層テキスト分類プロンプト手法であり、LLM推論・学習システム研究ではない。",
+      "reason": "HCPD: LLMを用いたゼロショット階層テキスト分類のプロンプト・曖昧性解消手法であり、推論・学習システム最適化ではないため対象外。",
       "first_checked_at": "2026-12-22T17:35:22+00:00",
-      "last_checked_at": "2026-12-22T17:35:22+00:00",
+      "last_checked_at": "2026-12-23T17:39:51+00:00",
       "linked_from": [],
       "title": "Improving LLM-Based Hierarchical Text Classification via Class Profiling and Disambiguation"
+    },
+    "arXiv:2612.36341": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.36341",
+      "identity_tokens": [
+        "arXiv:2612.36341",
+        "id:arXiv:2612.36341",
+        "url:https://arxiv.org/abs/2612.36341"
+      ],
+      "reason": "State-WAM: ロボット制御World-Action Modelにおける視覚記憶と再帰的タスク状態推論の論文であり、LLM推論・学習システム基盤の範囲外。",
+      "first_checked_at": "2026-12-23T17:39:51+00:00",
+      "last_checked_at": "2026-12-23T17:39:51+00:00",
+      "linked_from": [],
+      "title": "Visual Memory as Evidence: Persistent Task-State Reasoning in World-Action Models"
+    },
+    "arXiv:2612.35823": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.35823",
+      "identity_tokens": [
+        "arXiv:2612.35823",
+        "id:arXiv:2612.35823",
+        "url:https://arxiv.org/abs/2612.35823"
+      ],
+      "reason": "BRIDGE: 脳グラフ学習におけるLLM事前知識生成とグラフ専門家ルーティングの精神疾患解析応用であり、LLMシステム基盤の範囲外。",
+      "first_checked_at": "2026-12-23T17:39:51+00:00",
+      "last_checked_at": "2026-12-23T17:39:51+00:00",
+      "linked_from": [],
+      "title": "BRIDGE: Brain Regional Identity-Guided Expert Routing for Adaptive Graph Learning with Large Language Models"
+    },
+    "arXiv:2612.35924": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.35924",
+      "identity_tokens": [
+        "arXiv:2612.35924",
+        "id:arXiv:2612.35924",
+        "url:https://arxiv.org/abs/2612.35924"
+      ],
+      "reason": "Asterism: 数百万ノードの科学グラフ向け大規模Graph Transformerの3D並列疎アテンション学習ライブラリであり、LLMシステムの範囲外。",
+      "first_checked_at": "2026-12-23T17:39:51+00:00",
+      "last_checked_at": "2026-12-23T17:39:51+00:00",
+      "linked_from": [],
+      "title": "Asterism: 3D Parallel Sparse Attention for Large-Scale Graph Transformers"
     }
   }
 }

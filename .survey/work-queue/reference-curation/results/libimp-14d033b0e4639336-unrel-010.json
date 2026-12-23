@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-14d033b0e4639336-unrel-010",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2612.34195",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2612.34195",
+    "identity_tokens": [
+      "arXiv:2612.34195",
+      "id:arXiv:2612.34195",
+      "url:https://arxiv.org/abs/2612.34195"
+    ],
+    "reason": "HCPD: LLMを用いたゼロショット階層テキスト分類のプロンプト・曖昧性解消手法であり、推論・学習システム最適化ではないため対象外。",
+    "first_checked_at": "2026-12-22T17:35:22+00:00",
+    "last_checked_at": "2026-12-23T17:39:51+00:00",
+    "linked_from": [],
+    "title": "Improving LLM-Based Hierarchical Text Classification via Class Profiling and Disambiguation"
+  },
+  "processed_at": "2026-12-23T17:39:51+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-14d033b0e463",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

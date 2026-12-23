@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-22T17:35:26+00:00",
-  "record_count": 16582,
+  "updated_at": "2026-12-23T17:39:56+00:00",
+  "record_count": 16588,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -261915,9 +261915,9 @@
         "id:arXiv:2612.35234",
         "url:https://arxiv.org/abs/2612.35234"
       ],
-      "reason": "AsyncRUA: ロボット操作VLAの非同期実行フレームワークで投機的コマンド予測・修正を用いるが、主目的はロボット運動連続性制御であり汎用LLM推論基盤とは境界領域。",
+      "reason": "AsyncRUA: ロボット操作VLA向けに投機的先読みとコマンド修正で動作連続性を高める枠組みであり、ロボティクス制御ループ主体のため境界扱い。",
       "first_checked_at": "2026-12-22T17:35:22+00:00",
-      "last_checked_at": "2026-12-22T17:35:22+00:00",
+      "last_checked_at": "2026-12-23T17:39:51+00:00",
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "Keep Moving, Robot"
@@ -261936,6 +261936,96 @@
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "Speculative Decoding Already Knows Where Your Model Is Unsure"
+    },
+    "arXiv:2612.37445": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.37445",
+      "identity_tokens": [
+        "arXiv:2612.37445",
+        "id:arXiv:2612.37445",
+        "url:https://arxiv.org/abs/2612.37445"
+      ],
+      "reason": "HA-KVA: 車載エッジLLMサービングのハンドオーバ跨ぎKVキャッシュ割当・価格付けをバンドルオークションで解く経済学的資源配分研究であり、推論エンジン実装ではないため境界。",
+      "first_checked_at": "2026-12-23T17:39:50+00:00",
+      "last_checked_at": "2026-12-23T17:39:50+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Learning Bundle Auctions for KV-Cache Trading Across Handovers in Vehicular Edge LLM Services"
+    },
+    "arXiv:2612.37173": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.37173",
+      "identity_tokens": [
+        "arXiv:2612.37173",
+        "id:arXiv:2612.37173",
+        "url:https://arxiv.org/abs/2612.37173"
+      ],
+      "reason": "KV Thickets: 固定プレフィックスKV状態の近傍を摂動探索しバッチ投票でタスク精度を上げる手法で、推論高速化・メモリ削減よりテスト時探索寄りなため境界。",
+      "first_checked_at": "2026-12-23T17:39:51+00:00",
+      "last_checked_at": "2026-12-23T17:39:51+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "KV Thickets: Task Experts from Random Prefix-Cache Perturbations"
+    },
+    "arXiv:2612.36899": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.36899",
+      "identity_tokens": [
+        "arXiv:2612.36899",
+        "id:arXiv:2612.36899",
+        "url:https://arxiv.org/abs/2612.36899"
+      ],
+      "reason": "WorkX: オンデバイスとクラウドの協調デスクトップエージェントで混合精度量子化・投機的デコード・階層状態キャッシュを統合するが、クライアントUX・ルーティング主体で境界。",
+      "first_checked_at": "2026-12-23T17:39:51+00:00",
+      "last_checked_at": "2026-12-23T17:39:51+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant"
+    },
+    "arXiv:2612.36890": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.36890",
+      "identity_tokens": [
+        "arXiv:2612.36890",
+        "id:arXiv:2612.36890",
+        "url:https://arxiv.org/abs/2612.36890"
+      ],
+      "reason": "RAPID: KL制約付き緩和受理と目標軌跡蒸留を用いた投機的デコードだが、LLMベースの音声合成（TTS）特化であるため境界扱い。",
+      "first_checked_at": "2026-12-23T17:39:51+00:00",
+      "last_checked_at": "2026-12-23T17:39:51+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "RAPID: Relaxed Acceptance for KL-Bounded Speculative Decoding with Target-Trajectory Distillation in Text-to-Speech"
+    },
+    "arXiv:2612.34053": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.34053",
+      "identity_tokens": [
+        "arXiv:2612.34053",
+        "id:arXiv:2612.34053",
+        "url:https://arxiv.org/abs/2612.34053"
+      ],
+      "reason": "FlashBranch: 時系列基盤モデル（TSFM）向けに共有履歴KVプレフィックスと融合アテンションカーネルを導入するが、対象がLLMではなく時系列モデルのため境界扱い。",
+      "first_checked_at": "2026-12-23T17:39:51+00:00",
+      "last_checked_at": "2026-12-23T17:39:51+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Unlocking Prefix Sharing in Time Series Foundation Models"
+    },
+    "arXiv:2612.37657": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.37657",
+      "identity_tokens": [
+        "arXiv:2612.37657",
+        "id:arXiv:2612.37657",
+        "url:https://arxiv.org/abs/2612.37657"
+      ],
+      "reason": "PipeKV: ロボティクスFlow-Matching VLA/WAM方策向けに過去・現在観測の層別KVキャッシュを段階更新しエンコードと行動生成を重ねる手法だが、ロボット制御特化のため境界扱い。",
+      "first_checked_at": "2026-12-23T17:39:54+00:00",
+      "last_checked_at": "2026-12-23T17:39:54+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "PipeKV: Low-Latency Inference for Flow-Matching Robot Policies via Progressive KV Refresh"
     }
   }
 }
