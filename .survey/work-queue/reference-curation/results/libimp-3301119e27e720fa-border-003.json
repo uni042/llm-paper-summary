@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-3301119e27e720fa-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2607.00482",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2607.00482",
+    "identity_tokens": [
+      "arXiv:2607.00482",
+      "id:arXiv:2607.00482",
+      "url:https://arxiv.org/abs/2607.00482"
+    ],
+    "reason": "DASH: 推論モデル過思考抑制のためのセグメント単位強化学習クレジット割当手法。出力長削減に寄与するが学習時最適化のため保留。",
+    "first_checked_at": "2026-12-23T18:11:35+00:00",
+    "last_checked_at": "2026-12-23T18:11:35+00:00",
+    "linked_from": [
+      "papers/inference/04-conditional-computation/2026-2602.03485-self-verification-dilemma-experience-driven-suppression-of-overused-chec.md",
+      "papers/inference/99-other-inference-systems/2024-2409.19256-hybridflow-a-flexible-and-efficient-rlhf-framework.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Know When to Stop: Segment-Level Credit Assignment for Reducing Overthinking"
+  },
+  "processed_at": "2026-12-23T18:11:35+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-3301119e27e7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

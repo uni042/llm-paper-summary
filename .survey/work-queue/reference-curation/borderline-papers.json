@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-23T18:03:02+00:00",
-  "record_count": 16595,
+  "updated_at": "2026-12-23T18:11:38+00:00",
+  "record_count": 16597,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -262148,6 +262148,42 @@
       ],
       "borderline_recheck_count": 0,
       "title": "How Hard Does It Think? Analyzing Step-Aware Reasoning Energy in LLM Chain-of-Thought Trajectories"
+    },
+    "arXiv:2606.28732": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.28732",
+      "identity_tokens": [
+        "arXiv:2606.28732",
+        "id:arXiv:2606.28732",
+        "url:https://arxiv.org/abs/2606.28732"
+      ],
+      "reason": "CTC仮説を起点とする2ステップ並列Edit Flowデコーダによる非自己回帰音声認識。並列編集復号の事例だがASR領域特化のため保留。",
+      "first_checked_at": "2026-12-23T18:11:34+00:00",
+      "last_checked_at": "2026-12-23T18:11:34+00:00",
+      "linked_from": [
+        "papers/inference/22-diffusion-decoding-efficiency/2026-2601.17902-dllm-asr-a-faster-diffusion-llm-based-framework-for-speech-recognition.md",
+        "papers/inference/99-other-inference-systems/2019-0bc18ef37a7d-mask-predict-parallel-decoding-of-conditional-masked-language-models.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "CTC-Seeded Token Edit Refinement for Non-Autoregressive Speech Recognition"
+    },
+    "arXiv:2607.00482": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2607.00482",
+      "identity_tokens": [
+        "arXiv:2607.00482",
+        "id:arXiv:2607.00482",
+        "url:https://arxiv.org/abs/2607.00482"
+      ],
+      "reason": "DASH: 推論モデル過思考抑制のためのセグメント単位強化学習クレジット割当手法。出力長削減に寄与するが学習時最適化のため保留。",
+      "first_checked_at": "2026-12-23T18:11:35+00:00",
+      "last_checked_at": "2026-12-23T18:11:35+00:00",
+      "linked_from": [
+        "papers/inference/04-conditional-computation/2026-2602.03485-self-verification-dilemma-experience-driven-suppression-of-overused-chec.md",
+        "papers/inference/99-other-inference-systems/2024-2409.19256-hybridflow-a-flexible-and-efficient-rlhf-framework.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Know When to Stop: Segment-Level Credit Assignment for Reducing Overthinking"
     }
   }
 }

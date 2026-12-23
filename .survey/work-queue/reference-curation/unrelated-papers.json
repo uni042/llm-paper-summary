@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "unrelated",
   "purpose": "Durable exclusions for papers judged unrelated during structured-reference Discovery curation.",
-  "updated_at": "2026-12-23T18:03:02+00:00",
-  "record_count": 41329,
+  "updated_at": "2026-12-23T18:11:38+00:00",
+  "record_count": 41330,
   "records": {
     "arXiv:2303.08774": {
       "classification": "unrelated",
@@ -602510,6 +602510,22 @@
         "papers/inference/99-other-inference-systems/2024-2408.04167-mbrs-a-library-for-minimum-bayes-risk-decoding.md"
       ],
       "title": "Maastricht University at AMIYA: Adapting LLMs for Dialectal Arabic using Fine-tuning and MBR Decoding"
+    },
+    "arXiv:2611.13146": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.13146",
+      "identity_tokens": [
+        "arXiv:2611.13146",
+        "id:arXiv:2611.13146",
+        "url:https://arxiv.org/abs/2611.13146"
+      ],
+      "reason": "蔵本同期モデルとの数理的対応によるAttention理論解析であり、推論システム・実行高速化手法ではないため対象外。",
+      "first_checked_at": "2026-12-23T18:11:35+00:00",
+      "last_checked_at": "2026-12-23T18:11:35+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2026-2602.11534-krause-synchronization-transformers.md"
+      ],
+      "title": "Everything in its right place: attention is a radio head"
     }
   }
 }
