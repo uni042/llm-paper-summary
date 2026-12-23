@@ -61,6 +61,15 @@ Ampere / Ada GPUで16 expertsのforwardは **0.256 → 0.107 ms**、forward+back
 
 H200／Qwen3-8B、16K sequenceではpeak CUDA memory **22.46 → 19.89 GiB**。step timeは **2.0%増**に抑え、同期的にcopyするblocking方式より **1.7倍高速**。[PR #8282](https://github.com/deepspeedai/DeepSpeed/pull/8282)
 
+### 2026-12-22 — v0.20.4（released）
+
+- **rollout向け Affine weight-sync / AffineIR 拡張**: ZeRO storage から tensor-parallel 推論コピーへの shard-to-shard weight-sync 基盤（PR #9045）、CPU offload 済み optimizer storage からの live-state 転送拡張（PR #8905）、NCCL によるホスト間直接 checkpoint 転送（PR #9149）、推定時間に基づく転送プラン選択（PR #9330）、および interval sweep プランナー（PR #9348）を追加。
+- **TorchAO HiFloat8 Linear & AutoEP 学習**: opt-in で TorchAO HiFloat8 Linear と AutoEP 学習に対応（PR #8784）。
+- **segKI の高速化・安定化**: backend refresh callback 登録と stateless kernel 向け decode graph 再利用（PR #9292）、rollout 後の TP GDN projection / conv 勾配保持（PR #9364）、単一トークン attention / TP LM head 勾配保持（PR #9319）、CUDA address reuse 後の stale GLU weight / graph replay 防止（PR #9293）を収録。
+- **ZeRO-3 / Universal Checkpointing / I/O 高速化**: メモリ許容時に accelerator 上で parameter partition を flatten 化（PR #9339）、全 ZeRO stage 間の universal checkpoint 読込（PR #9080）、DeepNVMe による AutoEP ZeRO-1/2 `ds_to_universal` 高速化（PR #9247）、`FastFileWriter.save` の PCLMULQDQ crc32 融合・block-aligned window 化（PR #9340）、NPU 向け `aclrtMallocHost` ホストピン留め（PR #9317）を追加。リリースノート内に速度倍率の公表値はない。
+
+[v0.20.4](https://github.com/deepspeedai/DeepSpeed/releases/tag/v0.20.4)
+
 ### 2026-11-28 — v0.20.2（released）
 
 - **subchannel FP8 / INT8量子化学習**: `nn.Linear` とAutoEP expertsへsubchannel単位のFP8 / INT8量子化学習を追加（PR #9131）。量子化の粒度を細かくし、低精度学習の精度とmemory効率の両立を狙う変更で、速度倍率は公表されていない。

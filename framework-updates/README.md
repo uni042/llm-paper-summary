@@ -2,7 +2,7 @@
 
 主要LLMフレームワークで起きた、**推論速度・学習速度・memory使用量・GPU間通信・offload方式を実質的に変える更新**を、このページから追えるように継続管理する。
 
-- フレームワーク差分の最終確認: **2026-12-23**
+- フレームワーク差分の最終確認: **2026-12-24**
 - 用語・可読性の最終監査: **2026-09-07**
 
 この2つは分けて扱う。2026-10-02の差分確認で、TensorRT Edge-LLMとvLLM-Omniを独立した継続監視対象へ追加した。TensorRT-LLM / vLLM本体とは別ページで、edge / physical-AI推論とomni-modality multi-stage serving固有の主要更新を追跡する。
@@ -68,6 +68,13 @@
 ---
 
 ## 最新更新
+
+### 2026-12-24 — GPT-6.2 Cyber（限定公開）／DeepSpeed v0.20.4／llama.cpp開発ビルド b13665まで
+
+- **モデル追加（2026-12-21公開、今回一次情報確認で収録）**: **GPT-6.2 Cyber**（OpenAI、`GPT-6.2 Astra` の cybersecurity 特化バリアント。脆弱性探索・exploit 開発・web pentesting 向けに強化学習等で事後学習。一般API非公開で、審査済み Daybreak Red メンバー向けに OpenAI API / Codex で提供、IP allowlisting / workload identity federation 必須、Preparedness 評価は Cybersecurity Critical / Bio-Chem High / AI Self-Improvement High、いずれも OpenAI 報告値）。詳細はLLMリリース一覧側（llm-releases/openai-gpt.md）。
+- **DeepSpeed v0.20.4（正式版、2026-12-22 18:48 UTC）**: rollout向け **Affine weight-sync / AffineIR 拡張**（ZeRO storage→TP 推論コピーの shard-to-shard 転送、CPU offload optimizer storage からの live-state 転送、NCCL ホスト間直接転送、時間最小プラン選択）、opt-in **TorchAO HiFloat8 Linear & AutoEP 学習**、**segKI** の stateless kernel 向け decode graph 再利用・rollout 後勾配保持、**ZeRO-3** accelerator 上パラメータ partition flatten、DeepNVMe `ds_to_universal` 高速化・`FastFileWriter.save` PCLMULQDQ crc32 融合高速化を収録。[DeepSpeed](training-frameworks/deepspeed/)
+- **llama.cpp開発ビルド b13623〜b13665（2026-12-22〜23 UTC、28件）**: CUDA `sm_80` での `ne11`-analysis に基づく cuBLAS / MMQ 選択改善（b13665）、`src1` 共有 MMVQ mat-vec グルーピング（b13633）、Vulkan FP8 KV Flash Attention 対応（b13636）、AMD RDNA3 向け 8/16-bit `mul_mat_vec` ワークグループ拡大（b13663）、Adreno cooperative matrix `mul_mat_id`（b13645）、Intel B70 Flash Attention 最適化（b13623）、HIP software FP8 デコード最適化（b13639）、OpenCL KV shift 向け `CPY f32->q8_0/q4_0`（b13642）、OpenVINO MoE / multimodal / recurrent 更新（b13646）。いずれも pre-release で、正式版は v1.2.0 のまま。[llama.cpp](inference-engines/llama-cpp/)
+- その他の監視対象フレームワーク（vLLM v0.35.0 / vLLM-Omni v0.35.0rc1 / SGLang v1.0.1 / TensorRT-LLM正式版v1.3.0（1.4系はv1.4.0rc8まででGA未リリース） / TensorRT Edge-LLM v0.12.2 / KTransformers v0.7.3 / TorchTitan v0.5.0 / ExLlamaV3 v1.7.5 / Ollama v0.40.25 / LightLLM v1.2.0 / LMDeploy v0.18.0 / MLX v0.33.0・MLX-LM v0.32.2 / ROCm rocm-7.14.0 / Megatron系 core_v0.21.0 / Modular MAX v26.8.0 / HF Transformers v5.27.1 / mistral.rs v0.9.5 / ONNX Runtime GenAI v0.20.0 / OpenVINO GenAI 2026.5.1.0 / TGI v3.3.7 / Accelerate v1.16.0）および上記以外の収録済みLLM系列に新規GA更新なし。
 
 ### 2026-12-23 — Claude Opus 5.6 / Sonnet 5.6／SGLang v1.0.1／KTransformers v0.7.3／TorchTitan v0.5.0／ExLlamaV3 v1.7.5／llama.cpp開発ビルド b13614まで
 

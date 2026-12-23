@@ -100,6 +100,16 @@ b11888からb11912までの差分を追加。すべてpre-release開発ビルド
 
 一次資料: https://github.com/ggml-org/llama.cpp/releases/tag/b11901 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11905 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11909 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11910 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11912
 
+## 2026-12-23 — llama.cpp b13623〜b13665（開発ビルド）
+
+b13614の続き。開発ビルドは b13665（2026-12-23）まで進んだ（この帯でrelease tagの存在を公式releases APIで確認したのは b13623・b13627・b13628・b13630・b13633・b13636〜b13649・b13654〜b13656・b13660〜b13665 の28件。いずれもpre-release。正式版はv1.2.0のまま）。重要変更だけを拾う。性能倍率は各release noteに公表されていないため記録しない。
+
+- **CUDA / HIP**: `sm_80` で `ne11`-analysis に基づき MMQ ではなく cuBLAS を選択する調整（b13665 / `#35247`）、`src1` を共有する MMVQ mat-vec のグルーピング（b13633 / `#34307`）、HIP 上のソフトウェア UE4M3 / F8_E4M3 → fp32 デコード最適化（b13639 / `#33149`）、CUDA `CUMSUM` 長行分割（b13661）および HIP/CUDA 共有メモリ超幅広行 `argsort` 対応（b13662）。
+- **Vulkan**: **FP8 KV Flash Attention** 対応（ハードウェア対応時はネイティブ FP8 行列演算を含む、b13636 / `#35377`）、AMD RDNA3 向け 8-bit / 16-bit weight `mul_mat_vec` ワークグループ拡大（b13663 / `#35000`）、Adreno cooperative matrix 向け one-warp `mul_mat_id` タイル（b13645 / `#35601`）、non-coopmat2 デバイス向け `MUL_MAT_VEC_ID` density gate（b13628 / `#27332`）、Linux Intel B70 向け Flash Attention 最適化（b13623 / `#35083`）。
+- **OpenCL / OpenVINO**: OpenCL で KV cache shift 向け `CPY f32 -> q8_0/q4_0` と 32-bit 行インデックス計算を追加（b13642 / `#35030`）、OpenVINO で multimodal / MoE / recurrent モデルを更新（b13646 / `#35655`）。
+
+一次資料: https://github.com/ggml-org/llama.cpp/releases/tag/b13623 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13633 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13636 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13639 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13642 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13645 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13646 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13663 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13665
+
 ## 2026-12-22 — llama.cpp b13581〜b13614（開発ビルド）
 
 b13580の続き。開発ビルドは b13614（2026-12-22）まで進んだ（この帯でrelease tagの存在を公式releases APIで確認したのは b13581・b13583・b13584・b13586・b13588〜b13591・b13593〜b13595・b13597〜b13599・b13602〜b13605・b13608・b13611・b13614 の21件。いずれもpre-release。正式版はv1.2.0のまま）。重要変更だけを拾う。性能倍率は各release noteに公表されていないため記録しない。

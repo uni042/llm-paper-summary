@@ -3,7 +3,7 @@
 主要LLMの新規公開・一般提供を**model family別**に整理する。
 
 - 初回バックフィル対象: **2026-03-04〜2026-09-05**
-- リリース情報の最終確認: **2026-12-23**
+- リリース情報の最終確認: **2026-12-24**
 - 用語・可読性の最終監査: **2026-09-07**
 
 2026-09-24に主要提供元の公式公開を再確認し、OpenAIのGPT-6 Sol / LunaとAnthropicのClaude Opus 5.5を追加した。GPT-6 Sol / LunaはAstra世代の能力をより低cost帯へ展開し、Claude Opus 5.5はOpus 5比の性能・効率・安全性を更新する。トップ表は各model familyの最新リリースを示す。
@@ -29,6 +29,7 @@ modelを比較するときは「flagship」「frontier」のような宣伝上�
 | リリース日 | モデル | 系統 | 概要 | 詳細 |
 |---|---|---|---|---|
 | 2026-12-21 | GPT-Ada（Voyager限定） | OpenAI GPT | 招待制プログラム「OpenAI Voyager」向けの限定frontier model（一般API/ChatGPT非公開）。半導体設計やkernel最適化等を対象とし、OpenAIはCodex上のGPT-6.3 Astraのスループット30%超向上などを報告。 | [OpenAI GPT系](openai-gpt.md) |
+| 2026-12-21 | GPT-6.2 Cyber（限定公開） | OpenAI GPT | `GPT-6.2 Astra` のcybersecurity特化バリアント（一般公開ではなく審査済みDaybreak Redメンバー限定、API / Codex提供）。脆弱性探索・exploit開発・web pentesting向けに事後学習され、Preparedness評価はCybersecurity Critical、Bio-Chem High、AI Self-Improvement High（同社報告）。 | [OpenAI GPT系](openai-gpt.md) |
 | 2026-12-18 | Muse Glimmer 1.5 | Meta Muse | open-weightローカルモデル新版。総約29.6B dense、text / image / video入力、context 1M+ token。BF16＋QAD学習のINT4 / NVFP4＋DFlash-2 drafterをApache-2.0で公開し、`muse-inference` も同時公開。 | [Meta Muse系](meta-muse.md) |
 | 2026-12-18 | Nemotron-Labs Cascade-3-30B-A3B | NVIDIA Nemotron | agentic coding向けopen-weight MoE。総約31.6B / active約3B、最大1,048,576-token context、OpenMDW-1.1。Cascade RL＋multi-domain on-policy distillation、数値はNVIDIA報告値。 | [NVIDIA Nemotron系](nvidia.md) |
 | 2026-12-18 | Gemini Helium | Gemini | Gemini 4 Hydrogen後継の高速・高効率モデル。1M-token context、入力$1.50 / 出力$7.50でHydrogenと同額、minimal thinking levelを再導入。Gemini agentの既定モデル。 | [Gemini系](gemini.md) |

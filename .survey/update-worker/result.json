@@ -1,28 +1,22 @@
 {
   "schema_version": 1,
-  "attempt_id": "antigravity-fwllm-20261223",
+  "attempt_id": "antigravity-fwllm-20261224",
   "kind": "framework_llm_update",
   "ok": true,
   "updated_paths": [
     "framework-updates/README.md",
-    "framework-updates/inference-engines/exllama/README.md",
-    "framework-updates/inference-engines/ktransformers/README.md",
+    "framework-updates/training-frameworks/deepspeed/README.md",
     "framework-updates/inference-engines/llama-cpp/README.md",
-    "framework-updates/inference-engines/sglang/README.md",
-    "framework-updates/training-frameworks/torchtitan/README.md",
     "llm-releases/README.md",
-    "llm-releases/claude.md"
+    "llm-releases/openai-gpt.md"
   ],
   "created_paths": [],
   "updated_existing_paths": [
     "framework-updates/README.md",
-    "framework-updates/inference-engines/exllama/README.md",
-    "framework-updates/inference-engines/ktransformers/README.md",
+    "framework-updates/training-frameworks/deepspeed/README.md",
     "framework-updates/inference-engines/llama-cpp/README.md",
-    "framework-updates/inference-engines/sglang/README.md",
-    "framework-updates/training-frameworks/torchtitan/README.md",
     "llm-releases/README.md",
-    "llm-releases/claude.md"
+    "llm-releases/openai-gpt.md"
   ],
-  "summary": "2026-12-23 JST (FIX-20261223-2 backfill for commit b209d725): Added Claude Opus 5.6 / Sonnet 5.6 (2026-12-21), SGLang v1.0.1 (2026-12-22), KTransformers v0.7.3 (2026-12-22), TorchTitan v0.5.0 (2026-12-22), ExLlamaV3 v1.7.5 (2026-12-19), and llama.cpp dev builds b13581-b13614 (2026-12-21..22)."
+  "summary": "2026-12-24 JST (daily FW/LLM check): Added GPT-6.2 Cyber (2026-12-21, Daybreak Red vetted access, OpenAI Deployment Safety Hub), DeepSpeed v0.20.4 (2026-12-22 UTC: Affine weight-sync/AffineIR, TorchAO HiFloat8 Linear & AutoEP, segKI decode graph reuse, ZeRO-3 flattening, DeepNVMe ds_to_universal & FastFileWriter.save speedup), and llama.cpp dev builds b13623-b13665 (2026-12-22..23 UTC, 28 builds: CUDA sm_80 cuBLAS/MMQ & grouped MMVQ, Vulkan FP8 KV Flash Attention & RDNA3/Adreno/Intel B70 kernels, HIP FP8 decode, OpenCL KV shift CPY, OpenVINO updates)."
 }
