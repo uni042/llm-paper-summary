@@ -24,7 +24,7 @@
 - [10-kv-cache-offload-recomputation](../10-kv-cache-offload-recomputation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（170本）
+## 自動生成の論文一覧（171本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/14-agentic-inference-serving-runtime/)
 
@@ -42,7 +42,7 @@
   1350万GitHub Copilotセッションを解析し、直列的なLLM↔ツール連鎖、入力偏重、KVキャッシュの境界崩壊、長いターン間遊休を定量化してエージェント向け資源管理の設計根拠を示す。
 
 - **2026-05 · [Idleness is Relative: Exploiting Tool-Call Idle Windows for Offloading in Agentic Systems with MORI](2026-2606.00866-mori.md)**  
-  実装：✓ ・ リポジトリ内被引用：23  
+  実装：✓ ・ リポジトリ内被引用：24  
   MORIはエージェントの直近の推論・ツール待機時間から相対アイドル度を求め、KVキャッシュをGPUとCPU DRAMへ容量適応的に配置して、高負荷時のスループットと応答性を改善する。
 
 - **2026-06 · [CacheWise: Understanding Workloads and Optimizing KVCache Management for Efficiently Serving LLM Coding Agents](2026-2606.16824-cachewise-understanding-workloads-and-optimizing-kvcache-management-for-efficiently-serving-llm-coding-agents.md)**  
@@ -57,13 +57,13 @@
   実装：✓ ・ リポジトリ内被引用：13  
   ReAct型エージェントを追跡し、高い文脈再利用により実行がデコード支配となる一方、長寿命KV状態・再入場・ツール失敗が主要なシステム負荷になることを実測した研究。
 
+- **2026-02 · [RelayCaching：協調LLMの生成KVキャッシュ再利用](2026-2603.13289-relaycaching-accelerating-llm-collaboration-via-decoding-kv-cache-reuse.md)**  
+  実装：✓ ・ リポジトリ内被引用：12  
+  前段エージェントのデコードKVを後段プリフィルへ渡し、位置補正と中間層・重要トークンだけの疎な再計算で80%以上を再利用し、TTFTを最大4.7倍短縮する。
+
 - **2026-05 · [Leyline: KV Cache Directives for Agentic Inference](2026-2606.01065-leyline-kv-cache-directives-for-agentic-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：11  
   従来のKVキャッシュ管理は、プロンプト到着後は末尾へトークンが追加され続けるチャット型負荷を暗黙に前提とする。そのため完全一致する接頭辞を再利用する接頭辞キャッシュや、古いKVを前から追い出す方式が成立する。
-
-- **2026-02 · [RelayCaching：協調LLMの生成KVキャッシュ再利用](2026-2603.13289-relaycaching-accelerating-llm-collaboration-via-decoding-kv-cache-reuse.md)**  
-  実装：✓ ・ リポジトリ内被引用：11  
-  前段エージェントのデコードKVを後段プリフィルへ渡し、位置補正と中間層・重要トークンだけの疎な再計算で80%以上を再利用し、TTFTを最大4.7倍短縮する。
 
 - **2026-04 · [MARS: Efficient, Adaptive Co-Scheduling for Heterogeneous Agentic Systems](2026-2604.26963-mars-efficient-adaptive-co-scheduling-for-heterogeneous-agentic-systems.md)**  
   実装：[✓](https://github.com/Afterglow231/MARS_preview) ・ リポジトリ内被引用：7  
@@ -188,6 +188,10 @@
 - **2026-09 · [SARA: SLO-Aware Resource Allocation for Disaggregated Agentic LLM Services](2026-2609.26763-sara.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   大規模言語モデルの分離型推論では、入力をまとめて処理する事前充填（プリフィル）、生成された鍵・値キャッシュ（KV キャッシュ）の転送、出力を逐次生成する復号（デコード）を別々の装置群へ配置する。原著の要旨は段階別SLO予測の平均誤差5%未満、同じ配備費用で既存比較方式より平均26.6%高い有効処理率を報告する。
+
+- **2026-09 · [PackServe: SLO-Aware Request Scheduling for Agentic LLM Serving at Scale](2026-2609.33224-packserve-slo-aware-request-scheduling-for-agentic-llm-serving-at-scale.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  PackServeは、エージェント型大規模言語モデル（LLM）の複数要求をGPU推論インスタンスへ振り分けるゲートウェイ型スケジューラである。64台のNVIDIA H20を使った再生実験では、比較方式より13.0～24.6%少ない稼働GPU時間で評価したTPOT目標を満たした。
 
 - **2026-09 · [Attuner: Recomputation-Free Agentic Context KV Reuse](2026-2609.36722-attuner-recomputation-free-agentic-context-kv-reuse.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -339,6 +343,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   マルチエージェントLLMサービングにおいて、他エージェントが生成したメッセージを受信側が異なる文脈下で毎回テキストから再プリフィルする冗長計算に対し、読み出し単位の正規化注意重み付き値誤差を基準に、送信側トークン順位付けと受信文脈ごとの歪み予測・仮想キュー制御を用いて「テキスト転送」か「KV転送＋選択的トークン・層深さ修復」かを動的に選ぶBRACEを提案。
 
+- **2026-12 · [AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference](2026-2612.37607-attunekv-receiver-aware-kv-cache-handoff-for-efficient-multi-agent-infer.md)**  
+  実装：[✓](https://github.com/hungchun0201/attunekv-release) ・ リポジトリ内被引用：0  
+  マルチエージェントLLMのKVキャッシュ引き継ぎで、受信側プロンプト末尾の既存トークン1個だけを再計算前に順伝播し、その注意重みで再計算トークンを、除去時出力変化量で保持トークンを同時選別することで、TTFTと保持KVメモリの双方をDenseプリフィル未満へ削減する手法。
+
 - **2026-11 · [Warpline: Binary-Level Tracing and Unified Evidence for Agentic GPU Kernel Optimization](2026-2611.04331-warpline-binary-level-tracing-and-unified-evidence-for-agentic-gpu-kerne.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   GPUカーネル最適化エージェント向けに、コンパイル済みバイナリを解析して再コンパイルなしでプローブを自動挿入し、トレースとハードウェアプロファイルを統一タイムラインへ統合する証拠生成基盤Warpline。オーバーヘッド中央値1.2%・命令保持率99.9%で既存トレーサを大きく上回り、エージェントの最適化は幾何平均7.69倍の高速化に到達した。
@@ -398,10 +406,6 @@
 - **2026-09 · [PipeSwift: Revisiting Pipeline Parallelism for Large-Scale Completion-Oriented Agentic LLM Serving](2026-2609.16491-pipeswift-pipeline-parallel-agentic-serving.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   エージェント推論のJCTをプリフィルとデコードの均衡問題として捉え直し、JCT指向スケジューリングとMTP統合パイプライン並列で64基H800上の360B級MoE処理を高速化する。
-
-- **2026-09 · [PackServe: SLO-Aware Request Scheduling for Agentic LLM Serving at Scale](2026-2609.33224-packserve-slo-aware-request-scheduling-for-agentic-llm-serving-at-scale.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  PackServeは、エージェント型大規模言語モデル（LLM）の複数要求をGPU推論インスタンスへ振り分けるゲートウェイ型スケジューラである。64台のNVIDIA H20を使った再生実験では、比較方式より13.0～24.6%少ない稼働GPU時間で評価したTPOT目標を満たした。
 
 - **2026-09 · [Memory Compression for High-Fanout Agent Sandboxes](2026-2609.11294-agentzip-memory-compression-high-fanout-agent-sandboxes.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

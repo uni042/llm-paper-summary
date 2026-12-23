@@ -25,7 +25,7 @@
 - [08-edge-on-device-llm-systems](../08-edge-on-device-llm-systems/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（484本）
+## 自動生成の論文一覧（485本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/16-weight-quantization-compression/)
 
@@ -455,6 +455,10 @@
 - **2026-12 · [Beyond Local Reconstruction: Transition Reconstruction for Quantizing Diffusion Models](2026-2612.23758-beyond-local-reconstruction-transition-reconstruction-for-quantizing-dif.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   拡散モデルPTQで局所再構成を廃止しネイティブ逆遷移の次状態を直接整合するTRecQ-DMを提案。6バックボーンW4A4最良、校正最大3.75倍高速・メモリ73.4%減、INT4実機2.91〜4.55倍高速化を達成。
+
+- **2026-12 · [AquaPIC: Boosting On-device LLM Quantization via Prefetching Input-wise Compensation](2026-2612.36316-aquapic-boosting-on-device-llm-quantization-via-prefetching-input-wise-c.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  ローカル端末向けの強量子化モデルに対し、出力誤差最小化分割で作った多数の低ランク補償器を二次記憶へ置き、直前ブロック実行中に残差活性値から次補償器を予測して先読み適用する手法を提案し、デバイス増分メモリを抑えつつ二ビット精度を六・八ポイント向上させ遅延増も二・二六％に抑えた。
 
 - **2026-12 · [AdaWhiten: Adaptive Factor Selection for Low-Rank MoE Compression](2026-2612.28368-adawhiten-adaptive-factor-selection-for-low-rank-moe-compression.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -1529,7 +1533,7 @@
   ヘッセ感度で重要列を選び二値残差近似し、残りのベル形重み分布を最適分割して別々に二値化することで、再学習なしにLLM重みを約1.1ビットまで圧縮する。
 
 - **2024-01 · [SliM-LLM: Salience-Driven Mixed-Precision Quantization for Large Language Models](2024-2405.14917-slim-llm-salience-driven-mixed-precision-quantization-for-large-language-models.md)**  
-  実装：✓ ・ リポジトリ内被引用：69  
+  実装：✓ ・ リポジトリ内被引用：70  
   要素単位で重要重みだけ高精度に残すのではなく、重要度が空間的にまとまる性質を使ってグループ単位で1/2/3ビットを割り当てる。さらに各グループ内部の少数の重要要素を量子化器校正で重く扱い、LLaMA-7Bの2ビット級でWikiText2パープレキシティ14.58を達成する。
 
 - **2024-02 · [GPTVQ: The Blessing of Dimensionality for LLM Quantization](2024-2402.15319-gptvq-the-blessing-of-dimensionality-for-llm-quantization.md)**  
@@ -1799,7 +1803,7 @@
   二次感度に基づく非一様量子化と、外れ値・高感度重みだけをFP16疎行列へ逃がすDense-and-Sparse分解により、3-bit級でも品質を保ちながら重み転送量と生成遅延を削減する。
 
 - **2023-06 · [SpQR: A Sparse-Quantized Representation for Near-Lossless LLM Weight Compression](2023-2306.03078-spqr-a-sparse-quantized-representation-for-near-lossless-llm-weight-compression.md)**  
-  実装：[✓](https://github.com/Vahe1994/SpQR) ・ リポジトリ内被引用：230  
+  実装：[✓](https://github.com/Vahe1994/SpQR) ・ リポジトリ内被引用：231  
   高感度な少数重みだけを十六ビット疎表現に逃がし、残りと量子化尺度を三〜四ビット化してほぼ無損失圧縮する混合重み表現。
 
 - **2023-05 · [LLM-QAT: Data-Free Quantization Aware Training for Large Language Models](2023-2305.17888-llm-qat-data-free-quantization-aware-training-for-large-language-models.md)**  
@@ -1909,7 +1913,7 @@
 ### 5年前（2022-01〜2022-12）
 
 - **2022-10 · [GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers](2022-2210.17323-gptq.md)**  
-  実装：[✓](https://github.com/IST-DASLab/gptq) ・ リポジトリ内被引用：943  
+  実装：[✓](https://github.com/IST-DASLab/gptq) ・ リポジトリ内被引用：944  
   二次情報に基づく誤差補償をGPU向けに再設計し、175B級LLMを数時間で3〜4bit化して単一A100実行と約3.24倍の生成高速化を実現した基礎的GPTQ研究。
 
 - **2022-11 · [SmoothQuant: Accurate and Efficient Post-Training Quantization for Large Language Models](2022-2211.10438-smoothquant-accurate-and-efficient-post-training-quantization-for-large-language-models.md)**  

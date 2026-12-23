@@ -23,7 +23,7 @@
 - [11-llm-serving-scheduling-disaggregation](../11-llm-serving-scheduling-disaggregation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（296本）
+## 自動生成の論文一覧（298本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/13-sparse-attention/)
 
@@ -410,6 +410,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   エージェント型追記プリフィルの重複参照に着目し、GPU上の適応的Union/Extent選択と持続カーネル内でのFP8→BF16遅延実体化隠蔽により、ビット完全一致のまま平均1.32倍・追記ステップ1.43倍高速化を実現。
 
+- **2026-12 · [SFFS: Sparse FlashAttention with FP8 Softmax](2026-2612.36450-sffs-sparse-flashattention-with-fp8-softmax.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  長文アテンションでボトルネック化する指数演算を削減するため、行最大値との差がFP8 E4M3下限由来閾値未満のスコアを枝刈りして残余のみ固定スケールFP8指数演算し、同一判定で全ゼロのPVブロックもスキップするSFFSの数値・演算量解析。
+
 - **2026-12 · [Rhapsody: Efficient LLM Decoding at Scale via GPU-CSD Orchestration](2026-2612.14422-rhapsody-efficient-llm-decoding-at-scale-via-gpu-csd-orchestration.md)**  
   実装：[✓](https://anonymous.4open.science/r/Anonymous-Submission-3B7B) ・ リポジトリ内被引用：0  
   スパース注意の2演算子の需要と、GPUと計算ストレージの能力の補完関係に着目した分担方式。
@@ -445,6 +449,10 @@
 - **2026-12 · [Dual-Band Attention: Efficient LLM Inference With Lightweight Block Sparsity Estimation](2026-2612.01823-dual-band-attention-efficient-llm-inference-with-lightweight-block-spars.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   二重バンドサンプリングとテンソルフォールディングでブロック重要度を安く推定し、CSR形式のコンパクトなマスクで疎カーネルを駆動する、学習不要の動的ブロック疎注意。128Kトークンのプリフィル全体でFlashAttention 2比2.07倍（A100）を達成し、RULER・LongBenchの品質低下は0.5ポイント以内に収まる。
+
+- **2026-12 · [DemandKV: Learned Sparse Attention with Tiered KV Caching for LLM Serving](2026-2612.35756-demandkv-learned-sparse-attention-with-tiered-kv-caching-for-llm-serving.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  凍結モデル上のRoPE同変68 B/head・トークンのINT8-2G学習型スパース注意ルータと、ホストDRAMを正本としGPU HBM上にクリーン上書き可能なClockホットキャッシュを置くCPUトラップなしCUDA Graphデコード・デマンドページングを協調設計したDemandKVを提案し…
 
 - **2026-12 · [A Tile-Based Sparse Grouped-Query Attention Accelerator for Long-Context LLMs](2026-2612.12722-a-tile-based-sparse-grouped-query-attention-accelerator-for-long-context.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -805,11 +813,11 @@
   要点: FlexPrefillは、長文プリフィルの注意計算を一律の疎パターンへ置き換えるのではなく、入力と注意ヘッドごとに「クエリごとに見る場所が違う多様型」か「多くのクエリが似た場所を見る構造型」かを判定し、その型に合う索引だけを累積注意量の閾値まで選ぶ。これにより、必要なヘッドには多く、簡単なヘッドには少ない計算予算を割り当てる。
 
 - **2025-03 · [XAttention: Block Sparse Attention with Antidiagonal Scoring](2025-2503.16428-xattention-block-sparse-attention-with-antidiagonal-scoring.md)**  
-  実装：[✓](https://github.com/mit-han-lab/x-attention) ・ リポジトリ内被引用：72  
+  実装：[✓](https://github.com/mit-han-lab/x-attention) ・ リポジトリ内被引用：73  
   すべての過去トークンが同じように重要とは限らないため、注意行列の重要な領域だけを計算するブロック疎注意（block-sparse 注意機構）が提案されてきた。RULERやLongBenchでは全注意に近い精度を保ち、注意演算部分では最大13.5倍の高速化を報告する。
 
 - **2025-02 · [SpargeAttention: Accurate and Training-free Sparse Attention Accelerating Any Model Inference](2025-2502.18137-spargeattn-accurate-sparse-attention-accelerating-any-model-inference.md)**  
-  実装：[✓](https://github.com/thu-ml/SpargeAttn) ・ リポジトリ内被引用：49  
+  実装：[✓](https://github.com/thu-ml/SpargeAttn) ・ リポジトリ内被引用：50  
   自己類似度を使って重要ブロックを予測し、残ったブロックにもGPUワープ単位のsoftmax判定を適用する学習不要の疎注意演算子。近似誤差の許容範囲を層ごとに調整し、言語・画像・動画で実測性能と品質を比較する。
 
 - **2025-09 · [InfLLM-V2: Dense-Sparse Switchable Attention for Seamless Short-to-Long Adaptation](2025-2509.24663-infllm-v2-dense-sparse-switchable-attention-for-seamless-short-to-long-a.md)**  
@@ -825,7 +833,7 @@
   大規模言語モデルの復号では、過去トークンの鍵・値（KV）を保存することで、同じ過去文脈の線形層を繰り返し計算することを避けられる。論文はLlama3.1-70B-Instruct、バッチ32、32K文脈のFP16 KVが約320 GBに達する例を挙げる。
 
 - **2025-06 · [SeerAttention-R: Sparse Attention Adaptation for Long Reasoning](2025-2506.08889-seerattention-r-sparse-attention-adaptation-for-long-reasoning.md)**  
-  実装：[✓](https://github.com/microsoft/SeerAttention) ・ リポジトリ内被引用：25  
+  実装：[✓](https://github.com/microsoft/SeerAttention) ・ リポジトリ内被引用：26  
   思考連鎖が1万トークンを超える推論モデルでは、1トークン生成するたび全過去KVを読む注意が重くなる。SeerAttention-Rは、元モデルを変えずに小さなゲートだけを学習し、「今回のクエリが見るべきKVブロック」を予測してデコード注意を疎化する。
 
 - **2025-02 · [Tactic: Adaptive Sparse Attention with Clustering and Distribution Fitting for Long-Context LLMs](2025-2502.12216-tactic-adaptive-sparse-attention.md)**  
@@ -1019,7 +1027,7 @@
 ### 3年前（2024-01〜2024-12）
 
 - **2024-06 · [Quest: Query-Aware Sparsity for Efficient Long-Context LLM Inference](2024-2406.10774-quest.md)**  
-  実装：[✓](https://github.com/mit-han-lab/Quest) ・ リポジトリ内被引用：431  
+  実装：[✓](https://github.com/mit-han-lab/Quest) ・ リポジトリ内被引用：432  
   KVページのキー最小・最大値と現在クエリから重要度上界を推定し、上位ページだけを読むことで全KVを保持したまま長文脈注意の帯域を削減し最大7.03倍高速化。
 
 - **2024-07 · [MInference 1.0: Accelerating Pre-filling for Long-Context LLMs via Dynamic Sparse Attention](2024-2407.02490-minference.md)**  
@@ -1039,7 +1047,7 @@
   キーの低ランク性を使い、低次元スコアで候補KVを選んでから全次元注意を計算し、品質を保ちながら注意計算を最大約45%短縮する疎注意法。
 
 - **2024-12 · [SCBench: A KV Cache-Centric Analysis of Long-Context Methods](2024-2412.10319-scbench-a-kv-cache-centric-analysis-of-long-context-methods.md)**  
-  実装：✓ ・ リポジトリ内被引用：55  
+  実装：✓ ・ リポジトリ内被引用：56  
   共有長文脈を複数ターンで再利用する12タスクを用い、KV生成・圧縮・検索・読み込みの各方式が初回だけでなく後続要求でどう崩れるかを比較する。
 
 - **2024-11 · [Squeezed Attention: Accelerating Long Context Length LLM Inference](2024-2411.09688-squeezed-attention-accelerating-long-context-length-llm-inference.md)**  
@@ -1051,7 +1059,7 @@
   検索拡張生成（Retrieval-Augmented Generation; RAG）で取得した各文書を互いに独立した注意ブロックとして事前計算し、同じ文書が別質問で再利用されたらKVキャッシュを再計算しない。
 
 - **2024-08 · [Post-Training Sparse Attention with Double Sparsity](2024-2408.07092-post-training-sparse-attention-with-double-sparsity.md)**  
-  実装：[✓](https://github.com/andy-yang-1/DoubleSparse) ・ リポジトリ内被引用：34  
+  実装：[✓](https://github.com/andy-yang-1/DoubleSparse) ・ リポジトリ内被引用：35  
   長文脈の自己回帰生成では、各新規トークンの問い合わせに対して過去の鍵・値キャッシュ（KVキャッシュ）を読み出すため、注意計算がGPUのメモリ帯域に律速されやすい。注意スコアへ大きく寄与する特徴チャネルを学習後の少量データで層別に校正し、そのチャネルだけを連続配置した小さなラベルキャッシュを作る。
 
 - **2024-10 · [TidalDecode: Fast and Accurate LLM Decoding with Position Persistent Sparse Attention](2024-2410.05076-tidaldecode-fast-and-accurate-llm-decoding-with-position-persistent-spar.md)**  
@@ -1129,7 +1137,7 @@
   Ren・Jia・Zhuの研究は、自己回帰型の大規模言語モデル（Large Language モデル; LLM）で、長い入力に伴って増える鍵・値キャッシュ（Key–Value キャッシュ; KVキャッシュ）を、捨てる前に情報を短い表現へ移すことで削減する方式を提案する。
 
 - **2023-11 · [One Pass Streaming Algorithm for Super Long Token Attention Approximation in Sublinear Space](2023-2311.14652-one-pass-streaming-algorithm-for-super-long-token-attention-approximatio.md)**  
-  実装：✓ ・ リポジトリ内被引用：2  
+  実装：✓ ・ リポジトリ内被引用：3  
   長大な文脈を扱う注意機構では、問い合わせ、鍵、値の各行列から計算される注意重みが系列長に伴って大きくなる。主結果は実験的な高速化ではなく、厳密な入力条件の下での確率的な誤差・空間・復元時間の保証である。
 
 - **2023-12 · [Investigating the Effects of Sparse Attention on Cross-Encoders](2023-2312.17649-investigating-the-effects-of-sparse-attention-on-cross-encoders.md)**  

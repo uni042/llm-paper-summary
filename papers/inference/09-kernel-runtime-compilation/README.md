@@ -23,7 +23,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - [06-moe-quantization-compression](../06-moe-quantization-compression/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（486本）
+## 自動生成の論文一覧（488本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/09-kernel-runtime-compilation/)
 
@@ -33,7 +33,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 ### 注目：直近12か月・リポジトリ内で被引用（2026-01〜2026-12）
 
 - **2026-03 · [FlashAttention-4: Algorithm and Kernel Pipelining Co-Design for Asymmetric Hardware Scaling](2026-2603.05451-flashattention-4-algorithm-and-kernel-pipelining-co-design-for-asymmetri.md)**  
-  実装：[✓](https://github.com/Dao-AILab/flash-attention/tree/main/flash_attn/cute) ・ リポジトリ内被引用：58  
+  実装：[✓](https://github.com/Dao-AILab/flash-attention/tree/main/flash_attn/cute) ・ リポジトリ内被引用：59  
   FlashAttention-4は、NVIDIA Blackwell世代のB200でテンソルコアの行列積性能が大きく増加した一方、共有メモリの読出し帯域や指数関数演算器の性能が同じ比率では伸びないことに対応する注意カーネルである。FlashAttention-4は前向き・逆向きの処理を別々に設計し、行列積、softmax、メモリ転送、勾配集約を重ね合わせる。
 
 - **2026-03 · [Mamba-3: Improved Sequence Modeling using State Space Principles](2026-2603.15569-mamba-3-improved-sequence-modeling-using-state-space-principles.md)**  
@@ -92,6 +92,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：[✓](https://github.com/dtc2025ag/MOAI) ・ リポジトリ内被引用：4  
   準同型暗号による非対話型の安全なトランスフォーマー推論で、パッキング統一と回転なしの非線形評価とインターリーブバッチングにより回転を大幅に減らし、評価時間を52.8パーセント削減した研究。
 
+- **2026-09 · [VC-Attention: Value Smoothing and Softmax Casting for Low-bit Attention](2026-2609.15810-vc-attention-value-smoothing-and-softmax-casting-for-low-bit-attention.md)**  
+  実装：✓ ・ リポジトリ内被引用：4  
+  VC-注意機構は、動画拡散変換器（Diffusion Transformer、DiT）の長い時空間系列に対して、低ビット注意機構の値行列Vの量子化誤差と高精度ソフトマックス演算の律速を同時に減らす、追加学習不要のGPUカーネル方式である。
+
 - **2026-09 · [Accelerating the Mitigation of LLM Inference Nondeterminism Across GPU Architectures](2026-2609.25624-accelerating-the-mitigation-of-llm-inference-nondeterminism-across-gpu-a.md)**  
   実装：✓ ・ リポジトリ内被引用：4  
   この論文が扱うのは、乱数を固定し、温度を0にした貪欲復号でも、同じ大規模言語モデル（LLM）がGPUの世代や同時処理数によって異なるトークンを出す問題である。これは「丸め差が十分小さければ結果がたまたま一致する」という従来の確率的対策ではなく、対象線形層に限り演算順を構造的に一致させる設計である。
@@ -107,6 +111,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2026-05 · [ThriftAttention: Selective Mixed Precision for Long-Context FP4 Attention](2026-2605.23081-thriftattention-selective-mixed-precision-for-long-context-fp4-attention.md)**  
   実装：[✓](https://github.com/joesharratt1229/ThriftAttention) ・ リポジトリ内被引用：4  
   Blackwell世代のGPUは4ビット浮動小数点（FP4）の行列積を高速に処理できるため、注意計算を16ビット浮動小数点（FP16）からFP4へ落とせば演算とメモリ転送を軽くできる。ThriftAttentionは、全ての問い合わせ・鍵の組を捨てず、重要なブロックだけFP16へ戻す方式である。
+
+- **2026-04 · [VFA: Relieving Vector Operations in Flash Attention with Global Maximum Pre-computation](2026-2604.12798-vfa-relieving-vector-operations-in-flash-attention-with-global-maximum-p.md)**  
+  実装：✓ ・ リポジトリ内被引用：4  
+  FlashAttentionは、巨大な注意行列をGPUの高帯域メモリへ書き出さず、クエリ・キー・値を小さなブロックに分割してオンチップメモリで処理する。VFA（Vector Relieved Flash 注意機構）はこの残った部分に焦点を当てる。要旨ではC16V32という計算器構成を基準にC8V32、C4V32、C4V16で約2倍の高速化を報告する。
 
 - **2026-03 · [FlashSampling: Fast and Memory-Efficient Exact Sampling](2026-2603.15854-flashsampling-fast-and-memory-efficient-exact-sampling.md)**  
   実装：[✓](https://github.com/FlashSampling/FlashSampling) ・ リポジトリ内被引用：4  
@@ -128,10 +136,6 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：[✓](https://github.com/ntumm120/LinQuant) ・ リポジトリ内被引用：3  
   全精度計算を変えない7つの基底変換と因子配置で量子化される被演算子を整える枠組みにより、線形再帰のINT8プリフィルの困惑度悪化を最大86パーセント回復し、最大2.0倍の高速化を得た。
 
-- **2026-09 · [VC-Attention: Value Smoothing and Softmax Casting for Low-bit Attention](2026-2609.15810-vc-attention-value-smoothing-and-softmax-casting-for-low-bit-attention.md)**  
-  実装：✓ ・ リポジトリ内被引用：3  
-  VC-注意機構は、動画拡散変換器（Diffusion Transformer、DiT）の長い時空間系列に対して、低ビット注意機構の値行列Vの量子化誤差と高精度ソフトマックス演算の律速を同時に減らす、追加学習不要のGPUカーネル方式である。
-
 - **2026-09 · [SketchSSM: Write to the Full State, Read from a Compact Sketch](2026-2609.33051-sketchssm-write-to-the-full-state-read-from-a-compact-sketch.md)**  
   実装：[✓](https://github.com/SNU-ARC/SketchSSM) ・ リポジトリ内被引用：3  
   回帰状態の更新は全状態で正確に行い、読み出しは固定クエリ基底への事前計算出力を集めた小さなスケッチの線形結合で近似する学習不要の方式で、状態転送を約10倍減らしながら精度を保ちデコードを最大2.77倍高速化した。
@@ -144,13 +148,13 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：✓ ・ リポジトリ内被引用：3  
   Ada-MKはLLMデコードをPTX命令水準の依存グラフへ分解し、共有メモリ配置とワープ役割をオフライン探索して分岐のないメガカーネルを生成し、L20でTensorRT-LLM比最大23.6%高速化する。
 
-- **2026-04 · [VFA: Relieving Vector Operations in Flash Attention with Global Maximum Pre-computation](2026-2604.12798-vfa-relieving-vector-operations-in-flash-attention-with-global-maximum-p.md)**  
-  実装：✓ ・ リポジトリ内被引用：3  
-  FlashAttentionは、巨大な注意行列をGPUの高帯域メモリへ書き出さず、クエリ・キー・値を小さなブロックに分割してオンチップメモリで処理する。VFA（Vector Relieved Flash 注意機構）はこの残った部分に焦点を当てる。要旨ではC16V32という計算器構成を基準にC8V32、C4V32、C4V16で約2倍の高速化を報告する。
-
 - **2026-04 · [Open-TQ-Metal: Fused Compressed-Domain Attention for Long-Context LLM Inference on Apple Silicon](2026-2604.16957-open-tq-metal-fused-compressed-domain-attention-for-long-context-llm-inf.md)**  
   実装：✓ ・ リポジトリ内被引用：3  
   70B級モデルを端末上で動かすとき、重みを4ビット化しても長文脈の鍵・値（KV）キャッシュが巨大になる。合計約79.1GBとなり、64GBの統合メモリを持つMacには収まらない。Llama 3.1 70Bの128K文脈では、注意カーネル単体が逆量子化後に注意を実行する方式の480.6msから9.9msへ短縮され、約48倍となる。
+
+- **2026-04 · [Fleet: Hierarchical Task-based Abstraction for Megakernels on Multi-Die GPUs](2026-2604.15379-fleet-multi-die-gpu-megakernel.md)**  
+  実装：✓ ・ リポジトリ内被引用：3  
+  Fleetは複数ダイGPUにチップレット単位の作業階層を追加し、永続カーネル内で同一L2を共有するCUを協調スケジュールしてLLMデコードの重み再利用と同期局所性を高める。
 
 - **2026-04 · [Continuous Semantic Caching for Low-Cost LLM Serving](2026-2604.20021-continuous-semantic-caching-for-low-cost-llm-serving.md)**  
   実装：✓ ・ リポジトリ内被引用：3  
@@ -187,6 +191,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2026-11 · [Fast and Stable Triangular Inversion for Delta-Rule Linear Transformers](2026-2605.21325-fast-and-stable-triangular-inversion-for-delta-rule-linear-transformers.md)**  
   実装：[✓](https://github.com/huawei-csl/gdn-tri-inverse) ・ リポジトリ内被引用：2  
   デルタルール線形Transformerのボトルネックである三角逆行列を体系的に解析し、安定で高速な混合再帰法MXRと層融合MegaKernelによりNPU上でカーネル最大4.3倍の高速化を精度を保って達成した研究。
+
+- **2026-10 · [Understanding GPU Megakernels: Why Residency Can Mislead](2026-2611.00495-understanding-gpu-megakernels-why-residency-can-mislead.md)**  
+  実装：✓ ・ リポジトリ内被引用：2  
+  巨大核を元の演算子符号のまま別々の核へ再構成して比べ、依存起動で起動と先読みを重ねれば常駐実行に並ぶか百分の五・七上回ること、常駐側は順序付け費用が先読みで膨らむこと、早期準備の障害は処理ブロック単位の資源の受付制約であることを実測で示した分析である。
 
 - **2026-10 · [Causal Attention on CPU: A Cache-Aware and Load-Balanced Scheduling Kernel for Prefill](2026-2610.38809-causal-attention-on-cpu-a-cache-aware-and-load-balanced-scheduling-kerne.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
@@ -240,10 +248,6 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：✓ ・ リポジトリ内被引用：2  
   大規模言語モデル（Large Language モデル; LLM）の注意計算を高速化するには、数学的に同じ式でも、演算の融合、行列の分割幅、共有メモリの配置、並列実行単位、GPU世代ごとの命令特性を考慮しなければならない。FlashAttention系のカーネルはこれらを手作業で高度に調整してきた。
 
-- **2026-04 · [Fleet: Hierarchical Task-based Abstraction for Megakernels on Multi-Die GPUs](2026-2604.15379-fleet-multi-die-gpu-megakernel.md)**  
-  実装：✓ ・ リポジトリ内被引用：2  
-  Fleetは複数ダイGPUにチップレット単位の作業階層を追加し、永続カーネル内で同一L2を共有するCUを協調スケジュールしてLLMデコードの重み再利用と同期局所性を高める。
-
 - **2026-04 · [EncFormer: Secure and Efficient Transformer Inference Over Encrypted Data](2026-2604.09975-encformer-secure-and-efficient-transformer-inference-over-encrypted-data.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
   暗号文の詰め方を段階間で互換に保ち、境界の費用を最小変換基準で判定し、複素変換で転送を半分にする混合方式で、暗号化したままの推論の通信を最大30.4倍分、遅延を最大9.8倍分減らした。
@@ -284,6 +288,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：[✓](https://github.com/luoxuan-cs/KVPath) ・ リポジトリ内被引用：1  
   KV表現を層ごとに独立に持たず、第1層の全次元ベースKV＋各層の低次元デルタKVで深さ方向のパスとして構成する新しいKV表現パラダイム。Residual（残差加算）とRolling（スロット置換）の2変種で、GQAではキャッシュ最大68.65%削減・パープレキシティ改善、MLAでも最大54.90%削減を示した。実 serving 性能は未測定。
 
+- **2026-11 · [Fused-Softmax for efficient quantized attention](2026-2611.09225-fused-softmax-for-efficient-quantized-attention.md)**  
+  実装：[✓](https://github.com/ROCm/aiter) ・ リポジトリ内被引用：1  
+  行最大値の凍結と巻き戻し、指数のアフィン近似の行列積への畳み込み、確率の2段階変換と行和の行列積化で、ソフトマックスのベクトル仕事をほぼ消した量子化注意カーネルを MI355X で実装し、BF16比で最大3.2倍のカーネル高速化と動画生成で最大2.05倍の高速化を示した研究。
+
 - **2026-11 · [FlashQLA: Efficient Context Parallelism for Gated DeltaNet](2026-2611.32039-flashqla-efficient-context-parallelism-for-gated-deltanet.md)**  
   実装：[✓](https://github.com/QwenLM/FlashQLA) ・ リポジトリ内被引用：1  
   Gated DeltaNetの文脈並列で、減衰窓に基づく境界状態準備の削減、カード内外の二重並列での要約共有、遅延モデルによる分割選択を組み合わせ、単一GPUで順伝播1.7〜3.1倍、8GPU・100万トークンで順伝播最大4.8倍を達成した実行フレームワーク。
@@ -291,10 +299,6 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2026-11 · [CacheWeave: Learning to Recompute for Efficient Position-Independent KV Caching](2026-2611.01735-cacheweave-learning-to-recompute-for-efficient-position-independent-kv-c.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   位置を問わない区画キャッシュの再利用へ適応したモデル自身で学習した選択器が、注意得点を使わずに再計算すべき区画を選ぶことで、予算百分の五で規則型二方式を全組で上回り完全な入力処理への相対低下を最大百分の八・三に抑え、初回トークン時間を最大十六・一倍、有効スループットを最大七・八倍にしたと報告した。
-
-- **2026-10 · [Understanding GPU Megakernels: Why Residency Can Mislead](2026-2611.00495-understanding-gpu-megakernels-why-residency-can-mislead.md)**  
-  実装：✓ ・ リポジトリ内被引用：1  
-  巨大核を元の演算子符号のまま別々の核へ再構成して比べ、依存起動で起動と先読みを重ねれば常駐実行に並ぶか百分の五・七上回ること、常駐側は順序付け費用が先読みで膨らむこと、早期準備の障害は処理ブロック単位の資源の受付制約であることを実測で示した分析である。
 
 - **2026-10 · [Static Bootstrap Placement for Encrypted Language Model Decoding](2026-2610.04912-static-bootstrap-placement-for-encrypted-language-model-decoding.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -311,6 +315,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2026-10 · [HiNa-MoE: High-Performance, Non-Intrusive MoE Inference on CPUs with Matrix Engines](2026-2610.05123-hina-moe-high-performance-non-intrusive-moe-inference-on-cpus-with-matri.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   エキスパート重みを標準レイアウトのまま残し、変換は小さい中間行列側へ融合し、ページのインターリーブ配置に合わせたタスク分割で遠隔参照を消すことで、フレームワーク無改変でCPU側の混合専門家計算を高速化する演算子ライブラリ。
+
+- **2026-10 · [From Overloaded to Guaranteed: High-Throughput Multi-SLO Enforcement for LoRA-Assisted On-Premise LLM Deployment](2026-2610.04956-from-overloaded-to-guaranteed-high-throughput-multi-slo-enforcement-for-.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  オンプレミスの複数LoRAサービングで、ベース層とLoRA層へのSM分割による同時実行と、リクエスト単位スラックに基づくプリフィル・デコード統合スケジューリングにより、異種SLO違反を減らしながらスループットを上げる方式。
 
 - **2026-10 · [Delta Tokenizer: Reference-Identical Tokenization of Session Deltas and Segment-Parallelism for Long Prompts on Multicore CPUs](2026-2610.19801-delta-tokenizer-reference-identical-tokenization-of-session-deltas-and-s.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -339,6 +347,14 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2026-09 · [HEAT: Faster Fully Homomorphic Inference via Approximations-Weights Co-Adaptation](2026-2609.01730-heat-faster-fully-homomorphic-inference-via-approximations-weights-co-ad.md)**  
   実装：[✓](https://github.com/gladia-research-group/heat) ・ リポジトリ内被引用：1  
   対象は通常のGPU推論全般ではなく、暗号文上で加算・乗算・回転を組み合わせてTransformerを評価する、非常に高コストなプライバシー保護推論である。ただし比較する平文モデルは各方式の「自分自身の平文版」であり、同一平文モデルへの忠実度を直接比較した値ではない。
+
+- **2026-09 · [ForgeMegakernel: A General Framework for Efficient Auto-Regressive Model Decode Megakernels](2026-2609.12379-forgemegakernel-a-general-framework-for-efficient-auto-regressive-model-.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  LLMの自己回帰デコードは、次の1トークンを計算するたびにモデルの重みとKVキャッシュを読み込む。対話的な小バッチでは、GPUの演算器が飽和する前にHBMからの転送が律速になりやすい。通常の推論エンジンは線形層、正規化、RoPE、注意、KV書込み、語彙射影を別々のGPUカーネルで実行する。
+
+- **2026-09 · [EFQ-Softmax: Exp-Free Quantization for Softmax](2026-2609.09721-efq-softmax-exp-free-quantization-for-softmax.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  注意の確率生成から高精度な指数関数と事後量子化を外し、ずらしたスコアをブロック単位スケール付きのE2M1コードへアフィン規則で直接変換して、分子と分母で共有する低ビット確率生成法。
 
 - **2026-09 · [Does Execution Require Target KV Fidelity? A Mixed-Fidelity KV Runtime for LLM Serving](2026-2609.33536-does-execution-require-target-kv-fidelity-a-mixed-fidelity-kv-runtime-fo.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -391,6 +407,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2026-06 · [Qift: Shift-Friendly No-Zero W2 Post-Training Quantization for Rotated W2A4/KV4 LLM Inference](2026-2606.02823-qift-shift-friendly-no-zero-w2-post-training-quantization-for-rotated-w2.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   Qiftは、大規模言語モデル（Large Language モデル; LLM）の推論を省メモリ化する際、2ビットの符号で表現できる四つの実数値をどこへ置くかを主題とする。通常の符号付き2ビット量子化は$\{-2,-1,0,+1\}$を復元値に使う。
+
+- **2026-06 · [P-Cast Precision in FP8 Attention: Sink-Induced Collapse and the Optimality of S=2^8](2026-2606.06521-p-cast-precision-in-fp8-attention-sink-induced-collapse-and-the-optimali.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  アテンションシンク下でFP8変換により確率値がゼロへ落ちる崩壊を閉形式で定量化し、逆方向走査とスケール256のどちらでも解消でき、256が三条件を満たす最適な静的スケールであることを示す分析。
 
 - **2026-06 · [Attention at the Theoretical Minimum: A Mathematics of Arrays Framework for Memory-Optimal Transformer Kernels](2026-2606.07713-attention-at-the-theoretical-minimum-a-mathematics-of-arrays-framework-f.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -618,9 +638,17 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：✓ ・ リポジトリ内被引用：0  
   全層で共有する小型の神経予測器が将来層の選択を一度に予測し、専用回路が推論用SMを使わずに予測とオンライン適応を行う。
 
+- **2026-12 · [Duet: Harmonizing Compute and Memory Demands for LLM Decoding](2026-2612.35933-duet-harmonizing-compute-and-memory-demands-for-llm-decoding.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  連続バッチ実行時のLLMデコード工程において、重み共有全結合層が計算律速となり個別KV注意演算がメモリ律速となって互いの遊休資源を残す構造に着目し、行間の分割線で行列配列を非一様サイズへ動的に区切る分裂可能シストリックアレイと、変換ブロック内4段階のマイクロバッチ並列パイプラインを協調最適化した協調設計Duetを提案し…
+
 - **2026-12 · [CNMSearch: Residency-Preserving Whole-Program Compilation for Compute-Near-Memory Systems](2026-2612.24197-cnmsearch-residency-preserving-whole-program-compilation-for-compute-nea.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   UPMEM等の近メモリ計算向けに、実機計測なしのコストモデル遅延推定と制約計画（CP-SAT）によるオフロード・コア割当・非重複層グループ共有の同時最適化をMLIRで実装し、エンドツーエンドTransformer推論でホストCPU比最大1.30倍を達成した。
+
+- **2026-12 · [Characterizing GPU Inter-SM Synchronization in Fused LLM Inference](2026-2612.37482-characterizing-gpu-inter-sm-synchronization-in-fused-llm-inference.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  ホッパー世代とブラックウェル世代の推論融合カーネルにおける計算ユニット間同期を実機計測し、転送より順序制御フェンスが律速となり新世代では共有二次キャッシュ経由の到達通知比率が倍増する実態と狭域同期で起きるデータ競合バグ二件を解明・修正した研究。
 
 - **2026-12 · [Bundle Within, Hand Off Across: Decision Ownership for LLM Kernel Optimization](2026-2612.23217-bundle-within-hand-off-across-decision-ownership-for-llm-kernel-optimiza.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -685,10 +713,6 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2026-11 · [LiquidCP: Decoupling Attention Tasks from Communication and Kernel Boundaries in Context Parallelism](2026-2611.04401-liquidcp-decoupling-attention-tasks-from-communication-and-kernel-bounda.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   注意の作業を通信とカーネルの境界から切り離し、学習側では注意量とトークン量を両方均す配置と届いた範囲での随時実行、デコード側では注意と集約の完了を一緒に予測する分割計画で、中核注意を幾何平均で一点一八倍から一点三五倍速くしたと報告した。
-
-- **2026-11 · [Fused-Softmax for efficient quantized attention](2026-2611.09225-fused-softmax-for-efficient-quantized-attention.md)**  
-  実装：[✓](https://github.com/ROCm/aiter) ・ リポジトリ内被引用：0  
-  行最大値の凍結と巻き戻し、指数のアフィン近似の行列積への畳み込み、確率の2段階変換と行和の行列積化で、ソフトマックスのベクトル仕事をほぼ消した量子化注意カーネルを MI355X で実装し、BF16比で最大3.2倍のカーネル高速化と動画生成で最大2.05倍の高速化を示した研究。
 
 - **2026-11 · [From Grammar Deltas to Token Masks: Incremental Constrained Decoding under Runtime Grammar Evolution](2026-2611.32807-from-grammar-deltas-to-token-masks-incremental-constrained-decoding-unde.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -794,10 +818,6 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：✓ ・ リポジトリ内被引用：0  
   ドライバ層で重複した重みページを検出して物理ページを共有し、転送前の重複除去と書き込み時コピーで分離を保つことで、フレームワークを改変せずに同居インスタンスのメモリ重複を最大59.8パーセント削減する方式。
 
-- **2026-10 · [From Overloaded to Guaranteed: High-Throughput Multi-SLO Enforcement for LoRA-Assisted On-Premise LLM Deployment](2026-2610.04956-from-overloaded-to-guaranteed-high-throughput-multi-slo-enforcement-for-.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  オンプレミスの複数LoRAサービングで、ベース層とLoRA層へのSM分割による同時実行と、リクエスト単位スラックに基づくプリフィル・デコード統合スケジューリングにより、異種SLO違反を減らしながらスループットを上げる方式。
-
 - **2026-10 · [Fast and Exact Relative-Position Attention via Structure-Aware Kernels](2026-2611.01182-fast-and-exact-relative-position-attention-via-structure-aware-kernels.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   相対位置アテンションの加算項を稠密なバイアス行列にせず、届く範囲だけへの射影、同じ関係行になるタイルでの読み出し再利用、オフセット単位の原子操作なし勾配集約によってFlashAttention式タイル計算へ正確に組み込むカーネル研究。
@@ -878,10 +898,6 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：[✓](https://doi.org/10.5281/zenodo.21839997) ・ リポジトリ内被引用：0  
   拡散言語モデルの推論をGPUカーネルとメモリ階層で実測し、自己回帰デコードと違って計算律速で活性値支配的であり、ブロック長がハードウェア調整パラメータになることを示した特性分析。
 
-- **2026-09 · [ForgeMegakernel: A General Framework for Efficient Auto-Regressive Model Decode Megakernels](2026-2609.12379-forgemegakernel-a-general-framework-for-efficient-auto-regressive-model-.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  LLMの自己回帰デコードは、次の1トークンを計算するたびにモデルの重みとKVキャッシュを読み込む。対話的な小バッチでは、GPUの演算器が飽和する前にHBMからの転送が律速になりやすい。通常の推論エンジンは線形層、正規化、RoPE、注意、KV書込み、語彙射影を別々のGPUカーネルで実行する。
-
 - **2026-09 · [FoldAttention: Declared-Reference Softmax for Fast Decode and Deterministic Backward](2026-2609.33410-foldattention-declared-reference-softmax-for-fast-decode-and-determinist.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   長文脈の自己回帰デコードでは、次の一トークンを作るたびに伸び続けるKVキャッシュを参照する。後方計算では、CTAごとの部分勾配を共通整数格子へ丸めて加算することで、加算順序に依存しない決定的な勾配を得る。
@@ -897,10 +913,6 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2026-09 · [Every Kernel Is a Join: Automatic Multi-GPU Parallelism for AI Computations in Einsummable](2026-2609.03905-every-kernel-is-a-join-automatic-multi-gpu-parallelism-for-ai-computatio.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   全演算をテンソル関係の結合と集約として表し、演算ごとの分割候補から通信量最小の組み合わせを動的計画法で選び、通信自体も計算ごとに合成する自動複数GPU並列化により、8台A100のトランスフォーマーブロックで手調整実装を上回った研究。
-
-- **2026-09 · [EFQ-Softmax: Exp-Free Quantization for Softmax](2026-2609.09721-efq-softmax-exp-free-quantization-for-softmax.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  注意の確率生成から高精度な指数関数と事後量子化を外し、ずらしたスコアをブロック単位スケール付きのE2M1コードへアフィン規則で直接変換して、分子と分母で共有する低ビット確率生成法。
 
 - **2026-09 · [Dissecting How Die Scaling Breaks GPU Fine-grained Scheduling](2026-2609.24270-dissecting-how-die-scaling-breaks-gpu-fine-grained-scheduling.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -1077,10 +1089,6 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2026-06 · [SET: Stream-Event-Triggered Scheduling for Efficient CUDA Graph Pipelines](2026-2606.05495-set-stream-event-triggered-scheduling-for-efficient-cuda-graph-pipelines.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   代表的な定量結果として、RTX 3090とRTX 5090上の6種類のワークロードで、最先端のCUDAグラフ系スケジューリング手法に対して1.15〜1.44倍の高速化と、スケジューリングオーバーヘッドの18〜54%削減を達成した。
-
-- **2026-06 · [P-Cast Precision in FP8 Attention: Sink-Induced Collapse and the Optimality of S=2^8](2026-2606.06521-p-cast-precision-in-fp8-attention-sink-induced-collapse-and-the-optimali.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  アテンションシンク下でFP8変換により確率値がゼロへ落ちる崩壊を閉形式で定量化し、逆方向走査とスケール256のどちらでも解消でき、256が三条件を満たす最適な静的スケールであることを示す分析。
 
 - **2026-06 · [Operator Fusion for LLM Inference on the Tensix Architecture](2026-2606.09879-operator-fusion-for-llm-inference-on-the-tensix-architecture.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -1707,7 +1715,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   しかし、数千の個別化モデルを同時提供する場合、アダプタの保存先、要求ごとの重み切替、系列長に応じて伸びる鍵・値キャッシュ、異なる低ランク行列を使う要求のバッチ化が問題になる。アダプタを基盤モデルへ統合して個別のモデル重みを作る方式では、基盤部分を要求間で共有してまとめて計算する機会を失う。
 
 - **2024-12 · [Flex Attention: A Programming Model for Generating Optimized Attention Kernels](2024-2412.05496-flexattention-a-programming-model-for-generating-optimized-attention-kernels.md)**  
-  実装：[✓](https://github.com/pytorch/pytorch) ・ リポジトリ内被引用：55  
+  実装：[✓](https://github.com/pytorch/pytorch) ・ リポジトリ内被引用：56  
   注意機構は、クエリとキーの内積で作るスコア行列へソフトマックスを掛け、値の重み付き和を取る演算である。
 
 - **2024-06 · [T-MAC: CPU Renaissance via Table Lookup for Low-Bit LLM Deployment on Edge](2024-2407.00088-t-mac-cpu-renaissance-via-table-lookup-for-low-bit-llm-deployment-on-edg.md)**  
@@ -1881,7 +1889,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 ### 4年前（2023-01〜2023-12）
 
 - **2023-07 · [FlashAttention-2: Faster Attention with Better Parallelism and Work Partitioning](2023-2307.08691-flashattention-2.md)**  
-  実装：[✓](https://github.com/Dao-AILab/flash-attention) ・ リポジトリ内被引用：764  
+  実装：[✓](https://github.com/Dao-AILab/flash-attention) ・ リポジトリ内被引用：765  
   初代FlashAttentionのオンライン・ソフトマックスとタイル分割を保ちつつ、行列積以外の演算とブロック・ワープ間の仕事分割を再設計し、A100で理論演算性能の最大73%と初代比約2倍の高速化を達成する。
 
 - **2023-10 · [Deja Vu: Contextual Sparsity for Efficient LLMs at Inference Time](2023-2310.17157-deja-vu-contextual-sparsity-for-efficient-llms-at-inference-time.md)**  
@@ -1931,7 +1939,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 ### 5年前（2022-01〜2022-12）
 
 - **2022-05 · [FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness](2022-2205.14135-flashattention.md)**  
-  実装：[✓](https://github.com/HazyResearch/flash-attention) ・ リポジトリ内被引用：1076  
+  実装：[✓](https://github.com/HazyResearch/flash-attention) ・ リポジトリ内被引用：1077  
   タイル化、オンラインsoftmax、逆伝播時再計算により二次元注意行列の高帯域メモリ往復を避ける厳密注意カーネル。
 
 - **2022-06 · [LUT-GEMM: Quantized Matrix Multiplication based on LUTs for Efficient Inference in Large-Scale Generative Language Models](2022-2206.09557-lut-gemm-quantized-matrix-multiplication-based-on-luts-for-efficient-inf.md)**  
@@ -1991,6 +1999,6 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 ### 9年前（2018-01〜2018-12）
 
 - **2018-05 · [Online normalizer calculation for softmax](2018-1805.02867-online-normalizer-calculation-for-softmax.md)**  
-  実装：[✓](https://github.com/NVIDIA/online-softmax) ・ リポジトリ内被引用：98  
+  実装：[✓](https://github.com/NVIDIA/online-softmax) ・ リポジトリ内被引用：99  
   本論文は、数値的に安全なソフトマックスの出力を変えずに、入力配列を読み直す回数を減らす「オンライン正規化子（online normalizer）」を提案する。著者らのTesla V100での単精度実装では、ソフトマックス単体で最大約1.3倍の高速化が報告される。
 <!-- survey:auto:end -->

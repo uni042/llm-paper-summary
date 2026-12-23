@@ -24,7 +24,7 @@
 - [08-edge-on-device-llm-systems](../08-edge-on-device-llm-systems/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（56本）
+## 自動生成の論文一覧（57本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/17-pim-near-data-acceleration/)
 
@@ -66,6 +66,10 @@
   LPDDR5の各バンクを4疑似バンクへ分割して内部帯域を広げ、行列ベクトル積と行列積の同時実行モードと非対称なKVキャッシュ配置を組み合わせ、端末の低バッチ推論のデコードを高速化するメモリ内計算アーキテクチャ。
 
 ### 直近12か月・未被引用（2026-01〜2026-12）
+
+- **2026-12 · [LLM-PTP: A Transparent and Adaptive GPU+PIM Co-Design for LLM Inference](2026-2612.36251-llm-ptp-a-transparent-and-adaptive-gpu-pim-co-design-for-llm-inference.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  異種GPU・PIM協調推論のメモリレイアウト変換負荷と静的オフロード誤差を解消するため、内蔵SRAMアドレス変換装置・実行時補正スケジューラ・二重テーブル増分再配置を統合した協調アーキテクチャを提案し、既存手法比で最大八・三％の高速化と約六六四ミリジュールの省電力化を達成した。
 
 - **2026-11 · [Tetris: Accelerating Composable Test-Time Scaling on GPU-PIM Systems via Adaptive Mapping, Control, and Memory Management](2026-2611.38943-tetris-accelerating-composable-test-time-scaling-on-gpu-pim-systems-via-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

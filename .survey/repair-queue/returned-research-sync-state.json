@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "a8efc4bdfd8cc7169d7c0e727b20cc6c5f44e226",
+  "base_commit": "dea90e40133c6654586e1f75e98b97ef7e1d3732",
   "last_full_scan_at": "2026-12-18T04:42:49+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -3109,10 +3109,29 @@
     "2026-2612.34507-exploiting-token-expert-affinity-for-efficient-distributed-dlm-moe-infer.json",
     "2026-2612.34850-fewer-tokens-fewer-layers-efficient-vision-token-pruning-and-on-policy-d.json",
     "2026-2612.34918-enabling-dram-and-energy-efficient-pipelined-self-speculative-decoding-o.json",
+    "2026-2612.35041-speculative-decoding-already-knows-where-your-model-is-unsure.json",
     "2026-2612.35191-treechunk-memory-efficient-prefix-tree-training-via-chunked-backpropagat.json",
     "2026-2612.35240-starinfer-pooling-memory-at-rack-scale-for-inference-in-large-scale-up-d.json",
     "2026-2612.35519-omegaloop-towards-scalable-deep-looping-in-language-models.json",
     "2026-2612.35527-stridekv-accelerating-batched-long-context-decoding-via-periodic-reuse-o.json",
+    "2026-2612.35756-demandkv-learned-sparse-attention-with-tiered-kv-caching-for-llm-serving.json",
+    "2026-2612.35758-just-in-time-speculative-decoding.json",
+    "2026-2612.35846-h-opt-drafting-beyond-verification-for-expert-caching-in-moe-inference.json",
+    "2026-2612.35933-duet-harmonizing-compute-and-memory-demands-for-llm-decoding.json",
+    "2026-2612.36074-bridgechain-online-bridge-evidence-recovery-for-constant-budget-kv-cache.json",
+    "2026-2612.36106-diffumamba-h-8b-efficient-diffusion-language-modeling-with-a-hybrid-stat.json",
+    "2026-2612.36251-llm-ptp-a-transparent-and-adaptive-gpu-pim-co-design-for-llm-inference.json",
+    "2026-2612.36316-aquapic-boosting-on-device-llm-quantization-via-prefetching-input-wise-c.json",
+    "2026-2612.36450-sffs-sparse-flashattention-with-fp8-softmax.json",
+    "2026-2612.36686-when-does-waiting-save-energy-in-interactive-llm-serving.json",
+    "2026-2612.36911-kv-revisit-write-less-reuse-more-on-multi-user-ascend-appliances.json",
+    "2026-2612.36934-sluice-scheduling-host-memory-for-kv-cache-reloads-on-multi-gpu-nodes.json",
+    "2026-2612.37091-dedicated-results-without-dedicated-gpus-whole-gpu-sharing-with-dresha.json",
+    "2026-2612.37426-beyond-the-smoothness-recall-paradox-dual-regime-composable-ntk-memory-f.json",
+    "2026-2612.37482-characterizing-gpu-inter-sm-synchronization-in-fused-llm-inference.json",
+    "2026-2612.37545-basil-1b-building-a-reasoning-diffusion-language-model-with-resource-eff.json",
+    "2026-2612.37607-attunekv-receiver-aware-kv-cache-handoff-for-efficient-multi-agent-infer.json",
+    "2026-2612.37709-fusespec-draft-and-verify-in-parallel-with-a-unified-model-for-efficient.json",
     "2026-2b611e85a822-layer-wise-heterogeneity-guided-heterogeneous-pruning-an-llm-compression-method.json",
     "2026-2bee00e318cb-lodar-layered-optimization-for-distributed-adaptive-llm-routing.json",
     "2026-2f321a2441b0-streamlining-long-chain-reasoning-via-differentiable-hierarchical-fusion.json",
@@ -68606,6 +68625,177 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2612.35041": {
+      "order": [
+        "2026-12-23T17:56:54+00:00",
+        "2026-2612.35041-speculative-decoding-already-knows-where-your-model-is-unsure.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.35756": {
+      "order": [
+        "2026-12-23T17:56:58+00:00",
+        "2026-2612.35756-demandkv-learned-sparse-attention-with-tiered-kv-caching-for-llm-serving.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.35758": {
+      "order": [
+        "2026-12-23T17:57:01+00:00",
+        "2026-2612.35758-just-in-time-speculative-decoding.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.35846": {
+      "order": [
+        "2026-12-23T17:57:05+00:00",
+        "2026-2612.35846-h-opt-drafting-beyond-verification-for-expert-caching-in-moe-inference.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.35933": {
+      "order": [
+        "2026-12-23T17:57:09+00:00",
+        "2026-2612.35933-duet-harmonizing-compute-and-memory-demands-for-llm-decoding.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.36074": {
+      "order": [
+        "2026-12-23T17:57:12+00:00",
+        "2026-2612.36074-bridgechain-online-bridge-evidence-recovery-for-constant-budget-kv-cache.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.36106": {
+      "order": [
+        "2026-12-23T17:57:16+00:00",
+        "2026-2612.36106-diffumamba-h-8b-efficient-diffusion-language-modeling-with-a-hybrid-stat.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.36251": {
+      "order": [
+        "2026-12-23T17:57:19+00:00",
+        "2026-2612.36251-llm-ptp-a-transparent-and-adaptive-gpu-pim-co-design-for-llm-inference.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.36316": {
+      "order": [
+        "2026-12-23T17:57:23+00:00",
+        "2026-2612.36316-aquapic-boosting-on-device-llm-quantization-via-prefetching-input-wise-c.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.36450": {
+      "order": [
+        "2026-12-23T17:57:26+00:00",
+        "2026-2612.36450-sffs-sparse-flashattention-with-fp8-softmax.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.36686": {
+      "order": [
+        "2026-12-23T17:57:30+00:00",
+        "2026-2612.36686-when-does-waiting-save-energy-in-interactive-llm-serving.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.36911": {
+      "order": [
+        "2026-12-23T17:57:33+00:00",
+        "2026-2612.36911-kv-revisit-write-less-reuse-more-on-multi-user-ascend-appliances.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.36934": {
+      "order": [
+        "2026-12-23T17:57:37+00:00",
+        "2026-2612.36934-sluice-scheduling-host-memory-for-kv-cache-reloads-on-multi-gpu-nodes.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.37091": {
+      "order": [
+        "2026-12-23T17:57:40+00:00",
+        "2026-2612.37091-dedicated-results-without-dedicated-gpus-whole-gpu-sharing-with-dresha.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.37426": {
+      "order": [
+        "2026-12-23T17:57:44+00:00",
+        "2026-2612.37426-beyond-the-smoothness-recall-paradox-dual-regime-composable-ntk-memory-f.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.37482": {
+      "order": [
+        "2026-12-23T17:57:47+00:00",
+        "2026-2612.37482-characterizing-gpu-inter-sm-synchronization-in-fused-llm-inference.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.37545": {
+      "order": [
+        "2026-12-23T17:57:50+00:00",
+        "2026-2612.37545-basil-1b-building-a-reasoning-diffusion-language-model-with-resource-eff.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.37607": {
+      "order": [
+        "2026-12-23T17:57:54+00:00",
+        "2026-2612.37607-attunekv-receiver-aware-kv-cache-handoff-for-efficient-multi-agent-infer.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.37709": {
+      "order": [
+        "2026-12-23T17:57:57+00:00",
+        "2026-2612.37709-fusespec-draft-and-verify-in-parallel-with-a-unified-model-for-efficient.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -86394,6 +86584,63 @@
     "arxiv:2612.35527": [
       "papers/inference/10-kv-cache-offload-recomputation/2026-2612.35527-stridekv-accelerating-batched-long-context-decoding-via-periodic-reuse-o.md",
       "papers/inference/10-kv-cache-offload-recomputation/2026-2612.35527-stridekv-accelerating-batched-long-context-decoding-via-periodic-reuse-o.md"
+    ],
+    "arxiv:2612.35041": [
+      "papers/inference/05-speculative-decoding-moe/2026-2612.35041-speculative-decoding-already-knows-where-your-model-is-unsure.md"
+    ],
+    "arxiv:2612.35756": [
+      "papers/inference/13-sparse-attention/2026-2612.35756-demandkv-learned-sparse-attention-with-tiered-kv-caching-for-llm-serving.md"
+    ],
+    "arxiv:2612.35758": [
+      "papers/inference/05-speculative-decoding-moe/2026-2612.35758-just-in-time-speculative-decoding.md"
+    ],
+    "arxiv:2612.35846": [
+      "papers/inference/03-expert-prefetch/2026-2612.35846-h-opt-drafting-beyond-verification-for-expert-caching-in-moe-inference.md"
+    ],
+    "arxiv:2612.35933": [
+      "papers/inference/09-kernel-runtime-compilation/2026-2612.35933-duet-harmonizing-compute-and-memory-demands-for-llm-decoding.md"
+    ],
+    "arxiv:2612.36074": [
+      "papers/inference/07-kv-cache-optimization-compression/2026-2612.36074-bridgechain-online-bridge-evidence-recovery-for-constant-budget-kv-cache.md"
+    ],
+    "arxiv:2612.36106": [
+      "papers/inference/99-other-inference-systems/2026-2612.36106-diffumamba-h-8b-efficient-diffusion-language-modeling-with-a-hybrid-stat.md"
+    ],
+    "arxiv:2612.36251": [
+      "papers/inference/17-pim-near-data-acceleration/2026-2612.36251-llm-ptp-a-transparent-and-adaptive-gpu-pim-co-design-for-llm-inference.md"
+    ],
+    "arxiv:2612.36316": [
+      "papers/inference/16-weight-quantization-compression/2026-2612.36316-aquapic-boosting-on-device-llm-quantization-via-prefetching-input-wise-c.md"
+    ],
+    "arxiv:2612.36450": [
+      "papers/inference/13-sparse-attention/2026-2612.36450-sffs-sparse-flashattention-with-fp8-softmax.md"
+    ],
+    "arxiv:2612.36686": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2612.36686-when-does-waiting-save-energy-in-interactive-llm-serving.md"
+    ],
+    "arxiv:2612.36911": [
+      "papers/inference/10-kv-cache-offload-recomputation/2026-2612.36911-kv-revisit-write-less-reuse-more-on-multi-user-ascend-appliances.md"
+    ],
+    "arxiv:2612.36934": [
+      "papers/inference/10-kv-cache-offload-recomputation/2026-2612.36934-sluice-scheduling-host-memory-for-kv-cache-reloads-on-multi-gpu-nodes.md"
+    ],
+    "arxiv:2612.37091": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2612.37091-dedicated-results-without-dedicated-gpus-whole-gpu-sharing-with-dresha.md"
+    ],
+    "arxiv:2612.37426": [
+      "papers/inference/07-kv-cache-optimization-compression/2026-2612.37426-beyond-the-smoothness-recall-paradox-dual-regime-composable-ntk-memory-f.md"
+    ],
+    "arxiv:2612.37482": [
+      "papers/inference/09-kernel-runtime-compilation/2026-2612.37482-characterizing-gpu-inter-sm-synchronization-in-fused-llm-inference.md"
+    ],
+    "arxiv:2612.37545": [
+      "papers/inference/05-speculative-decoding-moe/2026-2612.37545-basil-1b-building-a-reasoning-diffusion-language-model-with-resource-eff.md"
+    ],
+    "arxiv:2612.37607": [
+      "papers/inference/14-agentic-inference-serving-runtime/2026-2612.37607-attunekv-receiver-aware-kv-cache-handoff-for-efficient-multi-agent-infer.md"
+    ],
+    "arxiv:2612.37709": [
+      "papers/inference/05-speculative-decoding-moe/2026-2612.37709-fusespec-draft-and-verify-in-parallel-with-a-unified-model-for-efficient.md"
     ]
   }
 }

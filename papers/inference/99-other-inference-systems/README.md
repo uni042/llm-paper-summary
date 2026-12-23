@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（845本）
+## 自動生成の論文一覧（846本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -256,6 +256,10 @@
   実装：✓ ・ リポジトリ内被引用：1  
   GPU間高速ファブリックを中継路として他GPUの空きPCIeリンクを借用し、モデル読込の初回トークン待ち時間を最大40%削減、鍵値退避推論を最大1.6倍高速化する。
 
+- **2026-08 · [Speculative Probing: LLM Monitoring at Speculative-Decoding Cost](2026-2608.28099-speculative-probing-llm-monitoring-at-speculative-decoding-cost.md)**  
+  実装：[✓](https://github.com/collinzrj/SpeculativeProbing) ・ リポジトリ内被引用：1  
+  大規模言語モデルの推論サービスでは、回答を生成するだけでなく、危険な入力、指示の矛盾、推論の反復、品質の低下を実行中に検知したい場合がある。別の大規模分類モデルを動かせば高い精度が得られる可能性はあるが、モデルを追加で常駐させ、入力全体をもう一度処理する費用が発生する。ただしすべての条件でMULTIMAXより正確なわけではない。
+
 - **2026-08 · [Rollplex: Cross-Phase GPU Spatial Sharing for Vision Language Model Post-Training](2026-2608.14498-rollplex-cross-phase-gpu-spatial-sharing-for-vision-language-model-post-.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   提案は単なるGPU上の並列カーネル起動ではない。一方、評価に使うH800は80GBである。
@@ -484,6 +488,10 @@
   実装：[✓](https://github.com/DCDmllm/CoMoL) ・ リポジトリ内被引用：1  
   本論文は、低ランク適応（LoRA）を複数の専門家へ拡張する際に、専門家の数に比例して増える学習パラメータと計算量を抑えつつ、トークン単位の細かな経路選択を維持するCoMoLを提案する。
 
+- **2026-02 · [BAPS: A Fine-Grained Low-Precision Scheme for Softmax in Attention via Block-Aware Precision reScaling](2026-2602.02071-baps-a-fine-grained-low-precision-scheme-for-softmax-in-attention-via-bl.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  近似した行最大値での引き算を専用コア側へ寄せて注意スコアの差を八ビットのまま転送し、外れたブロックだけ高精度でやり直すことで、長文脈の単語抽出で高精度構成の六十四・八パーセントに対し六十四・〇パーセントを保ち、単純な八ビット化の五十四・〇パーセントへの崩れを防いだ。
+
 - **2026-01 · [Why Attention Patterns Exist: A Unifying Temporal Perspective Analysis](2026-2601.21709-why-attention-patterns-exist-a-unifying-temporal-perspective-analysis.md)**  
   実装：[✓](https://github.com/MIRALab-USTC/LLM-TAPPA) ・ リポジトリ内被引用：1  
   KVキャッシュ圧縮では検索型の不規則な注意が多い、自己類似度の低い層に多めのKV予算を配る。
@@ -557,6 +565,10 @@
 - **2026-12 · [DP-ZAO: Differentially Private Zeroth-Order Adaptive Optimization for Fine-Tuning LLMs](2026-2612.28713-dp-zao-differentially-private-zeroth-order-adaptive-optimization-for-fin.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   差分プライバシー零次最適化（DPZO）における推定誤差とノイズ増幅を抑えるため、層別部分空間摂動・多方向係数の秘密集約・平滑化1次モーメントに基づく遅延適応モーメント更新を統合し、厳格なε予算下で高い精度とメモリ効率を両立した。
+
+- **2026-12 · [DiffuMamba-H-8B: Efficient Diffusion Language Modeling with a Hybrid State-Space Backbone](2026-2612.36106-diffumamba-h-8b-efficient-diffusion-language-modeling-with-a-hybrid-stat.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  拡散言語モデルの厳密キャッシュ不可とメモリ線形増大を解決するため、大部分を固定状態サイズの双方向状態空間層へ置換したハイブリッド型八Ｂモデルを提案し、半減未満の学習量で競合を上回り一二八キロ長生成も三・八ギビバイトかつ数倍の高速性を実証した。
 
 - **2026-12 · [Composable and Exact Context Parallelism for Million-Token LLM Training](2026-2612.28227-composable-and-exact-context-parallelism-for-million-token-llm-training.md)**  
   実装：[✓](https://gitcode.com/Ascend/FSDPTurbo) ・ リポジトリ内被引用：0  
@@ -765,10 +777,6 @@
 - **2026-08 · [StreamTTT: Reconciling Real-Time Perception and Long-Term Memory in Streaming VLMs](2026-2608.13416-streamttt-reconciling-real-time-perception-and-long-term-memory-in-strea.md)**  
   実装：[✓](https://github.com/zeyun-zhong/StreamTTT) ・ リポジトリ内被引用：0  
   長期履歴を注意の外の高速重みへ書き込み、注意は直近専用の短いスライディングKVキャッシュに絞る二重メモリで、ストリーミング視覚言語モデルの知覚と想起の競合を解く方式。
-
-- **2026-08 · [Speculative Probing: LLM Monitoring at Speculative-Decoding Cost](2026-2608.28099-speculative-probing-llm-monitoring-at-speculative-decoding-cost.md)**  
-  実装：[✓](https://github.com/collinzrj/SpeculativeProbing) ・ リポジトリ内被引用：0  
-  大規模言語モデルの推論サービスでは、回答を生成するだけでなく、危険な入力、指示の矛盾、推論の反復、品質の低下を実行中に検知したい場合がある。別の大規模分類モデルを動かせば高い精度が得られる可能性はあるが、モデルを追加で常駐させ、入力全体をもう一度処理する費用が発生する。ただしすべての条件でMULTIMAXより正確なわけではない。
 
 - **2026-08 · [ProxyFormer: A Dual-Stream Proxy Architecture for Ultra-Long Context and High-Resolution Generation](2026-2608.23463-proxyformer-a-dual-stream-proxy-architecture-for-ultra-long-context-and-.md)**  
   実装：[✓](https://github.com/simonFelix-Ai/proxy-former.git) ・ リポジトリ内被引用：0  
@@ -1469,10 +1477,6 @@
 - **2026-02 · [Breaking the Pre-Sampling Barrier: Activation-Informed Difficulty-Aware Self-Consistency](2026-2602.09438-breaking-the-pre-sampling-barrier-activation-informed-difficulty-aware-s.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   FFN活性値から難易度を読み取る線形プローブで自己整合性のサンプル数を問題ごとに決めるACTSC。事前サンプリングなしに、易問は1サンプル・難問は動的窓推論へ振り分け、精度を保ちながらサンプル数を最大87.1%削減した。
-
-- **2026-02 · [BAPS: A Fine-Grained Low-Precision Scheme for Softmax in Attention via Block-Aware Precision reScaling](2026-2602.02071-baps-a-fine-grained-low-precision-scheme-for-softmax-in-attention-via-bl.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  近似した行最大値での引き算を専用コア側へ寄せて注意スコアの差を八ビットのまま転送し、外れたブロックだけ高精度でやり直すことで、長文脈の単語抽出で高精度構成の六十四・八パーセントに対し六十四・〇パーセントを保ち、単純な八ビット化の五十四・〇パーセントへの崩れを防いだ。
 
 - **2026-02 · [AttnPO: Attention-Guided Process Supervision for Efficient Reasoning](2026-2602.09953-attnpo-attention-guided-process-supervision-for-efficient-reasoning.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -3053,7 +3057,7 @@
 ### 4年前（2023-01〜2023-12）
 
 - **2023-08 · [YaRN: Efficient Context Window Extension of Large Language Models](2023-2309.00071-yarn-efficient-context-window-extension-of-large-language-models.md)**  
-  実装：[✓](https://github.com/jquesnelle/yarn) ・ リポジトリ内被引用：171  
+  実装：[✓](https://github.com/jquesnelle/yarn) ・ リポジトリ内被引用：172  
   大規模言語モデルの回転位置埋め込み（Rotary Position Embedding、RoPE）は、クエリとキーを位置に応じた角度だけ回転し、両者の内積が相対位置を反映するように設計される。128Kまでのパスキー検索では7B・13Bとも平均正答率99.4%を報告する。
 
 - **2023-10 · [Ring Attention with Blockwise Transformers for Near-Infinite Context](2023-2310.01889-ring-attention-blockwise-transformers.md)**  
@@ -3085,7 +3089,7 @@
   MiniLLMは、大規模な教師言語モデルから小規模な学生言語モデルへ生成能力を移す知識蒸留（Knowledge Distillation; KD）の学習方式である。
 
 - **2023-07 · [Skeleton-of-Thought: Prompting LLMs for Efficient Parallel Generation](2023-2307.15337-skeleton-of-thought-prompting-llms-for-efficient-parallel-generation.md)**  
-  実装：[✓](https://github.com/imagination-research/sot) ・ リポジトリ内被引用：42  
+  実装：[✓](https://github.com/imagination-research/sot) ・ リポジトリ内被引用：43  
   Skeleton-of-Thought（SoT）はモデル内部の注意カーネルを変えず、回答を「骨格作成」と「各項目の独立展開」に分解して、後半を並列実行する。高速化の源泉は総トークン数を必ず減らすことではなく、長い1本の逐次デコードを複数の短いデコードへ分け、クリティカルパスを短くする点にある。
 
 - **2023-07 · [Efficient Guided Generation for Large Language Models](2023-2307.09702-efficient-guided-generation-for-large-language-models.md)**  
