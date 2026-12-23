@@ -1,7 +1,7 @@
 # Scheduled worker :45 worklist
 
 Worker: `scheduled-chat-45`  
-Generated: `2026-12-23T10:12:24+00:00`
+Generated: `2026-12-23T11:05:52+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -478,7 +478,7 @@ ready総数: **7** / 未claim総数: **7** / このworker向け: **2**
 | 449 | 101 | 1 | 1 | DOI:10.3390/s26010307 | EffiShapeFormer: Shapelet-Based Sensor Time Series Classification with Dual Filtering and Convolutional-Inverted Attention | 2026-01-01 | Italian National Conference on Sensors | 1 | 1 |  | [source](https://doi.org/10.3390/s26010307) |
 | 450 | 101 | 1 | 1 | arXiv:2604.04855 | The Role of Generator Access in Autoregressive Post-Training | 2026-04-06 | arXiv.org | 1 | 1 | 04-conditional-computation | [source](https://arxiv.org/abs/2604.04855) |
 | 451 | 97 | 1 | 1 | DOI:10.1016/j.apenergy.2022.120127 | Interpretable temporal-spatial graph attention network for multi-site PV power forecasting | 2022-12-01 | Applied Energy | 97 | 1 |  | [source](https://doi.org/10.1016/j.apenergy.2022.120127) |
-| 452 | 90 | 1 | 1 | DOI:10.1016/j.aei.2024.103004 | Double attention-guided tree-inspired grade decision network: A method for bearing fault diagnosis of unbalanced samples under strong noise conditions | 2025-01-01 | Advanced Engineering Informatics | 90 | 1 |  | [source](https://doi.org/10.1016/j.aei.2024.103004) |
+| 452 | 91 | 1 | 1 | DOI:10.1016/j.aei.2024.103004 | Double attention-guided tree-inspired grade decision network: A method for bearing fault diagnosis of unbalanced samples under strong noise conditions | 2025-01-01 | Advanced Engineering Informatics | 91 | 1 |  | [source](https://doi.org/10.1016/j.aei.2024.103004) |
 | 453 | 86 | 1 | 1 | SemanticScholar:121c3860d5e3917c658dfac7e1f56ba297e87a6c | Channel Permutations for N: M Sparsity | 2021 | Neural Information Processing Systems | 76 | 1 |  | [source](https://www.semanticscholar.org/paper/121c3860d5e3917c658dfac7e1f56ba297e87a6c) |
 | 454 | 79 | 1 | 1 | DOI:10.1016/j.isci.2023.106536 | Generative pretraining from large-scale transcriptomes for single-cell deciphering | 2023-04-01 | iScience | 79 | 1 |  | [source](https://doi.org/10.1016/j.isci.2023.106536) |
 | 455 | 77 | 1 | 1 | DOI:10.1016/j.neucom.2021.10.099 | Co-attention network with label embedding for text classification | 2021-11-01 | Neurocomputing | 77 | 1 |  | [source](https://doi.org/10.1016/j.neucom.2021.10.099) |
