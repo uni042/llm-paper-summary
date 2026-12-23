@@ -1,26 +1,28 @@
 {
   "schema_version": 1,
-  "attempt_id": "antigravity-fwllm-20261222",
+  "attempt_id": "antigravity-fwllm-20261223",
   "kind": "framework_llm_update",
   "ok": true,
   "updated_paths": [
-    "llm-releases/claude.md",
-    "llm-releases/gemini.md",
-    "llm-releases/openai-gpt.md",
-    "llm-releases/README.md",
-    "framework-updates/inference-engines/tensorrt-llm/README.md",
+    "framework-updates/README.md",
+    "framework-updates/inference-engines/exllama/README.md",
+    "framework-updates/inference-engines/ktransformers/README.md",
     "framework-updates/inference-engines/llama-cpp/README.md",
-    "framework-updates/README.md"
+    "framework-updates/inference-engines/sglang/README.md",
+    "framework-updates/training-frameworks/torchtitan/README.md",
+    "llm-releases/README.md",
+    "llm-releases/claude.md"
   ],
   "created_paths": [],
   "updated_existing_paths": [
-    "llm-releases/claude.md",
-    "llm-releases/gemini.md",
-    "llm-releases/openai-gpt.md",
-    "llm-releases/README.md",
-    "framework-updates/inference-engines/tensorrt-llm/README.md",
+    "framework-updates/README.md",
+    "framework-updates/inference-engines/exllama/README.md",
+    "framework-updates/inference-engines/ktransformers/README.md",
     "framework-updates/inference-engines/llama-cpp/README.md",
-    "framework-updates/README.md"
+    "framework-updates/inference-engines/sglang/README.md",
+    "framework-updates/training-frameworks/torchtitan/README.md",
+    "llm-releases/README.md",
+    "llm-releases/claude.md"
   ],
-  "summary": "2026-12-22 JST (FIX-20261221-1 resolution + daily FW/LLM check): Verified primary sources for FIX-20261221-1 items (vLLM v0.35.0, SGLang v1.0.0, and GPT-6.3 Astra were already recorded in repo; TensorRT-LLM v1.4 GA is not yet released—only RC5..RC8 through 2026-12-21 exist; added verified Gemini 4 Live / Live Translate [2026-12-02] and Claude Duet GA [2026-12-10, agent product on Opus 5.5]). Also added 2026-12-21 primary updates: OpenAI Voyager / GPT-Ada (invite-only partner program, not general API/ChatGPT), TensorRT-LLM v1.4.0rc5-rc8 (up to rc8 on 2026-12-21), and llama.cpp dev builds b13526-b13580 (--kv-offload-dir for sparse attention, DFlash2 view optimization, MoE cache warmup, CUDA IQ2_XS/IQ2_S Q8_0 MMQ requant)."
+  "summary": "2026-12-23 JST (FIX-20261223-2 backfill for commit b209d725): Added Claude Opus 5.6 / Sonnet 5.6 (2026-12-21), SGLang v1.0.1 (2026-12-22), KTransformers v0.7.3 (2026-12-22), TorchTitan v0.5.0 (2026-12-22), ExLlamaV3 v1.7.5 (2026-12-19), and llama.cpp dev builds b13581-b13614 (2026-12-21..22)."
 }

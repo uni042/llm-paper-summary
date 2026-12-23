@@ -454,6 +454,32 @@ class DiscoveryProviderAdapterTest(unittest.TestCase):
         self.assertEqual(rows[0]["record"]["abstract"], "A verified abstract.")
         self.assertEqual(rows[0]["record"]["year"], 2025)
 
+    def test_arxiv_id_uses_official_abs_page_when_semantic_scholar_batch_returns_400(self) -> None:
+        calls = []
+
+        def opener(request, timeout=30):
+            calls.append(request.full_url)
+            if request.get_method() == "POST":
+                raise HTTPError(request.full_url, 400, "Bad Request", {}, None)
+            self.assertEqual(request.full_url, "https://arxiv.org/abs/2612.35527")
+            return _HtmlResponse(
+                '<html><head>'
+                '<meta name="citation_title" content="StrideKV: Batched Long-Context Decoding">'
+                '<meta name="citation_author" content="A. Author">'
+                '<meta name="citation_abstract" content="Periodic KV reuse.">'
+                '<meta name="citation_date" content="2026/12/22">'
+                '</head></html>'
+            )
+
+        rows = self._lookup_ids(["arXiv:2612.35527"], opener=opener)
+
+        self.assertEqual(len(calls), 2)
+        self.assertEqual(rows[0]["status"], "found")
+        self.assertEqual(rows[0]["lookup_route"], "arxiv_abs_html")
+        self.assertEqual(rows[0]["record"]["canonical_id"], "arXiv:2612.35527")
+        self.assertEqual(rows[0]["record"]["source_url"], "https://arxiv.org/abs/2612.35527")
+        self.assertEqual(rows[0]["record"]["title"], "StrideKV: Batched Long-Context Decoding")
+
     def test_lookup_identifiers_reads_openreview_note_by_exact_id(self) -> None:
         note_id = "Ab12Cd34Ef"
         calls = []

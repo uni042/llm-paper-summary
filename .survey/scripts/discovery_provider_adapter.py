@@ -58,7 +58,7 @@ class _ArxivMetaParser(HTMLParser):
 
 
 def _arxiv_abs_record(requested_id: str, html: str) -> dict[str, Any] | None:
-    match = re.fullmatch(r"DOI:10\.48550/arxiv\.(\d{4}\.\d{4,5})", requested_id, re.I)
+    match = re.fullmatch(r"(?:arXiv:|DOI:10\.48550/arxiv\.)(\d{4}\.\d{4,5})", requested_id, re.I)
     if not match:
         return None
     arxiv_id = match.group(1)
@@ -104,7 +104,7 @@ def _fetch_arxiv_abs_record(
     opener: Callable[..., Any],
     sleeper: Callable[[float], Any],
 ) -> tuple[dict[str, Any] | None, str | None]:
-    match = re.fullmatch(r"DOI:10\.48550/arxiv\.(\d{4}\.\d{4,5})", requested_id, re.I)
+    match = re.fullmatch(r"(?:arXiv:|DOI:10\.48550/arxiv\.)(\d{4}\.\d{4,5})", requested_id, re.I)
     if not match:
         return None, None
     arxiv_id = match.group(1)
@@ -125,7 +125,7 @@ def _fetch_arxiv_abs_record(
         except HTTPError as exc:
             if exc.code == 404:
                 return None, None
-            if exc.code == 429 and rate_attempt < max_rate_limit_retries:
+            if exc.code == 429 and rate_attempt < S2_MAX_RATE_LIMIT_RETRIES:
                 sleeper(_semantic_scholar_retry_delay(exc, rate_attempt))
                 rate_attempt += 1
                 continue
@@ -509,11 +509,16 @@ def lookup_identifiers(
 
     for requested_id, provider in normalized:
         if provider != "semantic_scholar" or not re.fullmatch(
-            r"DOI:10\.48550/arxiv\.\d{4}\.\d{4,5}", requested_id, re.I
+            r"(?:arXiv:|DOI:10\.48550/arxiv\.)\d{4}\.\d{4,5}", requested_id, re.I
         ):
             continue
         previous = outcomes.get(requested_id)
         if previous and previous.get("status") == "found":
+            continue
+        prev_error = str((previous or {}).get("error") or "")
+        if previous and previous.get("status") == "unresolved" and "mismatch" in prev_error.casefold():
+            continue
+        if previous and previous.get("lookup_route") == "semantic_scholar_batch" and "429" in prev_error:
             continue
         record, error = _fetch_arxiv_abs_record(
             requested_id, timeout=timeout, opener=opener, sleeper=sleeper
@@ -526,6 +531,8 @@ def lookup_identifiers(
                 "lookup_route": "arxiv_abs_html",
                 "error": None,
             }
+        elif previous and previous.get("status") == "error" and error is None:
+            continue
         else:
             outcomes[requested_id] = {
                 "requested_id": requested_id,
