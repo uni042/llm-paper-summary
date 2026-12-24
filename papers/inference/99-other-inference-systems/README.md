@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（860本）
+## 自動生成の論文一覧（861本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -13,7 +13,7 @@
 ### 注目：直近12か月・リポジトリ内で被引用（2026-01〜2026-12）
 
 - **2026-01 · [Ministral 3](2026-2601.08584-ministral-3.md)**  
-  実装：✓ ・ リポジトリ内被引用：22  
+  実装：✓ ・ リポジトリ内被引用：23  
   著者らはこの方式を段階蒸留（Cascade Distillation）と呼ぶ。したがって「全評価項目で教師と同等」ではない。
 
 - **2026-01 · [Latent Space Communication via K-V Cache Alignment](2026-2601.06123-latent-space-communication-via-k-v-cache-alignment.md)**  
@@ -597,6 +597,10 @@
 - **2026-12 · [CED-Loop: Depth Looping for Memory-Bound Decoder Inference](2026-2612.07005-ced-loop-depth-looping-for-memory-bound-decoder-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   因果エンコーダ・デコーダ（CED）のデコーダ層を物理ブロックのインプレース反復（r回）へ統合して重みと待機メモリを削減しつつ、境界での単一グローバルKV射影共有と反復別正規化・ループ埋め込みによりKV容量増を防いで帯域律速デコードを改善するモデル構造。
+
+- **2026-12 · [Adelia: A 4nm LLM Processing Unit with Streamlined Dataflow and Dual-Mode Parallelism for Maximizing Hardware Efficiency](2026-2612.38093-adelia-a-4nm-llm-processing-unit-with-streamlined-dataflow-and-dual-mode.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  4nm試作LPU「Adelia」を提案。Streamlined DMA＋選択マルチキャストSPP＋書込み時KV転置でプリフィル/デコード両相の帯域と演算を整合させ、RCPによるContext/バッチ動的切替でハードウェア連続バッチングを実現。
 
 - **2026-11 · [When Are Parallel Subagents Effective for Coding? An Empirical Study on Repository Construction](2026-2611.33893-when-are-parallel-subagents-effective-for-coding-an-empirical-study-on-r.md)**  
   実装：[✓](https://github.com/cogito233/subagent-study) ・ リポジトリ内被引用：0  
@@ -2675,7 +2679,7 @@
 ### 3年前（2024-01〜2024-12）
 
 - **2024-08 · [Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters](2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md)**  
-  実装：✓ ・ リポジトリ内被引用：144  
+  実装：✓ ・ リポジトリ内被引用：145  
   本論文は、大規模言語モデル（LLM）の推論時に追加の計算予算を与える場合、その予算を何回の独立サンプリング、何段の探索、何回の逐次自己修正へ割り当てるべきかを分析する。さらに、小型モデルの推論時追加計算と、約14倍大きいモデルの事前学習を浮動小数点演算回数（FLOPs）で揃えて比較する。
 
 - **2024-09 · [OLMoE: Open Mixture-of-Experts Language Models](2024-2409.02060-olmoe-open-mixture-of-experts-language-models.md)**  
@@ -3433,7 +3437,7 @@
 ### 8年前（2019-01〜2019-12）
 
 - **2019-09 · [Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism](2019-1909.08053-megatron-lm-training-multi-billion-parameter-language-models-using-model.md)**  
-  実装：[✓](https://github.com/NVIDIA/Megatron-LM) ・ リポジトリ内被引用：454  
+  実装：[✓](https://github.com/NVIDIA/Megatron-LM) ・ リポジトリ内被引用：455  
   この論文の対象は、巨大な言語モデルの学習時に、モデル重み・勾配・最適化器状態が単一GPUのメモリに収まらない問題である。従来のモデル全体を別の言語や専用コンパイラで書き直す方法とは異なり、PyTorchの既存Transformer実装へ少数の集約通信を挿入する設計である。
 
 - **2019-04 · [Mask-Predict: Parallel Decoding of Conditional Masked Language Models](2019-1904.09324-mask-predict-parallel-decoding-of-conditional-masked-language-models.md)**  

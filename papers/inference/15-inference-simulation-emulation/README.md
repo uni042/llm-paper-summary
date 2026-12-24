@@ -23,7 +23,7 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - [09-kernel-runtime-compilation](../09-kernel-runtime-compilation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（183本）
+## 自動生成の論文一覧（184本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/15-inference-simulation-emulation/)
 
@@ -124,6 +124,14 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
   実装：✓ ・ リポジトリ内被引用：2  
   スパース注意のKVと索引キーの両キャッシュをスケールアップメモリプールへ追い出し、アクセス様式ごとに取得機構を使い分けるXM-Sparseで、PCIeオフロード方式と比べて最大約5倍、同じ基盤への素朴な統合と比べても最大1.34倍のデコードスループットを得る提供システム。
 
+- **2026-11 · [TAMER: Taming Write Amplification and Wear to Extend High-Bandwidth Flash Lifetime for LLM Serving](2026-2611.40457-tamer-taming-write-amplification-and-wear-to-extend-high-bandwidth-flash.md)**  
+  実装：✓ ・ リポジトリ内被引用：2  
+  FTLを持たないHBF向けに、提供ランタイムでウェアレベリングを行う初の枠組み。セッションパッキングと遅延回収で書き込み増幅を最大1.01へ下げ、消去回数を意識したブロック選択で摩耗を均し、重み・KVローテーションで重みブロックにも消去予算を分担させ、HBF寿命を8.5〜123.1倍に伸ばした（トレース駆動シミュレーション評価）。
+
+- **2026-11 · [HBFWeave: Coordinating DRAM and High Bandwidth Flash for Sparse LLM Inference](2026-2611.39751-hbfweave-coordinating-dram-and-high-bandwidth-flash-for-sparse-llm-infer.md)**  
+  実装：✓ ・ リポジトリ内被引用：2  
+  フラッシュダイの一部をDRAMに替えた混成スタックで、スパース注意のKVキャッシュを担うメモリシステムHBFWeave。再利用考慮型のキャッシュ投入、空きプレーン優先の読み、書き込みの整流により、シミュレーションでフラッシュのみ比の平均スループット2.65倍と書き込み増幅の大幅削減を示した。
+
 - **2026-05 · [LLM-Emu: Native Runtime Emulation of LLM Inference via Profile-Driven Sampling](2026-2605.00616-llm-emu-native-runtime-emulation.md)**  
   実装：[✓](https://github.com/AKafakA/llm-emu) ・ リポジトリ内被引用：2  
   vLLMの本番HTTP・スケジューラ・KV管理を実コードのまま動かし、GPU順伝播だけを二次元遅延プロファイルからの標本化へ置換して、実GPU比の出力トークン当たり時間・反復時間を4.8%、エンドツーエンド遅延を5.3%、出力スループットを1.9%以内で再現する（初回トークン時間は最大10.41%ずれる）実時間エミュレータ。
@@ -136,17 +144,9 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
   実装：[✓](https://github.com/ryeii/When-Is-High-Bandwidth-Flash-Cost-Effective-for-LLM-Inference) ・ リポジトリ内被引用：1  
   高帯域フラッシュで重み容量を肩代わりする配置を9モデル・5ワークロードでシミュレーションし、固定需要の468比較中98で必要GPU台数が減り、休止セッションと短い対話に利得が集中する一方、ツール利用では利得が皆無であることを示した。
 
-- **2026-11 · [TAMER: Taming Write Amplification and Wear to Extend High-Bandwidth Flash Lifetime for LLM Serving](2026-2611.40457-tamer-taming-write-amplification-and-wear-to-extend-high-bandwidth-flash.md)**  
-  実装：✓ ・ リポジトリ内被引用：1  
-  FTLを持たないHBF向けに、提供ランタイムでウェアレベリングを行う初の枠組み。セッションパッキングと遅延回収で書き込み増幅を最大1.01へ下げ、消去回数を意識したブロック選択で摩耗を均し、重み・KVローテーションで重みブロックにも消去予算を分担させ、HBF寿命を8.5〜123.1倍に伸ばした（トレース駆動シミュレーション評価）。
-
 - **2026-11 · [ROCm InferaSim: Cut LLM Serving Trial Costs and Deploy the Best Configuration](2026-2611.04032-rocm-inferasim-cut-llm-serving-trial-costs-and-deploy-the-best-configura.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   カーネル集合ごとに一回だけの短い実測を基準にし、固定費を保つ移転則と離散事象の模擬で他配置の性能を予測する枠組みで、十一の基準実測から百七十二構成のトークン当たり時間を中央値誤差八・一パーセントで予測し、探索を実機試行から予測上の探索へ変えたと報告した。
-
-- **2026-11 · [HBFWeave: Coordinating DRAM and High Bandwidth Flash for Sparse LLM Inference](2026-2611.39751-hbfweave-coordinating-dram-and-high-bandwidth-flash-for-sparse-llm-infer.md)**  
-  実装：✓ ・ リポジトリ内被引用：1  
-  フラッシュダイの一部をDRAMに替えた混成スタックで、スパース注意のKVキャッシュを担うメモリシステムHBFWeave。再利用考慮型のキャッシュ投入、空きプレーン優先の読み、書き込みの整流により、シミュレーションでフラッシュのみ比の平均スループット2.65倍と書き込み増幅の大幅削減を示した。
 
 - **2026-10 · [ePACT: Energy-Performance-Aware Commitment Tracking for LLM Serving](2026-2610.01784-epact-energy-performance-aware-commitment-tracking-for-llm-serving.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -209,6 +209,10 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - **2026-12 · [KFC: A Language and Compiler for Overlapping Compute and I/O on Hybrid HBM-HBF GPUs](2026-2612.15049-kfc-a-language-and-compiler-for-overlapping-compute-and-i-o-on-hybrid-hb.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   KFCはPython埋め込みDSLでタイル転送と消費者を一度だけ宣言させ、コンパイラが共有メモリまたはHBM上の有界リングへ下げ、起動時スケジューラがページとバンクの対応表を使って可換な読み取りを並べ替え、各書き込みを対象バンクから必要な最後のタイルがステージングへ届いた時点で解放する。
+
+- **2026-12 · [DynAI: Coupled Dynamic Behavior Synthesis for Frontier LLM System Simulation](2026-2612.38243-dynai-coupled-dynamic-behavior-synthesis-for-frontier-llm-system-simulat.md)**  
+  実装：[✓](https://github.com/yzy1851169/DynAI) ・ リポジトリ内被引用：0  
+  MoE・プレフィックス再利用・動的スパース注意・投機検証の4次元結合挙動を、O(N) Tritonカーネル付き24 GB GPU 1回抽出（671Bモデル対応）と純CPU条件付きDAG合成（最大318K tok/s）に分離してSimAIクラスタ模擬を駆動するDynAIにより…
 
 - **2026-12 · [Asymmetric Optical Broadcast Memory: Slow Fiber for Fast Prefill](2026-2612.24686-asymmetric-optical-broadcast-memory-slow-fiber-for-fast-prefill.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -667,7 +671,7 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 ### 3年前（2024-01〜2024-12）
 
 - **2024-05 · [Vidur: A Large-Scale Simulation Framework For LLM Inference](2024-2405.05465-vidur-a-large-scale-simulation-framework-for-llm-inference.md)**  
-  実装：[✓](https://github.com/microsoft/vidur) ・ リポジトリ内被引用：100  
+  実装：[✓](https://github.com/microsoft/vidur) ・ リポジトリ内被引用：101  
   Vidurは、大規模言語モデル（LLM）をどのGPUに何台配置し、どの並列化方式・バッチ化方式で処理するかを、候補ごとに実機で運転せず比較するためのシミュレータである。LLaMA2-7B/70B、InternLM-20B、Qwen-72Bを使った実機比較では、オンライン負荷での正規化要求遅延の誤差は最大でも9%未満と報告される。
 
 - **2024-08 · [LLMServingSim: A HW/SW Co-Simulation Infrastructure for LLM Inference Serving at Scale](2024-2408.05499-llmservingsim-a-hw-sw-co-simulation-infrastructure-for-llm-inference-ser.md)**  

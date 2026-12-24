@@ -23,7 +23,7 @@
 - [11-llm-serving-scheduling-disaggregation](../11-llm-serving-scheduling-disaggregation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（298本）
+## 自動生成の論文一覧（300本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/13-sparse-attention/)
 
@@ -45,11 +45,11 @@
   各層で繰り返す疎注意のトークン選択を一部の層だけで計算し、後続層に再利用する。30B DSAモデルの200K文脈でインデクサ計算を75%削減し、プリフィルを1.82倍、デコードを1.48倍高速化した。
 
 - **2026-08 · [On the Design of Qwen3.8-Next Architecture: Evaluation, Efficiency, and Training Stability](2026-2608.30320-on-the-design-of-qwen3-8-next-architecture-evaluation-efficiency-and-tra.md)**  
-  実装：[✓](https://github.com/QwenLM/FlashQLA) ・ リポジトリ内被引用：35  
+  実装：[✓](https://github.com/QwenLM/FlashQLA) ・ リポジトリ内被引用：36  
   Qwen3.8-Flash-Nextは履歴を再帰状態へ要約し、圧縮した疎注意機構で長文脈を検索する。論文は1M文脈で注意機構の計算時間を短縮し、検索品質も比較する。
 
 - **2026-06 · [MiniMax Sparse Attention](2026-2606.13392-minimax-sparse-attention.md)**  
-  実装：[✓](https://github.com/MiniMax-AI/MSA) ・ リポジトリ内被引用：27  
+  実装：[✓](https://github.com/MiniMax-AI/MSA) ・ リポジトリ内被引用：28  
   対象：100万トークン級の長文脈推論・学習における、GQA対応の学習可能なブロック疎注意。一次論文は2026年6月12日改訂の第2版。速度の値は「モデル全体の推論速度」ではなく、論文の注意演算実装をH800で測った値として読む。
 
 - **2026-03 · [HISA: Efficient Hierarchical Indexing for Fine-Grained Sparse Attention](2026-2603.28458-hisa-efficient-hierarchical-indexing-for-fine-grained-sparse-attention.md)**  
@@ -72,17 +72,17 @@
   実装：✓ ・ リポジトリ内被引用：11  
   検索拡張生成（Retrieval-Augmented Generation; RAG）では、質問に関連する文書片を多数連結して言語モデルへ渡す。通常の全文注意では文書片を一度に事前入力処理するため、互いの文脈を利用できる反面、検索片が増えると初回トークン待ち時間（Time to First Token; TTFT）が長くなる。
 
-- **2026-03 · [FlashPrefill: Instantaneous Pattern Discovery and Thresholding for Ultra-Fast Long-Context Prefilling](2026-2603.06199-flashprefill-instantaneous-pattern-discovery-and-thresholding-for-ultra-.md)**  
-  実装：[✓](https://github.com/qhfan/FlashPrefill) ・ リポジトリ内被引用：9  
-  FlashPrefillは、長文脈の大規模言語モデル（LLM）が入力全体を一度に処理するプリフィル段階を高速化する、動的な疎注意（sparse 注意機構）の方式である。原著のQwen3-30B-A3B-Instruct-2507を用いた注意演算子比較では、密なFlashAttentionに対して4Kで1.71倍、256Kで27.78倍の高速化を報告する。
-
 - **2026-08 · [LongCat Sparse Attention: Taming the Lightning via Streaming-aware Hierarchical Cross-Layer Indexing](2026-2608.01662-longcat-sparse-attention-taming-the-lightning-via-streaming-aware-hierar.md)**  
-  実装：✓ ・ リポジトリ内被引用：8  
+  実装：✓ ・ リポジトリ内被引用：9  
   LongCat Sparse 注意機構（LSA）は、長文脈モデルにおける疎注意の「選ぶための計算」と「選んだ鍵・値をGPUが読むための計算」の両方を減らす研究である。
 
 - **2026-06 · [SparDA: Sparse Decoupled Attention for Efficient Long-Context LLM Inference](2026-2606.04511-sparda.md)**  
-  実装：[✓](https://github.com/NVlabs/SparDA) ・ リポジトリ内被引用：8  
+  実装：[✓](https://github.com/NVlabs/SparDA) ・ リポジトリ内被引用：9  
   長文脈の大規模言語モデルでは、事前入力処理の注意計算、復号時のKVキャッシュ読出し帯域、KVキャッシュのGPU容量という三つの資源が制約になる。疎注意（Sparse 注意機構）は実際に参照するトークンやブロックを減らし、注意計算と読出し帯域を削減する。
+
+- **2026-03 · [FlashPrefill: Instantaneous Pattern Discovery and Thresholding for Ultra-Fast Long-Context Prefilling](2026-2603.06199-flashprefill-instantaneous-pattern-discovery-and-thresholding-for-ultra-.md)**  
+  実装：[✓](https://github.com/qhfan/FlashPrefill) ・ リポジトリ内被引用：9  
+  FlashPrefillは、長文脈の大規模言語モデル（LLM）が入力全体を一度に処理するプリフィル段階を高速化する、動的な疎注意（sparse 注意機構）の方式である。原著のQwen3-30B-A3B-Instruct-2507を用いた注意演算子比較では、密なFlashAttentionに対して4Kで1.71倍、256Kで27.78倍の高速化を報告する。
 
 - **2026-02 · [ResidualKV: Residual-Based KV Cache Compression for Efficient Long-Context Inference](2026-2602.08005-residualkv-residual-based-kv-cache-compression-for-efficient-long-contex.md)**  
   実装：[✓](https://github.com/CURRENTF/ResidualKV) ・ リポジトリ内被引用：8  
@@ -148,6 +148,10 @@
   実装：[✓](https://github.com/CURRENTF/SparseEngine) ・ リポジトリ内被引用：3  
   SparseEngineの貢献は、新しい疎注意スコアそのものではなく、疎方式が持つ異なる物理KV表現と状態更新の規則を共通サービング基盤へ接続する抽象化である。
 
+- **2026-09 · [Efficient Agentic LLM Serving over SSD-based Sparse KV Storage](2026-2609.36938-efficient-agentic-llm-serving-over-ssd-based-sparse-kv-storage.md)**  
+  実装：✓ ・ リポジトリ内被引用：3  
+  Janusはこの時刻の衝突を解く方式で、対象層のインデクサを数層早い中間表現へ先行適用して読み出しを計算と重ね、正確な選択との差分だけを後から補正読込する。
+
 - **2026-09 · [Block Sparse Attention with Log-Linear Complexity](2026-2609.31093-block-sparse-attention-with-log-linear-complexity.md)**  
   実装：✓ ・ リポジトリ内被引用：3  
   長文脈の注意計算を高速化する際、過去のすべての鍵・値に注意を計算する代わりに、重要と判断した鍵ブロックだけを参照するブロック疎注意（block-sparse 注意機構）が用いられる。Tritonによる選択処理単体の実験では、256KトークンでBSAの312.96ミリ秒に対しPISAの31.44ミリ秒で、約9.95倍高速だった。
@@ -163,6 +167,10 @@
 - **2026-12 · [MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale](2026-2612.07395-minimax-sparse-attention-2-hardware-efficient-long-context-modeling-at-f.md)**  
   実装：[✓](https://github.com/MiniMax-AI/MiniMax-M4) ・ リポジトリ内被引用：2  
   理論FLOPsだけでなくGPU行列ユニット（MMA）の演算強度・特殊関数（exp）スループット・KVオフロードのクリティカルパス遅延まで共同設計したミニマックス・スパース・アテンション2（MSA2）を提案。
+
+- **2026-11 · [Multi-layer Indexer: Overlapping Selection and Attention in DeepSeek Sparse Attention](2026-2611.03768-multi-layer-indexer-overlapping-selection-and-attention-in-deepseek-spar.md)**  
+  実装：[✓](https://github.com/ArjunKrishnak/dsa-multi-layer-indexer) ・ リポジトリ内被引用：2  
+  疎な注意の索引走査を注意の前から外し、前の層の選択で注意しながら自層の走査を裏で走らせる方式で、層間再利用と合成すると保持率二分の一で最大十四・五パーセント速くデコードでき、保持率を半分にしてもなお速いと報告した。
 
 - **2026-10 · [UlaCache: Unified Logical Addressing for Sparse LLM Serving](2026-2610.29820-ulacache-unified-logical-addressing-for-sparse-llm-serving.md)**  
   実装：[✓](https://github.com/scitix/UlaCache) ・ リポジトリ内被引用：2  
@@ -180,13 +188,13 @@
   実装：[✓](https://github.com/PKU-DAIR/MapFlow) ・ リポジトリ内被引用：2  
   異種モデル間でKV状態ではなく注意マップを再利用する提供基盤で、線形変換と部分再計算、疎圧縮と融合カーネルにより、品質を保ちながら初回トークン遅延を15から20パーセント減らしスループットを最大25パーセント高めた。
 
+- **2026-09 · [SAS: Simple Attention Sparsification via End-to-End Optimization of Context Ranking](2026-2609.13141-sas-simple-attention-sparsification-via-end-to-end-optimization-of-context-ranking.md)**  
+  実装：[✓](https://github.com/Tencent-Hunyuan/Simple-Attention-Sparsification) ・ リポジトリ内被引用：2  
+  言語モデル損失を注意ソフトマックス内の連続ゲートへ直接流してコンテキスト順位を学習し、固定Top-K疎注意の精度と長文脈デコード効率を改善する。
+
 - **2026-09 · [HySparse2: Hybrid Sparse Attention with Two-Level KV Sharing](2026-2609.26368-hysparse2-hybrid-sparse-attention-with-two-level-kv-sharing.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
   この負荷は、長い入力を一度だけ読んで長い回答を生成する通常のチャットとは異なる。HySparse2は、先行HySparseの「全注意層が後続の疎注意層へKVと選択索引を供給する」設計を拡張し、YOCO型のself-decoderとcross-decoderの間にもKVを橋渡しする。
-
-- **2026-09 · [Efficient Agentic LLM Serving over SSD-based Sparse KV Storage](2026-2609.36938-efficient-agentic-llm-serving-over-ssd-based-sparse-kv-storage.md)**  
-  実装：✓ ・ リポジトリ内被引用：2  
-  Janusはこの時刻の衝突を解く方式で、対象層のインデクサを数層早い中間表現へ先行適用して読み出しを計算と重ね、正確な選択との差分だけを後から補正読込する。
 
 - **2026-09 · [DoSA: Dots Sparse Attention](2026-2610.13990-dosa-dots-sparse-attention.md)**  
   実装：[✓](https://github.com/llm-sys/flash-indexer) ・ リポジトリ内被引用：2  
@@ -240,9 +248,9 @@
   実装：[✓](https://github.com/HanzhiZhang-Ulrica/TriAttention) ・ リポジトリ内被引用：1  
   注意タイルをスキップ・4ビット・8ビットへヘッドごとに割り当て、その境界を校正誤差と実行コストでモデル全体最適化し、プリフィルと圧縮KVキャッシュの両方へ適用することで、64K入力でBF16比1.62倍の生成スループットと品質維持を両立した研究。
 
-- **2026-11 · [Multi-layer Indexer: Overlapping Selection and Attention in DeepSeek Sparse Attention](2026-2611.03768-multi-layer-indexer-overlapping-selection-and-attention-in-deepseek-spar.md)**  
-  実装：[✓](https://github.com/ArjunKrishnak/dsa-multi-layer-indexer) ・ リポジトリ内被引用：1  
-  疎な注意の索引走査を注意の前から外し、前の層の選択で注意しながら自層の走査を裏で走らせる方式で、層間再利用と合成すると保持率二分の一で最大十四・五パーセント速くデコードでき、保持率を半分にしてもなお速いと報告した。
+- **2026-11 · [Lost in a Few Heads: Diagnosing and Repairing Block Selection in Sparse Attention](2026-2611.21917-lost-in-a-few-heads-diagnosing-and-repairing-block-selection-in-sparse-a.md)**  
+  実装：[✓](https://github.com/zhangwenhe1007/blind-attention-heads) ・ リポジトリ内被引用：1  
+  スパース注意の検索損失が出荷予算内でのブロック順位付け失敗であり、平均プーリングに薄められる3つのブラインドヘッドに集中することを較正プローブで特定し、そのヘッドだけの全注意化または4ビットスコアラで多キー検索を54.1%から97.5%へ回復させた診断と修復。
 
 - **2026-11 · [LeanSparse: Memory-Efficient Serving for Native Sparse-Attention LLMs](2026-2611.04671-leansparse-memory-efficient-serving-for-native-sparse-attention-llms.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -260,9 +268,17 @@
   実装：[✓](https://github.com/pfnet-research/semantic-block-sparse-attention/) ・ リポジトリ内被引用：1  
   入力文ごとにキーを二千四十八トークン級の意味の塊へ分け、重心得点で問い合わせごとに塊を選ぶ学習なしの疎な注意で、索引構築込みの模型全体で五百二十四千の入力処理を二・三から二・四倍、復号を一・七から二・〇倍速くし、大きな模型では密な注意に近い精度を保ったと報告した。
 
+- **2026-11 · [ADIndex: Layer-Adaptive Sparse Attention Indexing via Group-Level Distillation](2026-2611.12956-adindex-layer-adaptive-sparse-attention-indexing-via-group-level-distill.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  長文脈プレフィルGPU時間の54.2%を奪うトークン単位スパース注意インデクサ（DSA）の全履歴走査ボトルネックを解消するため、層別の検索重複度に応じたグループサイズ較正・グループ蒸留インデクサ・共有バンク上でのクエリ個別Top-K精製を統合した適応的蒸留インデックス（ADIndex）を提案し…
+
 - **2026-10 · [PageWeaver: KV-Guided Query Unions for Sparse Attention](2026-2610.11201-pageweaver-kv-guided-query-unions-for-sparse-attention.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   疎注意の選択集合を変えず、選んだページの重なりでクエリの実行グループを組み替える実行設計で、H200では基礎実行が幾何平均1.70倍、オンライン組み替えが対象呼出しを3.26から7.66パーセント速め、モデル全体でも7.88から14.36パーセントの向上を得た。
+
+- **2026-10 · [LatentIndex: Cross-Layer Sharing with Layer-Specific Selection for Sparse Attention](2026-2610.04635-latentindex-cross-layer-sharing-with-layer-specific-selection-for-sparse.md)**  
+  実装：[✓](https://github.com/MuLabPKU/TransArch) ・ リポジトリ内被引用：1  
+  疎な注意の索引で、離散的な選択結果ではなく連続した潜在表現を層の組で共有し、キーの復号をクエリへ吸収させて層ごとの独立した選択を保ちながら、索引の保存と計算を減らす手法。
 
 - **2026-10 · [Jet-QSparse: Accelerating Agentic LLM Inference with 4-Bit Sparse Attention](2026-2611.01022-jet-qsparse-accelerating-agentic-llm-inference-with-4-bit-sparse-attenti.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -271,10 +287,6 @@
 - **2026-10 · [Adaptive DHiSparse: Speculative Decoding over a Load-Adaptive KV Hierarchy](2026-2610.13708-adaptive-dhisparse-speculative-decoding-over-a-load-adaptive-kv-hierarch.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   固定予算の階層型疎KVに対し、余剰HBMへの任意履歴の保持と負荷に応じた回収・再充填、検証クエリ間での欠落行の共有取得、窓有界のドラフトKVと再利用可能な検証用一時領域を加え、投機的デコードを階層型KVの上で正確に動かす方式。
-
-- **2026-09 · [SAS: Simple Attention Sparsification via End-to-End Optimization of Context Ranking](2026-2609.13141-sas-simple-attention-sparsification-via-end-to-end-optimization-of-context-ranking.md)**  
-  実装：[✓](https://github.com/Tencent-Hunyuan/Simple-Attention-Sparsification) ・ リポジトリ内被引用：1  
-  言語モデル損失を注意ソフトマックス内の連続ゲートへ直接流してコンテキスト順位を学習し、固定Top-K疎注意の精度と長文脈デコード効率を改善する。
 
 - **2026-09 · [Sample-Guided Exact Top-K Selection for Long-Context Sparse Attention](2026-2609.08450-sample-guided-exact-topk-sparse-attention.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -426,6 +438,10 @@
   実装：[✓](https://github.com/microsoft/RetrievalAttention) ・ リポジトリ内被引用：0  
   前版は学習不要のクラスタ型エンジンで、プリフィル時にキーをクラスタ化し、クエリと重心の内積で重要なクラスタを取得して正確に計算し、その次のクラスタ群は重心から注意寄与を推定し、KV本体はCPUメモリへ退避してGPU側ブロックキャッシュでPCIe転送を抑える。
 
+- **2026-12 · [Pushing the Capacity-Throughput Frontier of High-bandwidth Flash via Sparse Attention in LLM](2026-2612.38637-pushing-the-capacity-throughput-frontier-of-high-bandwidth-flash-via-spa.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  HBFハイブリッドデコード基盤向けに学習不要クラスタ型スパース注意を再構成してHBMバッファを約70%削りつつ4 KiB整合で推定率98.2%へ高め、実負荷由来のプレーン負荷不均衡を反映した模擬により、16 GPU長文脈推論のスループットをLlama 3.1 405Bで平均3.33倍・Llama 4 Maverickで2.61倍へ向上させた。
+
 - **2026-12 · [PickPack: Scaling Context Extension To Millions Of Tokens With Sparse Attention](2026-2612.01902-pickpack-scaling-context-extension-to-millions-of-tokens-with-sparse-att.md)**  
   実装：[✓](https://github.com/skylight-org/PickPack) ・ リポジトリ内被引用：0  
   相対位置を学習窓へ写すPackと、写像下のスコアで遠方キーブロックをその場で飛ばすPickを1回の注意パスで合成する、学習不要の文脈拡張。疎化が注意のエントロピー上昇を抑えて拡張精度自体を上げることを示し、400万トークン（学習窓の16倍）でも公開レシピを11.6ポイント上回る精度と最大1.2倍の高速化を両立した。
@@ -449,6 +465,10 @@
 - **2026-12 · [Jumpin' Jack Flash: Enabling Long-context Decoding at Scale with ASU](2026-2612.14543-jumpin-jack-flash-enabling-long-context-decoding-at-scale-with-asu.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   疎な注意のKVをSSDへ全量保存して一部だけ読む方式を、データセンタ規模まで伸ばす専用ストレージ。約100コアのコントローラで数百万IOPSを処理し、装置内二重複製と競合回避ルーティングで尾遅延を抑え、要求の一括送出と二重マイクロバッチの重ね合わせで取得を隠し、1M文脈でHBMのみの最大6.25倍のスループットを出す。
+
+- **2026-12 · [FlashAdapter-KV: Post-Training Cross-Layer Latent Indexing for SSD-Based Sparse Attention Serving](2026-2612.39343-flashadapter-kv-post-training-cross-layer-latent-indexing-for-ssd-based-.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  NVMe SSDへのKVキャッシュ退避において、凍結GQAモデル上で単一ヘッド索引が招くスパイクヘッド飢餓を、ヘッド保持型の層間共有INT4潜在鍵・ゼロ初期化ソフトプローブ・単一層グラフMass-KL蒸留および非同期4 KiB iouringエンジンで解消し、18 B/tok/層で128K B=32時81.38 tok/sと高精度長期推論を両立した。
 
 - **2026-12 · [Dual-Band Attention: Efficient LLM Inference With Lightweight Block Sparsity Estimation](2026-2612.01823-dual-band-attention-efficient-llm-inference-with-lightweight-block-spars.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -485,10 +505,6 @@
 - **2026-11 · [MemOnce: A Scalable Memory Architecture for Large Language Models](2026-2611.27973-memonce-a-scalable-memory-architecture-for-large-language-models.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   長期記憶を持つ言語モデルで、KVキャッシュの線形増大と固定状態の細部喪失の両方を避けるため、最終層の隠れ状態だけを記憶として保持し必要時に層ごとのKVへ復号し、検索の索引計算を全層で一度だけ行うことで、文脈100万で記憶キャッシュを1313倍削減しながら全コンテキスト方式を性能で上回る記憶アーキテクチャ。
-
-- **2026-11 · [Lost in a Few Heads: Diagnosing and Repairing Block Selection in Sparse Attention](2026-2611.21917-lost-in-a-few-heads-diagnosing-and-repairing-block-selection-in-sparse-a.md)**  
-  実装：[✓](https://github.com/zhangwenhe1007/blind-attention-heads) ・ リポジトリ内被引用：0  
-  スパース注意の検索損失が出荷予算内でのブロック順位付け失敗であり、平均プーリングに薄められる3つのブラインドヘッドに集中することを較正プローブで特定し、そのヘッドだけの全注意化または4ビットスコアラで多キー検索を54.1%から97.5%へ回復させた診断と修復。
 
 - **2026-11 · [L2C2: Enhancing Large-scale Chiplets for Agent Long-Context LLM Inference with Sparse and Distributed Attention](2026-2611.33691-l2c2-enhancing-large-scale-chiplets-for-agent-long-context-llm-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -538,10 +554,6 @@
   実装：✓ ・ リポジトリ内被引用：0  
   疎注意の選択局所性を使い、注意の大半をGPU側キャッシュのヒットで、ミスだけをCXL-PNMで計算し、更新量の制限と読み取り再利用と負荷適応のキャッシュ配分で、デコードスループットを退避方式の2.3倍へ上げたGPUとPNMの階層型疎注意システム。
 
-- **2026-11 · [ADIndex: Layer-Adaptive Sparse Attention Indexing via Group-Level Distillation](2026-2611.12956-adindex-layer-adaptive-sparse-attention-indexing-via-group-level-distill.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  長文脈プレフィルGPU時間の54.2%を奪うトークン単位スパース注意インデクサ（DSA）の全履歴走査ボトルネックを解消するため、層別の検索重複度に応じたグループサイズ較正・グループ蒸留インデクサ・共有バンク上でのクエリ個別Top-K精製を統合した適応的蒸留インデックス（ADIndex）を提案し…
-
 - **2026-11 · [Accelerating Long-Context Decoding in Large-Scale Hybrid LLMs Without Retraining](2026-2611.06133-accelerating-long-context-decoding-in-large-scale-hybrid-llms-without-re.md)**  
   実装：[✓](https://github.com/jespb/CombinedSparseAttention) ・ リポジトリ内被引用：0  
   4B〜397B規模のハイブリッドLLMに残る全注意層を対象に、先頭256固定・直近窓W・32歩更新Quest予算Qの層別設定をNSGA-IIと代替遅延表で訓練不要探索するvLLMプラグインを提案し、21長期文脈タスクの精度を維持したまま256k文脈デコードをQwen3.5-122Bで2.23倍・Ornith-397Bで2.06倍高速化した。
@@ -585,10 +597,6 @@
 - **2026-10 · [MLIPS: Multi-Layer Indexer Pool Sharing](2026-2610.27438-mlips-multi-layer-indexer-pool-sharing.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   スパース注意の候補探索を層間で共有し、各層は広い共有プール内だけを再スコアして独自に選択することで、再学習なしにサービングを1.14から1.40倍高速化した方式。
-
-- **2026-10 · [LatentIndex: Cross-Layer Sharing with Layer-Specific Selection for Sparse Attention](2026-2610.04635-latentindex-cross-layer-sharing-with-layer-specific-selection-for-sparse.md)**  
-  実装：[✓](https://github.com/MuLabPKU/TransArch) ・ リポジトリ内被引用：0  
-  疎な注意の索引で、離散的な選択結果ではなく連続した潜在表現を層の組で共有し、キーの復号をクエリへ吸収させて層ごとの独立した選択を保ちながら、索引の保存と計算を減らす手法。
 
 - **2026-10 · [Joint Subspace Sparse Attention for Efficient Long-Context Decoding](2026-2610.19026-joint-subspace-sparse-attention-for-efficient-long-context-decoding.md)**  
   実装：[✓](https://github.com/jiwonsong-dev/JSSA) ・ リポジトリ内被引用：0  
@@ -801,7 +809,7 @@
 ### 2年前（2025-01〜2025-12）
 
 - **2025-02 · [Native Sparse Attention: Hardware-Aligned and Natively Trainable Sparse Attention](2025-2502.11089-native-sparse-attention-hardware-aligned-and-natively-trainable-sparse-a.md)**  
-  実装：✓ ・ リポジトリ内被引用：240  
+  実装：✓ ・ リポジトリ内被引用：241  
   Native Sparse 注意機構（NSA）は、長文脈Transformerの注意演算を、圧縮した長距離文脈、入力依存で選んだ重要ブロック、直近の局所窓という三つの枝に分ける疎注意方式である。注意カーネルは64K文脈で順伝播最大9.0倍、逆伝播最大6.0倍の実測高速化を報告する。
 
 - **2025-02 · [MoBA: Mixture of Block Attention for Long-Context LLMs](2025-2502.13189-moba.md)**  
@@ -833,7 +841,7 @@
   大規模言語モデルの復号では、過去トークンの鍵・値（KV）を保存することで、同じ過去文脈の線形層を繰り返し計算することを避けられる。論文はLlama3.1-70B-Instruct、バッチ32、32K文脈のFP16 KVが約320 GBに達する例を挙げる。
 
 - **2025-06 · [SeerAttention-R: Sparse Attention Adaptation for Long Reasoning](2025-2506.08889-seerattention-r-sparse-attention-adaptation-for-long-reasoning.md)**  
-  実装：[✓](https://github.com/microsoft/SeerAttention) ・ リポジトリ内被引用：26  
+  実装：[✓](https://github.com/microsoft/SeerAttention) ・ リポジトリ内被引用：27  
   思考連鎖が1万トークンを超える推論モデルでは、1トークン生成するたび全過去KVを読む注意が重くなる。SeerAttention-Rは、元モデルを変えずに小さなゲートだけを学習し、「今回のクエリが見るべきKVブロック」を予測してデコード注意を疎化する。
 
 - **2025-02 · [Tactic: Adaptive Sparse Attention with Clustering and Distribution Fitting for Long-Context LLMs](2025-2502.12216-tactic-adaptive-sparse-attention.md)**  
@@ -856,13 +864,13 @@
   実装：[✓](https://github.com/thunlp/NOSA) ・ リポジトリ内被引用：12  
   NOSAは、学習可能な疎注意（trainable sparse 注意機構）とCPUへのKVキャッシュ退避を両立させるために、注意先の選択パターンを学習段階から転送局所性の高いものへ制約する手法である。
 
+- **2025-07 · [Efficient Attention Mechanisms for Large Language Models: A Survey](2025-2507.19595-efficient-attention-mechanisms-for-large-language-models-a-survey.md)**  
+  実装：✓ ・ リポジトリ内被引用：12  
+  独自の統一実験ではなく既存研究の概念・設計制約を統合し、理論計算量と実測速度、疎演算とKV容量削減の違いを強調する。
+
 - **2025-04 · [MMInference: Accelerating Pre-filling for Long-Context VLMs via Modality-Aware Permutation Sparse Attention](2025-2504.16083-mminference-accelerating-pre-filling-for-long-context-vlms-via-modality-.md)**  
   実装：[✓](https://aka.ms/MMInference) ・ リポジトリ内被引用：12  
   MMInferenceは、長い動画や動画とテキストが混在する視覚言語モデル（Vision-Language モデル; VLM）の入力処理段階を、モダリティごとの疎注意パターンに合わせて高速化する。報告される8.3倍は1Mトークンでのプリフィル時間に関する値であり、生成段階の一トークン時間ではない。
-
-- **2025-07 · [Efficient Attention Mechanisms for Large Language Models: A Survey](2025-2507.19595-efficient-attention-mechanisms-for-large-language-models-a-survey.md)**  
-  実装：✓ ・ リポジトリ内被引用：11  
-  独自の統一実験ではなく既存研究の概念・設計制約を統合し、理論計算量と実測速度、疎演算とKV容量削減の違いを強調する。
 
 - **2025-10 · [Long-Context Modeling with Dynamic Hierarchical Sparse Attention for Memory-Constrained LLM Inference](2025-2510.24606-long-context-modeling-with-dynamic-hierarchical-sparse-attention-for-mem.md)**  
   実装：[✓](https://github.com/xiongsiheng/DHSA) ・ リポジトリ内被引用：7  
@@ -1039,7 +1047,7 @@
   RetrievalAttentionは、長文脈の大規模言語モデルが自己回帰復号で過去のすべての鍵値を走査する負担を、現在の質問に重要なトークンだけを動的に検索することで減らす手法である。しかし注意の質問と鍵は異なる重み行列で射影され、ベクトル分布がずれるため、一般的な索引をそのまま使うと高い再現率を得るために鍵の30～50%を走査しなければならない。
 
 - **2024-10 · [SeerAttention: Learning Intrinsic Sparse Attention in Your LLMs](2024-2410.13276-seerattention.md)**  
-  実装：[✓](https://github.com/microsoft/SeerAttention) ・ リポジトリ内被引用：90  
+  実装：[✓](https://github.com/microsoft/SeerAttention) ・ リポジトリ内被引用：91  
   Q/Kからブロック単位の重要度を学習する軽量ゲートとブロック疎FlashAttentionを組み合わせ、長文プリフィルの注意計算を動的に削減する。
 
 - **2024-06 · [Loki: Low-Rank Keys for Efficient Sparse Attention](2024-2406.02542-loki-low-rank-keys-for-efficient-sparse-attention.md)**  
