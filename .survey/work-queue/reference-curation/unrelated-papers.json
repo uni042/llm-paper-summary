@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "unrelated",
   "purpose": "Durable exclusions for papers judged unrelated during structured-reference Discovery curation.",
-  "updated_at": "2026-12-23T18:21:22+00:00",
-  "record_count": 41336,
+  "updated_at": "2026-12-24T17:37:29+00:00",
+  "record_count": 41341,
   "records": {
     "arXiv:2303.08774": {
       "classification": "unrelated",
@@ -602261,9 +602261,9 @@
         "id:arXiv:2612.35924",
         "url:https://arxiv.org/abs/2612.35924"
       ],
-      "reason": "Asterism: 数百万ノードの科学グラフ向け大規模Graph Transformerの3D並列疎アテンション学習ライブラリであり、LLMシステムの範囲外。",
+      "reason": "Asterism: 大規模グラフTransformerの分散学習向け3Dハイブリッド並列・疎グラフ注意カーネルであり、LLMではなくグラフ学習基盤のため除外。",
       "first_checked_at": "2026-12-23T17:39:51+00:00",
-      "last_checked_at": "2026-12-23T17:39:51+00:00",
+      "last_checked_at": "2026-12-24T17:37:29+00:00",
       "linked_from": [],
       "title": "Asterism: 3D Parallel Sparse Attention for Large-Scale Graph Transformers"
     },
@@ -602623,6 +602623,76 @@
         "papers/inference/99-other-inference-systems/2019-1904.10509-generating-long-sequences-with-sparse-transformers.md"
       ],
       "title": "BA-SAM: Scalable Bias-Mode Attention Mask for Segment Anything Model"
+    },
+    "arXiv:2612.39090": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.39090",
+      "identity_tokens": [
+        "arXiv:2612.39090",
+        "id:arXiv:2612.39090",
+        "url:https://arxiv.org/abs/2612.39090"
+      ],
+      "reason": "StreamRender-H3: ゲーム物理エンジンと動画拡散モデルを結合したリアルタイム対話レンダリング手法であり、LLM推論・学習システムではないため除外。",
+      "first_checked_at": "2026-12-24T17:37:28+00:00",
+      "last_checked_at": "2026-12-24T17:37:28+00:00",
+      "linked_from": [],
+      "title": "StreamRender-H3: Interactive Coding Worlds with Real-time Streaming Diffusion Render"
+    },
+    "arXiv:2612.38633": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.38633",
+      "identity_tokens": [
+        "arXiv:2612.38633",
+        "id:arXiv:2612.38633",
+        "url:https://arxiv.org/abs/2612.38633"
+      ],
+      "reason": "VOX: 24kHz生波形をパッチ化して直接音声合成するゼロショットTTS手法であり、LLM推論・学習システム最適化ではないため除外。",
+      "first_checked_at": "2026-12-24T17:37:28+00:00",
+      "last_checked_at": "2026-12-24T17:37:28+00:00",
+      "linked_from": [],
+      "title": "VOX: Language Models Speak in Waveforms"
+    },
+    "arXiv:2612.39169": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.39169",
+      "identity_tokens": [
+        "arXiv:2612.39169",
+        "id:arXiv:2612.39169",
+        "url:https://arxiv.org/abs/2612.39169"
+      ],
+      "reason": "MARPLE: 次ウェイポイント予測と行動トークン再利用PADでロボット操作方策を学習するロボット制御論文であり、LLMシステム範囲外のため除外。",
+      "first_checked_at": "2026-12-24T17:37:28+00:00",
+      "last_checked_at": "2026-12-24T17:37:28+00:00",
+      "linked_from": [],
+      "title": "MARPLE: Large Language Models Are Scalable Robot Policy Learners"
+    },
+    "arXiv:2612.38175": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.38175",
+      "identity_tokens": [
+        "arXiv:2612.38175",
+        "id:arXiv:2612.38175",
+        "url:https://arxiv.org/abs/2612.38175"
+      ],
+      "reason": "TopicGate: リモートLLM推論時の文脈情報漏洩・リンケージ攻撃を防ぐプライバシー保護型知識委譲手法であり、セキュリティ・プライバシー分野のため除外。",
+      "first_checked_at": "2026-12-24T17:37:29+00:00",
+      "last_checked_at": "2026-12-24T17:37:29+00:00",
+      "linked_from": [],
+      "title": "TopicGate: Data Minimization through Knowledge Delegation for Remote LLM Inference"
+    },
+    "arXiv:2612.34053": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.34053",
+      "identity_tokens": [
+        "arXiv:2612.34053",
+        "id:arXiv:2612.34053",
+        "url:https://arxiv.org/abs/2612.34053"
+      ],
+      "reason": "FlashBranch: 時系列基盤モデル（TSFM）におけるマルチシナリオ予測の履歴プレフィックス共有と融合カーネルであり、時系列モデル対象のため除外。",
+      "first_checked_at": "2026-12-24T17:37:29+00:00",
+      "last_checked_at": "2026-12-24T17:37:29+00:00",
+      "linked_from": [],
+      "title": "Unlocking Prefix Sharing in Time Series Foundation Models"
     }
   }
 }

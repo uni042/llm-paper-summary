@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-cba828b1b974c7b7-unrel-006",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2612.38633",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2612.38633",
+    "identity_tokens": [
+      "arXiv:2612.38633",
+      "id:arXiv:2612.38633",
+      "url:https://arxiv.org/abs/2612.38633"
+    ],
+    "reason": "VOX: 24kHz生波形をパッチ化して直接音声合成するゼロショットTTS手法であり、LLM推論・学習システム最適化ではないため除外。",
+    "first_checked_at": "2026-12-24T17:37:28+00:00",
+    "last_checked_at": "2026-12-24T17:37:28+00:00",
+    "linked_from": [],
+    "title": "VOX: Language Models Speak in Waveforms"
+  },
+  "processed_at": "2026-12-24T17:37:28+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-cba828b1b974",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-23T18:21:22+00:00",
-  "record_count": 16607,
+  "updated_at": "2026-12-24T17:37:29+00:00",
+  "record_count": 16613,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -261975,9 +261975,9 @@
         "id:arXiv:2612.36899",
         "url:https://arxiv.org/abs/2612.36899"
       ],
-      "reason": "WorkX: オンデバイスとクラウドの協調デスクトップエージェントで混合精度量子化・投機的デコード・階層状態キャッシュを統合するが、クライアントUX・ルーティング主体で境界。",
+      "reason": "WorkX: ローカルとクラウドを切替えるハイブリッドデスクトップAIアシスタントで量子化・投機的復号・熱制御を統合するが、アプリ実装主体のため境界。",
       "first_checked_at": "2026-12-23T17:39:51+00:00",
-      "last_checked_at": "2026-12-23T17:39:51+00:00",
+      "last_checked_at": "2026-12-24T17:37:29+00:00",
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant"
@@ -261990,27 +261990,12 @@
         "id:arXiv:2612.36890",
         "url:https://arxiv.org/abs/2612.36890"
       ],
-      "reason": "RAPID: KL制約付き緩和受理と目標軌跡蒸留を用いた投機的デコードだが、LLMベースの音声合成（TTS）特化であるため境界扱い。",
+      "reason": "RAPID: KLダイバージェンス制約下の緩和受理基準と軌道蒸留を用いたTTS向け投機的復号手法であり、音声合成特化のため境界。",
       "first_checked_at": "2026-12-23T17:39:51+00:00",
-      "last_checked_at": "2026-12-23T17:39:51+00:00",
+      "last_checked_at": "2026-12-24T17:37:29+00:00",
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "RAPID: Relaxed Acceptance for KL-Bounded Speculative Decoding with Target-Trajectory Distillation in Text-to-Speech"
-    },
-    "arXiv:2612.34053": {
-      "classification": "borderline",
-      "canonical_id": "arXiv:2612.34053",
-      "identity_tokens": [
-        "arXiv:2612.34053",
-        "id:arXiv:2612.34053",
-        "url:https://arxiv.org/abs/2612.34053"
-      ],
-      "reason": "FlashBranch: 時系列基盤モデル（TSFM）向けに共有履歴KVプレフィックスと融合アテンションカーネルを導入するが、対象がLLMではなく時系列モデルのため境界扱い。",
-      "first_checked_at": "2026-12-23T17:39:51+00:00",
-      "last_checked_at": "2026-12-23T17:39:51+00:00",
-      "linked_from": [],
-      "borderline_recheck_count": 0,
-      "title": "Unlocking Prefix Sharing in Time Series Foundation Models"
     },
     "arXiv:2612.37657": {
       "classification": "borderline",
@@ -262356,6 +262341,111 @@
       ],
       "borderline_recheck_count": 0,
       "title": "Launchpad: A Programming Model for Distributed Machine Learning Research"
+    },
+    "arXiv:2612.39466": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.39466",
+      "identity_tokens": [
+        "arXiv:2612.39466",
+        "id:arXiv:2612.39466",
+        "url:https://arxiv.org/abs/2612.39466"
+      ],
+      "reason": "StreamingReTAKE: ストリーミング動画理解向けに質問到着前の視覚トークンとKV容量を因果的エビデンス予算で配分する学習不要手法であり、VLM動画特化のため境界。",
+      "first_checked_at": "2026-12-24T17:37:27+00:00",
+      "last_checked_at": "2026-12-24T17:37:27+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Before the Question Arrives: Causal Evidence Budgeting for Streaming Video Understanding"
+    },
+    "arXiv:2612.39449": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.39449",
+      "identity_tokens": [
+        "arXiv:2612.39449",
+        "id:arXiv:2612.39449",
+        "url:https://arxiv.org/abs/2612.39449"
+      ],
+      "reason": "BatonKV: マルチターンVLM向けにGQAヘッド単位の静的バイナリマスクと4空間アンカーで視覚KV群を選別・圧縮する手法であり、VLM視覚KV特化のため境界。",
+      "first_checked_at": "2026-12-24T17:37:28+00:00",
+      "last_checked_at": "2026-12-24T17:37:28+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "BatonKV: Full-FOV Visual KV Group Selection for Unseen Multi-Turn Queries in Vision-Language Models"
+    },
+    "arXiv:2612.38729": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.38729",
+      "identity_tokens": [
+        "arXiv:2612.38729",
+        "id:arXiv:2612.38729",
+        "url:https://arxiv.org/abs/2612.38729"
+      ],
+      "reason": "Event-ReHead: ストリーミング動画QA向けにイベント骨格とクエリ別ヘッド選択でKVキャッシュ検索を行うVLM向け学習不要手法であり、動画QA特化のため境界。",
+      "first_checked_at": "2026-12-24T17:37:28+00:00",
+      "last_checked_at": "2026-12-24T17:37:28+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Event-ReHead: Event-Aware Head Retrieval and Memory-Augmented Streaming Video Understanding"
+    },
+    "arXiv:2612.38664": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.38664",
+      "identity_tokens": [
+        "arXiv:2612.38664",
+        "id:arXiv:2612.38664",
+        "url:https://arxiv.org/abs/2612.38664"
+      ],
+      "reason": "FLINT+EGAM: 対角キャリーとイベント条件付きハウスホルダー変換・2値連想記憶を分離する再帰ブロック設計であり、モデルアーキテクチャ基礎研究寄りのため境界。",
+      "first_checked_at": "2026-12-24T17:37:28+00:00",
+      "last_checked_at": "2026-12-24T17:37:28+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Pay at the Event: Event-Conditioned Recurrent State Tracking and Associative Recall"
+    },
+    "arXiv:2612.39676": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.39676",
+      "identity_tokens": [
+        "arXiv:2612.39676",
+        "id:arXiv:2612.39676",
+        "url:https://arxiv.org/abs/2612.39676"
+      ],
+      "reason": "ELPAC: マルチエージェント通信の送信長・受信推論負荷・復号効率をモデル重み更新なしのカリキュラム最適化で削減するプロトコル設計であり、推論基盤直接改変でないため境界。",
+      "first_checked_at": "2026-12-24T17:37:28+00:00",
+      "last_checked_at": "2026-12-24T17:37:28+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Learning Efficient Linguistic Protocols for Agent Communication"
+    },
+    "arXiv:2612.39325": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.39325",
+      "identity_tokens": [
+        "arXiv:2612.39325",
+        "id:arXiv:2612.39325",
+        "url:https://arxiv.org/abs/2612.39325"
+      ],
+      "reason": "GPU・ウェハスケール・データフロー等の異種AI+HPCシステムを電力予算・リンク制約付きで解析評価するDSE研究であり、HPC連成寄りのため境界。",
+      "first_checked_at": "2026-12-24T17:37:29+00:00",
+      "last_checked_at": "2026-12-24T17:37:29+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Making Heterogeneity Count: Agentic Design-Space Exploration for AI and HPC Systems"
+    },
+    "arXiv:2612.38215": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.38215",
+      "identity_tokens": [
+        "arXiv:2612.38215",
+        "id:arXiv:2612.38215",
+        "url:https://arxiv.org/abs/2612.38215"
+      ],
+      "reason": "パイプライン分割LLM推論において検証器の低次元射影ブラインド部分空間や数値誤差許容幅を突く攻撃と境界解析であり、推論検証セキュリティ研究のため境界。",
+      "first_checked_at": "2026-12-24T17:37:29+00:00",
+      "last_checked_at": "2026-12-24T17:37:29+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "What Verifiers Miss and What They Must Tolerate in Sharded LLM Inference"
     }
   }
 }
