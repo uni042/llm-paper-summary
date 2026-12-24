@@ -1,7 +1,7 @@
 # Scheduled worker :45 worklist
 
 Worker: `scheduled-chat-45`  
-Generated: `2026-12-24T19:02:56+00:00`
+Generated: `2026-12-24T23:31:07+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -195,7 +195,7 @@ ready総数: **7** / 未claim総数: **7** / このworker向け: **2**
 | 166 | 1119 | 1 | 1 | SemanticScholar:1a4c6856292b8c64d19a812a77f0aa6fd47cb96c | AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation Framework | 2023 | arXiv.org | 1119 | 1 | 11-llm-serving-scheduling-disaggregation | [source](https://www.semanticscholar.org/paper/1a4c6856292b8c64d19a812a77f0aa6fd47cb96c) |
 | 167 | 193 | 1 | 1 | SemanticScholar:96acd6b1c1528d3f50f71083c88d84d619b5b8b8 | PipeSwitch: Fast Pipelined Context Switching for Deep Learning Applications | 2020 | USENIX Symposium on Operating Systems Design and Implementation | 183 | 1 |  | [source](https://www.semanticscholar.org/paper/96acd6b1c1528d3f50f71083c88d84d619b5b8b8) |
 | 168 | 126 | 1 | 1 | SemanticScholar:9f0fe125af3cfbad99f1f2a6ada0daf61eef92b1 | How Long Can Context Length of Open-Source LLMs truly Promise? |  |  | 126 | 1 | 注意カーネル最適化 / 入出力認識アルゴリズム / 長文脈 / GPUメモリ階層 | [source](https://www.semanticscholar.org/paper/9f0fe125af3cfbad99f1f2a6ada0daf61eef92b1) |
-| 169 | 110 | 1 | 1 | DOI:10.1007/978-981-92-1462-4_23 | MITS: Enhanced Tree Search Reasoning for LLMs via Pointwise Mutual Information | 2026-06-07 | Lecture notes in computer science | 10 | 1 | 自己整合性などの全体トレース型テスト時スケーリングと、信頼度でトレースを選別する方式の間にあり、分岐位置の特定と継続の将来評価を分離して局所介入へ寄せた研究 | [source](https://doi.org/10.1007/978-981-92-1462-4_23) |
+| 169 | 110 | 1 | 1 | DOI:10.1007/978-981-92-1462-4_23 | MITS: Enhanced Tree Search Reasoning for LLMs via Pointwise Mutual Information | 2026-06-07 | Lecture Notes in Computer Science | 10 | 1 | 自己整合性などの全体トレース型テスト時スケーリングと、信頼度でトレースを選別する方式の間にあり、分岐位置の特定と継続の将来評価を分離して局所介入へ寄せた研究 | [source](https://doi.org/10.1007/978-981-92-1462-4_23) |
 | 170 | 105 | 1 | 1 | DOI:10.1016/j.wpi.2026.102430 | Structured LLM-based patent comparison across three evaluation dimensions | 2026-03-01 | World Patent Information | 5 | 1 |  | [source](https://doi.org/10.1016/j.wpi.2026.102430) |
 | 171 | 103 | 1 | 1 | DOI:10.1016/j.ipm.2025.104509 | Problem decomposition guided by reasoning utility for complex reasoning in LLMs | 2026-04-01 | Information Processing & Management | 3 | 1 |  | [source](https://doi.org/10.1016/j.ipm.2025.104509) |
 | 172 | 102 | 1 | 1 | DOI:10.1016/j.eswa.2026.131704 | CORE: A cognitive science-inspired framework for task-adaptive reasoning enhancement in large language models | 2026-06-01 | Expert systems with applications | 2 | 1 | Conditional Computation | [source](https://doi.org/10.1016/j.eswa.2026.131704) |
