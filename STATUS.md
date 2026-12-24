@@ -1,6 +1,6 @@
 # LLM論文サーベイ 稼働状況
 
-> 自動生成: **2026-12-24 20:07:47 JST**
+> 自動生成: **2026-12-25 02:42:59 JST**
 
 このページは **耐久保存された直接証拠だけ** から毎回ゼロベースで生成します。
 `run-ledger.json`、`next-jobs.json`、`discovery-state.json`、旧 `STATUS.md` の値は判定に使いません。
@@ -13,9 +13,9 @@
 |---|---:|
 | 収録候補論文数 | **2174** |
 | 未claim Research job | **2174** |
-| 直近24hのResearch処理完了 | **39** |
+| 直近24hのResearch処理完了 | **35** |
 | 最終Research処理完了 | **12-24 03:35:00 JST** |
-| 最終Discovery探索完了 | **12-24 07:57:19 JST** |
+| 最終Discovery探索完了 | **12-25 02:35:53 JST** |
 | 整合性異常 | **0** |
 
 ## 16KB未満論文サマリーの再監査
@@ -51,30 +51,30 @@
 
 | 指標 | 件数 |
 |---|---:|
-| 探索候補総数 | **161346** |
-| 処理済み | **64207** |
-| 未処理Discovery候補 | **97139** |
+| 探索候補総数 | **161356** |
+| 処理済み | **64218** |
+| 未処理Discovery候補 | **97138** |
 | 収録済み | **6852** |
 | Research / Audit候補へ昇格済み | **11** |
-| 無関係として除外 | **41100** |
-| 微妙として除外 | **16244** |
+| 無関係として除外 | **41105** |
+| 微妙として除外 | **16250** |
 
 ### 探索候補の事前フィルタリング（可逆）
 
 | 判定段階 | 件数 |
 |---|---:|
-| 未処理候補（フィルタ前） | **97139** |
+| 未処理候補（フィルタ前） | **97138** |
 | 機械規則による暫定隔離 | **2243** |
 | 拡張機械規則による追加隔離 | **1466** |
-| 機械規則通過後 | **93430** |
+| 機械規則通過後 | **93429** |
 | 系統内前方引用スコアによる選抜保留 | **23357** |
 | 暫定隔離合計 | **27066** |
-| **読解可能候補（隔離後）** | **70073** |
+| **読解可能候補（隔離後）** | **70072** |
 | 前方引用が同一系統で2本以上の候補 | **419** |
 | 前方引用が同一系統で3本以上の候補 | **78** |
 
 - 選抜順: **同一系統の前方引用本数（最多系統）→系統内引用合計→技術的関連語→従来の優先度**。
-- 可逆選抜: **quarantine** / 機械規則通過候補から **75.0%** / 目標 **70073件**（監査復活枠なし）。
+- 可逆選抜: **quarantine** / 機械規則通過候補から **75.0%** / 目標 **70072件**（監査復活枠なし）。
 
 ### 拡張規則の判定と適用状況
 
@@ -116,7 +116,7 @@
 | 指標 | 現在値 |
 |---|---:|
 | maintenance pending | **false** |
-| 最終maintenance完了 | **12-24 12:45:30 JST（7時間22分前）** |
+| 最終maintenance完了 | **12-24 12:45:30 JST（13時間57分前）** |
 | 最終maintenance status | **passed** |
 | consistency | **passed** |
 | health | **passed** |
@@ -137,18 +137,18 @@ maintenance固有の値は `maintenance-cycle.json` を正本とし、通常のj
 | 指標 | 現在値 |
 |---|---:|
 | 直近6hのResearch完了 | **0** |
-| 直近6hのDiscovery run | **0** |
-| 直近6hのDiscovery本文確認・分類 | **0** |
+| 直近6hのDiscovery run | **2** |
+| 直近6hのDiscovery本文確認・分類 | **32** |
 | 最終Research完了 | **12-24 03:35:00 JST** |
-| 最終Discovery完了 | **12-24 07:57:19 JST** |
+| 最終Discovery完了 | **12-25 02:35:53 JST** |
 
 ### 最新Library-first run
 
 - Research: **12-24 03:35:00 JST** / worker — / run antigravity-20261224-0335-r01 / 成果 **3件**
   - evidence: .survey/import-inbox/results/research/2026-2612.35041-speculative-decoding-already-knows-where-your-model-is-unsure.json
-- Discovery: **12-24 07:57:19 JST** / worker antigravity-local / run antigravity-20261224-0320-r02::chunk-0001-of-0002
-  - 本文確認・分類 **20件** / accept **4件** / unrelated+borderline **16件**
-  - evidence: .survey/import-inbox/results/discovery/discovery-20261224-0320-antigravity-r02--chunk-0001-of-0002.json
+- Discovery: **12-25 02:35:53 JST** / worker antigravity-local / run antigravity-20261225-0237-r01::chunk-0001-of-0002
+  - 本文確認・分類 **20件** / accept **12件** / unrelated+borderline **8件**
+  - evidence: .survey/import-inbox/waiting/discovery/discovery-20261225-0237-antigravity-r01--chunk-0001-of-0002.json
 
 ### Codex探索成果の反映状況
 
