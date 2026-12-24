@@ -2,7 +2,7 @@
 
 主要LLMフレームワークで起きた、**推論速度・学習速度・memory使用量・GPU間通信・offload方式を実質的に変える更新**を、このページから追えるように継続管理する。
 
-- フレームワーク差分の最終確認: **2026-12-24**
+- フレームワーク差分の最終確認: **2026-12-25**
 - 用語・可読性の最終監査: **2026-09-07**
 
 この2つは分けて扱う。2026-10-02の差分確認で、TensorRT Edge-LLMとvLLM-Omniを独立した継続監視対象へ追加した。TensorRT-LLM / vLLM本体とは別ページで、edge / physical-AI推論とomni-modality multi-stage serving固有の主要更新を追跡する。
@@ -68,6 +68,13 @@
 ---
 
 ## 最新更新
+
+### 2026-12-25 — Kimi K3.2 Flash（発表収録）／llama.cpp開発ビルド b13696まで／Ollama v0.40.26-rc1（pre-release）
+
+- **モデル追加（2026-12-22発表、今回一次情報確認で収録）**: **Kimi K3.2 Flash**（Moonshot AI、Kimi K3系列初の軽量・高速小型モデル。1M-token context、text / image / videoネイティブ入力、パラメータ規模・ライセンス詳細は発表時未公開。Kimi.com・Kimi Work・Kimi Code等へ順次展開中で、API提供〔入力$0.30 / cached $0.006 / 出力$1.20、各100万token〕および重み公開は数週間以内に順次予定）。詳細はLLMリリース一覧側（llm-releases/kimi.md）。
+- **llama.cpp開発ビルド b13666〜b13696（2026-12-23〜24 UTC、26件）**: HGGCバックエンド追加（b13685 / `#34899`）、GLM-5.4テキスト・ループ実行対応（b13688 / `#35707`）、CUDA `graph_optimize` でのMoE shared expertとキャッシュ充填オーバーラップ（b13667 / `#35512`）・DFlashターゲット側特徴収集（b13681 / `#35642`）・HIP NVFP4デコード列間再利用（b13666 / `#35594`）、`GGML_OP_SOFT_MAX` パス削減融合（b13695 / `#26468`）、Intel Xe2 / B70向けVulkan int8 coopmat行列積（b13687）およびAMD商用ドライバ26.12.1+向けFA再有効化（b13692）、WebGPUデバイス間コピー（b13693）を収録。いずれも pre-release で、正式版は v1.2.0 のまま。[llama.cpp](inference-engines/llama-cpp/)
+- **Ollama v0.40.26-rc1（pre-release、2026-12-24 04:43 UTC）**: `ollama run -x` 実験的ネイティブagent実行基盤（`#20443`）、Muse Glimmerツール呼び出しパーサ刷新（`#20855`）、`mlxrunner` 可視GPU不在時のCUDA起動拒否（`#20777`）を収録。正式版の最新は v0.40.25 のまま。[Ollama](inference-engines/ollama/)
+- その他の監視対象フレームワーク（vLLM v0.35.0 / vLLM-Omni v0.35.0rc1 / SGLang v1.0.1 / TensorRT-LLM正式版v1.3.0（1.4系はv1.4.0rc8まででGA未リリース） / TensorRT Edge-LLM v0.12.2 / KTransformers v0.7.3 / TorchTitan v0.5.0 / DeepSpeed v0.20.4 / ExLlamaV3 v1.7.5 / LightLLM v1.2.0 / LMDeploy v0.18.0 / MLX v0.33.0・MLX-LM v0.32.2 / ROCm rocm-7.14.0 / Megatron系 core_v0.21.0 / Modular MAX v26.8.0 / HF Transformers v5.27.1 / mistral.rs v0.9.5 / ONNX Runtime GenAI v0.20.0 / OpenVINO GenAI 2026.5.1.0 / TGI v3.3.7 / Accelerate v1.16.0）および上記以外の収録済みLLM系列に新規GA更新なし。
 
 ### 2026-12-24 — GPT-6.2 Cyber（限定公開）／DeepSpeed v0.20.4／llama.cpp開発ビルド b13665まで
 

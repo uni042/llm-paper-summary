@@ -100,6 +100,17 @@ b11888からb11912までの差分を追加。すべてpre-release開発ビルド
 
 一次資料: https://github.com/ggml-org/llama.cpp/releases/tag/b11901 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11905 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11909 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11910 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11912
 
+## 2026-12-24 — llama.cpp b13666〜b13696（開発ビルド）
+
+b13665の続き。開発ビルドは b13696（2026-12-24 UTC）まで進んだ（この帯でrelease tagの存在を公式releases APIで確認したのは b13666〜b13669・b13671〜b13673・b13675〜b13683・b13685・b13687〜b13689・b13691〜b13696 の26件。いずれもpre-release。正式版はv1.2.0のまま）。重要変更だけを拾う。性能倍率は各release noteに公表されていないため記録しない。
+
+- **CUDA / HIP / DFlash**: `graph_optimize` においてMoE shared expert計算とグラフ内キャッシュ充填をオーバーラップ（b13667 / `#35512`）、DFlashターゲット特徴をターゲットデバイス上で直接収集（b13681 / `#35642`）、CUDA FlashAttentionで未使用 `ncols2` 特殊化48通りを削除（b13679 / `#35697`）、HIPのGCN/CDNA向けにNVFP4（UE4M3）デコード処理のアンロール列間再利用を追加（b13666 / `#35594`）。
+- **GLM-5.4ループ実行とモデル対応**: GLM-5.4テキストモデルを追加し、物理層数に基づくGPU配置と2周目ループ時の同一デバイス維持・単一トークンデコード時キー事前集約・バッチ時疎注意マスク境界設定を実装（b13688 / `#35707`）。
+- **新規バックエンド・共通GGML演算**: HGGCランタイムとACBLAS経由でPPU推論を有効化する **HGGCバックエンド** を追加（b13685 / `#34899`）、attentionスコア・MoEルーティング・logitsサンプリングで使われる `GGML_OP_SOFT_MAX` の掃引パス数を削減して無損失高速化（b13695 / `#26468`）、`GLU` のin-place計算対応（b13668 / `#34944`）。
+- **Vulkan / WebGPU / OpenCL**: Intel Xe2 / B70向けVulkan int8 coopmat行列積を追加（b13687 / `#35560`）、AMD商用ドライバ26.12.1以降でVulkan Flash Attentionのflipと `q_in_regs` を再有効化（b13692 / `#35074`）、Qualcomm Android商用ドライバ上の大規模headスカラー注意を4行制限（b13696 / `#34727`）、WebGPUでデバイス間コピー `cpy_tensor`（b13693 / `#35549`）および小 $K$/`MUL_MAT_ID` のF32精度維持（b13672 / `#35668`）、OpenCLで `PAD_REFLECT_1D`（b13678 / `#35692`）を追加。
+
+一次資料: https://github.com/ggml-org/llama.cpp/releases/tag/b13666 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13667 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13668 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13672 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13679 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13681 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13685 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13687 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13688 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13692 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13693 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13695
+
 ## 2026-12-23 — llama.cpp b13623〜b13665（開発ビルド）
 
 b13614の続き。開発ビルドは b13665（2026-12-23）まで進んだ（この帯でrelease tagの存在を公式releases APIで確認したのは b13623・b13627・b13628・b13630・b13633・b13636〜b13649・b13654〜b13656・b13660〜b13665 の28件。いずれもpre-release。正式版はv1.2.0のまま）。重要変更だけを拾う。性能倍率は各release noteに公表されていないため記録しない。

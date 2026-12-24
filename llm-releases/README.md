@@ -3,7 +3,7 @@
 主要LLMの新規公開・一般提供を**model family別**に整理する。
 
 - 初回バックフィル対象: **2026-03-04〜2026-09-05**
-- リリース情報の最終確認: **2026-12-24**
+- リリース情報の最終確認: **2026-12-25**
 - 用語・可読性の最終監査: **2026-09-07**
 
 2026-09-24に主要提供元の公式公開を再確認し、OpenAIのGPT-6 Sol / LunaとAnthropicのClaude Opus 5.5を追加した。GPT-6 Sol / LunaはAstra世代の能力をより低cost帯へ展開し、Claude Opus 5.5はOpus 5比の性能・効率・安全性を更新する。トップ表は各model familyの最新リリースを示す。
@@ -50,7 +50,7 @@ modelを比較するときは「flagship」「frontier」のような宣伝上�
 | 2026-12-10 | Claude Duet（agent製品・GA） | Claude | Claude Opus 5.5基盤のproactive agent製品（waitlist撤廃でGA、150超の国・地域）。Pro/Max/Ultra/Teamに同梱し既存枠を共有、cloud VMで朝ブリーフ・バックグラウンド作業を実行。 | [Claude系](claude.md) |
 | 2026-11-09 | Claude Fable 5.2 / Mythos 5.2 | Claude | 同一基盤の2構成。Fableは一般提供、Mythosは審査済み組織向け。$8 / $40へ値下げし出力は最大30%高速（Anthropic報告）。 | [Claude系](claude.md) |
 | 2026-11-09 | Muse Ember | Meta Muse | Muse系最小のclosedモデル。agentの反復作業向けで、1,048,576-token context、$0.10 / $0.50。 | [Meta Muse系](meta-muse.md) |
-| 2026-11-04 | Kimi K3.1 Pro | Kimi | K3の事後学習強化版の重みを公開。総2.8T / 有効104B、MXFP4重み約1.56TB、最大1,048,576-token context。 | [Kimi系](kimi.md) |
+| 2026-12-22 | Kimi K3.2 Flash | Kimi | Kimi K3系初の軽量・高速小型モデル（パラメータ規模・ライセンスは発表時未公開）。1M-token context、text / image / videoネイティブ入力、Kimi Work / Code等で順次提供中。API（$0.30 / $1.20、cached $0.006）および重み公開は数週間以内に順次予定。 | [Kimi系](kimi.md) |
 | 2026-11-04 | Ripple-65B Preview | Recursive | Ricursive Intelligence初の汎用公開モデル。65B dense、Apache-2.0、最大1,048,576-token context。 | [Recursive系](recursive.md) |
 | 2026-10-29 | Mistral Large 4（重み公開） | Mistral | previewを経て改良版checkpointの重みを公開しopen-weight化。約1.05T / 52B active、最大1M-token context。 | [Mistral系](mistral.md) |
 | 2026-10-15 | Nemotron 3.5 Super VL | NVIDIA Nemotron | 総120B / 有効12Bのopen-weight視覚言語MoE。Mamba-2 / TransformerとC-RADIOを組み合わせ、最大1M context。 | [NVIDIA Nemotron系](nvidia.md) |
