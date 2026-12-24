@@ -518,8 +518,6 @@ def lookup_identifiers(
         prev_error = str((previous or {}).get("error") or "")
         if previous and previous.get("status") == "unresolved" and "mismatch" in prev_error.casefold():
             continue
-        if previous and previous.get("lookup_route") == "semantic_scholar_batch" and "429" in prev_error:
-            continue
         record, error = _fetch_arxiv_abs_record(
             requested_id, timeout=timeout, opener=opener, sleeper=sleeper
         )

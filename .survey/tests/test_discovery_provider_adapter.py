@@ -386,7 +386,7 @@ class DiscoveryProviderAdapterTest(unittest.TestCase):
             raise HTTPError(request.full_url, 429, "Too Many Requests", {}, None)
 
         rows = self._lookup_ids(
-            ["arXiv:2609.10002", "arXiv:2609.10003"],
+            ["DOI:10.1000/10002", "DOI:10.1000/10003"],
             opener=opener,
             sleeper=lambda seconds: None,
         )
@@ -397,6 +397,36 @@ class DiscoveryProviderAdapterTest(unittest.TestCase):
             [row["lookup_route"] for row in rows],
             ["semantic_scholar_batch", "semantic_scholar_batch"],
         )
+
+    def test_arxiv_id_uses_official_abs_page_when_semantic_scholar_batch_returns_429(self) -> None:
+        calls = []
+
+        def opener(request, timeout=30):
+            calls.append((request.get_method(), request.full_url))
+            if request.get_method() == "POST":
+                raise HTTPError(request.full_url, 429, "Too Many Requests", {}, None)
+            self.assertEqual(request.full_url, "https://arxiv.org/abs/2612.37607")
+            return _HtmlResponse(
+                '<html><head>'
+                '<meta name="citation_title" content="AttuneKV: Receiver-Aware KV-Cache Handoff">'
+                '<meta name="citation_author" content="A. Author">'
+                '<meta name="citation_abstract" content="Receiver-aware KV handoff.">'
+                '<meta name="citation_date" content="2026/12/22">'
+                '</head></html>'
+            )
+
+        rows = self._lookup_ids(
+            ["arXiv:2612.37607"],
+            opener=opener,
+            sleeper=lambda seconds: None,
+        )
+
+        self.assertEqual(len(calls), 6)
+        self.assertFalse(any(method == "GET" and "semanticscholar.org" in url for method, url in calls))
+        self.assertEqual(rows[0]["status"], "found")
+        self.assertEqual(rows[0]["lookup_route"], "arxiv_abs_html")
+        self.assertEqual(rows[0]["record"]["canonical_id"], "arXiv:2612.37607")
+        self.assertEqual(rows[0]["record"]["source_url"], "https://arxiv.org/abs/2612.37607")
 
     def test_lookup_identifiers_falls_back_to_single_id_after_batch_rejection(self) -> None:
         methods = []
