@@ -44,6 +44,15 @@ vLLMの主要な機能・性能更新を継続的に記録する集約ページ�
 
 - **ROCm DeepSeek-V4.1のmHC post + delayed pre projectionを融合 — merged 2026-09-14 UTC**: AITER fused kernelで小batch decodeの各seamから1 launchを除去。40 layer × 2 seamでforward stepあたり80 launchを削減し、MI355X・TP4の二方向crossover測定でmean ITL **6.9015 → 6.8141 ms（-1.28%）**。[PR #56513](https://github.com/vllm-project/vllm/pull/56513)
 
+## 2026-12-26 — v0.36.0（正式版）
+
+- 2026-12-25 10:21 UTC公開の正式版（1,055 commits / 427 contributors、うち新規107名）。
+- **Attention・KVキャッシュ・投機的デコード**: Hopper SM90上でFlashAttention 4によるネイティブFP8-KV注意（`#63139`、初回prefix-cachedプリフィル時に単発CuTeDSL JITあり）、全層注意NVFP4＋SWA FP8の層別KVキャッシュ（`#69031`）、`--attention-backend CAKE`（FlashInfer Cake FMHA、`#71023`）、Intel XPU `XPU_ATTN`およびExtensible KV Cache（`#69588`, `#65280`）を追加。KVサイズ測定warmupをnullブロック書込みへ変更し、`--release-weight-page-cache` を新設。投機的デコードではZAYA1.5-8B-Diffusion自己投機（`#73426`）、Cohere単独DSparkドラフト（`#73757`）、階層LMヘッド（`#67300`）、Nemotron-3.5-Transcribe ReplaySSM（`#65520`）、FP32状態GDN ReplaySSM（`#71166`）などを追加。
+- **P/D分離・階層オフロード・大規模分散**: HiSparseのAMD ROCm有効化（`#60358`）やPP間コンテキスト並列シャード転送（`#72131`）、Lazyファイルシステムブロック確保（`#60128`）、Grace CPU固定メモリP2Pティア（`#73113`）、コネクタ非依存のP/D KVチェックサム検証、Mooncakeによる異なるPP分割サイズ間のKV再利用（`#67532`）、LMCache MPコネクタv0.5.8同期（`#68540`）を収録。
+- **NVIDIA / ROCm性能・LoRA・モデル（数値は公式リリース記載の条件付き報告値）**: NVIDIAではGLM-5.3-Flash Hopper特化decode（E2E `+11.8〜12.0%`、`#70003`）とグループ化CuTeDSL MoE（`+4.2%`、`#73101`）、Forward毎の逆量子化を廃したHumming WNA16線形演算（`1.1〜3.4倍`、`#69020`）、約3倍高速な厳密Triton top-k/top-pサンプラ（`#66792`）等を導入。ROCm 10.1イメージはPyTorch 2.14 / AITER v0.1.31.post1 / `amd-kernels v20261201.00` へ更新し、Qwen4-35B-A3B FlyDSL `--monokernel` やMiniMax-M3.1-Flash NVFP4モノデコードを収録。LoRAではDP併用MoE LoRAおよび非ローカルエキスパートスキップ、Punica経由MLA吸収射影を追加。新モデルはQwen4 MoE（CUDA/ROCm/XPU・NVFP4/DGX Spark対応）、Amazon-FMR Ergo（MI350X/MI355X、Hopper Humming MXFP4×BlockFP8）、Molmo3等を追加。
+- **破壊的変更・非推奨**: legacy `gptq_gemm` / `ExllamaLinearKernel`（Hummingへ置換）、RustフロントエンドgRPC `Render` サービス、`oss-harmony` 依存関係、`nixl-cu12` を削除。EPLBとLoRAの同時指定は起動時即エラー化し、Mambaモデルの `prefix_cache_retention_interval` は `0` または `None` のみに制限、`LLM(chat_template=...)` は `ChatTemplateConfig` へ非推奨化された。配布wheelは `cp311-abi3` タグ（CUDA 13.2）へ移行し、Rubin SM107単独ビルドにも対応。
+- [v0.36.0 release](https://github.com/vllm-project/vllm/releases/tag/v0.36.0)
+
 ## 2026-12-08 — v0.35.0（正式版）
 
 - 1,709 commits / 571 contributors（うち新規193名）を含む正式版。**新モデル対応**: Kimi K3.1 Pro（Blackwell / MI355X、DCP・P/D分離・GQA DSpark draft対応）、Tencent HY4 / HY4 Flash（multimodal・DFly投機的デコード・ROCm MI355X対応）、Inkling 2 Small / Mini、NVIDIA Nemotron Shortcut（text・MTP・vision-language）と Nemotron Labs Diffusion 3B / 8B、Liquid AI LFM3-Omni、MiniCPM5-15B-A2.5B、IBM Granite Docling、ShieldGemma 2（`/classify`向け）。Transformers backend経由で OmniASR / Youtu-LLM、Base Labs mammoth-1 / elephant-1 も追加。あわせて **DeepSeek-V4.1 の A100（SM80）/ H100（SM90）対応**を追加。

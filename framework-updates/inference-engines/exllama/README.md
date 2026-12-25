@@ -26,6 +26,12 @@ ExLlamaV2には期間内の本質的更新がなく、後継のExLlamaV3を同�
 
 固定的に「このlayerは全部CPU」と決めるのではなく、GPU memory残量や利用状況に合わせて一部expert・cacheをCPUへ移すため、VRAM容量とPCIe / CPU RAM bandwidthのtrade-offを細かく調整できる。
 
+## 2026-12-25 — ExLlamaV3 v1.7.6（正式版）
+
+- **カーネル・実行オーバーヘッド改善**: GEMMカーネルの高速化、autotunerの改善、およびgeneratorオーバーヘッドの削減を実施（リリース本文に具体的な速度倍率・条件別数値の記載はなく、定量値は記録しない）。
+- **モデル・投機的デコード・ROCm修正**: Inkling-2のtensor parallelism（TP）対応、DFly2.1（Hy-v4.1）ドラフトモデル対応、ROCm上のプリフィル劣化修正、ならびにMuse-Glimmer-1.5におけるDFlash2ドラフティング修正とvision towerオーバーフロー修正を収録。
+- [公式release](https://github.com/turboderp-org/exllamav3/releases/tag/v1.7.6)
+
 ## 2026-12-19 — ExLlamaV3 v1.7.5（正式版）
 
 - **sparse-MLAモデルのsysmem（CPU RAM）K/Vオフロード**: sparse-MLA系モデルでK/Vキャッシュをシステムメモリへ退避する経路を追加。

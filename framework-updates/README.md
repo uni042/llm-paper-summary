@@ -2,7 +2,7 @@
 
 主要LLMフレームワークで起きた、**推論速度・学習速度・memory使用量・GPU間通信・offload方式を実質的に変える更新**を、このページから追えるように継続管理する。
 
-- フレームワーク差分の最終確認: **2026-12-25**
+- フレームワーク差分の最終確認: **2026-12-26**
 - 用語・可読性の最終監査: **2026-09-07**
 
 この2つは分けて扱う。2026-10-02の差分確認で、TensorRT Edge-LLMとvLLM-Omniを独立した継続監視対象へ追加した。TensorRT-LLM / vLLM本体とは別ページで、edge / physical-AI推論とomni-modality multi-stage serving固有の主要更新を追跡する。
@@ -68,6 +68,14 @@
 ---
 
 ## 最新更新
+
+### 2026-12-26 — vLLM v0.36.0／ExLlamaV3 v1.7.6／Ollama v0.40.26（正式版化）／llama.cpp開発ビルド b13712まで
+
+- **vLLM v0.36.0（正式版、2026-12-25 10:21 UTC）**: 1,055 commits / 427 contributors（新規107名）。FlashAttention 4によるHopper SM90ネイティブFP8-KV、`NVFP4 + FP8` 層別KV量子化、`--attention-backend CAKE`、Intel XPU `XPU_ATTN` / Extensible KV Cache、ZAYA1.5・Cohere DSpark・ReplaySSM対応、null block書き出しKV sizing warmupを追加。NVIDIAではHumming WNA16 linear（`gptq_gemm`/`ExllamaLinearKernel` を置換、1.1〜3.4倍）やGLM-5.3-Flash Hopper特化decode（+11.8〜12.0%・CuTeDSL MoE +4.2%）、ROCmではAITER v0.1.31.post1、HiSparse有効化、Qwen4 FlyDSL `--monokernel` 等を収録（性能値は公式リリース記載の条件付き値）。[vLLM](inference-engines/vllm/)
+- **ExLlamaV3 v1.7.6（正式版、2026-12-25 05:07 UTC）**: GEMMカーネル高速化・autotuner改善、Inkling-2 TP対応、DFly2.1（Hy-v4.1）ドラフト対応、ROCmプリフィル劣化修正、Muse-Glimmer-1.5のDFlash2修正とvision towerオーバーフロー修正、generatorオーバーヘッド削減を収録。[ExLlama](inference-engines/exllama/)
+- **Ollama v0.40.26（正式版化、2026-12-24 04:43 UTC公開の`-rc1`がGA化）**: Muse Glimmer 1.0/1.5のツール呼び出し安定化、MLXランナーでの応答編集後プロンプトキャッシュ維持（Claude Code高速化、`#20855`）、OpenAI Responses API長文ストリーミング高速化（`#20733`）、macOS導入スクリプト修正を収録。[Ollama](inference-engines/ollama/)
+- **llama.cpp開発ビルド b13697〜b13712（2026-12-24〜25 UTC、15件）**: ホスト常駐MoEエキスパート利用時の起動時mmap一括先読みスキップ（b13698 / `#35518`）、NVIDIA UMA（DGX/RTX Spark、Windows）のVulkanデバイスメモリ利用（b13697 / `#35049`）、Intel Xe2 SYCL `fattn-dpas`のF16-KV・再タイリングQ8_0デコード（b13708 / `#32486`）等を収録。いずれも pre-release で正式版は v1.2.0 のまま。[llama.cpp](inference-engines/llama-cpp/)
+- その他の監視対象フレームワーク（vLLM-Omni v0.35.0rc1 / SGLang v1.0.1 / TensorRT-LLM正式版v1.3.0（1.4系はv1.4.0rc8まででGA未リリース） / TensorRT Edge-LLM v0.12.2 / KTransformers v0.7.3 / TorchTitan v0.5.0 / DeepSpeed v0.20.4 / LightLLM v1.2.0 / LMDeploy v0.18.0 / MLX v0.33.0・MLX-LM v0.32.2 / ROCm rocm-7.14.0 / Megatron系 core_v0.21.0 / Modular MAX v26.8.0 / HF Transformers v5.27.1 / mistral.rs v0.9.5 / ONNX Runtime GenAI v0.20.0 / OpenVINO GenAI 2026.5.1.0 / TGI v3.3.7 / Accelerate v1.16.0）および収録済みLLM系列に新規正式リリースなし（xAI Grok 4.8は1.8TループモデルのRL実施中との予告のみで未公開）。
 
 ### 2026-12-25 — Kimi K3.2 Flash（発表収録）／llama.cpp開発ビルド b13696まで／Ollama v0.40.26-rc1（pre-release）
 

@@ -100,6 +100,16 @@ b11888からb11912までの差分を追加。すべてpre-release開発ビルド
 
 一次資料: https://github.com/ggml-org/llama.cpp/releases/tag/b11901 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11905 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11909 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11910 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11912
 
+## 2026-12-25 — llama.cpp b13697〜b13712（開発ビルド）
+
+b13696の続き。開発ビルドは b13712（2026-12-25 UTC）まで進んだ（この帯で公式releases APIにより存在を確認したタグは b13697〜b13710・b13712 の15件、いずれもpre-releaseで正式版はv1.2.0のまま）。性能倍率は各release noteに未公表のため記録しない。
+
+- **MoEオフロード起動時先読み抑止**: GPUオフロード有効かつMoEルーテッドエキスパート重み（`*exps.*`）を `-cmoe` / `-ncmoe` / `-ot` 等でホストRAM常駐としている場合、`llama_moe_cache` 初期化前にコールドエキスパートまでページテーブルへ読み込まれるのを防ぐためファイル全体の起動時mmap先読みをスキップするよう変更（b13698 / `#35518`）。
+- **Vulkan / SYCLバックエンド改善**: NVIDIA統合メモリアーキテクチャ環境（DGX Spark / RTX Spark、Windows側GPU専用メモリ優先設定）でVulkanデバイスローカルメモリを利用可能に（b13697 / `#35049`）。SYCLではIntel Xe2向け `fattn-dpas` にF16-KVおよび再タイリング済みQ8_0デコード経路を追加（b13708 / `#32486`）し、`SOFT_MAX` のローカルメモリ計算を修正（b13709 / `#35708`）。
+- **CPU / OpenCL / サーバ細部更新**: CPU側でARM NEON `q4_K_q8_K` i8mm経路へ明示的FMA（`vfmaq_f32`）を用いてSVE経路と計算整合性を一致させ（b13704 / `#33543`）、RISC-V量子化丸めモード明示（b13703 / `#35399`）、OpenCLの128幅サブグループmax pooling（b13712 / `#35794`）やCONV_3D GMEM（b13710 / `#32269`）、`/v1/systemone` 向け `vllm-d3` 動画読み込み（b13707 / `#35240`）、およびプーリング埋め込み区間API（b13699 / `#34451`）を収録。
+
+一次資料: https://github.com/ggml-org/llama.cpp/releases/tag/b13697 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13698 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13704 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13707 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13708 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13712
+
 ## 2026-12-24 — llama.cpp b13666〜b13696（開発ビルド）
 
 b13665の続き。開発ビルドは b13696（2026-12-24 UTC）まで進んだ（この帯でrelease tagの存在を公式releases APIで確認したのは b13666〜b13669・b13671〜b13673・b13675〜b13683・b13685・b13687〜b13689・b13691〜b13696 の26件。いずれもpre-release。正式版はv1.2.0のまま）。重要変更だけを拾う。性能倍率は各release noteに公表されていないため記録しない。

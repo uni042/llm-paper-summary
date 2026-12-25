@@ -1,22 +1,24 @@
 {
   "schema_version": 1,
-  "attempt_id": "antigravity-fwllm-20261225",
+  "attempt_id": "antigravity-fwllm-20261226",
   "kind": "framework_llm_update",
   "ok": true,
   "updated_paths": [
     "framework-updates/README.md",
-    "framework-updates/inference-engines/llama-cpp/README.md",
+    "framework-updates/inference-engines/vllm/README.md",
+    "framework-updates/inference-engines/exllama/README.md",
     "framework-updates/inference-engines/ollama/README.md",
-    "llm-releases/README.md",
-    "llm-releases/kimi.md"
+    "framework-updates/inference-engines/llama-cpp/README.md",
+    "llm-releases/README.md"
   ],
   "created_paths": [],
   "updated_existing_paths": [
     "framework-updates/README.md",
-    "framework-updates/inference-engines/llama-cpp/README.md",
+    "framework-updates/inference-engines/vllm/README.md",
+    "framework-updates/inference-engines/exllama/README.md",
     "framework-updates/inference-engines/ollama/README.md",
-    "llm-releases/README.md",
-    "llm-releases/kimi.md"
+    "framework-updates/inference-engines/llama-cpp/README.md",
+    "llm-releases/README.md"
   ],
-  "summary": "2026-12-25 JST (daily FW/LLM check, backfilled per FIX-20261225-1 for commit 83eea53f): Added Kimi K3.2 Flash (2026-12-22 announcement: 1M-token context, native text/image/video, rolling out on Kimi.com/Kimi Work/Kimi Code with API and open weights planned), llama.cpp dev builds b13666-b13696 (2026-12-23..24 UTC, 26 builds: HGGC backend #34899, GLM-5.4 loop execution #35707, CUDA graph_optimize MoE shared-expert cache overlap #35512, DFlash target-side feature gather #35642, GGML_OP_SOFT_MAX pass fusion #26468, Vulkan Intel Xe2/B70 int8 coopmat & WebGPU copy), and Ollama v0.40.26-rc1 (pre-release 2026-12-24 UTC: ollama run -x experimental native agent runtime #20443, Muse Glimmer tool-call parser refresh #20855, mlxrunner CUDA guard #20777)."
+  "summary": "2026-12-26 JST (daily FW/LLM check): Added vLLM v0.36.0 (GA 2026-12-25T10:21Z: FA4 FP8-KV on SM90, NVFP4+FP8 KV, CAKE backend, Humming WNA16, GLM-5.3-Flash Hopper specialized decode, ROCm 10.1/AITER v0.1.31.post1/HiSparse, Qwen4 MoE & Ergo, P/D KV checksums), ExLlamaV3 v1.7.6 (GA 2026-12-25T05:07Z: GEMM/autotuner, Inkling-2 TP, DFly2.1, Muse-Glimmer-1.5 DFlash2/vision fixes, ROCm prefill fix), Ollama v0.40.26 GA promotion (prerelease=false, MLX runner reply-edit prompt cache persistence #20855, Responses API streaming #20733, Muse Glimmer tool calling), and llama.cpp dev builds b13697-b13712 (15 builds: skip startup mmap prefetch for host-resident MoE experts b13698, Vulkan NVIDIA UMA device local memory b13697, SYCL Xe2 fattn-dpas F16-KV/Q8_0 b13708). Verified no new GA releases across the remaining 23 tracked frameworks or new official LLM drops (xAI Grok 4.8 remains an RL-in-progress preview teaser, excluded)."
 }
