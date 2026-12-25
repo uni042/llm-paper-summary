@@ -11706,6 +11706,24 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/05-speculative-decoding-moe/2026-2612.38485-pastree-pairwise-scored-tree-based-speculative-decoding-for-block-parall.md",
+      "status": "PASS",
+      "summary": "ブロック拡散ドラフタが内蔵する隣接対得点モジュールを無学習で1次近似条件付き確率へ転用して木構造候補を精密化し、木部分限定マスク注意と木深さ有界の逆行列不要GDN並列カーネルをSGLangへ統合したPASTreeにより、自己回帰比平均4.50倍・既存木構造法比1.14倍の加速を実現した。",
+      "char_count": 144,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/05-speculative-decoding-moe/2026-2612.39087-reusing-parallel-drafters-across-models-and-tokenizers-for-speculative-d.md",
+      "status": "PASS",
+      "summary": "1,024件の校正対から閉形式リッジ回帰で隠れ状態間のアフィン写像を学び、文字終端位置一致と貪欲ドラフトによるone-hot検証で異トークナイザ間でも無損失性を保つ並列ドラフタ移植法DraftPortにより、追加訓練なしでMinistral-3-14Bを2.3〜2.6倍高速化し計算量を87分の1へ削減した。",
+      "char_count": 154,
+      "japanese_ratio": 0.9459459459459459,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/05-speculative-decoding-moe/2026-2ad70212cfe6-training-free-adaptive-speculative-decoding-via-linguistic-priors.md",
       "status": "PASS",
       "summary": "品詞別の予想驚き度で草稿木の追加展開を選び、内容語と機能語で検証窓を切り替えることで、EAGLE-3を超える実測復号速度を狙う学習不要の投機的復号方式。",
@@ -19827,6 +19845,60 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/07-kv-cache-optimization-compression/2026-2612.38356-atrium-toward-oracle-level-kv-cache-management.md",
+      "status": "PASS",
+      "summary": "分離型LLMサービングでプリフィルからデコードへの受け渡しコピーを唯一の主コピーとし、単一ディレクトリで両相のHBM・ホストDRAMと余剰プリフィルHBMを排他管理して片側RDMA層別先読みを行うAtriumにより、オラクルヒット率の99.1〜100%へ到達しGB300/Vera Rubin NVL72で最大スループットを1.48〜1.68倍へ向上させた。",
+      "char_count": 179,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/07-kv-cache-optimization-compression/2026-2612.38796-locating-the-errors-that-matter-in-a-quantized-kv-cache.md",
+      "status": "PASS",
+      "summary": "FP8 KVキャッシュ崩壊の原因が第0層キーの共有バイアスに沿う丸め誤差であることを特定し、vLLMでブロックIDを共有しつつ第0層キーのみBF16へ拡幅するKeepL0によりFP8容量の98.25%と速度1%以内を保ったままQwen2.5-7BのGSM8K精度を4%→85%へ回復した。",
+      "char_count": 144,
+      "japanese_ratio": 0.9555555555555556,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/07-kv-cache-optimization-compression/2026-2612.38927-understanding-and-preventing-kv-capacity-driven-metastability-in-agentic.md",
+      "status": "PASS",
+      "summary": "エージェント型LLMサービングでバースト時のプレフィックスKV追い出しと再計算が引き起こす回復不能な準安定崩壊を解明し、オープンセッションの期待KV需要S(t)を推定して新規セッション初回呼び出しのみを入口制御するRampMeterにより実機H200でSLO達成率を0%崩壊から約90%へ回復した。",
+      "char_count": 149,
+      "japanese_ratio": 0.9913793103448276,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/07-kv-cache-optimization-compression/2026-2612.38937-beyond-fixed-budgets-efficient-kv-cache-eviction-via-adaptive-top-p-atp.md",
+      "status": "PASS",
+      "summary": "プリフィル時の注意集中度と隣接層間Jaccard安定性の積から層・プロンプト別に累積重要度目標τ^(l)を動的に決めて上限ρ_max内でKVを間引く学習不要手法ATPにより、50%上限設定下で実効約25%のKV保持に抑えつつ128K長文脈精度をほぼ無劣化に維持した。",
+      "char_count": 133,
+      "japanese_ratio": 0.9603960396039604,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/07-kv-cache-optimization-compression/2026-2612.39128-hbfound-rebuilding-the-foundations-of-hbf-for-next-generation-ai-infrast.md",
+      "status": "PASS",
+      "summary": "HBFの3D NAND保持状態依存遅延（250 ns〜5 μs）と多バンクコホート最遅律速を再現するHSim、コホート充足・ブロック局所配置、およびベースダイ上限界遅延課金＋並替ゲートを持つDALSから成るHBFoundにより、アクセス履歴による5〜8倍差を解明しFIFO比2.72倍の帯域向上を実現した。",
+      "char_count": 153,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/07-kv-cache-optimization-compression/2026-2612.39579-sluicekv-coordinating-kv-cache-i-o-and-gpu-admission-in-llm-serving.md",
+      "status": "PASS",
+      "summary": "階層型KVキャッシュのSSD読込み破棄とDRAM使用前追い出しをページ寿命台帳で判別し、TPランク協調の途中読込み打ち切りStreamRelease・小分け書込み・台帳ゲート付きGPU投入調停でSATA SSD上のTTFT目標達成率を91.46%→94.38%へ改善し読込み量を37.4%削減した。",
+      "char_count": 149,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/07-kv-cache-optimization-compression/2026-28d0e3a1162b-octopus-gated-selective-attention-for-memory-bounded-long-context-infere.md",
       "status": "PASS",
       "summary": "事前学習済みモデルの各層へ学習可能なゲートを付け、トークンごとの効用をKVヘッド単位で予測して高効用のKV状態だけを固定予算へ残すことで、履歴を一つの状態へ圧縮せずにメモリ有界な長文脈推論を実現する方式。",
@@ -26327,6 +26399,15 @@
       "summary": "ホッパー世代とブラックウェル世代の推論融合カーネルにおける計算ユニット間同期を実機計測し、転送より順序制御フェンスが律速となり新世代では共有二次キャッシュ経由の到達通知比率が倍増する実態と狭域同期で起きるデータ競合バグ二件を解明・修正した研究。",
       "char_count": 122,
       "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/09-kernel-runtime-compilation/2026-2612.38337-kda-kernel-design-agents.md",
+      "status": "PASS",
+      "summary": "タスク契約・CPU隔離+gpu-run・5段階ジャッジ・Humanize反復(Ralph Loop+Engine↔Kernel)・世代別簡潔スキルでGPUカーネルを自動最適化するKDAを構築。GB300並列入力トークン76.5%減、B300実サービング1.13〜1.42倍、Muse Spark 4.42倍優勝、Rubin転移4.04倍、上流PR 53件マージを達成した。",
+      "char_count": 186,
+      "japanese_ratio": 0.926829268292683,
       "failures": [],
       "warnings": []
     },
@@ -35219,6 +35300,42 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2612.38030-software-defined-temporal-super-resolution-of-gpu-power-sensing-for-llm-.md",
+      "status": "PASS",
+      "summary": "外部20 kHz計PowerSensor3は学習時のみ使い、運用時は1 Hz NVML(18指標)＋vLLMログ(9指標)をCPU上3万パラメータMLPで20 Hz電力波形へ時間超解像する手法を提案。電力MAEを71%減(13.79→4.05 W)・要求別エネルギー誤差を89%減(14.33→1.55%)し、DVFS閉ループ時NVML 1秒遅延バイアスも解明した。",
+      "char_count": 183,
+      "japanese_ratio": 0.9195402298850575,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2612.38234-dash-drafting-from-activations-and-state-of-hybrids.md",
+      "status": "PASS",
+      "summary": "GDNと全注意のハイブリッド型LLMに対し、ターゲットの4層のGDN再帰状態を直接読み出しつつ重み共有2パス・低ランク補正・棄却位置隠れ状態の繰越・16ノード木検証を統合したブロックドラフタDASHにより、Qwen3.8-27Bで公開DFlash2比1.62倍の平均7.07トークン受理と実機高速化を達成した。",
+      "char_count": 155,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2612.39491-tensorbridge-bridging-microscaled-fp4-weights-to-fp8-tensor-cores-for-ll.md",
+      "status": "PASS",
+      "summary": "NVFP4チェックポイントを4.5 bitのままHopperのFP8 Tensor Coreで直実行するTensorBridge（ATC 2026）は、事前範囲畳み込み・非正規数スワップ・CUDA整数FPMA加算・レジスタ直結パイプライン・Stream-K選択により、精度71.98%のままvLLM W4A8比1.13〜1.15倍・Marlin比2.62倍を達成した。",
+      "char_count": 184,
+      "japanese_ratio": 0.9156626506024096,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2612.39729-characterizing-and-optimizing-llm-serving-on-chiplet-gpus.md",
+      "status": "PASS",
+      "summary": "チップレットGPU（8×MI300X）上で計算・通信重複を阻害するXCD間同期増幅・共有IODのPull輻輳・Odd/Evenポート非対称・XCD内私用L2未分離の4原因を解明し、Push型0-CU SDMA・非計算MECパイプ隔離＋イベント統合・Odd物理配置をvLLM分離PDへ適用して最大5.08倍加速と235Bクラッシュ解消を実現した。",
+      "char_count": 172,
+      "japanese_ratio": 0.9611650485436893,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/11-llm-serving-scheduling-disaggregation/2026-3d4df1e5f969-leaf-a-low-latency-evaluation-architecture-for-feedforward-block-in-priv.md",
       "status": "PASS",
       "summary": "秘匿Transformer推論のフィードフォワードブロックを、係数符号化の行列積と刷新込みの非多項式評価で再構成し、BERT-baseで5378秒から53.4秒へ約100倍高速化する完全準同型暗号の評価アーキテクチャ。",
@@ -39058,6 +39175,24 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/13-sparse-attention/2026-2612.38637-pushing-the-capacity-throughput-frontier-of-high-bandwidth-flash-via-spa.md",
+      "status": "PASS",
+      "summary": "HBFハイブリッドデコード基盤向けに学習不要クラスタ型スパース注意を再構成してHBMバッファを約70%削りつつ4 KiB整合で推定率98.2%へ高め、実負荷由来のプレーン負荷不均衡を反映した模擬により、16 GPU長文脈推論のスループットをLlama 3.1 405Bで平均3.33倍・Llama 4 Maverickで2.61倍へ向上させた。",
+      "char_count": 172,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/13-sparse-attention/2026-2612.39343-flashadapter-kv-post-training-cross-layer-latent-indexing-for-ssd-based-.md",
+      "status": "PASS",
+      "summary": "NVMe SSDへのKVキャッシュ退避において、凍結GQAモデル上で単一ヘッド索引が招くスパイクヘッド飢餓を、ヘッド保持型の層間共有INT4潜在鍵・ゼロ初期化ソフトプローブ・単一層グラフMass-KL蒸留および非同期4 KiB io_uringエンジンで解消し、18 B/tok/layerで128K B=32時81.38 tok/sと高精度長期推論を両立した。",
+      "char_count": 181,
+      "japanese_ratio": 0.8467741935483871,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/13-sparse-attention/2026-29d5f35ac05a-evolving-sparsity-leveraging-token-importance-dynamics-for-efficient-llm.md",
       "status": "PASS",
       "summary": "デコード中の注意スコアを減衰付きで蓄積して長期的に重要なトークンを残し、少数の検索特化ヘッドが見つけた位置を後続層へ伝播させることで、毎ステップ全キャッシュを測り直さずにスパース注意の精度と速度を両立させる方式。",
@@ -42248,6 +42383,15 @@
       "summary": "vLLM 統合型のビット厳密 CUDA MMA エミュレーション基盤 NADPE により GPU 世代間の量子化推論乖離（予測反転最大 5.2%）が MMA 累積算術のみに起因することを証明し、商用仕様より 18.6〜20.4% 面積・16.3〜16.7% エネルギーを削減する等価精度パレート設計点を特定した。",
       "char_count": 156,
       "japanese_ratio": 0.9555555555555556,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/15-inference-simulation-emulation/2026-2612.38243-dynai-coupled-dynamic-behavior-synthesis-for-frontier-llm-system-simulat.md",
+      "status": "PASS",
+      "summary": "MoE・プレフィックス再利用・動的スパース注意・投機検証の4次元結合挙動を、O(N) Tritonカーネル付き24 GB GPU 1回抽出（671Bモデル対応）と純CPU条件付きDAG合成（最大318K tok/s）に分離してSimAIクラスタ模擬を駆動するDynAIにより、671B EP P99遅延誤差を-2.3%へ抑えHBM-HBF構成順位を100%再現した。",
+      "char_count": 183,
+      "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
     },
@@ -61359,6 +61503,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/99-other-inference-systems/2026-2612.38093-adelia-a-4nm-llm-processing-unit-with-streamlined-dataflow-and-dual-mode.md",
+      "status": "PASS",
+      "summary": "4nm試作LPU「Adelia」を提案。Streamlined DMA＋選択マルチキャストSPP＋書込み時KV転置でプリフィル/デコード両相の帯域と演算を整合させ、RCPによるContext/Batch動的切替でハードウェア連続バッチングを実現。4nm実チップ(5.28mm², 25.3 TFLOPS/W)で対H100計算効率2.27〜2.79倍・帯域効率1.25〜2.05倍を達成した。",
+      "char_count": 195,
+      "japanese_ratio": 0.9468085106382979,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/99-other-inference-systems/2026-2b611e85a822-layer-wise-heterogeneity-guided-heterogeneous-pruning-an-llm-compression.md",
       "status": "PASS",
       "summary": "層ごとのフィッシャー重要度で感度を測り、層・チャネル・重みという三つの枝刈り粒度とスパース率を層ごとに割り当て、サロゲート関数で探索を高速化することで、精度と推論速度の調整可能な両立を狙う異種混合の枝刈り方式。",
@@ -61955,8 +62108,8 @@
   ],
   "coverage": {
     "mode": "changed_plus_rotation_merged",
-    "audited_today": 1015,
-    "carried_forward": 5846,
-    "total": 6861
+    "audited_today": 963,
+    "carried_forward": 5915,
+    "total": 6878
   }
 }
