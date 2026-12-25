@@ -21,7 +21,7 @@ weightやexpert全般を含む汎用memory hierarchyは `Offload / Hierarchical 
 実行場所やmemory tierは異なるが、共通して**KVをlocal GPU HBMだけへ固定すると容量や転送帯域が限界になる問題を避ける、またはその限界を定量化する**研究として扱う。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（156本）
+## 自動生成の論文一覧（161本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/10-kv-cache-offload-recomputation/)
 
@@ -98,6 +98,10 @@ weightやexpert全般を含む汎用memory hierarchyは `Offload / Hierarchical 
   実装：✓ ・ リポジトリ内被引用：8  
   InfoFlow KVは、文書単位で事前計算したキー・バリュー（Key-Value; KV）キャッシュを再利用する長文脈の検索拡張生成（Retrieval-Augmented Generation; RAG）で、問い合わせから文脈への注意質量を使って再計算すべきトークンを選ぶ。
 
+- **2026-02 · [ParisKV: Fast and Drift-Robust KV-Cache Retrieval for Long-Context LLMs](2026-2602.07721-pariskv-fast-drift-robust-kv-cache-retrieval.md)**  
+  実装：[✓](https://github.com/amy-77/ParisKV) ・ リポジトリ内被引用：8  
+  長文脈の大規模言語モデル（LLM）では、生成が進むほど過去の鍵・値（KV）キャッシュが長くなり、全ての過去KVを毎ステップ読み込む注意計算が帯域と容量を圧迫する。過去KVの大部分をCPU主記憶へ退避し、現在の問い合わせに重要な上位k件だけを読み込めば、GPUの高帯域メモリを節約できる。
+
 - **2026-01 · [Sutradhara: An Intelligent Orchestrator-Engine Co-design for Tool-based Agentic Inference](2026-2601.12967-sutradhara-an-intelligent-orchestrator-engine-co-design-for-tool-based-a.md)**  
   実装：[✓](https://github.com/microsoft/sutradhara) ・ リポジトリ内被引用：8  
   Sutradharaは、ツール利用型エージェントの性能問題を「LLM推論エンジン単体の高速化」ではなく、エージェントを制御するオーケストレータと推論エンジンの協調設計として扱う。著者らが6,000件の生産相当エージェント要求を分析すると、ツール実行はFTRの中央値で約32%、90パーセンタイルで61%、99パーセンタイルで85%を占める。
@@ -109,10 +113,6 @@ weightやexpert全般を含む汎用memory hierarchyは `Offload / Hierarchical 
 - **2026-04 · [HybridGen: Efficient LLM Generative Inference via CPU-GPU Hybrid Computing](2026-2604.18529-hybridgen-efficient-llm-generative-inference-via-cpu-gpu-hybrid-computing.md)**  
   実装：✓ ・ リポジトリ内被引用：7  
   HybridGenはKVをCPU/GPUへ分けて各側で注意を計算しGPUで正規化し、次層CPU計算・PCIe転送・GPU計算も重ねて長文デコードの転送／CPU律速を減らす方式。
-
-- **2026-02 · [ParisKV: Fast and Drift-Robust KV-Cache Retrieval for Long-Context LLMs](2026-2602.07721-pariskv-fast-drift-robust-kv-cache-retrieval.md)**  
-  実装：[✓](https://github.com/amy-77/ParisKV) ・ リポジトリ内被引用：7  
-  長文脈の大規模言語モデル（LLM）では、生成が進むほど過去の鍵・値（KV）キャッシュが長くなり、全ての過去KVを毎ステップ読み込む注意計算が帯域と容量を圧迫する。過去KVの大部分をCPU主記憶へ退避し、現在の問い合わせに重要な上位k件だけを読み込めば、GPUの高帯域メモリを節約できる。
 
 - **2026-02 · [ForesightKV: Optimizing KV Cache Eviction for Reasoning Models by Learning Long-Term Contribution](2026-2602.03203-foresightkv-long-term-contribution-eviction.md)**  
   実装：✓ ・ リポジトリ内被引用：7  
@@ -130,6 +130,10 @@ weightやexpert全般を含む汎用memory hierarchyは `Offload / Hierarchical 
   実装：✓ ・ リポジトリ内被引用：6  
   接頭辞ブロックを再利用様式とトークン種別で複数キューへ分け、追い出し後の再参照を使って優先度をオンライン学習し、異質な会話負荷でKV再利用率を高める。
 
+- **2026-04 · [CacheFlow: Efficient LLM Serving with 3D-Parallel KV Cache Restoration](2026-2604.25080-cacheflow.md)**  
+  実装：✓ ・ リポジトリ内被引用：6  
+  CacheFlowは退避接頭辞KVをトークン・層・GPU方向に分割し、一部を再計算し残りをI/O復元して同時進行させ、復元待ちを減らす3次元スケジューラ。
+
 - **2026-02 · [Agent Memory Below the Prompt: Persistent Q4 KV Cache for Multi-Agent LLM Inference on Edge Devices](2026-2603.04428-persistent-q4-agent-kv-cache.md)**  
   実装：[✓](https://github.com/yshk-mxim/agent-memory) ・ リポジトリ内被引用：6  
   複数エージェントのKVをQ4ブロックとしてSSDへ永続化し、再プリフィルせず注意機構へ直接復元することで、固定KV容量あたり約4倍の文脈を保持し先頭トークン遅延を最大136倍短縮する。
@@ -141,10 +145,6 @@ weightやexpert全般を含む汎用memory hierarchyは `Offload / Hierarchical 
 - **2026-07 · [DualDecoder: Accelerate Long Context LLM Inference by Predictive Prefetch](2026-2607.26475-dualdecoder-predictive-prefetch.md)**  
   実装：✓ ・ リポジトリ内被引用：5  
   DualDecoderは投機トークンから次の疎KV位置を予測し、層計算より先にCPUから必要KVを転送する。GPUには現在・次層の二層だけを保持し補助状態の容量を減らす方式。
-
-- **2026-04 · [CacheFlow: Efficient LLM Serving with 3D-Parallel KV Cache Restoration](2026-2604.25080-cacheflow.md)**  
-  実装：✓ ・ リポジトリ内被引用：5  
-  CacheFlowは退避接頭辞KVをトークン・層・GPU方向に分割し、一部を再計算し残りをI/O復元して同時進行させ、復元待ちを減らす3次元スケジューラ。
 
 - **2026-03 · [Swarm: Co-Activation Aware KVCache Offloading Across Multiple SSDs](2026-2603.17803-swarm-co-activation-aware-kvcache-offloading-across-multiple-ssds.md)**  
   実装：✓ ・ リポジトリ内被引用：5  
@@ -324,6 +324,10 @@ weightやexpert全般を含む汎用memory hierarchyは `Offload / Hierarchical 
   実装：✓ ・ リポジトリ内被引用：0  
   CPU-GPU KV オフロードとクエリ駆動選択が作る HIT/読み込み/EVICT 管理足跡からプロンプト秘密を推定する攻撃 KvTrail を提示し、メタデータ経路（最大 96.3%）と共有 GPU サイドチャネル（最大 89.9%、H2D 転送競合単独でも 85.2%）でドメインや意図・キーワード（89.2%/82.2%）を高精度復元できること…
 
+- **2026-12 · [TokenBox: Reusing Vision Tokens for Fast and Efficient VLM Serving](2026-2612.40534-tokenbox-reusing-vision-tokens-for-fast-and-efficient-vlm-serving.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  既存のキャッシュ最適化（LMCacheやCacheGen等）はLLM側のKVキャッシュのみを圧縮・オフロードして再利用するが、1時間（1fps）の動画に対してBF16のKVキャッシュは135.9GB、CacheGen圧縮後でも19.61GBを消費するため、多数の動画を保持するにはキャッシュ容量と10Gbps級の転送帯域が即座にボトルネックとなる。
+
 - **2026-12 · [StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache](2026-2612.35527-stridekv-accelerating-batched-long-context-decoding-via-periodic-reuse-o.md)**  
   実装：[✓](https://github.com/iPPLab/StrideKV) ・ リポジトリ内被引用：0  
   同期バッチ処理で破綻する適応的KV検索再利用（バッチ補正率89%増幅・投機重複率3.6%崩壊）を定量的プロファイリングで解明し、全リクエスト共通の固定ストライドsでCPUオフロードKVを周期検索・一斉再利用するStrideKVにより、精度劣化0.6pt以内でShadowKV比34.4〜66.0%・既存再利用手法比4.5〜26.2倍の高速化を達成した。
@@ -331,6 +335,14 @@ weightやexpert全般を含む汎用memory hierarchyは `Offload / Hierarchical 
 - **2026-12 · [Sluice: Scheduling Host Memory for KV-Cache Reloads on Multi-GPU Nodes](2026-2612.36934-sluice-scheduling-host-memory-for-kv-cache-reloads-on-multi-gpu-nodes.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   マルチGPUサーバでのKVキャッシュ再ロードにおいて、既存マルチパス転送が単一ソケットDRAM帯域で頭打ちになる原因を突き止め、KV管理層側でプールをNUMAソケット分割配置しローカルPCIe経由の協調リレーとリロード優先調停を統合してTTFTを4.3〜4.4倍短縮した研究。
+
+- **2026-12 · [SIEVE: Estimate-Aware Clustering in the Query-Induced Space for Sparse Attention](2026-2612.40324-sieve-estimate-aware-clustering-in-the-query-induced-space-for-sparse-at.md)**  
+  実装：[✓](https://github.com/nguyenngocbaocmt02/SIEVE) ・ リポジトリ内被引用：0  
+  長文コンテキスト推論や思考連鎖モデルのデコード高速化手法として、過去のKVキャッシュをクラスタリングして上位クラスタのみを読み出すクラスタベース疎アテンション（RetroInferやClusterKV、ShadowKVなど）が広く使われている。
+
+- **2026-12 · [Rivus: Out of HBM? Serving Infinite Remote CPU KV Cache at Local GPU Speed](2026-2612.40458-rivus-out-of-hbm-serving-infinite-remote-cpu-kv-cache-at-local-gpu-speed.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  送信元CPUのLLC常駐集約とGPUDirect RDMA直接プッシュ、層別実行時間ベースの帯域スケジューリングにより遠隔CPU KVキャッシュをローカルGPU速度の95〜99%で供給する分散KV基盤Rivusを提案した。
 
 - **2026-12 · [REPRISE: Efficient Long-Context Diffusion Inference via Distillation through Reused KV Caches](2026-2612.34146-reprise-efficient-long-context-diffusion-inference-via-distillation-thro.md)**  
   実装：[✓](https://anonymous.4open.science/r/REPRISE-1454/) ・ リポジトリ内被引用：0  
@@ -340,6 +352,10 @@ weightやexpert全般を含む汎用memory hierarchyは `Offload / Hierarchical 
   実装：✓ ・ リポジトリ内被引用：0  
   スマートネットワークカード直結フラッシュ筐体を用いた文脈メモリ基盤 NexKV により、省メモリなハイブリッド基数ハッシュ索引と帯域需要に応じたカード内ページ選別転送を統合し、全量転送比最大 6.6× の初回応答高速化と 1.90× のコスト効率向上を達成した。
 
+- **2026-12 · [Magnet: Cache-Aware Push&Pull Scheduling for Serverless Inference Services](2026-2612.39965-magnet-cache-aware-push-pull-scheduling-for-serverless-inference-service.md)**  
+  実装：[✓](https://github.com/DispersaLab/Magnet) ・ リポジトリ内被引用：0  
+  需要変動の激しいLLM推論にはサーバーレス（FaaS）の弾力的なスケーリングが適しているように見えるが、従来のFaaSスケジューラは関数インスタンスを「処理中か待機中かの2値」および「完全に無状態」とみなすため、連続バッチングとプレフィックスKVキャッシュ再利用が命であるLLM推論と根本的に衝突する。
+
 - **2026-12 · [Layer-first Prefix KV Cache Loading for Low-latency Inference on Huawei CloudMatrix](2026-2612.05370-layer-first-prefix-kv-cache-loading-for-low-latency-inference-on-huawei-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   Huawei CloudMatrixのUnifiedBus上で、一括SDMA転送を層優先スケジュール＋AIVコアのロード／ストア融合転送へ置き換え、第0層到着即計算と後続層の計算重畳によりウォームスタートTTFTを11.4%短縮する手法。
@@ -347,6 +363,10 @@ weightやexpert全般を含む汎用memory hierarchyは `Offload / Hierarchical 
 - **2026-12 · [KV Revisit — Write Less, Reuse More on Multi-User Ascend Appliances](2026-2612.36911-kv-revisit-write-less-reuse-more-on-multi-user-ascend-appliances.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   マルチユーザ向け推論アプライアンスでCPUオフロードDRAMキャッシュが逼迫する際、セッションの前回停止中にプール全体で観測されたプロンプトブロック数を再訪問距離として計測し、ホスト回転率が容量閾値以上の圧力下でのみ再訪問距離がDRAM容量D未満のセッションへ優先的に書込み許可を与える仕組みを提案し、高負荷リプレイでDRAM書込みを五七・五七％…
+
+- **2026-12 · [Keys Before Queries: Predicting Key Importance for Long-Context LLM Inference](2026-2612.40067-keys-before-queries-predicting-key-importance-for-long-context-llm-infer.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  前層のソフトマックス前注意スコアから次層の重要キーをクエリ計算前に予測し、ホストメモリ上のKVキャッシュからの先読み転送を前層実行と重複させる予測型疎注意PSAを提案した。
 
 - **2026-12 · [Coda: Efficient Long-Context LLM Serving via Lossless KV Cache Offloading](2026-2612.22688-coda-efficient-long-context-llm-serving-via-lossless-kv-cache-offloading.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -427,7 +447,7 @@ weightやexpert全般を含む汎用memory hierarchyは `Offload / Hierarchical 
 ### 2年前（2025-01〜2025-12）
 
 - **2025-10 · [LMCache: An Efficient KV Cache Layer for Enterprise-Scale LLM Inference](2025-2510.09665-lmcache.md)**  
-  実装：[✓](https://github.com/LMCache/LMCache) ・ リポジトリ内被引用：231  
+  実装：[✓](https://github.com/LMCache/LMCache) ・ リポジトリ内被引用：233  
   LMCacheはKVを独立オブジェクトとしてページ集約し、複数要求・推論エンジン・保存階層間で検索／転送し、接頭辞再計算とGPU・I/O待ちを減らす基盤。
 
 - **2025-02 · [KVLink: Accelerating Large Language Models via Efficient KV Cache Reuse](2025-2502.16002-kvlink.md)**  
@@ -435,7 +455,7 @@ weightやexpert全般を含む汎用memory hierarchyは `Offload / Hierarchical 
   文書ごとの事前計算済み鍵・値キャッシュを位置再符号化と学習可能リンクトークンで安全に連結し、再計算を避けながら精度低下を抑える長文脈推論方式。
 
 - **2025-05 · [RetroInfer: A Vector Storage Engine for Scalable Long-Context LLM Inference](2026-vldb-retroinfer-vector-storage-engine-scalable-long-context-llm-inference.md)**  
-  実装：✓ ・ リポジトリ内被引用：37  
+  実装：✓ ・ リポジトリ内被引用：38  
   RetroInferはCPU上のKVをベクトル索引で検索し、注意に重要なトークンだけGPUへ取り出して、全KV走査の容量・帯域を減らしつつ検索近似誤差を抑える方式。
 
 - **2025-04 · [OmniKV: Dynamic Context Selection for Efficient Long-Context LLMs](2025-6264cfc484ad-omnikv-dynamic-context-selection-for-efficient-long-context-llms.md)**  
@@ -467,7 +487,7 @@ weightやexpert全般を含む汎用memory hierarchyは `Offload / Hierarchical 
   HeadInferはKVをヘッド単位でCPU DRAMからGPUへ読み、次ヘッドの転送を現在ヘッドの注意計算へ重ねることで、層単位転送より必要VRAMと長文容量を抑える方式。
 
 - **2025-12 · [EVICPRESS: Joint KV-Cache Compression and Eviction for Efficient LLM Serving](2025-2512.14946-evicpress-joint-compression-eviction.md)**  
-  実装：✓ ・ リポジトリ内被引用：14  
+  実装：✓ ・ リポジトリ内被引用：15  
   コンテキスト別の圧縮感度とアクセス頻度を用い、KV圧縮方式・圧縮率・CPU/SSD等への退避を統一効用で共同最適化し、同等品質でTTFTを大幅短縮する階層KV管理方式。
 
 - **2025-11 · [SwiftKV: Fast Prefill-Optimized Inference with Knowledge-Preserving Model Transformation](2025-swiftkv.md)**  
@@ -597,7 +617,7 @@ weightやexpert全般を含む汎用memory hierarchyは `Offload / Hierarchical 
   複数RAG文書の事前計算KVを連結し、交差注意の影響が大きい5〜18%程度のトークンだけを層ごとに再計算する方式。SSD読出しと再計算を重ね、完全再計算比でTTFTを2.2〜3.3倍短縮した。
 
 - **2024-10 · [ShadowKV: KV Cache in Shadows for High-Throughput Long-Context LLM Inference](2024-2410.21465-shadowkv-low-rank-key-value-offload.md)**  
-  実装：[✓](https://github.com/ByteDance-Seed/ShadowKV) ・ リポジトリ内被引用：162  
+  実装：[✓](https://github.com/ByteDance-Seed/ShadowKV) ・ リポジトリ内被引用：163  
   ShadowKVはキーを低ランク要約と代表値としてGPUに残し、値だけCPUへ置いて重要チャンクの値を選択転送し、長文KVの容量とPCIe転送量を減らす方式。
 
 - **2024-02 · [InfLLM: Training-Free Long-Context Extrapolation for LLMs with an Efficient Context Memory](2024-2402.04617-infllm-training-free-long-context-extrapolation-for-llms-with-an-efficie.md)**  

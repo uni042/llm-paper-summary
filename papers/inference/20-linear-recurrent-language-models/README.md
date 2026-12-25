@@ -61,6 +61,14 @@
   実装：[✓](https://github.com/DAGroup-PKU/MHLA) ・ リポジトリ内被引用：2  
   MHLA（Multi-Head Linear 注意機構）は、系列長に対して計算量が線形に増える注意機構を維持しながら、従来の線形注意（linear 注意機構）で失われるトークン間の選択性を回復する構造である。DeiT-TのImageNet-1K正答率は通常の線形注意69.8%からMHLA75.8%へ、通常のソフトマックス注意72.2%も上回った。
 
+- **2026-12 · [SinkLoop: Aligned Shallow-Prefill KV Reuse for Long-Context Recurrent-Depth Language Models](2026-2612.26528-sinkloop-aligned-shallow-prefill-kv-reuse-for-long-context-recurrent-dep.md)**  
+  実装：[✓](https://github.com/Joey-Zhang04/SinkLoop) ・ リポジトリ内被引用：1  
+  循環深度モデルは、同じ層ブロックを繰り返し適用することで、少ないパラメータのまま反復的な潜在計算を行う。
+
+- **2026-12 · [Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models](2026-2612.25599-do-loops-count-as-reasoning-steps-on-the-nature-of-recurrence-in-pretrai.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  8 種の事前学習済みループ型 LLM を解剖し、反復ループが推論ステップではなく既存予測確率の洗練（42〜68%）と後続トークン表現構築を担うことを解明するとともに、早期ループ自己投機（TPOT 8〜37% 減）と KV 共有（併用時 1.5〜1.8 倍）の有効性を実証した。
+
 - **2026-10 · [Multi-State Linear Attention with Generalized Second-Order Routing](2026-2610.37645-multi-state-linear-attention-with-generalized-second-order-routing.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   多状態線形注意の集約重みを、セグメント内キーの一次・二次モーメントから復元した整列の平均と分散のゲート付き混合で決め、鋭く整列したキーを含むセグメントを取りこぼさないようにする集約機構。
@@ -87,10 +95,6 @@
 
 ### 直近12か月・未被引用（2026-01〜2026-12）
 
-- **2026-12 · [SinkLoop: Aligned Shallow-Prefill KV Reuse for Long-Context Recurrent-Depth Language Models](2026-2612.26528-sinkloop-aligned-shallow-prefill-kv-reuse-for-long-context-recurrent-dep.md)**  
-  実装：[✓](https://github.com/Joey-Zhang04/SinkLoop) ・ リポジトリ内被引用：0  
-  循環深度モデルは、同じ層ブロックを繰り返し適用することで、少ないパラメータのまま反復的な潜在計算を行う。
-
 - **2026-12 · [Kwen: From Post-Trained Qwen to Fixed-State Recurrence](2026-2612.28848-kwen-from-post-trained-qwen-to-fixed-state-recurrence.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   事後学習済み Qwen3.5 の全注意層だけを状態容量 2 倍の拡張 KDA（ES-KDA）へ、GDN 層を通常 KDA へパラメータ互換転送＋2 段階適応で全再帰化する Kwen を提案し…
@@ -106,10 +110,6 @@
 - **2026-12 · [FastRebase: Online Low-Rank State Compression for Linear-Attention Decoding](2026-2612.28739-fastrebase-online-low-rank-state-compression-for-linear-attention-decodi.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   線形注意モデルの再帰状態圧縮で、減衰統計によるオフラインのヘッド別ランク決定と、残差バッファ併用・オンライン特異値分解不要の値側基底リサイクルを分離し、再帰トラフィックを最大86.8%減らしてエンドツーエンドのデコードを最大2.39倍高速化する。
-
-- **2026-12 · [Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models](2026-2612.25599-do-loops-count-as-reasoning-steps-on-the-nature-of-recurrence-in-pretrai.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  8 種の事前学習済みループ型 LLM を解剖し、反復ループが推論ステップではなく既存予測確率の洗練（42〜68%）と後続トークン表現構築を担うことを解明するとともに、早期ループ自己投機（TPOT 8〜37% 減）と KV 共有（併用時 1.5〜1.8 倍）の有効性を実証した。
 
 - **2026-12 · [BCA: Bidirectional Causal Attention](2026-2612.22625-bca-bidirectional-causal-attention.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -252,7 +252,7 @@
   通常のソフトマックス注意（softmax 注意機構）は、入力文脈に含まれる特定の情報を後から正確に参照する再取得（recall）に強い。モデル規模360M～1.3B、最大50Bトークンの学習、単一NVIDIA H100での実行測定を行い、1.3B・バッチ128・1024トークン生成でFlashAttention-2比最大24倍の処理量を報告する。
 
 - **2024-02 · [Griffin: Mixing Gated Linear Recurrences with Local Attention for Efficient Language Models](2024-2402.19427-griffin-mixing-gated-linear-recurrences-with-local-attention-for-efficie.md)**  
-  実装：✓ ・ リポジトリ内被引用：64  
+  実装：✓ ・ リポジトリ内被引用：65  
   Griffinは、自己回帰言語モデルの推論において、文脈が伸びるたびに増える鍵・値キャッシュ（KVキャッシュ）の読み出し費用を抑えるため、固定長の再帰状態と有限窓の注意機構を組み合わせたモデル構造である。
 
 - **2024-04 · [Leave No Context Behind: Efficient Infinite Context Transformers with Infini-attention](2024-2404.07143-leave-no-context-behind-efficient-infinite-context-transformers-with-infini-attention.md)**  
@@ -378,6 +378,6 @@
 ### 7年前（2020-01〜2020-12）
 
 - **2020-09 · [Rethinking Attention with Performers](2020-2009.14794-rethinking-attention-with-performers.md)**  
-  実装：[✓](https://github.com/google-research/google-research/tree/master/performer) ・ リポジトリ内被引用：224  
+  実装：[✓](https://github.com/google-research/google-research/tree/master/performer) ・ リポジトリ内被引用：225  
   Performerは、通常の全ランクのソフトマックス注意を正の直交ランダム特徴で近似するFAVOR+を提案し、注意行列を明示的に保持しない線形時間・線形空間の実行を可能にする。
 <!-- survey:auto:end -->

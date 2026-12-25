@@ -194,6 +194,10 @@
   実装：[✓](https://github.com/deep-optimization/SliderQuant) ・ リポジトリ内被引用：2  
   SliderQuantは、事前学習済みLLMを追加の大規模学習なしで低ビット化する事後量子化（PTQ）方式である。Llama2-7BのW4A4でWikiText2困惑度（PPL）はCBQの12.73に対し8.34、Qwen3-30B-A3BのW4A4ではOmniQuantのゼロショット平均50.11%に対し66.86%だった。
 
+- **2026-12 · [What to Measure When Allocating Precision in MoE Models](2026-2612.20436-what-to-measure-when-allocating-precision-in-moe-models.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  MoE混合精度量子化で通常ルーティング下の単一歪み和が破綻する原因を「ルーティング残差の重複計上による93.7〜99.7%相殺」と解明し、固定ルート歪みHの射影Fisher最小化＋予算保存ビット移動精錬で平均2ビット・精度低下3pt未満とH100 2.47倍スループットを達成した。
+
 - **2026-11 · [The Sparsity Whisperer](2026-2608.06630-the-sparsity-whisperer.md)**  
   実装：[✓](https://github.com/Shavit-Lab/Whisper) ・ リポジトリ内被引用：1  
   枝刈りで守るべきものを活性値の大きさから入力対の出力差へ広げ、層単位・ニューロン単位・二階再構成の三方式で、高いスパース率ほどスパースジーピーティーやワンダに対する改善が広がることを示す。
@@ -419,10 +423,6 @@
   D²Quantは、大規模言語モデルの重みのみを4ビット未満へ圧縮するときの精度劣化を対象とする、学習後量子化（post-学習 量子化; PTQ）の研究である。実験においてQwen3-8Bの2ビット重み量子化はWikiText2でパープレキシティ14.10、C4で25.96、MMLUで49.94%、7課題の平均正答率57.22%となった。
 
 ### 直近12か月・未被引用（2026-01〜2026-12）
-
-- **2026-12 · [What to Measure When Allocating Precision in MoE Models](2026-2612.20436-what-to-measure-when-allocating-precision-in-moe-models.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  MoE混合精度量子化で通常ルーティング下の単一歪み和が破綻する原因を「ルーティング残差の重複計上による93.7〜99.7%相殺」と解明し、固定ルート歪みHの射影Fisher最小化＋予算保存ビット移動精錬で平均2ビット・精度低下3pt未満とH100 2.47倍スループットを達成した。
 
 - **2026-12 · [The Calibration Forward Is Part of the Artifact: Build Nondeterminism and Calibration-Execution Sensitivity in Weight-Only LLM Quantization](2026-2612.26652-the-calibration-forward-is-part-of-the-artifact-build-nondeterminism-and.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

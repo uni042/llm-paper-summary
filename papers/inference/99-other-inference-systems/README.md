@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（861本）
+## 自動生成の論文一覧（866本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -135,6 +135,10 @@
 - **2026-07 · [I/o for LLM inference: a survey of storage and memory bottlenecks](2026-5e022a2789e7-i-o-for-llm-inference-a-survey-of-storage-and-memory-bottlenecks.md)**  
   実装：[✓](https://github.com/rch0wdhury/llm-io-profiler) ・ リポジトリ内被引用：2  
   LLMデコードのデータ移動を重み・KVキャッシュ・活性の三I/O流へ分解し、量子化からSSD/CXL/統合メモリまでをルーフライン上で統一して、最適化を積むと支配ボトルネックが移動することを定量化したサーベイ。
+
+- **2026-07 · [Dual-Flow Transformers: Decoupling the Primary Prefill Path from Additional Decode Computation](2026-2608.12385-dual-flow-transformers-decoupling-the-primary-prefill-path-from-addition.md)**  
+  実装：✓ ・ リポジトリ内被引用：2  
+  主フローだけがプロンプトとKVを担い補助フローは続きだけを厚くする二流化で、検証損失の漸近値を2.9416から2.9013へ下げ、専門家の段階別配分を可能にする。
 
 - **2026-07 · [Constrained Decoding for Diffusion Language Models via Efficient Inference over Finite Automata](2026-2607.07026-constrained-decoding-for-diffusion-language-models-via-efficient-inferen.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
@@ -288,10 +292,6 @@
   実装：[✓](https://github.com/inclusionAI/dFactory) ・ リポジトリ内被引用：1  
   拡散言語モデルの自己軌跡上で初期段階の予測を後期段階へ信頼度適応型KLで合わせる自己蒸留により、編集可能なモデルでは並列度と精度を同時に上げ、並列復号の速度と品質の前線を押し広げる。
 
-- **2026-07 · [Dual-Flow Transformers: Decoupling the Primary Prefill Path from Additional Decode Computation](2026-2608.12385-dual-flow-transformers-decoupling-the-primary-prefill-path-from-addition.md)**  
-  実装：✓ ・ リポジトリ内被引用：1  
-  主フローだけがプロンプトとKVを担い補助フローは続きだけを厚くする二流化で、検証損失の漸近値を2.9416から2.9013へ下げ、専門家の段階別配分を可能にする。
-
 - **2026-07 · [Conformal LLM Routing with Distribution-Free Safety Guarantees](2026-e6f6b46aa46d-conformal-llm-routing-with-distribution-free-safety-guarantees.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   質問文だけを見て振り分け先を決めるルータに、失敗率の分布自由な保証を付けた研究。埋め込み上の軽量ゲートが安全性を採点し、正確な二項信頼上限でしきい値を逆算することで、安いモデルへ送った質問の違反率が許容度を超える確率をδ以下に抑える。成立可否を事前に判定する診断付き。
@@ -432,6 +432,10 @@
   実装：[✓](https://github.com/RightNow-AI/TIDE) ・ リポジトリ内被引用：1  
   TIDE（Token-Informed Depth Execution）は、学習済み大規模言語モデル（LLM）の中間層における隠れ状態が最終層の表現へ近づいたかを、後付けの小規模な二値分類器で判定する方式である。元の言語モデルの重みを変更せず、約2,000件のWikiText-103文による較正をA100上で約170秒で実行できる点が実装上の特徴である。
 
+- **2026-03 · [One-Token Verification for Reasoning Correctness Estimation](2026-2603.01025-one-token-verification-for-reasoning-correctness-estimation.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  専用トークンを一個挿すだけで、推論モデル自身が蓄積済みの鍵値キャッシュを読み直して推論途中の正しさを一回の順伝播で推定する検証方式で、既存検証器を上回る精度と、早期終了による最大約90%のトークン削減を両立させる。
+
 - **2026-03 · [Multi-Head Low-Rank Attention](2026-2603.02188-multi-head-low-rank-attention.md)**  
   実装：[✓](https://github.com/SongtaoLiu0823/MLRA) ・ リポジトリ内被引用：1  
   長文脈の自己回帰型言語モデルでは、次トークンを出すたびに過去トークンのキー・値（KV）キャッシュを高帯域メモリ（HBM）から演算器近傍へ読み込む。多頭潜在注意（Multi-Head Latent 注意機構; MLA）はKVを低次元の潜在状態へ圧縮することで転送量を減らすが、元のMLAでは潜在KVが一つの共有状態として保持される。
@@ -562,9 +566,21 @@
   実装：✓ ・ リポジトリ内被引用：0  
   21モデルで予測分布を保つ共有低ランク写像が幅の58.3〜80%を要する理由が「プレフィックスごとの敏感方向の回転」にあると解明し、2段階適応補正で測定数23〜25%削減と高頻度バイアス抑制を実証。
 
+- **2026-12 · [Surrogate-Guided Measured Search for Cost-Efficient LLM Serving Configurations](2026-2612.40066-surrogate-guided-measured-search-for-cost-efficient-llm-serving-configur.md)**  
+  実装：[✓](https://github.com/amzn/MARS) ・ リポジトリ内被引用：0  
+  この12,480〜66,200通りに及ぶ組合せ空間を現実的な探索コストで突破するため、著者らは2フェーズ・ルーフライン事前代理モデルと少数実機計測の反復較正・失敗リスク割引（FOF）を融合した探索システムMARS（AAAI 2027 DAIワークショップ採択）を構築した。
+
+- **2026-12 · [SURCO: Survivor Compensation for Recurrent State Pruning of State Space Models](2026-2612.40980-surco-survivor-compensation-for-recurrent-state-pruning-of-state-space-m.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  本研究は出力射影後のグラム行列に基づく「条件付き必要性ランキング」と「マスク確定後の閉形式・生存者補償スケーリング（SURCO）」を提案し、求めた補償スカラーをMamba-3の読出し正規化パラメータへ直接畳み込むことでデコード時の追加演算を完全にゼロにした。
+
 - **2026-12 · [Sharp Nucleus Probability Bounds: Algorithms, Hardness, and Certified LLM Sampling](2026-2612.18824-sharp-nucleus-probability-bounds-algorithms-hardness-and-certified-llm-s.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   大規模言語モデルの出力層を量子化や粗い数値近似で先行評価し、全語彙重みの厳密値が確定する前に出力分布を認証（あるいは早期サンプリング確定）したい場面では、ニュークレアス（上位累積確率境界）サンプリングが特有の難しさを抱えている。
+
+- **2026-12 · [NDGuard: Detecting and Fixing LLM Inference Nondeterminism on Edge NPUs](2026-2612.40881-ndguard-detecting-and-fixing-llm-inference-nondeterminism-on-edge-npus.md)**  
+  実装：[✓](https://github.com/Shub-amG-upta/ndguard) ・ リポジトリ内被引用：0  
+  スマートフォン等のエッジNPU上で動作するローカルLLMエージェントや評価ベンチマークは、「同じデバイス・同じモデル・温度0の貪欲デコード（あるいは固定シードのサンプリング）なら、同じプロンプトに対して毎回完全に同じ出力が返る」という決定性を当然の前提としている。
 
 - **2026-12 · [MxGemmini: Hardware-Software Co-design of Fused Multi-Format Microscaling for Mixed-Precision LLMs](2026-2612.33574-mxgemmini-hardware-software-co-design-of-fused-multi-format-microscaling.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -577,6 +593,14 @@
 - **2026-12 · [Learned Rotations for Low-Bandwidth Pipeline-Parallel GRPO](2026-2612.25732-learned-rotations-for-low-bandwidth-pipeline-parallel-grpo.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   低帯域パイプライン並列GRPOで、エネルギー集中辞書学習と次トークンKL精緻化の2段階で学んだ直交回転基底をハイブリッド活性値圧縮へ適用し、11.46倍圧縮でも有効報酬グループを9倍に回復してMATH-500精度62.4%（非圧縮63.0%）と2.81倍の高速化を達成する。
+
+- **2026-12 · [HyLin: Modality-Aware Hybrid Attention for Efficient Long-Context Vision-Language Models](2026-2612.41283-hylin-modality-aware-hybrid-attention-for-efficient-long-context-vision-.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  本研究は既存の全層アテンション型VLMの内部挙動を解析し、視覚クエリは局所的な空間帯域構造を持ち低ランク表現に近い一方で、テキストクエリは先頭や境界へ注意を向けるアテンションシンクを含み高ランクな情報統合を担うことを発見した。
+
+- **2026-12 · [Faster Inference and Training of Large Language Models using Strassen-like Matrix Multiplication Algorithms](2026-2612.40290-faster-inference-and-training-of-large-language-models-using-strassen-li.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  大規模言語モデル（LLM）の推論・学習計算の大半は密行列積（$O(N^3)$ の立方アルゴリズム）が占めており、cuBLASやCUTLASSはすでにテンソル Coreの理論上限性能に迫っているため…
 
 - **2026-12 · [EVidRL: Efficient Long-Video Reinforcement Learning through Cross-Stage Execution Orchestration](2026-2612.29397-evidrl-efficient-long-video-reinforcement-learning-through-cross-stage-e.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -1325,10 +1349,6 @@
 - **2026-03 · [Prompt Compression in Production Task Orchestration: A Pre-Registered Randomized Trial](2026-2603.23525-prompt-compression-in-production-task-orchestration-a-pre-registered-ran.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   評価対象は新しい圧縮モデルの開発でもGPUカーネルの高速化でもなく、指示のどの部分をどれだけ残すかという圧縮方針の費用対効果である。
-
-- **2026-03 · [One-Token Verification for Reasoning Correctness Estimation](2026-2603.01025-one-token-verification-for-reasoning-correctness-estimation.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  専用トークンを一個挿すだけで、推論モデル自身が蓄積済みの鍵値キャッシュを読み直して推論途中の正しさを一回の順伝播で推定する検証方式で、既存検証器を上回る精度と、早期終了による最大約90%のトークン削減を両立させる。
 
 - **2026-03 · [Mixture of Chapters: Scaling Learnt Memory in Transformers](2026-2603.21096-mixture-of-chapters-scaling-learnt-memory-in-transformers.md)**  
   実装：[✓](https://github.com/Tasmay-Tibrewal/Memory) ・ リポジトリ内被引用：0  
@@ -3473,6 +3493,6 @@
 ### 10年前（2017-01〜2017-12）
 
 - **2017-01 · [Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer](2017-1701.06538-outrageously-large-neural-networks-the-sparsely-gated-mixture-of-experts.md)**  
-  実装：✓ ・ リポジトリ内被引用：444  
+  実装：✓ ・ リポジトリ内被引用：445  
   本論文は、ニューラルネットワークの総パラメータ数を増やすと各入力での計算量も増えるという密なモデルの制約を、入力ごとに一部の専門家だけを実行する条件付き計算によって緩和した基礎研究である。モデルの総容量を大きくしても、活性化する専門家数を固定すれば入力一件あたりの専門家演算量はほぼ一定にできる。ただし専門家を増やすだけでは高速にならない。
 <!-- survey:auto:end -->
