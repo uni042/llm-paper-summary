@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
-  "attempt_id": "antigravity-fwllm-20261224",
+  "attempt_id": "antigravity-fwllm-20261225",
   "kind": "framework_llm_update",
   "ok": true,
   "updated_paths": [
     "framework-updates/README.md",
-    "framework-updates/training-frameworks/deepspeed/README.md",
     "framework-updates/inference-engines/llama-cpp/README.md",
+    "framework-updates/inference-engines/ollama/README.md",
     "llm-releases/README.md",
-    "llm-releases/openai-gpt.md"
+    "llm-releases/kimi.md"
   ],
   "created_paths": [],
   "updated_existing_paths": [
     "framework-updates/README.md",
-    "framework-updates/training-frameworks/deepspeed/README.md",
     "framework-updates/inference-engines/llama-cpp/README.md",
+    "framework-updates/inference-engines/ollama/README.md",
     "llm-releases/README.md",
-    "llm-releases/openai-gpt.md"
+    "llm-releases/kimi.md"
   ],
-  "summary": "2026-12-24 JST (daily FW/LLM check): Added GPT-6.2 Cyber (2026-12-21, Daybreak Red vetted access, OpenAI Deployment Safety Hub), DeepSpeed v0.20.4 (2026-12-22 UTC: Affine weight-sync/AffineIR, TorchAO HiFloat8 Linear & AutoEP, segKI decode graph reuse, ZeRO-3 flattening, DeepNVMe ds_to_universal & FastFileWriter.save speedup), and llama.cpp dev builds b13623-b13665 (2026-12-22..23 UTC, 28 builds: CUDA sm_80 cuBLAS/MMQ & grouped MMVQ, Vulkan FP8 KV Flash Attention & RDNA3/Adreno/Intel B70 kernels, HIP FP8 decode, OpenCL KV shift CPY, OpenVINO updates)."
+  "summary": "2026-12-25 JST (daily FW/LLM check, backfilled per FIX-20261225-1 for commit 83eea53f): Added Kimi K3.2 Flash (2026-12-22 announcement: 1M-token context, native text/image/video, rolling out on Kimi.com/Kimi Work/Kimi Code with API and open weights planned), llama.cpp dev builds b13666-b13696 (2026-12-23..24 UTC, 26 builds: HGGC backend #34899, GLM-5.4 loop execution #35707, CUDA graph_optimize MoE shared-expert cache overlap #35512, DFlash target-side feature gather #35642, GGML_OP_SOFT_MAX pass fusion #26468, Vulkan Intel Xe2/B70 int8 coopmat & WebGPU copy), and Ollama v0.40.26-rc1 (pre-release 2026-12-24 UTC: ollama run -x experimental native agent runtime #20443, Muse Glimmer tool-call parser refresh #20855, mlxrunner CUDA guard #20777)."
 }
