@@ -1,0 +1,221 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
+      "source_url": "https://arxiv.org/abs/2612.40502",
+      "year": 2026,
+      "published": "2026-12-24",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Long-context LLM inference is bottlenecked by the KV cache. On Qwen3-4B, storing one token's keys and values in bf16 takes 147 KB, so a 24 GB GPU runs out of memory at just four concurrent 32k-token sequences (and at two on Llama-3.1-8B). We compress all layers'keys and values of a token 64-72x into a single shared 2 KB int4 code and attend to it directly in a fused Triton kernel, never unpacking keys or values back to bf16. Each layer reads only a depth-local cyclic slice of the code, cutting per-layer memory traffic 2.67x below bf16 with zero approximation. Keeping all model weights frozen, we train the lightweight linear encoder and decoder offline in a few hours on one GPU by self-distilled KL healing. Across Qwen3-4B and Llama-3.1-8B-Instruct, our 2 KB token retains 98.8-99.3% of exact bf16 on 8-task LongBench, matches bf16 on 32k RULER needle retrieval, and composes with SnapKV to reach 1 KB/token (144x) with zero accuracy drop. On one 24 GB L4, decoding is faster than FlashDecoding bf16 at matched batch sizes (7.9-9.0x faster than reconstructing K/V per layer) and unlocks 21-32x larger batches: up to 64 concurrent 32k sequences (over 2M cached tokens) and 2.0-5.25x higher peak throughput.",
+      "identifiers": [
+        "SemanticScholar:a21f2bb7b23ac08503696bd54d8b9020f5cf6c38"
+      ],
+      "semantic_scholar_id": "a21f2bb7b23ac08503696bd54d8b9020f5cf6c38",
+      "canonical_id": "arXiv:2612.40502",
+      "arxiv_id": "2612.40502",
+      "authors": [
+        "Lucian Bicsi"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      },
+      "reason": "Compresses all layers KV cache into a shared 2 KB int4 code per token and attends directly in a fused Triton kernel without bf16 unpacking on 24GB GPUs.",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "PlateauTree: Hardware-Tile-Aligned Draft-Tree Speculative Decoding on Ascend NPUs",
+      "source_url": "https://arxiv.org/abs/2612.40521",
+      "year": 2026,
+      "published": "2026-12-24",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Draft-tree speculative decoding boosts token acceptance over linear chains, yet rarely speeds up modern hybrid-attention LLMs running inside static accelerator graphs. Uniform tree expansion crosses matrix-multiply tile cliffs and triggers MoE expert fanout, branched verification conflicts with static paged-KV and recurrent-state updates, and naive tree-state snapshots consume tens of gigabytes of HBM. We present PlateauTree, a training-free, lossless draft-tree runtime in vllm-ascend requiring zero vLLM scheduler changes. PlateauTree aligns tree budgets to calibrated hardware tile plateaus via confidence-gated Comb trees, eliminates rejected KV writes through read-only Split-KV FAV3 attention and single-launch KV commit, verifies general ragged Gated DeltaNet (GDN) trees entirely inside on-chip Unified Buffer, fuses dynamic Markov tree construction into a single Triton kernel, and supports both zero-overhead greedy (T=0) and lossless stochastic (T>0) sampling. Evaluated on Ascend 950DT across dense, MoE, and sliding-window hybrid VLMs, PlateauTree cuts GDN replay HBM by up to 63.8x vs. state snapshots and runs 1.16x-1.31x faster than concurrent RecoverSSM-Tree. Built on top of strong linear speculative baselines, it delivers up to +15.7% end-to-end throughput across c=1-16 on GDN-free Muse Glimmer 1.5 30B (+14.9% at c=16) and up to +6.0% on 75%-GDN Qwen3.8-27B, while mapping the exact hardware ceilings and providing a zero-overhead TREE_MODE=auto gate outside the tree-win regime.",
+      "identifiers": [
+        "SemanticScholar:261af4c0369054e586f5c3264aa61b21dd060603"
+      ],
+      "semantic_scholar_id": "261af4c0369054e586f5c3264aa61b21dd060603",
+      "canonical_id": "arXiv:2612.40521",
+      "arxiv_id": "2612.40521",
+      "authors": [
+        "Ahmet Emin Yetkin",
+        "Zi-Jun Huang",
+        "Jin-Xi Li"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      },
+      "reason": "PlateauTree implements hardware-tile-aligned draft-tree speculative decoding in vllm-ascend for dense, MoE, and GDN hybrid-attention LLMs/VLMs.",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "TokenBox: Reusing Vision Tokens for Fast and Efficient VLM Serving",
+      "source_url": "https://arxiv.org/abs/2612.40534",
+      "year": 2026,
+      "published": "2026-12-24",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Vision-language models (VLMs) are increasingly deployed for video understanding, and the rise of video agents has made efficient VLM serving an important systems problem. With many concurrent users and agents, requests frequently re-read the same video frames, which makes reuse of earlier computation central to efficient serving. Existing serving systems do so with a KV cache, an embedding cache, or both. However, these caches scale poorly to many concurrent users, as they are too large to retain, difficult to reuse across prompts and models, and managed in isolation from each other. Vision tokens, in contrast, are small enough to retain for many users and reusable across prompts and models. We present TokenBox, a system that stores vision tokens alongside KV caches and serves VLM requests from both. TokenBox manages the two together, dividing storage capacity between them as the workload shifts and deciding, for each request, which KV caches to fetch and which to recompute from vision tokens. Integrated into vLLM and evaluated on four video workloads, TokenBox lowers the mean time to first token (TTFT) by up to 45.6% and sustains up to 1.9x the goodput of the best baseline, and it reaches the same hit rate with up to 7x less storage capacity.",
+      "identifiers": [
+        "SemanticScholar:3692b90593c3db8cd5904defa446851d36decbea"
+      ],
+      "semantic_scholar_id": "3692b90593c3db8cd5904defa446851d36decbea",
+      "canonical_id": "arXiv:2612.40534",
+      "arxiv_id": "2612.40534",
+      "authors": [
+        "Jin-Yeong Lim",
+        "Yun-Ru Lee",
+        "Hwijoon Lim",
+        "Sung-Jae Chung",
+        "Dongsu Han",
+        "Jae-Hong Kim"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      },
+      "reason": "TokenBox jointly manages vision tokens and KV caches inside vLLM for concurrent video VLM serving, balancing cache fetch vs. recomputation.",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "TorchSpec: A Framework for Disaggregated Speculative Decode Training",
+      "source_url": "https://arxiv.org/abs/2612.40677",
+      "year": 2026,
+      "published": "2026-12-24",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Speculative decoding is a standard technique for accelerating inference of frontier large language models. Popular draft training algorithms, such as EAGLE-3 and DFlash, require target hidden states for every token and therefore a forward pass through a model with billions to trillions of parameters. For a frontier target such as Kimi-K3, a common data recipe contains about 300K samples of up to 64K tokens. Offline generation writes tens of terabytes of hidden states before draft training can begin. Changing the target checkpoint or the captured layers can require regenerating the entire set. In our Kimi-K3 configuration at 64K context, the target weights and the draft's training state under forward KL loss together exceed the available memory per GPU. Colocation also fixes the ratio of inference to training capacity, even though the bottleneck shifts across workloads. We present TorchSpec, a training framework for speculative decoding that disaggregates target inference and draft training into independently sized GPU pools connected by a store that streams target states through bounded memory. We also designed an offline replay mode for draft training algorithms that benefit from multiple epochs over the same data, such as DSpark and DFlash. We used TorchSpec to train the released Kimi-K3 drafts (EAGLE-3, DFlash2 and DSpark) at context lengths of up to 64K without writing hidden states to storage. A single DSpark training run processed about 2.18B input tokens in 1.1K GPU-hours. The DFlash2 draft improves serving throughput over non-speculative decoding by 2.1$\\times$ at concurrency 1 and 1.16$\\times$ at concurrency 32. TorchSpec's design also lays the foundation for online draft training where samples are collected from a running inference service.",
+      "identifiers": [
+        "SemanticScholar:f8434f022a7577699c7107d0827743fa4f4c3e5e"
+      ],
+      "semantic_scholar_id": "f8434f022a7577699c7107d0827743fa4f4c3e5e",
+      "canonical_id": "arXiv:2612.40677",
+      "arxiv_id": "2612.40677",
+      "authors": [
+        "Yu-Bo Wang",
+        "Ying-Hui Liu",
+        "Qing-Yang Wu",
+        "Doğaç Eldenk",
+        "Yi-Neng Zhang"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      },
+      "reason": "TorchSpec disaggregates target inference and draft training GPU pools with bounded-memory hidden-state streaming for speculative decode training (EAGLE-3/DFlash on Kimi-K3).",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "NDGuard: Detecting and Fixing LLM Inference Nondeterminism on Edge NPUs",
+      "source_url": "https://arxiv.org/abs/2612.40881",
+      "year": 2026,
+      "published": "2026-12-24",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "On-device language-model agents assume that greedy decoding is deterministic, so the same prompt on the same device should always return the same answer. We show that this assumption fails silently on mobile NPUs. On Qualcomm's Hexagon NPU, across three chip generations and three inference runtimes, identical requests return different answers with no reported error, while the NPUs of four other vendors, the CPUs and the GPUs repeat exactly under the same tests. The variation is most common in ordinary agent use, where long prompts run back to back and the chip warms up, but rarely shows up in a short test on a cool chip. On a Snapdragon 8 Elite, ten identical GSM8K passes scored anywhere from 13% to 63%, so a single pass would misrank two configurations 10 points apart in 37% of comparisons. The changed answers are not random, since the same few alternatives return across days and chips. Through controlled ablations we trace the variation in llama.cpp to a timing race at two hand-offs inside the NPU's matrix multiply. A one-line fix removes it on all three NPU generations and returns the model's own answer at 6-10% extra latency on typical prompts (up to 20% on long ones). For runtimes whose code cannot be changed, a risk model predicts from chip temperature when answers are likely to change, and NDGuard, a drop-in proxy, detects a change while it happens by sending one of the application's own prompts twice and then applies a remedy. With the fix, every one of a monitoring agent's 3,560 steps repeated exactly. We release the fixes, NDGuard and a 30-minute stress test for checking any device at https://github.com/Shub-amG-upta/ndguard.",
+      "identifiers": [
+        "SemanticScholar:eed4e5cc6a7e6fdd08d2480600dfdfc60f53e90d"
+      ],
+      "semantic_scholar_id": "eed4e5cc6a7e6fdd08d2480600dfdfc60f53e90d",
+      "canonical_id": "arXiv:2612.40881",
+      "arxiv_id": "2612.40881",
+      "authors": [
+        "Shubham Gupta",
+        "Gagan Adithya Reddy",
+        "Aarav Muni",
+        "Pranav Gangwal",
+        "A. V. Murthy",
+        "P. Shukla"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      },
+      "reason": "NDGuard diagnoses silent nondeterminism in llama.cpp and edge NPU LLM inference on Qualcomm Hexagon NPUs and eliminates the matmul timing race.",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-dabbb60efb26",
+    "round": "libimp-dabbb60efb260b7f-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 14,
+    "round_submission_count": 3,
+    "round_submission_index": 2,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-dabbb60efb260b7f-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-dabbb60efb260b7f-pre01.json",
+    "receipt": "sha256:8ead98cda9ac66326f4e4a10ab10ebf68b38a92b466a178b7ad3ac9a04188f7c"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-dabbb60efb26",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
