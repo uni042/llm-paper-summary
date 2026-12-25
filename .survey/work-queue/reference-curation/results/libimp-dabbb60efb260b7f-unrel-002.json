@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-dabbb60efb260b7f-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2612.40687",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2612.40687",
+    "identity_tokens": [
+      "arXiv:2612.40687",
+      "id:arXiv:2612.40687",
+      "url:https://arxiv.org/abs/2612.40687"
+    ],
+    "reason": "4D Gaussian Splatting feed-forward video reconstruction; uses chunk memory as a KV cache but targets 3D vision rendering rather than LLM/VLM systems.",
+    "first_checked_at": "2026-12-25T17:35:17+00:00",
+    "last_checked_at": "2026-12-25T17:35:17+00:00",
+    "linked_from": [],
+    "title": "Compact and Unified Feed-Forward 4D Gaussian Splatting"
+  },
+  "processed_at": "2026-12-25T17:35:17+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-dabbb60efb26",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

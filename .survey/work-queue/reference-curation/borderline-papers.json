@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-24T17:37:29+00:00",
-  "record_count": 16613,
+  "updated_at": "2026-12-25T17:35:18+00:00",
+  "record_count": 16618,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -261975,9 +261975,9 @@
         "id:arXiv:2612.36899",
         "url:https://arxiv.org/abs/2612.36899"
       ],
-      "reason": "WorkX: ローカルとクラウドを切替えるハイブリッドデスクトップAIアシスタントで量子化・投機的復号・熱制御を統合するが、アプリ実装主体のため境界。",
+      "reason": "WorkX is an on-device/cloud hybrid desktop AI assistant combining quantization, speculative decoding, state caching, and thermal control on simulated dialogues.",
       "first_checked_at": "2026-12-23T17:39:51+00:00",
-      "last_checked_at": "2026-12-24T17:37:29+00:00",
+      "last_checked_at": "2026-12-25T17:35:15+00:00",
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant"
@@ -261990,9 +261990,9 @@
         "id:arXiv:2612.36890",
         "url:https://arxiv.org/abs/2612.36890"
       ],
-      "reason": "RAPID: KLダイバージェンス制約下の緩和受理基準と軌道蒸留を用いたTTS向け投機的復号手法であり、音声合成特化のため境界。",
+      "reason": "RAPID applies KL-bounded relaxed speculative decoding and trajectory distillation to LLM-based text-to-speech (domain-specific TTS application).",
       "first_checked_at": "2026-12-23T17:39:51+00:00",
-      "last_checked_at": "2026-12-24T17:37:29+00:00",
+      "last_checked_at": "2026-12-25T17:35:15+00:00",
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "RAPID: Relaxed Acceptance for KL-Bounded Speculative Decoding with Target-Trajectory Distillation in Text-to-Speech"
@@ -262402,21 +262402,6 @@
       "borderline_recheck_count": 0,
       "title": "Pay at the Event: Event-Conditioned Recurrent State Tracking and Associative Recall"
     },
-    "arXiv:2612.39676": {
-      "classification": "borderline",
-      "canonical_id": "arXiv:2612.39676",
-      "identity_tokens": [
-        "arXiv:2612.39676",
-        "id:arXiv:2612.39676",
-        "url:https://arxiv.org/abs/2612.39676"
-      ],
-      "reason": "ELPAC: マルチエージェント通信の送信長・受信推論負荷・復号効率をモデル重み更新なしのカリキュラム最適化で削減するプロトコル設計であり、推論基盤直接改変でないため境界。",
-      "first_checked_at": "2026-12-24T17:37:28+00:00",
-      "last_checked_at": "2026-12-24T17:37:28+00:00",
-      "linked_from": [],
-      "borderline_recheck_count": 0,
-      "title": "Learning Efficient Linguistic Protocols for Agent Communication"
-    },
     "arXiv:2612.39325": {
       "classification": "borderline",
       "canonical_id": "arXiv:2612.39325",
@@ -262425,9 +262410,9 @@
         "id:arXiv:2612.39325",
         "url:https://arxiv.org/abs/2612.39325"
       ],
-      "reason": "GPU・ウェハスケール・データフロー等の異種AI+HPCシステムを電力予算・リンク制約付きで解析評価するDSE研究であり、HPC連成寄りのため境界。",
+      "reason": "Analytical design-space evaluator for heterogeneous AI-HPC clusters covering serving phase sharing and wafer-scale decoding, focused on cluster architecture modeling.",
       "first_checked_at": "2026-12-24T17:37:29+00:00",
-      "last_checked_at": "2026-12-24T17:37:29+00:00",
+      "last_checked_at": "2026-12-25T17:35:15+00:00",
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "Making Heterogeneity Count: Agentic Design-Space Exploration for AI and HPC Systems"
@@ -262446,6 +262431,96 @@
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "What Verifiers Miss and What They Must Tolerate in Sharded LLM Inference"
+    },
+    "arXiv:2612.39169": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.39169",
+      "identity_tokens": [
+        "arXiv:2612.39169",
+        "id:arXiv:2612.39169",
+        "url:https://arxiv.org/abs/2612.39169"
+      ],
+      "reason": "MARPLE is a robot manipulation MLLM policy paper that uses Previous-Action Drafting speculative decoding for robot action generation.",
+      "first_checked_at": "2026-12-25T17:35:14+00:00",
+      "last_checked_at": "2026-12-25T17:35:14+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "MARPLE: Large Language Models Are Scalable Robot Policy Learners"
+    },
+    "arXiv:2612.34053": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.34053",
+      "identity_tokens": [
+        "arXiv:2612.34053",
+        "id:arXiv:2612.34053",
+        "url:https://arxiv.org/abs/2612.34053"
+      ],
+      "reason": "Analyzes KV prefix sharing across 14 time-series foundation models and introduces FlashBranch fused attention (time-series domain rather than LLM/VLM).",
+      "first_checked_at": "2026-12-25T17:35:15+00:00",
+      "last_checked_at": "2026-12-25T17:35:15+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Unlocking Prefix Sharing in Time Series Foundation Models"
+    },
+    "arXiv:2612.40988": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.40988",
+      "identity_tokens": [
+        "arXiv:2612.40988",
+        "id:arXiv:2612.40988",
+        "url:https://arxiv.org/abs/2612.40988"
+      ],
+      "reason": "REFORGE optimizes heterogeneous action-KV reuse and selective item-KV recomputation for generative recommendation serving on NPUs (domain-specific GR rather than general LLM).",
+      "first_checked_at": "2026-12-25T17:35:17+00:00",
+      "last_checked_at": "2026-12-25T17:35:17+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "REFORGE: \\underline{Re}thinking KV Management \\underline{for} Efficient \\underline{Ge}nerative Recommendation Serving"
+    },
+    "arXiv:2612.40296": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.40296",
+      "identity_tokens": [
+        "arXiv:2612.40296",
+        "id:arXiv:2612.40296",
+        "url:https://arxiv.org/abs/2612.40296"
+      ],
+      "reason": "MedScissor proposes progressive visual token merging for medical VLMs; domain-specific CV token compression without LLM serving or kernel-level system focus.",
+      "first_checked_at": "2026-12-25T17:35:17+00:00",
+      "last_checked_at": "2026-12-25T17:35:17+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "MedScissor: Towards General and Efficient Medical Image Understanding with Vision-Language Models"
+    },
+    "arXiv:2612.40198": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.40198",
+      "identity_tokens": [
+        "arXiv:2612.40198",
+        "id:arXiv:2612.40198",
+        "url:https://arxiv.org/abs/2612.40198"
+      ],
+      "reason": "Everett provides exact chunk-boundary rollback for autoregressive video world models via layer-triangle base input logging (video world-model serving rather than LLM/VLM).",
+      "first_checked_at": "2026-12-25T17:35:17+00:00",
+      "last_checked_at": "2026-12-25T17:35:17+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Everett: Exact and Efficient State Restoration for Autoregressive World Models"
+    },
+    "arXiv:2612.40371": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.40371",
+      "identity_tokens": [
+        "arXiv:2612.40371",
+        "id:arXiv:2612.40371",
+        "url:https://arxiv.org/abs/2612.40371"
+      ],
+      "reason": "Adapts Qwen3-0.6B to continuous diffusion language modeling (CDLM) with Intrinsic Adaptive Commitment decoding; focuses on 0.6B model architecture rather than inference systems.",
+      "first_checked_at": "2026-12-25T17:35:17+00:00",
+      "last_checked_at": "2026-12-25T17:35:17+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Continuous Diffusion Language Models Can Beat GPTs on Intelligence Tasks"
     }
   }
 }

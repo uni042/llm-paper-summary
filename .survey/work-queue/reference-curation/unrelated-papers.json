@@ -2,7 +2,7 @@
   "schema_version": 1,
   "classification": "unrelated",
   "purpose": "Durable exclusions for papers judged unrelated during structured-reference Discovery curation.",
-  "updated_at": "2026-12-24T17:37:29+00:00",
+  "updated_at": "2026-12-25T17:35:18+00:00",
   "record_count": 41341,
   "records": {
     "arXiv:2303.08774": {
@@ -602261,9 +602261,9 @@
         "id:arXiv:2612.35924",
         "url:https://arxiv.org/abs/2612.35924"
       ],
-      "reason": "Asterism: 大規模グラフTransformerの分散学習向け3Dハイブリッド並列・疎グラフ注意カーネルであり、LLMではなくグラフ学習基盤のため除外。",
+      "reason": "Asterism is a 3D parallel distributed training library and fused attention kernel for Graph Transformers on billion-edge graphs, not LLMs.",
       "first_checked_at": "2026-12-23T17:39:51+00:00",
-      "last_checked_at": "2026-12-24T17:37:29+00:00",
+      "last_checked_at": "2026-12-25T17:35:15+00:00",
       "linked_from": [],
       "title": "Asterism: 3D Parallel Sparse Attention for Large-Scale Graph Transformers"
     },
@@ -602652,20 +602652,6 @@
       "linked_from": [],
       "title": "VOX: Language Models Speak in Waveforms"
     },
-    "arXiv:2612.39169": {
-      "classification": "unrelated",
-      "canonical_id": "arXiv:2612.39169",
-      "identity_tokens": [
-        "arXiv:2612.39169",
-        "id:arXiv:2612.39169",
-        "url:https://arxiv.org/abs/2612.39169"
-      ],
-      "reason": "MARPLE: 次ウェイポイント予測と行動トークン再利用PADでロボット操作方策を学習するロボット制御論文であり、LLMシステム範囲外のため除外。",
-      "first_checked_at": "2026-12-24T17:37:28+00:00",
-      "last_checked_at": "2026-12-24T17:37:28+00:00",
-      "linked_from": [],
-      "title": "MARPLE: Large Language Models Are Scalable Robot Policy Learners"
-    },
     "arXiv:2612.38175": {
       "classification": "unrelated",
       "canonical_id": "arXiv:2612.38175",
@@ -602680,19 +602666,33 @@
       "linked_from": [],
       "title": "TopicGate: Data Minimization through Knowledge Delegation for Remote LLM Inference"
     },
-    "arXiv:2612.34053": {
+    "arXiv:2612.40687": {
       "classification": "unrelated",
-      "canonical_id": "arXiv:2612.34053",
+      "canonical_id": "arXiv:2612.40687",
       "identity_tokens": [
-        "arXiv:2612.34053",
-        "id:arXiv:2612.34053",
-        "url:https://arxiv.org/abs/2612.34053"
+        "arXiv:2612.40687",
+        "id:arXiv:2612.40687",
+        "url:https://arxiv.org/abs/2612.40687"
       ],
-      "reason": "FlashBranch: 時系列基盤モデル（TSFM）におけるマルチシナリオ予測の履歴プレフィックス共有と融合カーネルであり、時系列モデル対象のため除外。",
-      "first_checked_at": "2026-12-24T17:37:29+00:00",
-      "last_checked_at": "2026-12-24T17:37:29+00:00",
+      "reason": "4D Gaussian Splatting feed-forward video reconstruction; uses chunk memory as a KV cache but targets 3D vision rendering rather than LLM/VLM systems.",
+      "first_checked_at": "2026-12-25T17:35:17+00:00",
+      "last_checked_at": "2026-12-25T17:35:17+00:00",
       "linked_from": [],
-      "title": "Unlocking Prefix Sharing in Time Series Foundation Models"
+      "title": "Compact and Unified Feed-Forward 4D Gaussian Splatting"
+    },
+    "arXiv:2612.39676": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.39676",
+      "identity_tokens": [
+        "arXiv:2612.39676",
+        "id:arXiv:2612.39676",
+        "url:https://arxiv.org/abs/2612.39676"
+      ],
+      "reason": "ELPAC learns concise multi-agent communication protocols via reflective prompt optimization without modifying LLM inference engines or runtime systems.",
+      "first_checked_at": "2026-12-25T17:35:17+00:00",
+      "last_checked_at": "2026-12-25T17:35:17+00:00",
+      "linked_from": [],
+      "title": "Learning Efficient Linguistic Protocols for Agent Communication"
     }
   }
 }
