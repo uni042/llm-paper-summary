@@ -1,7 +1,7 @@
 # Scheduled worker :00 worklist
 
 Worker: `scheduled-chat-00`  
-Generated: `2026-12-25T23:25:29+00:00`
+Generated: `2026-12-26T03:43:40+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -201,10 +201,10 @@ ready総数: **7** / 未claim総数: **7** / このworker向け: **3**
 | 171 | 112 | 1 | 1 | DOI:10.1016/j.jss.2025.112635 | CodeSpeak: Improving smart contract vulnerability detection via LLM-assisted code analysis | 2026-01-01 | Journal of Systems and Software | 12 | 1 |  | [source](https://doi.org/10.1016/j.jss.2025.112635) |
 | 172 | 108 | 1 | 1 | DOI:10.1016/j.wpi.2026.102430 | Structured LLM-based patent comparison across three evaluation dimensions | 2026-03-01 | World Patent Information | 8 | 1 |  | [source](https://doi.org/10.1016/j.wpi.2026.102430) |
 | 173 | 103 | 1 | 1 | DOI:10.1016/j.infsof.2026.108030 | Consensus planning boosts LLM code generation | 2026-04-01 | Information and Software Technology | 3 | 1 |  | [source](https://doi.org/10.1016/j.infsof.2026.108030) |
-| 174 | 102 | 1 | 1 | DOI:10.1016/j.eswa.2026.131600 | Improving cross-lingual dependency parsing via LLM-based transferring and self-optimizing synthetic data augmentation | 2026-06-01 | Expert systems with applications | 2 | 1 |  | [source](https://doi.org/10.1016/j.eswa.2026.131600) |
-| 175 | 102 | 1 | 1 | DOI:10.1016/j.neucom.2026.134565 | DiffuSteer: Conditional generative steering of large language models in activation space | 2026-07-01 | Neurocomputing | 2 | 1 | 15-inference-early-exit | [source](https://doi.org/10.1016/j.neucom.2026.134565) |
-| 176 | 101 | 1 | 1 | DOI:10.1007/s00371-026-04582-z | Cross-modal alignment enhancement for lightweight large vision language models | 2026-08-19 | The Visual Computer | 1 | 1 | 12-multimodal-inference | [source](https://doi.org/10.1007/s00371-026-04582-z) |
-| 177 | 101 | 1 | 1 | DOI:10.1007/s10664-026-10856-w | Robustness evaluation and enhancement of LLMs in code generation: an empirical study | 2026-04-07 | Empirical Software Engineering | 1 | 1 | LLM Serving / Scheduling / Disaggregation | [source](https://doi.org/10.1007/s10664-026-10856-w) |
+| 174 | 102 | 1 | 1 | DOI:10.1016/j.aei.2026.105060 | An autonomous AI Agent framework for dynamic assembly quality control via LLM-based heuristic evolution | 2026-11-01 | Advanced Engineering Informatics | 2 | 1 |  | [source](https://doi.org/10.1016/j.aei.2026.105060) |
+| 175 | 102 | 1 | 1 | DOI:10.1016/j.knosys.2026.115275 | Enhancing medical MLLMs with dual vision encoders and MoE-based modality projector | 2026-01-01 | Knowledge-Based Systems | 2 | 1 |  | [source](https://doi.org/10.1016/j.knosys.2026.115275) |
+| 176 | 102 | 1 | 1 | DOI:10.1016/j.sysarc.2026.103941 | GLS: Empowering HPC/AI workflow scheduling with GNN-encoded large language models | 2026-08-01 | Journal of systems architecture | 2 | 1 |  | [source](https://doi.org/10.1016/j.sysarc.2026.103941) |
+| 177 | 101 | 1 | 1 | DOI:10.1007/s00530-026-02276-z | Tabamba: a Mamba-Transformer hybrid model for table structure recognition | 2026-05-06 | Multimedia Systems | 1 | 1 | state space models / selective SSM / recurrent inference / hardware-aware sequence modeling | [source](https://doi.org/10.1007/s00530-026-02276-z) |
 | 178 | 101 | 1 | 1 | DOI:10.1016/j.bspc.2025.109294 | Enhancing knee contact force prediction using transformer networks: A comparative study with LSTM and MLP | 2026-04-01 | Biomedical Signal Processing and Control | 1 | 1 |  | [source](https://doi.org/10.1016/j.bspc.2025.109294) |
 | 179 | 101 | 1 | 1 | DOI:10.1016/j.inffus.2026.104478 | CoSE: connectivity-oriented semantic enhancement for mitigating hallucinations in multimodal LLMs | 2026-05-01 | Information Fusion | 1 | 1 |  | [source](https://doi.org/10.1016/j.inffus.2026.104478) |
 | 180 | 101 | 1 | 1 | DOI:10.1016/j.iot.2026.102091 | Neural Network Shuffling for Secure and Private Federated Learning | 2026-09-01 | Internet of Things | 1 | 1 |  | [source](https://doi.org/10.1016/j.iot.2026.102091) |

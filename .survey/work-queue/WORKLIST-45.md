@@ -1,7 +1,7 @@
 # Scheduled worker :45 worklist
 
 Worker: `scheduled-chat-45`  
-Generated: `2026-12-25T23:25:29+00:00`
+Generated: `2026-12-26T03:43:40+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -200,10 +200,10 @@ ready総数: **7** / 未claim総数: **7** / このworker向け: **2**
 | 171 | 109 | 1 | 1 | DOI:10.1016/j.infsof.2025.107977 | Evaluating and improving LLM-based competitive program generation | 2026-03-01 | Information and Software Technology | 9 | 1 |  | [source](https://doi.org/10.1016/j.infsof.2025.107977) |
 | 172 | 104 | 1 | 1 | DOI:10.1016/j.eswa.2026.133044 | Intention-behavior consistency-based automated failure attribution for LLM-driven multi-agent systems | 2026-06-01 | Expert systems with applications | 4 | 1 |  | [source](https://doi.org/10.1016/j.eswa.2026.133044) |
 | 173 | 103 | 1 | 1 | DOI:10.1016/j.neucom.2026.133280 | Graph-enhanced Mamba: Efficient spatiotemporal sequence modeling with selective state space and graph neural networks | 2026-03-01 | Neurocomputing | 3 | 1 | 注意カーネル最適化 / 入出力認識アルゴリズム / 長文脈 / GPUメモリ階層 | [source](https://doi.org/10.1016/j.neucom.2026.133280) |
-| 174 | 102 | 1 | 1 | DOI:10.1016/j.knosys.2026.115275 | Enhancing medical MLLMs with dual vision encoders and MoE-based modality projector | 2026-01-01 | Knowledge-Based Systems | 2 | 1 |  | [source](https://doi.org/10.1016/j.knosys.2026.115275) |
-| 175 | 102 | 1 | 1 | DOI:10.1016/j.sysarc.2026.103941 | GLS: Empowering HPC/AI workflow scheduling with GNN-encoded large language models | 2026-08-01 | Journal of systems architecture | 2 | 1 |  | [source](https://doi.org/10.1016/j.sysarc.2026.103941) |
-| 176 | 101 | 1 | 1 | DOI:10.1007/s00530-026-02276-z | Tabamba: a Mamba-Transformer hybrid model for table structure recognition | 2026-05-06 | Multimedia Systems | 1 | 1 | state space models / selective SSM / recurrent inference / hardware-aware sequence modeling | [source](https://doi.org/10.1007/s00530-026-02276-z) |
-| 177 | 101 | 1 | 1 | DOI:10.1016/j.aei.2026.105060 | An autonomous AI Agent framework for dynamic assembly quality control via LLM-based heuristic evolution | 2026-11-01 | Advanced Engineering Informatics | 1 | 1 |  | [source](https://doi.org/10.1016/j.aei.2026.105060) |
+| 174 | 102 | 1 | 1 | DOI:10.1016/j.eswa.2026.131704 | CORE: A cognitive science-inspired framework for task-adaptive reasoning enhancement in large language models | 2026-06-01 | Expert systems with applications | 2 | 1 | Conditional Computation | [source](https://doi.org/10.1016/j.eswa.2026.131704) |
+| 175 | 102 | 1 | 1 | DOI:10.1016/j.patcog.2026.113922 | MEERA: Multimodal experts for evidence routing and sparse LLM adaptation in sentiment analysis | 2026-05-01 | Pattern Recognition | 2 | 1 |  | [source](https://doi.org/10.1016/j.patcog.2026.113922) |
+| 176 | 101 | 1 | 1 | DOI:10.1007/s00530-025-02158-w | Cross-modal spatio-temporal fusion weakly supervised video anomaly detection based on large-scale vision-language models | 2026-02-03 | Multimedia Systems | 1 | 1 | state space models / selective SSM / recurrent inference / hardware-aware sequence modeling | [source](https://doi.org/10.1007/s00530-025-02158-w) |
+| 177 | 101 | 1 | 1 | DOI:10.1007/s12647-026-00908-3 | HIAPLLM: IoT-Enabled Hybrid Edge–Cloud LLM for Real-Time, Privacy-Preserving Air Quality Advisories in India | 2026-02-24 | MAPAN | 1 | 1 |  | [source](https://doi.org/10.1007/s12647-026-00908-3) |
 | 178 | 101 | 1 | 1 | DOI:10.1016/j.imavis.2026.105895 | Integrating spatial features and dynamically learned temporal features via contrastive learning for video temporal grounding in LLM | 2026-03-01 | Image and Vision Computing | 1 | 1 |  | [source](https://doi.org/10.1016/j.imavis.2026.105895) |
 | 179 | 101 | 1 | 1 | DOI:10.1016/j.ins.2026.124065 | Graph-based regime-aware Q-transformers for explainable offline reinforcement learning | 2026-08-01 | Information Sciences | 1 | 1 |  | [source](https://doi.org/10.1016/j.ins.2026.124065) |
 | 180 | 101 | 1 | 1 | DOI:10.1016/j.neucom.2026.134838 | A lifecycle-oriented survey of LLM-based agents: Workflow, graph augmentation, and future directions | 2026-08-01 | Neurocomputing | 1 | 1 |  | [source](https://doi.org/10.1016/j.neucom.2026.134838) |

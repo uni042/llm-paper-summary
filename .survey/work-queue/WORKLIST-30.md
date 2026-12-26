@@ -1,7 +1,7 @@
 # Scheduled worker :30 worklist
 
 Worker: `scheduled-chat-30`  
-Generated: `2026-12-25T23:25:29+00:00`
+Generated: `2026-12-26T03:43:40+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -200,10 +200,10 @@ ready総数: **7** / 未claim総数: **7** / このworker向け: **2**
 | 171 | 110 | 1 | 1 | DOI:10.1007/978-981-92-1462-4_23 | MITS: Enhanced Tree Search Reasoning for LLMs via Pointwise Mutual Information | 2026-06-07 | Lecture Notes in Computer Science | 10 | 1 | 自己整合性などの全体トレース型テスト時スケーリングと、信頼度でトレースを選別する方式の間にあり、分岐位置の特定と継続の将来評価を分離して局所介入へ寄せた研究 | [source](https://doi.org/10.1007/978-981-92-1462-4_23) |
 | 172 | 106 | 1 | 1 | DOI:10.1016/j.scico.2026.103446 | Securing LLM code generation: Leveraging prompt engineering to mitigate vulnerabilities across models and languages | 2026-01-01 | Science of Computer Programming | 6 | 1 |  | [source](https://doi.org/10.1016/j.scico.2026.103446) |
 | 173 | 103 | 1 | 1 | DOI:10.1016/j.ipm.2025.104509 | Problem decomposition guided by reasoning utility for complex reasoning in LLMs | 2026-04-01 | Information Processing & Management | 3 | 1 |  | [source](https://doi.org/10.1016/j.ipm.2025.104509) |
-| 174 | 102 | 1 | 1 | DOI:10.1016/j.eswa.2026.131704 | CORE: A cognitive science-inspired framework for task-adaptive reasoning enhancement in large language models | 2026-06-01 | Expert systems with applications | 2 | 1 | Conditional Computation | [source](https://doi.org/10.1016/j.eswa.2026.131704) |
-| 175 | 102 | 1 | 1 | DOI:10.1016/j.patcog.2026.113922 | MEERA: Multimodal experts for evidence routing and sparse LLM adaptation in sentiment analysis | 2026-05-01 | Pattern Recognition | 2 | 1 |  | [source](https://doi.org/10.1016/j.patcog.2026.113922) |
-| 176 | 101 | 1 | 1 | DOI:10.1007/s00530-025-02158-w | Cross-modal spatio-temporal fusion weakly supervised video anomaly detection based on large-scale vision-language models | 2026-02-03 | Multimedia Systems | 1 | 1 | state space models / selective SSM / recurrent inference / hardware-aware sequence modeling | [source](https://doi.org/10.1007/s00530-025-02158-w) |
-| 177 | 101 | 1 | 1 | DOI:10.1007/s12647-026-00908-3 | HIAPLLM: IoT-Enabled Hybrid Edge–Cloud LLM for Real-Time, Privacy-Preserving Air Quality Advisories in India | 2026-02-24 | MAPAN | 1 | 1 |  | [source](https://doi.org/10.1007/s12647-026-00908-3) |
+| 174 | 102 | 1 | 1 | DOI:10.1016/j.eswa.2026.131600 | Improving cross-lingual dependency parsing via LLM-based transferring and self-optimizing synthetic data augmentation | 2026-06-01 | Expert systems with applications | 2 | 1 |  | [source](https://doi.org/10.1016/j.eswa.2026.131600) |
+| 175 | 102 | 1 | 1 | DOI:10.1016/j.neucom.2026.134565 | DiffuSteer: Conditional generative steering of large language models in activation space | 2026-07-01 | Neurocomputing | 2 | 1 | 15-inference-early-exit | [source](https://doi.org/10.1016/j.neucom.2026.134565) |
+| 176 | 101 | 1 | 1 | DOI:10.1007/s00371-026-04582-z | Cross-modal alignment enhancement for lightweight large vision language models | 2026-08-19 | The Visual Computer | 1 | 1 | 12-multimodal-inference | [source](https://doi.org/10.1007/s00371-026-04582-z) |
+| 177 | 101 | 1 | 1 | DOI:10.1007/s10664-026-10856-w | Robustness evaluation and enhancement of LLMs in code generation: an empirical study | 2026-04-07 | Empirical Software Engineering | 1 | 1 | LLM Serving / Scheduling / Disaggregation | [source](https://doi.org/10.1007/s10664-026-10856-w) |
 | 178 | 101 | 1 | 1 | DOI:10.1016/j.eswa.2026.133777 | Planning as graphs: Adaptive agentic planning for LLM agents | 2026-07-01 | Expert systems with applications | 1 | 1 |  | [source](https://doi.org/10.1016/j.eswa.2026.133777) |
 | 179 | 101 | 1 | 1 | DOI:10.1016/j.ins.2026.123445 | MaTra4LS: Mamba-transformer dual-architecture for long and short-term interests fusion in sequential recommendation | 2026-04-01 | Information Sciences | 1 | 1 |  | [source](https://doi.org/10.1016/j.ins.2026.123445) |
 | 180 | 101 | 1 | 1 | DOI:10.1016/j.is.2026.102701 | Empowering LLMs with disentangled structure awareness for prompt-based knowledge graph completion | 2026-02-01 | Information Systems | 1 | 1 |  | [source](https://doi.org/10.1016/j.is.2026.102701) |
