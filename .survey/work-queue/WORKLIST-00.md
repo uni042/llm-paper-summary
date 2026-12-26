@@ -1,7 +1,7 @@
 # Scheduled worker :00 worklist
 
 Worker: `scheduled-chat-00`  
-Generated: `2026-12-26T13:07:35+00:00`
+Generated: `2026-12-26T16:52:18+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -476,9 +476,9 @@ ready総数: **7** / 未claim総数: **7** / このworker向け: **3**
 | 446 | 101 | 1 | 1 | DOI:10.62762/jrsc.2026.867713 | TrustCompute: Result Validation, Reputation-Aware Scheduling and Quality-Based Payments for Outsourced LoRA Fine-Tuning | 2026-09-19 | Journal of Reliable and Secure Computing | 1 | 1 |  | [source](https://doi.org/10.62762/jrsc.2026.867713) |
 | 447 | 98 | 1 | 1 | DOI:10.1145/3357150.3357395 | Compute First Networking: Distributed Computing meets ICN | 2019-09-24 | Information-Centric Networking | 98 | 1 |  | [source](https://doi.org/10.1145/3357150.3357395) |
 | 448 | 91 | 1 | 1 | DOI:10.1016/j.aei.2024.103004 | Double attention-guided tree-inspired grade decision network: A method for bearing fault diagnosis of unbalanced samples under strong noise conditions | 2025-01-01 | Advanced Engineering Informatics | 91 | 1 |  | [source](https://doi.org/10.1016/j.aei.2024.103004) |
-| 449 | 86 | 1 | 1 | SemanticScholar:121c3860d5e3917c658dfac7e1f56ba297e87a6c | Channel Permutations for N: M Sparsity | 2021 | Neural Information Processing Systems | 76 | 1 |  | [source](https://www.semanticscholar.org/paper/121c3860d5e3917c658dfac7e1f56ba297e87a6c) |
-| 450 | 81 | 1 | 1 | DOI:10.1145/3510003.3510224 | AST-Trans: Code Summarization with Efficient Tree-Structured Attention | 2022-05-01 | International Conference on Software Engineering | 81 | 1 |  | [source](https://doi.org/10.1145/3510003.3510224) |
-| 451 | 77 | 1 | 1 | DOI:10.1016/j.neucom.2021.10.099 | Co-attention network with label embedding for text classification | 2021-11-01 | Neurocomputing | 77 | 1 |  | [source](https://doi.org/10.1016/j.neucom.2021.10.099) |
+| 449 | 86 | 1 | 1 | SemanticScholar:998d403eaaad91b9a6f455da3276dd8200215528 | Overcoming the Memory Wall with CXL-Enabled SSDs | 2023 | USENIX Annual Technical Conference | 76 | 1 |  | [source](https://www.semanticscholar.org/paper/998d403eaaad91b9a6f455da3276dd8200215528) |
+| 450 | 78 | 1 | 1 | DOI:10.1109/INFOCOM41043.2020.9155446 | Preemptive All-reduce Scheduling for Expediting Distributed DNN Training | 2020-07-01 | IEEE Conference on Computer Communications | 78 | 1 |  | [source](https://doi.org/10.1109/INFOCOM41043.2020.9155446) |
+| 451 | 77 | 1 | 1 | DOI:10.1038/s41588-024-02044-7 | A scalable variational inference approach for increased mixed-model association power | 2025-01-09 | Nature Genetics | 77 | 1 | PyTorch 2 torch.compileの設計と評価を報告する論文。 | [source](https://doi.org/10.1038/s41588-024-02044-7) |
 | 452 | 72 | 1 | 1 | DOI:10.1145/3472883.3486981 | Atoll: A Scalable Low-Latency Serverless Platform | 2021-11-01 | ACM Symposium on Cloud Computing | 72 | 1 |  | [source](https://doi.org/10.1145/3472883.3486981) |
 | 453 | 66 | 1 | 1 | DOI:10.1016/j.patcog.2022.109258 | A Dual Self-Attention mechanism for vehicle re-Identification | 2022-12-01 | Pattern Recognition | 66 | 1 |  | [source](https://doi.org/10.1016/j.patcog.2022.109258) |
 | 454 | 58 | 1 | 1 | SemanticScholar:7becfdf8b49ab50f579e4f617d6dfa154f3885e4 | Top-k Training of GANs: Improving GAN Performance by Throwing Away Bad Samples | 2020-02-14 | Neural Information Processing Systems | 48 | 1 |  | [source](https://www.semanticscholar.org/paper/7becfdf8b49ab50f579e4f617d6dfa154f3885e4) |

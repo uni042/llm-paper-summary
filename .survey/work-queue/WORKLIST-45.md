@@ -1,7 +1,7 @@
 # Scheduled worker :45 worklist
 
 Worker: `scheduled-chat-45`  
-Generated: `2026-12-26T13:07:35+00:00`
+Generated: `2026-12-26T16:52:18+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -474,9 +474,9 @@ ready総数: **7** / 未claim総数: **7** / このworker向け: **2**
 | 445 | 101 | 1 | 1 | DOI:10.48550/arXiv.2604.18916 | Error-free Training for MedMNIST Datasets | 2026-04-20 | arXiv.org | 1 | 1 |  | [source](https://doi.org/10.48550/arXiv.2604.18916) |
 | 446 | 98 | 1 | 1 | DOI:10.1016/j.apenergy.2022.120127 | Interpretable temporal-spatial graph attention network for multi-site PV power forecasting | 2022-12-01 | Applied Energy | 98 | 1 |  | [source](https://doi.org/10.1016/j.apenergy.2022.120127) |
 | 447 | 94 | 1 | 1 | SemanticScholar:bff99fde2382c904c1f5a45a39e52a675ccde5de | Pay Attention to Features, Transfer Learn Faster CNNs | 2020-04-30 | International Conference on Learning Representations | 84 | 1 |  | [source](https://www.semanticscholar.org/paper/bff99fde2382c904c1f5a45a39e52a675ccde5de) |
-| 448 | 86 | 1 | 1 | DOI:10.14778/3231751.3231765 | Chi: A Scalable and Programmable Control Plane for Distributed Stream Processing Systems | 2018-06-01 | Proceedings of the VLDB Endowment | 86 | 1 |  | [source](https://doi.org/10.14778/3231751.3231765) |
-| 449 | 82 | 1 | 1 | DOI:10.1016/j.isci.2023.106536 | Generative pretraining from large-scale transcriptomes for single-cell deciphering | 2023-04-01 | iScience | 82 | 1 |  | [source](https://doi.org/10.1016/j.isci.2023.106536) |
-| 450 | 78 | 1 | 1 | SemanticScholar:6c5390b3dc3f15c4ab9c2190119be728da9aeb40 | Delayed Gradient Averaging: Tolerate the Communication Latency in Federated Learning | 2021 |  | 78 | 1 |  | [source](https://www.semanticscholar.org/paper/6c5390b3dc3f15c4ab9c2190119be728da9aeb40) |
+| 448 | 86 | 1 | 1 | SemanticScholar:121c3860d5e3917c658dfac7e1f56ba297e87a6c | Channel Permutations for N: M Sparsity | 2021 | Neural Information Processing Systems | 76 | 1 |  | [source](https://www.semanticscholar.org/paper/121c3860d5e3917c658dfac7e1f56ba297e87a6c) |
+| 449 | 81 | 1 | 1 | DOI:10.1145/3510003.3510224 | AST-Trans: Code Summarization with Efficient Tree-Structured Attention | 2022-05-01 | International Conference on Software Engineering | 81 | 1 |  | [source](https://doi.org/10.1145/3510003.3510224) |
+| 450 | 77 | 1 | 1 | DOI:10.1016/j.neucom.2021.10.099 | Co-attention network with label embedding for text classification | 2021-11-01 | Neurocomputing | 77 | 1 |  | [source](https://doi.org/10.1016/j.neucom.2021.10.099) |
 | 451 | 74 | 1 | 1 | DOI:10.1109/TPAMI.2020.3008558 | Multiple Trajectory Prediction of Moving Agents With Memory Augmented Networks | 2020-07-10 | IEEE Transactions on Pattern Analysis and Machine Intelligence | 74 | 1 |  | [source](https://doi.org/10.1109/TPAMI.2020.3008558) |
 | 452 | 69 | 1 | 1 | SemanticScholar:da5d78b3e3a1544fde98fba86088e1215e97cbe8 | All NLP Tasks Are Generation Tasks: A General Pretraining Framework | 2021 | arXiv.org | 69 | 1 |  | [source](https://www.semanticscholar.org/paper/da5d78b3e3a1544fde98fba86088e1215e97cbe8) |
 | 453 | 61 | 1 | 1 | DOI:10.1016/j.ress.2023.109232 | Causal Graph Attention Network with Disentangled Representations for Complex Systems Fault Detection | 2023-03-01 | Reliability Engineering & System Safety | 61 | 1 |  | [source](https://doi.org/10.1016/j.ress.2023.109232) |

@@ -1,7 +1,7 @@
 # Scheduled worker :30 worklist
 
 Worker: `scheduled-chat-30`  
-Generated: `2026-12-26T13:07:35+00:00`
+Generated: `2026-12-26T16:52:18+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -474,10 +474,10 @@ ready総数: **7** / 未claim総数: **7** / このworker向け: **2**
 | 445 | 101 | 1 | 1 | DOI:10.3390/s26010307 | EffiShapeFormer: Shapelet-Based Sensor Time Series Classification with Dual Filtering and Convolutional-Inverted Attention | 2026-01-01 | Italian National Conference on Sensors | 1 | 1 |  | [source](https://doi.org/10.3390/s26010307) |
 | 446 | 100 | 1 | 1 | DOI:10.1145/3361525.3361535 | On the FaaS Track: Building Stateful Distributed Applications with Serverless Architectures | 2019-12-09 | International Middleware Conference | 100 | 1 |  | [source](https://doi.org/10.1145/3361525.3361535) |
 | 447 | 97 | 1 | 1 | DOI:10.1016/j.neunet.2023.03.017 | Multi-level Feature Interaction and Efficient Non-Local Information Enhanced Channel Attention for image dehazing | 2023-03-01 | Neural Networks | 97 | 1 |  | [source](https://doi.org/10.1016/j.neunet.2023.03.017) |
-| 448 | 88 | 1 | 1 | DOI:10.1038/s42256-024-00888-6 | Learning motif-based graphs for drug–drug interaction prediction via local–global self-attention | 2024-08-27 | Nature Machine Intelligence | 88 | 1 |  | [source](https://doi.org/10.1038/s42256-024-00888-6) |
-| 449 | 86 | 1 | 1 | SemanticScholar:998d403eaaad91b9a6f455da3276dd8200215528 | Overcoming the Memory Wall with CXL-Enabled SSDs | 2023 | USENIX Annual Technical Conference | 76 | 1 |  | [source](https://www.semanticscholar.org/paper/998d403eaaad91b9a6f455da3276dd8200215528) |
-| 450 | 78 | 1 | 1 | DOI:10.1109/INFOCOM41043.2020.9155446 | Preemptive All-reduce Scheduling for Expediting Distributed DNN Training | 2020-07-01 | IEEE Conference on Computer Communications | 78 | 1 |  | [source](https://doi.org/10.1109/INFOCOM41043.2020.9155446) |
-| 451 | 77 | 1 | 1 | DOI:10.1038/s41588-024-02044-7 | A scalable variational inference approach for increased mixed-model association power | 2025-01-09 | Nature Genetics | 77 | 1 | PyTorch 2 torch.compileの設計と評価を報告する論文。 | [source](https://doi.org/10.1038/s41588-024-02044-7) |
+| 448 | 86 | 1 | 1 | DOI:10.14778/3231751.3231765 | Chi: A Scalable and Programmable Control Plane for Distributed Stream Processing Systems | 2018-06-01 | Proceedings of the VLDB Endowment | 86 | 1 |  | [source](https://doi.org/10.14778/3231751.3231765) |
+| 449 | 82 | 1 | 1 | DOI:10.1016/j.isci.2023.106536 | Generative pretraining from large-scale transcriptomes for single-cell deciphering | 2023-04-01 | iScience | 82 | 1 |  | [source](https://doi.org/10.1016/j.isci.2023.106536) |
+| 450 | 78 | 1 | 1 | SemanticScholar:6c5390b3dc3f15c4ab9c2190119be728da9aeb40 | Delayed Gradient Averaging: Tolerate the Communication Latency in Federated Learning | 2021 |  | 78 | 1 |  | [source](https://www.semanticscholar.org/paper/6c5390b3dc3f15c4ab9c2190119be728da9aeb40) |
+| 451 | 74 | 1 | 1 | DOI:10.1038/s42256-024-00888-6 | Learning motif-based graphs for drug–drug interaction prediction via local–global self-attention | 2024-08-27 | Nature Machine Intelligence | 74 | 1 |  | [source](https://doi.org/10.1038/s42256-024-00888-6) |
 | 452 | 70 | 1 | 1 | DOI:10.1007/s11227-022-04881-x | SA-ASBA: a hybrid model for aspect-based sentiment analysis using synthetic attention in pre-trained language BERT model with extreme gradient boosting | 2022-10-24 | Journal of Supercomputing | 60 | 1 |  | [source](https://doi.org/10.1007/s11227-022-04881-x) |
 | 453 | 63 | 1 | 1 | DOI:10.1609/aaai.v36i1.19933 | Complementary Attention Gated Network for Pedestrian Trajectory Prediction | 2022-06-28 | AAAI Conference on Artificial Intelligence | 63 | 1 |  | [source](https://doi.org/10.1609/aaai.v36i1.19933) |
 | 454 | 57 | 1 | 1 | SemanticScholar:764c400ac71c73eb533223723520b6b8a44cd5bf | AutoAttend: Automated Attention Representation Search | 2021 | International Conference on Machine Learning | 47 | 1 |  | [source](https://www.semanticscholar.org/paper/764c400ac71c73eb533223723520b6b8a44cd5bf) |
