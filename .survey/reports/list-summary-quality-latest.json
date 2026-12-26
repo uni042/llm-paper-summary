@@ -11724,6 +11724,42 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/05-speculative-decoding-moe/2026-2612.40254-closing-the-quantization-gap-at-runtime-online-error-compensation-and-dy.md",
+      "status": "PASS",
+      "summary": "MoE自己投機的デコードの検証済み出力から各エキスパートのルーティング錐内で量子化誤差をオンライン線形補償し、単一読込Tritonカーネルと校正不要の動的精度配分で受理長を回復する方式を提案した。",
+      "char_count": 98,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/05-speculative-decoding-moe/2026-2612.40521-plateautree-hardware-tile-aligned-draft-tree-speculative-decoding-on-asc.md",
+      "status": "PASS",
+      "summary": "Ascend NPUのMatMulタイル段差・オンチップUB・静的グラフ制約に整合した無損失ツリー投機エンジンPlateauTreeをvllm-ascendへ実装し、GDN状態HBMを63.8分の1に削りつつ最大+15.7%高速化した。",
+      "char_count": 118,
+      "japanese_ratio": 0.855072463768116,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/05-speculative-decoding-moe/2026-2612.40677-torchspec-a-framework-for-disaggregated-speculative-decode-training.md",
+      "status": "PASS",
+      "summary": "ターゲット推論とドラフト学習を独立GPUプールに分離してMooncakeでストリーミング／NVMeリプレイ連携するTorchSpecを構築し、64K超フロンティアドリフト学習のストレージ・VRAM壁を解消した。",
+      "char_count": 105,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/05-speculative-decoding-moe/2026-2612.41054-dualgate-early-stopping-for-reasoning-language-models-via-selective-kv-c.md",
+      "status": "PASS",
+      "summary": "ハイブリッド推論言語モデルの全層注意KVキャッシュのみを非破壊で読み取る2段階早期終了DualGateを提案し、高精度維持のまま生成長を最大86%削減・vLLMを最大3.57倍高速化した。",
+      "char_count": 94,
+      "japanese_ratio": 0.9459459459459459,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/05-speculative-decoding-moe/2026-2ad70212cfe6-training-free-adaptive-speculative-decoding-via-linguistic-priors.md",
       "status": "PASS",
       "summary": "品詞別の予想驚き度で草稿木の追加展開を選び、内容語と機能語で検証窓を切り替えることで、EAGLE-3を超える実測復号速度を狙う学習不要の投機的復号方式。",
@@ -19899,6 +19935,33 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/07-kv-cache-optimization-compression/2026-2612.40477-kvsteer-configuration-aware-mixed-precision-kv-cache-allocation-for-spar.md",
+      "status": "PASS",
+      "summary": "疎MoEモデルでKVキャッシュ精度変更が後続ルーティングを変え層グループ間の利得が反転する現象を踏まえ、自然実行の出力KLと認定枝刈りで混合精度配置を最適化する探索手法を提案した。",
+      "char_count": 90,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/07-kv-cache-optimization-compression/2026-2612.40502-the-2kb-token-attending-directly-to-a-shared-cross-layer-kv-cache.md",
+      "status": "PASS",
+      "summary": "全層KVキャッシュを単一2KBのint4符号へ圧縮し、層別循環セクタ読込と射影折り畳み型融合TritonカーネルによりBF16へ展開せず直接注意計算して24GB GPUで64並列32K推論を実現した。",
+      "char_count": 100,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/07-kv-cache-optimization-compression/2026-2612.41143-good-readers-can-be-poor-writers-kv-cache-reuse-in-looped-language-model.md",
+      "status": "PASS",
+      "summary": "ループ言語モデル特有のKVキャッシュ読取・書込結合とクリティカルパスを理論解析し、2R-3個の同値類による接頭辞共有と終端読取専用再利用RTR-ROでvLLMサービングのメモリを1/3へ削減した。",
+      "char_count": 98,
+      "japanese_ratio": 0.9506172839506173,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/07-kv-cache-optimization-compression/2026-28d0e3a1162b-octopus-gated-selective-attention-for-memory-bounded-long-context-infere.md",
       "status": "PASS",
       "summary": "事前学習済みモデルの各層へ学習可能なゲートを付け、トークンごとの効用をKVヘッド単位で予測して高効用のKV状態だけを固定予算へ残すことで、履歴を一つの状態へ圧縮せずにメモリ有界な長文脈推論を実現する方式。",
@@ -27874,6 +27937,51 @@
       "summary": "マルチGPUサーバでのKVキャッシュ再ロードにおいて、既存マルチパス転送が単一ソケットDRAM帯域で頭打ちになる原因を突き止め、KV管理層側でプールをNUMAソケット分割配置しローカルPCIe経由の協調リレーとリロード優先調停を統合してTTFTを4.3〜4.4倍短縮した研究。",
       "char_count": 138,
       "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/10-kv-cache-offload-recomputation/2026-2612.39965-magnet-cache-aware-push-pull-scheduling-for-serverless-inference-service.md",
+      "status": "PASS",
+      "summary": "FaaS互換のハイブリッドPush&Pull実行とWasmtime隔離キャッシュ親和性ルーティングを備えたスケジューラMagnetを構築し、vLLM Router比TTFT最大26.55%短縮と汎用サービス高速化を実現した。",
+      "char_count": 112,
+      "japanese_ratio": 0.8611111111111112,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/10-kv-cache-offload-recomputation/2026-2612.40067-keys-before-queries-predicting-key-importance-for-long-context-llm-infer.md",
+      "status": "PASS",
+      "summary": "前層のソフトマックス前注意スコアから次層の重要キーをクエリ計算前に予測し、ホストメモリ上のKVキャッシュからの先読み転送を前層実行と重複させる予測型疎注意PSAを提案した。",
+      "char_count": 86,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/10-kv-cache-offload-recomputation/2026-2612.40324-sieve-estimate-aware-clustering-in-the-query-induced-space-for-sparse-at.md",
+      "status": "PASS",
+      "summary": "クエリ誘導計量空間での推定認識クラスタリングによりオフロード疎アテンションの希釈誤差を抑え、既存カーネル無改修・デコード追加負荷ゼロで128K精度と推論Pass@16を大幅改善した。",
+      "char_count": 91,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/10-kv-cache-offload-recomputation/2026-2612.40458-rivus-out-of-hbm-serving-infinite-remote-cpu-kv-cache-at-local-gpu-speed.md",
+      "status": "PASS",
+      "summary": "送信元CPUのLLC常駐集約とGPUDirect RDMA直接プッシュ、層別実行時間ベースの帯域スケジューリングにより遠隔CPU KVキャッシュをローカルGPU速度の95〜99%で供給する分散KV基盤Rivusを提案した。",
+      "char_count": 111,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/10-kv-cache-offload-recomputation/2026-2612.40534-tokenbox-reusing-vision-tokens-for-fast-and-efficient-vlm-serving.md",
+      "status": "PASS",
+      "summary": "16倍PQ圧縮した視覚トークンとKVキャッシュを適応型プールで共存させ、接頭辞再計算境界m*とハブ共有によりVLMサービングのTTFTを最大45.6%短縮した。",
+      "char_count": 80,
+      "japanese_ratio": 0.9830508474576272,
       "failures": [],
       "warnings": []
     },
@@ -61512,6 +61620,51 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/99-other-inference-systems/2026-2612.40066-surrogate-guided-measured-search-for-cost-efficient-llm-serving-configur.md",
+      "status": "PASS",
+      "summary": "ルーフライン代理モデルと少数実測の再較正・失敗リスク割引を反復してGPU/FW/精度/TPとエンジン設定を同時探索するMARSを提案し、実運用LLM推論コストの中央値を20.5%削減した。",
+      "char_count": 94,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/99-other-inference-systems/2026-2612.40290-faster-inference-and-training-of-large-language-models-using-strassen-li.md",
+      "status": "PASS",
+      "summary": "量子化誤差対策・活性化/量子化融合・通信重畳・KV連携重み和キャッシュを備えた劣立方行列積LLMシステムSubCubic-LLMを提案し、H200でvLLM比TTFT最大28%減と学習12%高速化を達成した。",
+      "char_count": 104,
+      "japanese_ratio": 0.9428571428571428,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/99-other-inference-systems/2026-2612.40881-ndguard-detecting-and-fixing-llm-inference-nondeterminism-on-edge-npus.md",
+      "status": "PASS",
+      "summary": "Qualcomm Hexagon NPU 3世代・3ランタイムで起きる温度/長文依存の非決定性データ競合を突き止め、1行パッチFix A（全3,560ステップ一致）と閉鎖ランタイム用プロキシNDGuardを公開した。",
+      "char_count": 108,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/99-other-inference-systems/2026-2612.40980-surco-survivor-compensation-for-recurrent-state-pruning-of-state-space-m.md",
+      "status": "PASS",
+      "summary": "Mamba-3/2の再帰状態をトレーニングフリーで50%削減しつつ、閉形式の生存者補償係数をC正規化重みへ吸収して追加演算ゼロでスループット最大1.86倍・精度劣化最小を実現した。",
+      "char_count": 90,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/99-other-inference-systems/2026-2612.41283-hylin-modality-aware-hybrid-attention-for-efficient-long-context-vision-.md",
+      "status": "PASS",
+      "summary": "視覚とテキストのモダリティ特性に応じて線形アテンションと因果ソフトマックスを切り替え、既存VLMの75%の層を効率化する蒸留フレームワークHyLinを提案した。",
+      "char_count": 80,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/99-other-inference-systems/2026-2b611e85a822-layer-wise-heterogeneity-guided-heterogeneous-pruning-an-llm-compression.md",
       "status": "PASS",
       "summary": "層ごとのフィッシャー重要度で感度を測り、層・チャネル・重みという三つの枝刈り粒度とスパース率を層ごとに割り当て、サロゲート関数で探索を高速化することで、精度と推論速度の調整可能な両立を狙う異種混合の枝刈り方式。",
@@ -62108,8 +62261,8 @@
   ],
   "coverage": {
     "mode": "changed_plus_rotation_merged",
-    "audited_today": 963,
-    "carried_forward": 5915,
-    "total": 6878
+    "audited_today": 934,
+    "carried_forward": 5961,
+    "total": 6895
   }
 }
