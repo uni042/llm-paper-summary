@@ -1,7 +1,7 @@
 # Scheduled worker :45 worklist
 
 Worker: `scheduled-chat-45`  
-Generated: `2026-12-26T18:17:40+00:00`
+Generated: `2026-12-26T20:41:31+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -66,10 +66,10 @@ ready総数: **7** / 未claim総数: **7** / このworker向け: **2**
 | 37 | 1 | 1 | 2 | DOI:10.1016/j.parco.2024.103114 | FastPTM: Fast weights loading of pre-trained models for parallel inference service provisioning | 2024-10-01 | Parallel Computing | 1 | 2 | LLM Serving / Scheduling / Disaggregation, Transformer inference runtime and variable-length request batching | [source](https://doi.org/10.1016/j.parco.2024.103114) |
 | 38 | 102 | 1 | 2 | DOI:10.1016/j.eswa.2026.132390 | Depth-selective LoRA: Augmenting mixture-of-recursions with sparse low-rank adaptation | 2026-04-01 | Expert systems with applications | 2 | 2 |  | [source](https://doi.org/10.1016/j.eswa.2026.132390) |
 | 39 | 101 | 1 | 2 | DOI:10.1186/s13677-026-00870-0 | Large model-driven edge-cloud collaboration for next-gen animation systems | 2026-03-02 | J. Cloud Comput. | 1 | 2 | 層単位の静的分割によるエッジ・クラウド協調推論に対し、ヘッド単位の細粒度分割と安定性保証付きの学習型動的制御を組み合わせた研究 | [source](https://doi.org/10.1186/s13677-026-00870-0) |
-| 40 | 10 | 1 | 2 | DOI:10.1016/j.eswa.2026.133857 | Reason-aware grounding verification with calibrated rejection thresholds for privacy-aware offline Arabic-English edge RAG voice assistants on NVIDIA Jetson | 2026-08-01 | Expert systems with applications | 0 | 2 | LLM Serving / Scheduling / Disaggregation, post-training quantization / second-order compression / weight-only LLM inference | [source](https://doi.org/10.1016/j.eswa.2026.133857) |
-| 41 | 10 | 1 | 2 | arXiv:2603.23989 | CoCR-RAG: Enhancing Retrieval-Augmented Generation in Web Q&A via Concept-oriented Context Reconstruction | 2026-03-25 | arXiv.org | 0 | 2 |  | [source](https://arxiv.org/abs/2603.23989) |
-| 42 | 10 | 1 | 2 | arXiv:2609.24066 | Efficient Reasoning Exploration via State-Conditioned Latent Steering with Progress Guidance | 2026-09-21 | arXiv.org | 0 | 2 | 04-conditional-computation, LLM Serving / Scheduling / Disaggregation | [source](https://arxiv.org/abs/2609.24066) |
-| 43 | 10 | 1 | 2 | arXiv:2610.13568 | Rationally Linearized MLPs | 2026-10-09 | arXiv.org | 0 | 2 | arXiv:2405.16406のICLR 2025採録版。 | [source](https://arxiv.org/abs/2610.13568) |
+| 40 | 10 | 1 | 2 | DOI:10.1016/j.comnet.2026.112257 | Eco-efficient task scheduling for MLLMs in edge-cloud continuum | 2026-03-01 | Comput. Networks | 0 | 2 | 08-edge-on-device-llm-systems, survey-edge-llm | [source](https://doi.org/10.1016/j.comnet.2026.112257) |
+| 41 | 10 | 1 | 2 | DOI:10.1609/aaai.v40i32.39922 | Efficient Plug-and-Play Weight Refinement for Sparse Large Models | 2026-03-14 | AAAI Conference on Artificial Intelligence | 0 | 2 |  | [source](https://doi.org/10.1609/aaai.v40i32.39922) |
+| 42 | 10 | 1 | 2 | arXiv:2609.01374 | Behaviorally Effective LoRA Writes Are Sparse and Structured | 2026-09-01 | arXiv.org | 0 | 2 |  | [source](https://arxiv.org/abs/2609.01374) |
+| 43 | 10 | 1 | 2 | arXiv:2610.02882 | DyRA: Dynamic Residual Approximation for Efficient Matrix Multiplication in DNNs | 2026-10-02 | arXiv.org | 0 | 2 | 16-weight-quantization-compression | [source](https://arxiv.org/abs/2610.02882) |
 | 44 | 10 | 1 | 2 | arXiv:2612.29194 | When can repeated queries dominate a single query? | 2026-12-17 |  | 0 | 2 | 04-conditional-computation | [source](https://arxiv.org/abs/2612.29194) |
 | 45 | 4 | 1 | 2 | SemanticScholar:0f36f59d3abf07ab98ff8d95dfd2ecbec0dfa62e | Bulk Bitwise Accumulation in Commercial DRAM |  |  | 4 | 2 |  | [source](https://www.semanticscholar.org/paper/0f36f59d3abf07ab98ff8d95dfd2ecbec0dfa62e) |
 | 46 | 2 | 1 | 2 | SemanticScholar:8c2b7c643d38fe359edeb23c91a49ee714f1c7d0 | CloudButton Prototype of Abstractions , Fault-tolerance and Porting Tools | 2020 |  | 2 | 2 |  | [source](https://www.semanticscholar.org/paper/8c2b7c643d38fe359edeb23c91a49ee714f1c7d0) |

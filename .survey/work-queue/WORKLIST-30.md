@@ -1,7 +1,7 @@
 # Scheduled worker :30 worklist
 
 Worker: `scheduled-chat-30`  
-Generated: `2026-12-26T18:17:40+00:00`
+Generated: `2026-12-26T20:41:31+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -66,10 +66,10 @@ ready総数: **7** / 未claim総数: **7** / このworker向け: **2**
 | 37 | 3 | 1 | 2 | arXiv:2512.17589 | Torrent : A Distributed DMA for Efficient and Flexible Point-to-Multipoint Data Movement | 2025-12-19 | Design, Automation and Test in Europe | 3 | 2 | ニアメモリ計算とヘテロジニアスSoCの系譜。最終レベルキャッシュ近傍の計算（ChenらのIntel 4の先行チップ等）と、スパースML向け異種RISC-V SoCである先行チップRASoCのスパースアクセラレータ設計を受け継ぎ、密とスパースの両アクセラレータを同一チップへ統合した立場を取る | [source](https://arxiv.org/abs/2512.17589) |
 | 38 | 128 | 1 | 2 | arXiv:2603.28618 | Seeing with You: Perception-Reasoning Coevolution for Multimodal Reasoning | 2026-03-30 | Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing | 18 | 2 |  | [source](https://arxiv.org/abs/2603.28618) |
 | 39 | 101 | 1 | 2 | DOI:10.1117/12.3097560 | ADEPT: adaptive delegation of expert prompts to trained SLMs for agentic AI use cases | 2026-01-16 | International Conference on Artificial Intelligence, Automation, and Algorithms | 1 | 2 |  | [source](https://doi.org/10.1117/12.3097560) |
-| 40 | 10 | 1 | 2 | DOI:10.1016/j.comnet.2026.112257 | Eco-efficient task scheduling for MLLMs in edge-cloud continuum | 2026-03-01 | Comput. Networks | 0 | 2 | 08-edge-on-device-llm-systems, survey-edge-llm | [source](https://doi.org/10.1016/j.comnet.2026.112257) |
-| 41 | 10 | 1 | 2 | DOI:10.1609/aaai.v40i32.39922 | Efficient Plug-and-Play Weight Refinement for Sparse Large Models | 2026-03-14 | AAAI Conference on Artificial Intelligence | 0 | 2 |  | [source](https://doi.org/10.1609/aaai.v40i32.39922) |
-| 42 | 10 | 1 | 2 | arXiv:2609.01374 | Behaviorally Effective LoRA Writes Are Sparse and Structured | 2026-09-01 | arXiv.org | 0 | 2 |  | [source](https://arxiv.org/abs/2609.01374) |
-| 43 | 10 | 1 | 2 | arXiv:2610.02882 | DyRA: Dynamic Residual Approximation for Efficient Matrix Multiplication in DNNs | 2026-10-02 | arXiv.org | 0 | 2 | 16-weight-quantization-compression | [source](https://arxiv.org/abs/2610.02882) |
+| 40 | 10 | 1 | 2 | DOI:10.1007/s44163-026-02512-5 | A closed loop multimodal auditing framework for enhancing artificial intelligence reliability in medical emergency response | 2026-10-23 | Discover Artificial Intelligence | 0 | 2 |  | [source](https://doi.org/10.1007/s44163-026-02512-5) |
+| 41 | 10 | 1 | 2 | DOI:10.1016/j.sysarc.2026.104056 | Anchor-NDP: An importance-based prefix KV management framework for CXL-enabled NDP | 2026-12-01 | Journal of systems architecture | 0 | 2 | cpu-offload | [source](https://doi.org/10.1016/j.sysarc.2026.104056) |
+| 42 | 10 | 1 | 2 | arXiv:2608.12822 | RealmEye: Virtual Machine Introspection for Arm CCA Realm VMs | 2026-08-13 | arXiv.org | 0 | 2 | 99-other-inference-systems, TEEによる秘匿実行とLoRAによる分離可能な適応を組み合わせ、保護の単位をモデル全体から提供者ごとのアダプタへ小さくすることで、分割実行を実用的な遅延に収めた推論システム研究。推論システムとの関連は、分割実行のスケジューリングと遅延評価が論文の中核の1つをなす点にある | [source](https://arxiv.org/abs/2608.12822) |
+| 43 | 10 | 1 | 2 | arXiv:2609.37151 | FlowMAS: Learning Multi-Agent Workflow Topology via Information-guided Generative Flow Network | 2026-09-29 | arXiv.org | 0 | 2 |  | [source](https://arxiv.org/abs/2609.37151) |
 | 44 | 10 | 1 | 2 | arXiv:2611.06501 | CRESiST: Self-Enhancing Explorative Policy Learning for Simultaneous Speech Translation | 2026-11-04 |  | 0 | 2 | 07-kv-cache-optimization-compression | [source](https://arxiv.org/abs/2611.06501) |
 | 45 | 4 | 1 | 2 | DOI:10.1117/12.3066474 | Integrated PCM-based DAC/ADC design for energy-efficient photonic computing | 2025-09-17 | NanoScience + Engineering | 4 | 2 |  | [source](https://doi.org/10.1117/12.3066474) |
 | 46 | 2 | 1 | 2 | SemanticScholar:0655f48f541cf416382af0fb65e1a4bcd9c01331 | Calibration Enhanced Decision Maker: Towards Trustworthy Sequential Decision-Making with Large Sequence Models | 2026 | Trans. Mach. Learn. Res. | 2 | 2 | state space models / selective SSM / recurrent inference / hardware-aware sequence modeling | [source](https://www.semanticscholar.org/paper/0655f48f541cf416382af0fb65e1a4bcd9c01331) |
