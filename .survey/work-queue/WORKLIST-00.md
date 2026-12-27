@@ -1,7 +1,7 @@
 # Scheduled worker :00 worklist
 
 Worker: `scheduled-chat-00`  
-Generated: `2026-12-27T16:18:07+00:00`
+Generated: `2026-12-27T19:20:38+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -487,7 +487,7 @@ ready総数: **7** / 未claim総数: **7** / このworker向け: **3**
 | 457 | 54 | 1 | 1 | DOI:10.3390/electronics14040677 | State of the Art in Parallel and Distributed Systems: Emerging Trends and Challenges | 2025-02-10 | Electronics | 54 | 1 |  | [source](https://doi.org/10.3390/electronics14040677) |
 | 458 | 52 | 1 | 1 | DOI:10.1016/j.knosys.2024.111473 | FL-Net: A multi-scale cross-decomposition network with frequency external attention for long-term time series forecasting | 2024-02-01 | Knowledge-Based Systems | 52 | 1 |  | [source](https://doi.org/10.1016/j.knosys.2024.111473) |
 | 459 | 48 | 1 | 1 | DOI:10.1145/3295500.3356175 | Legate NumPy: Accelerated and Distributed Array Computing | 2019-11-17 | International Conference for High Performance Computing, Networking, Storage and Analysis | 48 | 1 |  | [source](https://doi.org/10.1145/3295500.3356175) |
-| 460 | 46 | 1 | 1 | DOI:10.1007/978-3-030-58621-8_34 | DataMix: Efficient Privacy-Preserving Edge-Cloud Inference | 2020 | European Conference on Computer Vision | 46 | 1 |  | [source](https://doi.org/10.1007/978-3-030-58621-8_34) |
+| 460 | 47 | 1 | 1 | DOI:10.1109/TMC.2024.3457793 | Joint Optimization of Device Placement and Model Partitioning for Cooperative DNN Inference in Heterogeneous Edge Computing | 2025-01-01 | IEEE Transactions on Mobile Computing | 47 | 1 |  | [source](https://doi.org/10.1109/TMC.2024.3457793) |
 | 461 | 45 | 1 | 1 | DOI:10.1145/3229543.3229544 | HiPS: Hierarchical Parameter Synchronization in Large-Scale Distributed Machine Learning | 2018-08-07 | NetAI@SIGCOMM | 35 | 1 |  | [source](https://doi.org/10.1145/3229543.3229544) |
 | 462 | 43 | 1 | 1 | SemanticScholar:d174e12ef7d7726f8cae7e09bf3489bdf2d16fc7 | PLIN: A Persistent Learned Index for Non-Volatile Memory with High Performance and Instant Recovery | 2022 | Proceedings of the VLDB Endowment | 43 | 1 |  | [source](https://www.semanticscholar.org/paper/d174e12ef7d7726f8cae7e09bf3489bdf2d16fc7) |
 | 463 | 39 | 1 | 1 | SemanticScholar:7f8f66a202f6be467bc0e5a3589096bbb6714fa0 | Selective Brain Damage: Measuring the Disparate Impact of Model Pruning | 2019-11-13 | arXiv.org | 39 | 1 |  | [source](https://www.semanticscholar.org/paper/7f8f66a202f6be467bc0e5a3589096bbb6714fa0) |

@@ -1,7 +1,7 @@
 # Scheduled worker :45 worklist
 
 Worker: `scheduled-chat-45`  
-Generated: `2026-12-27T16:18:07+00:00`
+Generated: `2026-12-27T19:20:38+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -485,7 +485,7 @@ ready総数: **7** / 未claim総数: **7** / このworker向け: **2**
 | 456 | 54 | 1 | 1 | DOI:10.1145/3626717 | ALP: Adaptive Lossless floating-Point Compression | 2023-12-08 | Proc. ACM Manag. Data | 54 | 1 | Offload / Hierarchical Memory | [source](https://doi.org/10.1145/3626717) |
 | 457 | 52 | 1 | 1 | DOI:10.1016/j.cviu.2024.103930 | PPformer: Using pixel-wise and patch-wise cross-attention for low-light image enhancement | 2024-01-01 | Computer Vision and Image Understanding | 52 | 1 |  | [source](https://doi.org/10.1016/j.cviu.2024.103930) |
 | 458 | 48 | 1 | 1 | DOI:10.1007/s11263-025-02398-3 | Parameter Efficient Fine-Tuning for Multi-modal Generative Vision Models with Möbius-Inspired Transformation | 2025-03-13 | International Journal of Computer Vision | 48 | 1 | sparse attention / long-context Transformer | [source](https://doi.org/10.1007/s11263-025-02398-3) |
-| 459 | 47 | 1 | 1 | DOI:10.1109/TMC.2024.3457793 | Joint Optimization of Device Placement and Model Partitioning for Cooperative DNN Inference in Heterogeneous Edge Computing | 2025-01-01 | IEEE Transactions on Mobile Computing | 47 | 1 |  | [source](https://doi.org/10.1109/TMC.2024.3457793) |
+| 459 | 47 | 1 | 1 | DOI:10.1007/978-3-030-58621-8_34 | DataMix: Efficient Privacy-Preserving Edge-Cloud Inference | 2020 | European Conference on Computer Vision | 47 | 1 |  | [source](https://doi.org/10.1007/978-3-030-58621-8_34) |
 | 460 | 46 | 1 | 1 | DOI:10.48550/arXiv.2203.09095 | CodeReviewer: Pre-Training for Automating Code Review Activities | 2022-03-17 | arXiv.org | 46 | 1 |  | [source](https://doi.org/10.48550/arXiv.2203.09095) |
 | 461 | 44 | 1 | 1 | DOI:10.1145/3318464.3389734 | DeepSqueeze: Deep Semantic Compression for Tabular Data | 2020-05-29 | SIGMOD Conference | 44 | 1 |  | [source](https://doi.org/10.1145/3318464.3389734) |
 | 462 | 42 | 1 | 1 | DOI:10.25007/ajnu.v10n3a1145 | Python Parallel Processing and Multiprocessing: A Rivew | 2021 | Academic Journal of Nawroz University | 42 | 1 |  | [source](https://doi.org/10.25007/ajnu.v10n3a1145) |
