@@ -1,7 +1,7 @@
 # Scheduled worker :00 worklist
 
 Worker: `scheduled-chat-00`  
-Generated: `2026-12-27T06:44:36+00:00`
+Generated: `2026-12-27T08:59:27+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -497,15 +497,15 @@ ready総数: **7** / 未claim総数: **7** / このworker向け: **3**
 | 467 | 33 | 1 | 1 | DOI:10.1016/j.future.2021.10.007 | Distributed workflows with Jupyter | 2021-10-01 | Future generations computer systems | 33 | 1 |  | [source](https://doi.org/10.1016/j.future.2021.10.007) |
 | 468 | 33 | 1 | 1 | SemanticScholar:d931f84abfc4550c10ceb113b142c8eb3e07571e | Curriculum Learning: A Regularization Method for Efficient and Stable Billion-Scale GPT Model Pre-Training | 2021 | arXiv.org | 33 | 1 |  | [source](https://www.semanticscholar.org/paper/d931f84abfc4550c10ceb113b142c8eb3e07571e) |
 | 469 | 31 | 1 | 1 | DOI:10.1016/j.sysarc.2022.102464 | A survey and experimental analysis of checkpointing techniques for energy harvesting devices | 2022-03-01 | Journal of systems architecture | 31 | 1 | 08-edge-on-device-llm-systems | [source](https://doi.org/10.1016/j.sysarc.2022.102464) |
-| 470 | 31 | 1 | 1 | DOI:10.52202/068431-2778 | Exposing and Exploiting Fine-Grained Block Structures for Fast and Accurate Sparse Training | 2022 | Neural Information Processing Systems | 21 | 1 |  | [source](https://doi.org/10.52202/068431-2778) |
-| 471 | 30 | 1 | 1 | DOI:10.1145/3447818.3460355 | Athena: high-performance sparse tensor contraction sequence on heterogeneous memory | 2021-06-03 | International Conference on Supercomputing | 20 | 1 |  | [source](https://doi.org/10.1145/3447818.3460355) |
-| 472 | 29 | 1 | 1 | SemanticScholar:c3c815df94774c1d738203e6d299782e800c27aa | Analysis and Exploitation of Dynamic Pricing in the Public Cloud for ML Training | 2020 |  | 29 | 1 |  | [source](https://www.semanticscholar.org/paper/c3c815df94774c1d738203e6d299782e800c27aa) |
-| 473 | 27 | 1 | 1 | DOI:10.1109/ICCV48922.2021.00195 | Spatial-Temporal Consistency Network for Low-Latency Trajectory Forecasting | 2021-10-01 | IEEE International Conference on Computer Vision | 27 | 1 | 99-other-inference-systems | [source](https://doi.org/10.1109/ICCV48922.2021.00195) |
-| 474 | 27 | 1 | 1 | SemanticScholar:ba0f9a7aeec55d7c106b408e3836cf1c802fd486 | Accelerated Quality-Diversity for Robotics through Massive Parallelism | 2022 | arXiv.org | 27 | 1 |  | [source](https://www.semanticscholar.org/paper/ba0f9a7aeec55d7c106b408e3836cf1c802fd486) |
-| 475 | 26 | 1 | 1 | DOI:10.1109/MICRO61859.2024.00099 | ICED: An Integrated CGRA Framework Enabling DVFS-Aware Acceleration | 2024-11-02 | Micro | 16 | 1 |  | [source](https://doi.org/10.1109/MICRO61859.2024.00099) |
-| 476 | 25 | 1 | 1 | DOI:10.1109/JIOT.2023.3300695 | ASA-Net: Adaptive Sparse Attention Network for Robust Electric Load Forecasting | 2024-02-01 | IEEE Internet of Things Journal | 25 | 1 |  | [source](https://doi.org/10.1109/JIOT.2023.3300695) |
-| 477 | 25 | 1 | 1 | DOI:10.1145/3411029.3411037 | RAT - Resilient Allreduce Tree for Distributed Machine Learning | 2020-08-03 | Asia-Pacific Workshop on Networking | 25 | 1 |  | [source](https://doi.org/10.1145/3411029.3411037) |
-| 478 | 25 | 1 | 1 | arXiv:2403.09603 | Optimistic Verifiable Training by Controlling Hardware Nondeterminism | 2024-03-14 | Neural Information Processing Systems | 15 | 1 |  | [source](https://arxiv.org/abs/2403.09603) |
+| 470 | 31 | 1 | 1 | SemanticScholar:2a7023e7d1dbd6ea0d98efd09a1f18d8599fe78f | PRIMER: Pyramid-based Masked Sentence Pre-training for Multi-document Summarization | 2021 | arXiv.org | 31 | 1 |  | [source](https://www.semanticscholar.org/paper/2a7023e7d1dbd6ea0d98efd09a1f18d8599fe78f) |
+| 471 | 29 | 1 | 1 | DOI:10.1016/j.knosys.2023.110526 | Coarse-to-fine sparse self-attention for vehicle re-identification | 2023-04-01 | Knowledge-Based Systems | 29 | 1 |  | [source](https://doi.org/10.1016/j.knosys.2023.110526) |
+| 472 | 28 | 1 | 1 | DOI:10.1109/TITS.2023.3267035 | SDTAN: Scalable Deep Time-Aware Attention Network for Interpretable Hard Landing Prediction | 2023-09-01 | IEEE transactions on intelligent transportation systems (Print) | 28 | 1 |  | [source](https://doi.org/10.1109/TITS.2023.3267035) |
+| 473 | 27 | 1 | 1 | DOI:10.1109/secon48991.2020.9158425 | Provisioning Edge Inference as a Service via Online Learning | 2020-06-01 | Annual IEEE Communications Society Conference on Sensor, Mesh and Ad Hoc Communications and Networks | 27 | 1 | 08-edge-on-device-llm-systems | [source](https://doi.org/10.1109/secon48991.2020.9158425) |
+| 474 | 26 | 1 | 1 | DOI:10.1109/CVPR46437.2021.01382 | Delving Deep into Many-to-many Attention for Few-shot Video Object Segmentation | 2021-06-01 | Computer Vision and Pattern Recognition | 26 | 1 |  | [source](https://doi.org/10.1109/CVPR46437.2021.01382) |
+| 475 | 26 | 1 | 1 | DOI:10.1109/TASLP.2023.3275030 | DBSA-Net: Dual Branch Self-Attention Network for Underwater Acoustic Signal Denoising | 2023 | IEEE/ACM Transactions on Audio Speech and Language Processing | 26 | 1 |  | [source](https://doi.org/10.1109/TASLP.2023.3275030) |
+| 476 | 25 | 1 | 1 | DOI:10.1109/MICRO61859.2024.00058 | CPElide: Efficient Multi-Chiplet GPU Implicit Synchronization | 2024-11-02 | Micro | 15 | 1 | PyTorch 2 torch.compileの設計と評価を報告する論文。 | [source](https://doi.org/10.1109/MICRO61859.2024.00058) |
+| 477 | 25 | 1 | 1 | DOI:10.1145/3494981 | Context-Aware Compilation of DNN Training Pipelines across Edge and Cloud | 2021-12-27 | Proceedings of the ACM on Interactive Mobile Wearable and Ubiquitous Technologies | 25 | 1 |  | [source](https://doi.org/10.1145/3494981) |
+| 478 | 24 | 1 | 1 | DOI:10.1016/j.eswa.2024.125462 | Simulating judicial trial logic: Dual residual cross-attention learning for predicting legal judgment in long documents | 2024-09-01 | Expert systems with applications | 24 | 1 |  | [source](https://doi.org/10.1016/j.eswa.2024.125462) |
 | 479 | 24 | 1 | 1 | DOI:10.14778/3494124.3494152 | Flexible Rule-Based Decomposition and Metadata Independence in Modin: A Parallel Dataframe System | 2021-11-01 | Proceedings of the VLDB Endowment | 24 | 1 |  | [source](https://doi.org/10.14778/3494124.3494152) |
 | 480 | 24 | 1 | 1 | arXiv:2210.16402 | GradSkip: Communication-Accelerated Local Gradient Methods with Better Computational Complexity | 2022-10-28 | Trans. Mach. Learn. Res. | 24 | 1 |  | [source](https://arxiv.org/abs/2210.16402) |
 | 481 | 24 | 1 | 1 | arXiv:2401.09068 | DTMM: Deploying TinyML Models on Extremely Weak IoT Devices with Pruning | 2024-01-17 | IEEE Conference on Computer Communications | 24 | 1 | 08-edge-on-device-llm-systems | [source](https://arxiv.org/abs/2401.09068) |
