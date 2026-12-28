@@ -1,7 +1,7 @@
 # Scheduled worker :00 worklist
 
 Worker: `scheduled-chat-00`  
-Generated: `2026-12-27T23:28:53+00:00`
+Generated: `2026-12-28T01:17:20+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -503,17 +503,17 @@ ready総数: **7** / 未claim総数: **7** / このworker向け: **3**
 | 473 | 31 | 1 | 1 | DOI:10.52202/068431-2778 | Exposing and Exploiting Fine-Grained Block Structures for Fast and Accurate Sparse Training | 2022 | Neural Information Processing Systems | 21 | 1 |  | [source](https://doi.org/10.52202/068431-2778) |
 | 474 | 30 | 1 | 1 | DOI:10.1145/3447818.3460355 | Athena: high-performance sparse tensor contraction sequence on heterogeneous memory | 2021-06-03 | International Conference on Supercomputing | 20 | 1 |  | [source](https://doi.org/10.1145/3447818.3460355) |
 | 475 | 29 | 1 | 1 | SemanticScholar:c3c815df94774c1d738203e6d299782e800c27aa | Analysis and Exploitation of Dynamic Pricing in the Public Cloud for ML Training | 2020 |  | 29 | 1 |  | [source](https://www.semanticscholar.org/paper/c3c815df94774c1d738203e6d299782e800c27aa) |
-| 476 | 27 | 1 | 1 | DOI:10.1109/ICCV48922.2021.00195 | Spatial-Temporal Consistency Network for Low-Latency Trajectory Forecasting | 2021-10-01 | IEEE International Conference on Computer Vision | 27 | 1 | 99-other-inference-systems | [source](https://doi.org/10.1109/ICCV48922.2021.00195) |
-| 477 | 27 | 1 | 1 | SemanticScholar:ba0f9a7aeec55d7c106b408e3836cf1c802fd486 | Accelerated Quality-Diversity for Robotics through Massive Parallelism | 2022 | arXiv.org | 27 | 1 |  | [source](https://www.semanticscholar.org/paper/ba0f9a7aeec55d7c106b408e3836cf1c802fd486) |
-| 478 | 26 | 1 | 1 | DOI:10.1109/MICRO61859.2024.00099 | ICED: An Integrated CGRA Framework Enabling DVFS-Aware Acceleration | 2024-11-02 | Micro | 16 | 1 |  | [source](https://doi.org/10.1109/MICRO61859.2024.00099) |
-| 479 | 25 | 1 | 1 | DOI:10.1109/JIOT.2023.3300695 | ASA-Net: Adaptive Sparse Attention Network for Robust Electric Load Forecasting | 2024-02-01 | IEEE Internet of Things Journal | 25 | 1 |  | [source](https://doi.org/10.1109/JIOT.2023.3300695) |
-| 480 | 25 | 1 | 1 | DOI:10.1145/3411029.3411037 | RAT - Resilient Allreduce Tree for Distributed Machine Learning | 2020-08-03 | Asia-Pacific Workshop on Networking | 25 | 1 |  | [source](https://doi.org/10.1145/3411029.3411037) |
-| 481 | 25 | 1 | 1 | arXiv:2403.09603 | Optimistic Verifiable Training by Controlling Hardware Nondeterminism | 2024-03-14 | Neural Information Processing Systems | 15 | 1 |  | [source](https://arxiv.org/abs/2403.09603) |
-| 482 | 24 | 1 | 1 | DOI:10.1109/MICRO61859.2024.00031 | STAR: Sub-Entry Sharing-Aware TLB for Multi-Instance GPU | 2024-11-02 | Micro | 14 | 1 | 11-llm-serving-scheduling-disaggregation | [source](https://doi.org/10.1109/MICRO61859.2024.00031) |
-| 483 | 24 | 1 | 1 | arXiv:2007.07803 | Fine-Tune Longformer for Jointly Predicting Rumor Stance and Veracity | 2020-07-15 | COMAD/CODS | 24 | 1 |  | [source](https://arxiv.org/abs/2007.07803) |
-| 484 | 24 | 1 | 1 | arXiv:2309.11707 | Efficient Long-Short Temporal Attention Network for Unsupervised Video Object Segmentation | 2023-09-21 | Pattern Recognition | 24 | 1 |  | [source](https://arxiv.org/abs/2309.11707) |
-| 485 | 23 | 1 | 1 | DOI:10.1007/978-3-030-69143-1_28 | Enhanced Back-Translation for Low Resource Neural Machine Translation Using Self-training | 2020-06-04 | Information and Communication Technologies and Accessibility | 23 | 1 |  | [source](https://doi.org/10.1007/978-3-030-69143-1_28) |
-| 486 | 23 | 1 | 1 | DOI:10.1109/ACCESS.2020.3028367 | 2D-HRA: Two-Dimensional Hierarchical Ring-Based All-Reduce Algorithm in Large-Scale Distributed Machine Learning | 2020 | IEEE Access | 23 | 1 |  | [source](https://doi.org/10.1109/ACCESS.2020.3028367) |
+| 476 | 28 | 1 | 1 | DOI:10.1109/TPDS.2021.3062721 | Overlapping Communication With Computation in Parameter Server for Scalable DL Training | 2021-09-01 | IEEE Transactions on Parallel and Distributed Systems | 28 | 1 |  | [source](https://doi.org/10.1109/TPDS.2021.3062721) |
+| 477 | 27 | 1 | 1 | DOI:10.1609/aaai.v36i11.21487 | Training on the Test Set: Mapping the System-Problem Space in AI | 2022-06-28 | AAAI Conference on Artificial Intelligence | 27 | 1 |  | [source](https://doi.org/10.1609/aaai.v36i11.21487) |
+| 478 | 26 | 1 | 1 | DOI:10.1109/ICCSC66714.2025.11135279 | A Survey of Model Compression Techniques for TinyML Applications | 2025-06-19 | IEEE International Conference on Circuits and Systems for Communications | 26 | 1 |  | [source](https://doi.org/10.1109/ICCSC66714.2025.11135279) |
+| 479 | 25 | 1 | 1 | DOI:10.1016/j.autcon.2024.105508 | Construction workers' unsafe behavior detection through adaptive spatiotemporal sampling and optimized attention based video monitoring | 2024-09-01 | Automation in Construction | 25 | 1 |  | [source](https://doi.org/10.1016/j.autcon.2024.105508) |
+| 480 | 25 | 1 | 1 | DOI:10.1109/TMC.2022.3149584 | Optimizing Aggregation Frequency for Hierarchical Model Training in Heterogeneous Edge Computing | 2023-07-01 | IEEE Transactions on Mobile Computing | 25 | 1 |  | [source](https://doi.org/10.1109/TMC.2022.3149584) |
+| 481 | 25 | 1 | 1 | SemanticScholar:3d4744525f91dff6d2e37e487aa4bf8c2beedb93 | Self-Supervised Generative Adversarial Compression | 2020 | Neural Information Processing Systems | 15 | 1 |  | [source](https://www.semanticscholar.org/paper/3d4744525f91dff6d2e37e487aa4bf8c2beedb93) |
+| 482 | 24 | 1 | 1 | DOI:10.1093/bioinformatics/btae631 | BIMSA: accelerating long sequence alignment using processing-in-memory | 2024-10-16 | bioRxiv | 24 | 1 |  | [source](https://doi.org/10.1093/bioinformatics/btae631) |
+| 483 | 24 | 1 | 1 | DOI:10.23919/DATE.2018.8341971 | Maximizing system performance by balancing computation loads in LSTM accelerators | 2018-03-19 | Design, Automation and Test in Europe | 24 | 1 |  | [source](https://doi.org/10.23919/DATE.2018.8341971) |
+| 484 | 24 | 1 | 1 | arXiv:2305.14901 | Chain-of-Questions Training with Latent Answers for Robust Multistep Question Answering | 2023-05-24 | Conference on Empirical Methods in Natural Language Processing | 14 | 1 |  | [source](https://arxiv.org/abs/2305.14901) |
+| 485 | 24 | 1 | 1 | arXiv:2505.17190 | Tropical Attention: Neural Algorithmic Reasoning for Combinatorial Algorithms | 2025-05-22 | Neural Information Processing Systems | 14 | 1 |  | [source](https://arxiv.org/abs/2505.17190) |
+| 486 | 23 | 1 | 1 | DOI:10.1016/j.iot.2024.101403 | Combinative model compression approach for enhancing 1D CNN efficiency for EIT-based Hand Gesture Recognition on IoT edge devices | 2024-10-01 | Internet of Things | 23 | 1 |  | [source](https://doi.org/10.1016/j.iot.2024.101403) |
 | 487 | 23 | 1 | 1 | DOI:10.1145/3485824 | MNEMOSENE: Tile Architecture and Simulator for Memristor-based Computation-in-memory | 2022-01-29 | ACM Journal on Emerging Technologies in Computing Systems | 23 | 1 |  | [source](https://doi.org/10.1145/3485824) |
 | 488 | 23 | 1 | 1 | arXiv:2204.06517 | Learning Self-Modulating Attention in Continuous Time Space with Applications to Sequential Recommendation | 2022-03-30 | International Conference on Machine Learning | 13 | 1 |  | [source](https://arxiv.org/abs/2204.06517) |
 | 489 | 23 | 1 | 1 | arXiv:2305.20019 | Monotonic Location Attention for Length Generalization | 2023-05-31 | International Conference on Machine Learning | 13 | 1 |  | [source](https://arxiv.org/abs/2305.20019) |
