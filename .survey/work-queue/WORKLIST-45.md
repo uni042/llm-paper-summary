@@ -1,7 +1,7 @@
 # Scheduled worker :45 worklist
 
 Worker: `scheduled-chat-45`  
-Generated: `2026-12-29T14:11:48+00:00`
+Generated: `2026-12-29T19:04:52+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -445,10 +445,10 @@ ready総数: **7** / 未claim総数: **7** / このworker向け: **2**
 | 416 | 113 | 1 | 1 | DOI:10.1016/j.neunet.2023.03.017 | Multi-level Feature Interaction and Efficient Non-Local Information Enhanced Channel Attention for image dehazing | 2023-03-01 | Neural Networks | 113 | 1 |  | [source](https://doi.org/10.1016/j.neunet.2023.03.017) |
 | 417 | 108 | 1 | 1 | DOI:10.1016/j.knosys.2025.114976 | Causal reasoning meets heuristic strategies: enhancing RAG through fine-tuning and knowledge interaction | 2026-01-01 | Knowledge-Based Systems | 8 | 1 |  | [source](https://doi.org/10.1016/j.knosys.2025.114976) |
 | 418 | 106 | 1 | 1 | DOI:10.1016/j.engappai.2025.113010 | A camera-light detection and ranging sensor online extrinsic calibration network based on mamba-like linear attention mechanism for unstructured off-road environments | 2026-01-01 | Engineering applications of artificial intelligence | 6 | 1 | state space models / selective SSM / recurrent inference / hardware-aware sequence modeling | [source](https://doi.org/10.1016/j.engappai.2025.113010) |
-| 419 | 105 | 1 | 1 | DOI:10.1109/JIOT.2026.3666558 | SIREN: Multiobjective Game-Theoretic Scheduler Based on Memory-Driven Gray Wolf Optimization in Fog–Cloud Computing | 2026-06-01 | IEEE Internet of Things Journal | 5 | 1 | 層単位の静的分割によるエッジ・クラウド協調推論に対し、ヘッド単位の細粒度分割と安定性保証付きの学習型動的制御を組み合わせた研究 | [source](https://doi.org/10.1109/JIOT.2026.3666558) |
-| 420 | 104 | 1 | 1 | DOI:10.1016/j.inffus.2025.104116 | WDASR: A wavelet-based deformable attention network for cardiac cine MRI super-resolution with spatiotemporal motion modeling | 2026-01-01 | Information Fusion | 4 | 1 | state space models / selective SSM / recurrent inference / hardware-aware sequence modeling | [source](https://doi.org/10.1016/j.inffus.2025.104116) |
-| 421 | 104 | 1 | 1 | DOI:10.1109/JSSC.2025.3604724 | Onyx: A 12-nm Programmable Accelerator for Dense and Sparse Applications | 2026-05-01 | IEEE Journal of Solid-State Circuits | 4 | 1 |  | [source](https://doi.org/10.1109/JSSC.2025.3604724) |
-| 422 | 103 | 1 | 1 | DOI:10.1002/mar.70267 | When AI Remembers: Investigating the Dual Role of Long‐Term Memory in Chatbots | 2026-09-11 | Psychology &amp; Marketing | 3 | 1 |  | [source](https://doi.org/10.1002/mar.70267) |
+| 419 | 105 | 1 | 1 | DOI:10.1109/IPDPS65963.2026.00022 | SLEEK: Compressing Memory Copies for Floating-Point Data on GPUs | 2026-05-25 | IEEE International Parallel and Distributed Processing Symposium | 5 | 1 | Training Offload / Memory Systems | [source](https://doi.org/10.1109/IPDPS65963.2026.00022) |
+| 420 | 104 | 1 | 1 | DOI:10.1007/s10664-026-10878-4 | Effective Fine-tuning for Low-resource Languages: A Case Study of Cangjie | 2026-05-23 | Empirical Software Engineering | 4 | 1 |  | [source](https://doi.org/10.1007/s10664-026-10878-4) |
+| 421 | 104 | 1 | 1 | DOI:10.1038/s41598-025-34391-8 | Accelerating dictionary indexing of electron backscatter diffraction patterns with PCA and quantization | 2026-01-04 | Scientific Reports | 4 | 1 | PyTorch 2 torch.compileの設計と評価を報告する論文。 | [source](https://doi.org/10.1038/s41598-025-34391-8) |
+| 422 | 104 | 1 | 1 | DOI:10.48550/arXiv.2604.16775 | Representation Before Training: A Fixed-Budget Benchmark for Generative Medical Event Models | 2026-04-18 | arXiv.org | 4 | 1 | 正確な注意計算 / 入出力指向注意 / GPUカーネル最適化 / FlashAttention | [source](https://doi.org/10.48550/arXiv.2604.16775) |
 | 423 | 103 | 1 | 1 | DOI:10.1007/s41060-026-01027-7 | Attention-enhanced BiLSTM for causal sentiment mining in noisy social-media streams | 2026-01-31 | International Journal of Data Science and Analysis | 3 | 1 |  | [source](https://doi.org/10.1007/s41060-026-01027-7) |
 | 424 | 103 | 1 | 1 | DOI:10.1016/j.knosys.2026.115961 | Towards enhancing Natural Language Inference for identifying erroneous outputs in data-to-text generation | 2026-06-01 | Knowledge-Based Systems | 3 | 1 |  | [source](https://doi.org/10.1016/j.knosys.2026.115961) |
 | 425 | 103 | 1 | 1 | DOI:10.1016/j.patcog.2026.113200 | ST-VA-AR: Learning velocity-aware action representations with mixture of spatiotemporal attention | 2026-01-01 | Pattern Recognition | 3 | 1 |  | [source](https://doi.org/10.1016/j.patcog.2026.113200) |

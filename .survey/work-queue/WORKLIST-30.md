@@ -1,7 +1,7 @@
 # Scheduled worker :30 worklist
 
 Worker: `scheduled-chat-30`  
-Generated: `2026-12-29T14:11:48+00:00`
+Generated: `2026-12-29T19:04:52+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -445,10 +445,10 @@ ready総数: **7** / 未claim総数: **7** / このworker向け: **2**
 | 416 | 117 | 1 | 1 | DOI:10.1038/s41563-026-02600-y | Strategies of high-accuracy memristor-based analogue computing in memory for artificial intelligence | 2026-05-11 | Nature Materials | 17 | 1 |  | [source](https://doi.org/10.1038/s41563-026-02600-y) |
 | 417 | 109 | 1 | 1 | DOI:10.1007/s13042-026-03198-y | MWHAN: Mixed-weighted multi-head attention network for context-aware attribute-based session recommendation | 2026-06-26 | International Journal of Machine Learning and Cybernetics | 9 | 1 |  | [source](https://doi.org/10.1007/s13042-026-03198-y) |
 | 418 | 106 | 1 | 1 | DOI:10.1016/j.ast.2026.112040 | A Physics-Informed Graph Attention Network with Sparse Temporal Block Selection for Aircraft Hydraulic System Fault Diagnosis | 2026-02-01 | Aerospace Science and Technology | 6 | 1 | inference-systems | [source](https://doi.org/10.1016/j.ast.2026.112040) |
-| 419 | 105 | 1 | 1 | DOI:10.1109/IPDPS65963.2026.00022 | SLEEK: Compressing Memory Copies for Floating-Point Data on GPUs | 2026-05-25 | IEEE International Parallel and Distributed Processing Symposium | 5 | 1 | Training Offload / Memory Systems | [source](https://doi.org/10.1109/IPDPS65963.2026.00022) |
-| 420 | 104 | 1 | 1 | DOI:10.1016/j.aquaculture.2026.743930 | A full-cycle diseased largemouth bass (Micropterus salmoides) diagnosis and treatment method integrating improved YOLOv12n and model pruning: From disease warning to medication | 2026-03-01 | Aquaculture | 4 | 1 | 21-static-structured-pruning | [source](https://doi.org/10.1016/j.aquaculture.2026.743930) |
-| 421 | 104 | 1 | 1 | DOI:10.1038/s41598-025-34391-8 | Accelerating dictionary indexing of electron backscatter diffraction patterns with PCA and quantization | 2026-01-04 | Scientific Reports | 4 | 1 | PyTorch 2 torch.compileの設計と評価を報告する論文。 | [source](https://doi.org/10.1038/s41598-025-34391-8) |
-| 422 | 104 | 1 | 1 | DOI:10.48550/arXiv.2604.16775 | Representation Before Training: A Fixed-Budget Benchmark for Generative Medical Event Models | 2026-04-18 | arXiv.org | 4 | 1 | 正確な注意計算 / 入出力指向注意 / GPUカーネル最適化 / FlashAttention | [source](https://doi.org/10.48550/arXiv.2604.16775) |
+| 419 | 105 | 1 | 1 | DOI:10.1016/j.sigpro.2026.110535 | Spatio-temporal deep kernel Gaussian process for state prediction with time series measurements | 2026-02-01 | Signal Processing | 5 | 1 | PyTorch 2 torch.compileの設計と評価を報告する論文。 | [source](https://doi.org/10.1016/j.sigpro.2026.110535) |
+| 420 | 105 | 1 | 1 | DOI:10.1145/3772318.3790757 | From Throw-Away to Takeaway: How GenAI and Vibe Coding Accelerate Prototyping Across Technical Skill Levels | 2026-04-13 | International Conference on Human Factors in Computing Systems | 5 | 1 |  | [source](https://doi.org/10.1145/3772318.3790757) |
+| 421 | 104 | 1 | 1 | DOI:10.1016/j.knosys.2026.115425 | FedERFT: Improving federated learning through feature-enriched regularization and post-aggregation fine-tuning | 2026-01-01 | Knowledge-Based Systems | 4 | 1 | state space models / selective SSM / recurrent inference / hardware-aware sequence modeling | [source](https://doi.org/10.1016/j.knosys.2026.115425) |
+| 422 | 104 | 1 | 1 | DOI:10.1145/3840389 | A Survey of Distributed Asynchronous Many-Task Models and Their Applications | 2026-08-14 | ACM Computing Surveys | 4 | 1 |  | [source](https://doi.org/10.1145/3840389) |
 | 423 | 103 | 1 | 1 | DOI:10.1007/s11269-026-04502-9 | Enhancing Multi-Step Ahead Daily Runoff Prediction via HydMoE Model with Local-Global Hybrid Attention | 2026-02-23 | Water resources management | 3 | 1 |  | [source](https://doi.org/10.1007/s11269-026-04502-9) |
 | 424 | 103 | 1 | 1 | DOI:10.1016/j.knosys.2026.115871 | Masked autoencoders-based fault diagnosis pretraining model with meta fine-tuning and prototype prompting for few-shot fault diagnosis | 2026-03-01 | Knowledge-Based Systems | 3 | 1 | 注意カーネル最適化 / 入出力認識アルゴリズム / 長文脈 / GPUメモリ階層 | [source](https://doi.org/10.1016/j.knosys.2026.115871) |
 | 425 | 103 | 1 | 1 | DOI:10.1016/j.neunet.2026.108721 | A unified framework for sequential recommendation with gated differential amplified attention and repetition-exploration intent modeling | 2026-02-01 | Neural Networks | 3 | 1 | 正確な注意計算 / 入出力指向注意 / GPUカーネル最適化 / FlashAttention | [source](https://doi.org/10.1016/j.neunet.2026.108721) |
