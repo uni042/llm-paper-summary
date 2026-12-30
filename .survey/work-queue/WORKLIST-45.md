@@ -1,7 +1,7 @@
 # Scheduled worker :45 worklist
 
 Worker: `scheduled-chat-45`  
-Generated: `2026-12-30T10:02:49+00:00`
+Generated: `2026-12-30T16:24:01+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -232,8 +232,8 @@ ready総数: **7** / 未claim総数: **7** / このworker向け: **2**
 | 203 | 29 | 1 | 1 | SemanticScholar:b8a4e778549f89da6352ae18208654f32621d0db | DynaTune: Dynamic Tensor Program Optimization in Deep Neural Network Compilation | 2021 | International Conference on Learning Representations | 19 | 1 |  | [source](https://www.semanticscholar.org/paper/b8a4e778549f89da6352ae18208654f32621d0db) |
 | 204 | 26 | 1 | 1 | SemanticScholar:cd5bcf7729dd0fdc715519e737aa712c49630f8c | OpenFact at CheckThat!-2023: Head-to-Head GPT vs. BERT - A Comparative Study of Transformers Language Models for the Detection of Check-worthy Claims | 2023 | Conference and Labs of the Evaluation Forum | 26 | 1 |  | [source](https://www.semanticscholar.org/paper/cd5bcf7729dd0fdc715519e737aa712c49630f8c) |
 | 205 | 23 | 1 | 1 | SemanticScholar:7913a039dae642d4b5dd1f894cd39d9aa01e8ccb | Implicit Graph Neural Networks: A Monotone Operator Viewpoint | 2023 | International Conference on Machine Learning | 13 | 1 |  | [source](https://www.semanticscholar.org/paper/7913a039dae642d4b5dd1f894cd39d9aa01e8ccb) |
-| 206 | 22 | 1 | 1 | SemanticScholar:0284793f9c77991e16c330eb00070d7a509e8585 | From Heuristics to Language Models: A Journey Through the Universe of Semantic Table Interpretation with DAGOBAH | 2022 | SemTab@ISWC | 22 | 1 |  | [source](https://www.semanticscholar.org/paper/0284793f9c77991e16c330eb00070d7a509e8585) |
-| 207 | 21 | 1 | 1 | DOI:10.1007/s11063-022-11133-9 | Dilated Transformer with Feature Aggregation Module for Action Segmentation | 2022-12-21 | Neural Processing Letters | 21 | 1 |  | [source](https://doi.org/10.1007/s11063-022-11133-9) |
+| 206 | 22 | 1 | 1 | DOI:10.1007/s12559-024-10383-0 | A Survey of Artificial Neural Network Computing Systems | 2024-11-22 | Cognitive Computation | 22 | 1 | inference-systems | [source](https://doi.org/10.1007/s12559-024-10383-0) |
+| 207 | 22 | 1 | 1 | SemanticScholar:bb3c188768fd4481bf83353caa94eb1f65f0d30a | Reject Before You Run: Small Assessors Anticipate Big Language Models | 2022 | EBeM@IJCAI | 22 | 1 |  | [source](https://www.semanticscholar.org/paper/bb3c188768fd4481bf83353caa94eb1f65f0d30a) |
 | 208 | 20 | 1 | 1 | DOI:10.1016/j.neucom.2023.03.017 | Hessian regularization of deep neural networks: A novel approach based on stochastic estimators of Hessian trace | 2023-03-01 | Neurocomputing | 20 | 1 | 21-static-structured-pruning | [source](https://doi.org/10.1016/j.neucom.2023.03.017) |
 | 209 | 20 | 1 | 1 | arXiv:2612.00190 | Large Language and Vision-Language Models as World Models: A Survey | 2026-11-30 | Findings of the Association for Computational Linguistics: IJCNLP-AACL 2026 | 0 | 1 |  | [source](https://arxiv.org/abs/2612.00190) |
 | 210 | 18 | 1 | 1 | DOI:10.1016/j.knosys.2024.112404 | Enhancing performance of transformer-based models in natural language understanding through word importance embedding | 2024-08-01 | Knowledge-Based Systems | 18 | 1 |  | [source](https://doi.org/10.1016/j.knosys.2024.112404) |
@@ -497,8 +497,8 @@ ready総数: **7** / 未claim総数: **7** / このworker向け: **2**
 | 468 | 63 | 1 | 1 | DOI:10.1609/aaai.v36i1.19933 | Complementary Attention Gated Network for Pedestrian Trajectory Prediction | 2022-06-28 | AAAI Conference on Artificial Intelligence | 63 | 1 |  | [source](https://doi.org/10.1609/aaai.v36i1.19933) |
 | 469 | 57 | 1 | 1 | SemanticScholar:764c400ac71c73eb533223723520b6b8a44cd5bf | AutoAttend: Automated Attention Representation Search | 2021 | International Conference on Machine Learning | 47 | 1 |  | [source](https://www.semanticscholar.org/paper/764c400ac71c73eb533223723520b6b8a44cd5bf) |
 | 470 | 54 | 1 | 1 | DOI:10.1145/3626717 | ALP: Adaptive Lossless floating-Point Compression | 2023-12-08 | Proc. ACM Manag. Data | 54 | 1 | Offload / Hierarchical Memory | [source](https://doi.org/10.1145/3626717) |
-| 471 | 52 | 1 | 1 | DOI:10.1016/j.cviu.2024.103930 | PPformer: Using pixel-wise and patch-wise cross-attention for low-light image enhancement | 2024-01-01 | Computer Vision and Image Understanding | 52 | 1 |  | [source](https://doi.org/10.1016/j.cviu.2024.103930) |
-| 472 | 48 | 1 | 1 | DOI:10.1007/s11263-025-02398-3 | Parameter Efficient Fine-Tuning for Multi-modal Generative Vision Models with Möbius-Inspired Transformation | 2025-03-13 | International Journal of Computer Vision | 48 | 1 | sparse attention / long-context Transformer | [source](https://doi.org/10.1007/s11263-025-02398-3) |
+| 471 | 52 | 1 | 1 | DOI:10.1007/s11263-025-02398-3 | Parameter Efficient Fine-Tuning for Multi-modal Generative Vision Models with Möbius-Inspired Transformation | 2025-03-13 | International Journal of Computer Vision | 52 | 1 | sparse attention / long-context Transformer | [source](https://doi.org/10.1007/s11263-025-02398-3) |
+| 472 | 49 | 1 | 1 | DOI:10.48550/arXiv.2307.12983 | Parallel Q-Learning: Scaling Off-policy Reinforcement Learning under Massively Parallel Simulation | 2023 | International Conference on Machine Learning | 39 | 1 |  | [source](https://doi.org/10.48550/arXiv.2307.12983) |
 | 473 | 47 | 1 | 1 | DOI:10.1007/978-3-030-58621-8_34 | DataMix: Efficient Privacy-Preserving Edge-Cloud Inference | 2020 | European Conference on Computer Vision | 47 | 1 |  | [source](https://doi.org/10.1007/978-3-030-58621-8_34) |
 | 474 | 46 | 1 | 1 | DOI:10.48550/arXiv.2203.09095 | CodeReviewer: Pre-Training for Automating Code Review Activities | 2022-03-17 | arXiv.org | 46 | 1 |  | [source](https://doi.org/10.48550/arXiv.2203.09095) |
 | 475 | 44 | 1 | 1 | DOI:10.1145/3318464.3389734 | DeepSqueeze: Deep Semantic Compression for Tabular Data | 2020-05-29 | SIGMOD Conference | 44 | 1 |  | [source](https://doi.org/10.1145/3318464.3389734) |
