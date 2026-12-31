@@ -1,7 +1,7 @@
 # Scheduled worker :00 worklist
 
 Worker: `scheduled-chat-00`  
-Generated: `2026-12-31T10:56:57+00:00`
+Generated: `2026-12-31T16:03:48+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -65,14 +65,14 @@ ready総数: **7** / 未claim総数: **7** / このworker向け: **3**
 | 35 | 10 | 1 | 2 | arXiv:2611.11201 | When Self-Consistency Hurts: The Hidden Cost of Majority Voting in Small Language Models | 2026-11-08 |  | 0 | 2 | 04-conditional-computation | [source](https://arxiv.org/abs/2611.11201) |
 | 36 | 1 | 1 | 2 | SemanticScholar:416828e245707754aeed6eaf8cb3f4392d8b16ca | Enhancing Neural Language Models: A Comprehensive Approach with Tensorized Transformer and Over-Parameterization |  |  | 1 | 2 | 99-other-inference-systems, sparse attention / long-context Transformer | [source](https://www.semanticscholar.org/paper/416828e245707754aeed6eaf8cb3f4392d8b16ca) |
 | 37 | 0 | 1 | 2 | SemanticScholar:2dbfe7b8a89358cf6f1ce3c01dec97eb07fe1022 | RLM EDUSA : R EINFORCEMENT L EARNING FOR M UL - TIPLE D ECODING H EADS TO A CCELERATE LLM I N - FERENCE |  |  | 0 | 2 | Training Offload / Memory Systems | [source](https://www.semanticscholar.org/paper/2dbfe7b8a89358cf6f1ce3c01dec97eb07fe1022) |
-| 38 | 20 | 1 | 2 | arXiv:2601.22487 | Coordinating GPU Data Centers and Power Grid Regulation Service for Exogenous Carbon Benefits | 2026-01-30 | International Conference on Supercomputing | 0 | 2 |  | [source](https://arxiv.org/abs/2601.22487) |
-| 39 | 10 | 1 | 2 | arXiv:2606.17537 | Non-Autoregressive Minimum Bayes' Risk Decoding for Fast Speech Recognition | 2026-06-16 | Interspeech | 0 | 2 | Inference / Parallel and Non-Autoregressive Decoding | [source](https://arxiv.org/abs/2606.17537) |
+| 38 | 102 | 1 | 2 | arXiv:2609.36471 | Staircase Policy: Streaming Inference for World-Action Models with Large Action Chunks | 2026-09-29 | arXiv.org | 2 | 3 | 小型VLA・視覚トークン削減・非同期ロボット推論 | [source](https://arxiv.org/abs/2609.36471) |
+| 39 | 10 | 1 | 2 | DOI:10.23919/DATE69613.2026.11539161 | FSR-GeMM: A Scalable FSR-Parallel Photonic Accelerator for Real-Valued GeMM Computing | 2026-04-20 | Design, Automation and Test in Europe | 0 | 2 | 光アクセラレータの系譜。著者らの先行研究であるTRON（Transformer用）とGHOST（GNN用）を1本にまとめた概要論文であり、シリコンフォトニクスの通信向け素子を計算へ転用する流れに位置づく | [source](https://doi.org/10.23919/DATE69613.2026.11539161) |
 | 40 | 10 | 1 | 2 | arXiv:2610.26827 | KEEP-Bench: Evaluating Evidence Preservation in Context Compression | 2026-10-19 | arXiv.org | 0 | 2 | 07-kv-cache-optimization-compression | [source](https://arxiv.org/abs/2610.26827) |
 | 41 | 10 | 1 | 2 | arXiv:2612.16070 | FedVLA: Resource-Aware Sparse Attention for VLA Inference over Distributed Networks | 2026-12-10 |  | 0 | 2 |  | [source](https://arxiv.org/abs/2612.16070) |
 | 42 | 0 | 1 | 2 | DOI:10.18653/2026.realm-1.42 | AgenticLOCI: A Multi-Agent Memory Framework for Conversational AI with Longitudinal Personalization | 2026 | Proceedings of the Second Workshop for REsearch on Agent Language Models (REALM 2026) | 0 | 2 | 99-other-inference-systems, agent context management / virtual memory / demand paging / prompt compression / working-set management | [source](https://doi.org/10.18653/2026.realm-1.42) |
 | 43 | 107 | 1 | 2 | arXiv:2606.13643 | Recursive Agent Harnesses | 2026-06-11 | arXiv.org | 7 | 2 | 14-agentic-inference-serving-runtime | [source](https://arxiv.org/abs/2606.13643) |
-| 44 | 101 | 1 | 2 | DOI:10.1109/MECO70748.2026.11579082 | Riemannian Intent Manifolds for Session-Based Search: A Joint Embedding Predictive Architecture for Intent Forecasting | 2026-06-09 | Mediterranean Conference on Embedded Computing | 1 | 2 |  | [source](https://doi.org/10.1109/MECO70748.2026.11579082) |
-| 45 | 101 | 1 | 2 | arXiv:2606.20135 | Frequency-Aware Flow Matching for Continuous and Consistent Robotic Action Generation | 2026-06-18 | arXiv.org | 1 | 3 | 小型VLA・視覚トークン削減・非同期ロボット推論 | [source](https://arxiv.org/abs/2606.20135) |
+| 44 | 102 | 1 | 2 | DOI:10.1016/j.eswa.2026.132390 | Depth-selective LoRA: Augmenting mixture-of-recursions with sparse low-rank adaptation | 2026-04-01 | Expert systems with applications | 2 | 2 |  | [source](https://doi.org/10.1016/j.eswa.2026.132390) |
+| 45 | 101 | 1 | 2 | DOI:10.1186/s13677-026-00870-0 | Large model-driven edge-cloud collaboration for next-gen animation systems | 2026-03-02 | J. Cloud Comput. | 1 | 2 | 層単位の静的分割によるエッジ・クラウド協調推論に対し、ヘッド単位の細粒度分割と安定性保証付きの学習型動的制御を組み合わせた研究 | [source](https://doi.org/10.1186/s13677-026-00870-0) |
 | 46 | 10 | 1 | 2 | DOI:10.1007/s44163-026-02512-5 | A closed loop multimodal auditing framework for enhancing artificial intelligence reliability in medical emergency response | 2026-10-23 | Discover Artificial Intelligence | 0 | 2 |  | [source](https://doi.org/10.1007/s44163-026-02512-5) |
 | 47 | 10 | 1 | 2 | DOI:10.1016/j.sysarc.2026.104056 | Anchor-NDP: An importance-based prefix KV management framework for CXL-enabled NDP | 2026-12-01 | Journal of systems architecture | 0 | 2 | cpu-offload | [source](https://doi.org/10.1016/j.sysarc.2026.104056) |
 | 48 | 10 | 1 | 2 | arXiv:2603.23989 | CoCR-RAG: Enhancing Retrieval-Augmented Generation in Web Q&A via Concept-oriented Context Reconstruction | 2026-03-25 | arXiv.org | 0 | 2 |  | [source](https://arxiv.org/abs/2603.23989) |

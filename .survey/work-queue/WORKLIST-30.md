@@ -1,7 +1,7 @@
 # Scheduled worker :30 worklist
 
 Worker: `scheduled-chat-30`  
-Generated: `2026-12-31T10:56:57+00:00`
+Generated: `2026-12-31T16:03:48+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -64,13 +64,13 @@ ready総数: **7** / 未claim総数: **7** / このworker向け: **2**
 | 35 | 2 | 1 | 2 | SemanticScholar:9c3629a5bd0ce742b5c297d9587f841f0a931126 | TraceGate: Policy-Based Disclosure of Structured Crash Evidence for LLM-Assisted Debugging |  |  | 2 | 2 | 14-agentic-inference-serving-runtime | [source](https://www.semanticscholar.org/paper/9c3629a5bd0ce742b5c297d9587f841f0a931126) |
 | 36 | 0 | 1 | 2 | DOI:10.1145/3800227.3800266 | Multi-Agent Orchestration of Local LLMs for Contract Review under Resource Constraints | 2025-12-12 |  | 0 | 2 | Weight Quantization / Compression, survey-edge-llm | [source](https://doi.org/10.1145/3800227.3800266) |
 | 37 | 0 | 1 | 2 | SemanticScholar:69182d77e8306d3a1b54a31a04c3b299503139bd | Low-Width Approximations and Sparsification for Scaling Graph Transformers |  |  | 0 | 2 |  | [source](https://www.semanticscholar.org/paper/69182d77e8306d3a1b54a31a04c3b299503139bd) |
-| 38 | 20 | 1 | 2 | arXiv:2604.16029 | Cut Your Losses! Learning to Prune Paths Early for Efficient Parallel Reasoning | 2026-04-17 | Annual Meeting of the Association for Computational Linguistics | 0 | 2 | LLM Serving / Scheduling / Disaggregation | [source](https://arxiv.org/abs/2604.16029) |
-| 39 | 10 | 1 | 2 | arXiv:2607.05690 | Memory in the Loop: In-Process Retrieval as Extended Working Memory for Language Agents | 2026-07-06 | arXiv.org | 0 | 3 | 14-agentic-inference-serving-runtime | [source](https://arxiv.org/abs/2607.05690) |
+| 38 | 20 | 1 | 2 | arXiv:2601.22487 | Coordinating GPU Data Centers and Power Grid Regulation Service for Exogenous Carbon Benefits | 2026-01-30 | International Conference on Supercomputing | 0 | 2 |  | [source](https://arxiv.org/abs/2601.22487) |
+| 39 | 10 | 1 | 2 | arXiv:2606.17537 | Non-Autoregressive Minimum Bayes' Risk Decoding for Fast Speech Recognition | 2026-06-16 | Interspeech | 0 | 2 | Inference / Parallel and Non-Autoregressive Decoding | [source](https://arxiv.org/abs/2606.17537) |
 | 40 | 10 | 1 | 2 | arXiv:2611.01865 | A Compute Center Anyone Can Join: A Peer-to-Peer System for AI Inference | 2026-11-01 |  | 0 | 2 | 異種GPUサービング・分散推論・パイプライン並列・動的ルーティング | [source](https://arxiv.org/abs/2611.01865) |
 | 41 | 3 | 1 | 2 | arXiv:2512.17589 | Torrent : A Distributed DMA for Efficient and Flexible Point-to-Multipoint Data Movement | 2025-12-19 | Design, Automation and Test in Europe | 3 | 2 | ニアメモリ計算とヘテロジニアスSoCの系譜。最終レベルキャッシュ近傍の計算（ChenらのIntel 4の先行チップ等）と、スパースML向け異種RISC-V SoCである先行チップRASoCのスパースアクセラレータ設計を受け継ぎ、密とスパースの両アクセラレータを同一チップへ統合した立場を取る | [source](https://arxiv.org/abs/2512.17589) |
 | 42 | 0 | 1 | 2 | DOI:10.2139/ssrn.4685416 | The MixGauss Attention | 2024 | Social Science Research Network | 0 | 2 | inference-systems | [source](https://doi.org/10.2139/ssrn.4685416) |
 | 43 | 105 | 1 | 2 | arXiv:2605.06365 | From Agent Loops to Deterministic Graphs: Execution Lineage for Reproducible AI-Native Work | 2026-05-07 | arXiv.org | 5 | 2 | 99-other-inference-systems | [source](https://arxiv.org/abs/2605.06365) |
-| 44 | 101 | 1 | 2 | DOI:10.1117/12.3097560 | ADEPT: adaptive delegation of expert prompts to trained SLMs for agentic AI use cases | 2026-01-16 | International Conference on Artificial Intelligence, Automation, and Algorithms | 1 | 2 |  | [source](https://doi.org/10.1117/12.3097560) |
+| 44 | 101 | 1 | 2 | DOI:10.1109/MECO70748.2026.11579082 | Riemannian Intent Manifolds for Session-Based Search: A Joint Embedding Predictive Architecture for Intent Forecasting | 2026-06-09 | Mediterranean Conference on Embedded Computing | 1 | 2 |  | [source](https://doi.org/10.1109/MECO70748.2026.11579082) |
 | 45 | 101 | 1 | 2 | arXiv:2610.15589 | The Gradient That Top-k Distillation Never Computes | 2026-10-11 | arXiv.org | 1 | 2 | 99-other-inference-systems | [source](https://arxiv.org/abs/2610.15589) |
 | 46 | 10 | 1 | 2 | DOI:10.1016/j.comnet.2026.112257 | Eco-efficient task scheduling for MLLMs in edge-cloud continuum | 2026-03-01 | Comput. Networks | 0 | 2 | 08-edge-on-device-llm-systems, survey-edge-llm | [source](https://doi.org/10.1016/j.comnet.2026.112257) |
 | 47 | 10 | 1 | 2 | DOI:10.1609/aaai.v40i32.39922 | Efficient Plug-and-Play Weight Refinement for Sparse Large Models | 2026-03-14 | AAAI Conference on Artificial Intelligence | 0 | 2 |  | [source](https://doi.org/10.1609/aaai.v40i32.39922) |
