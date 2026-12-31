@@ -1,7 +1,7 @@
 # Scheduled worker :30 worklist
 
 Worker: `scheduled-chat-30`  
-Generated: `2026-12-31T18:52:48+00:00`
+Generated: `2026-12-31T21:47:46+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -454,11 +454,11 @@ ready総数: **7** / 未claim総数: **7** / このworker向け: **2**
 | 425 | 111 | 1 | 1 | DOI:10.1016/j.apenergy.2022.120127 | Interpretable temporal-spatial graph attention network for multi-site PV power forecasting | 2022-12-01 | Applied Energy | 111 | 1 |  | [source](https://doi.org/10.1016/j.apenergy.2022.120127) |
 | 426 | 109 | 1 | 1 | DOI:10.1007/s13042-026-03198-y | MWHAN: Mixed-weighted multi-head attention network for context-aware attribute-based session recommendation | 2026-06-26 | International Journal of Machine Learning and Cybernetics | 9 | 1 |  | [source](https://doi.org/10.1007/s13042-026-03198-y) |
 | 427 | 108 | 1 | 1 | SemanticScholar:b5b2dad83e10c335e4c079e69b7a11fb79cc10b1 | KungFu: Making Training in Distributed Machine Learning Adaptive | 2020 | USENIX Symposium on Operating Systems Design and Implementation | 98 | 1 |  | [source](https://www.semanticscholar.org/paper/b5b2dad83e10c335e4c079e69b7a11fb79cc10b1) |
-| 428 | 105 | 1 | 1 | DOI:10.1016/j.sigpro.2026.110535 | Spatio-temporal deep kernel Gaussian process for state prediction with time series measurements | 2026-02-01 | Signal Processing | 5 | 1 | PyTorch 2 torch.compileの設計と評価を報告する論文。 | [source](https://doi.org/10.1016/j.sigpro.2026.110535) |
-| 429 | 105 | 1 | 1 | DOI:10.1145/3772318.3790757 | From Throw-Away to Takeaway: How GenAI and Vibe Coding Accelerate Prototyping Across Technical Skill Levels | 2026-04-13 | International Conference on Human Factors in Computing Systems | 5 | 1 |  | [source](https://doi.org/10.1145/3772318.3790757) |
-| 430 | 104 | 1 | 1 | DOI:10.1016/j.knosys.2026.115425 | FedERFT: Improving federated learning through feature-enriched regularization and post-aggregation fine-tuning | 2026-01-01 | Knowledge-Based Systems | 4 | 1 | state space models / selective SSM / recurrent inference / hardware-aware sequence modeling | [source](https://doi.org/10.1016/j.knosys.2026.115425) |
-| 431 | 104 | 1 | 1 | DOI:10.1016/j.patcog.2026.113200 | ST-VA-AR: Learning velocity-aware action representations with mixture of spatiotemporal attention | 2026-01-01 | Pattern Recognition | 4 | 1 |  | [source](https://doi.org/10.1016/j.patcog.2026.113200) |
-| 432 | 104 | 1 | 1 | DOI:10.1145/3840389 | A Survey of Distributed Asynchronous Many-Task Models and Their Applications | 2026-08-14 | ACM Computing Surveys | 4 | 1 |  | [source](https://doi.org/10.1145/3840389) |
+| 428 | 105 | 1 | 1 | DOI:10.1109/IPDPS65963.2026.00022 | SLEEK: Compressing Memory Copies for Floating-Point Data on GPUs | 2026-05-25 | IEEE International Parallel and Distributed Processing Symposium | 5 | 1 | Training Offload / Memory Systems | [source](https://doi.org/10.1109/IPDPS65963.2026.00022) |
+| 429 | 104 | 1 | 1 | DOI:10.1016/j.aquaculture.2026.743930 | A full-cycle diseased largemouth bass (Micropterus salmoides) diagnosis and treatment method integrating improved YOLOv12n and model pruning: From disease warning to medication | 2026-03-01 | Aquaculture | 4 | 1 | 21-static-structured-pruning | [source](https://doi.org/10.1016/j.aquaculture.2026.743930) |
+| 430 | 104 | 1 | 1 | DOI:10.1016/j.measurement.2026.120384 | MWSN: A Multi-Head Wide Kernel Deep Convolutional Siamese Network for residual current fault noise-resistant diagnosis | 2026-03-01 | Measurement | 4 | 1 |  | [source](https://doi.org/10.1016/j.measurement.2026.120384) |
+| 431 | 104 | 1 | 1 | DOI:10.1038/s41598-025-34391-8 | Accelerating dictionary indexing of electron backscatter diffraction patterns with PCA and quantization | 2026-01-04 | Scientific Reports | 4 | 1 | PyTorch 2 torch.compileの設計と評価を報告する論文。 | [source](https://doi.org/10.1038/s41598-025-34391-8) |
+| 432 | 104 | 1 | 1 | DOI:10.48550/arXiv.2604.16775 | Representation Before Training: A Fixed-Budget Benchmark for Generative Medical Event Models | 2026-04-18 | arXiv.org | 4 | 1 | 正確な注意計算 / 入出力指向注意 / GPUカーネル最適化 / FlashAttention | [source](https://doi.org/10.48550/arXiv.2604.16775) |
 | 433 | 103 | 1 | 1 | DOI:10.1007/s11269-026-04502-9 | Enhancing Multi-Step Ahead Daily Runoff Prediction via HydMoE Model with Local-Global Hybrid Attention | 2026-02-23 | Water resources management | 3 | 1 |  | [source](https://doi.org/10.1007/s11269-026-04502-9) |
 | 434 | 103 | 1 | 1 | DOI:10.1016/j.envsoft.2026.106934 | Multi-head attention driven aggregation-differentiation network for probabilistic groundwater depth forecasting and depth-stratified early warning: A multi-site efficient framework | 2026-04-01 | Environmental Modelling & Software | 3 | 1 |  | [source](https://doi.org/10.1016/j.envsoft.2026.106934) |
 | 435 | 103 | 1 | 1 | DOI:10.1016/j.knosys.2026.115961 | Towards enhancing Natural Language Inference for identifying erroneous outputs in data-to-text generation | 2026-06-01 | Knowledge-Based Systems | 3 | 1 |  | [source](https://doi.org/10.1016/j.knosys.2026.115961) |
