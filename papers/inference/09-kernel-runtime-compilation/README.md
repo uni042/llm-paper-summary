@@ -27,10 +27,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/09-kernel-runtime-compilation/)
 
-分類は相互排他的。直近12か月は公開年月ベース（現在は **2026-01〜2026-12**）。直近12か月でリポジトリ内被引用が1件以上ある論文は注目枠へ分離し、それ以前は現在月から12か月単位の「2年前」「3年前」…に分け、各区分内を引用数順に並べる。「リポジトリ内被引用」は収録済み別論文の一次資料の参考文献欄を構造化した `references` から、同一リポジトリ内論文への参照を数える。
+分類は相互排他的。直近12か月は公開年月ベース（現在は **2026-02〜2027-01**）。直近12か月でリポジトリ内被引用が1件以上ある論文は注目枠へ分離し、それ以前は現在月から12か月単位の「2年前」「3年前」…に分け、各区分内を引用数順に並べる。「リポジトリ内被引用」は収録済み別論文の一次資料の参考文献欄を構造化した `references` から、同一リポジトリ内論文への参照を数える。
 「実装」は論文メタデータで明示されたコード／実装情報のみを表示し、未確認は `—` とする。
 
-### 注目：直近12か月・リポジトリ内で被引用（2026-01〜2026-12）
+### 注目：直近12か月・リポジトリ内で被引用（2026-02〜2027-01）
 
 - **2026-03 · [FlashAttention-4: Algorithm and Kernel Pipelining Co-Design for Asymmetric Hardware Scaling](2026-2603.05451-flashattention-4-algorithm-and-kernel-pipelining-co-design-for-asymmetri.md)**  
   実装：[✓](https://github.com/Dao-AILab/flash-attention/tree/main/flash_attn/cute) ・ リポジトリ内被引用：59  
@@ -47,10 +47,6 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2026-02 · [On State Reduction in Linear Attention](2026-2602.04852-on-state-reduction-in-linear-attention.md)**  
   実装：[✓](https://github.com/camail-official/LinearAttentionPruning) ・ リポジトリ内被引用：12  
   線形注意（linear 注意機構）は、通常のソフトマックス注意と異なり、過去のトークンを固定サイズの行列型状態へ逐次圧縮できる。Gated DeltaNet 1.3Bでは、状態次元を50%削減し回復用微調整を行った場合、WikiText-2困惑度は元モデル16.8に対しDRRQRで16.3、ゼロショット平均精度は59.4から58.0となった。
-
-- **2026-01 · [FlashInfer-Bench: Building the Virtuous Cycle for AI-driven LLM Systems](2026-2601.00227-flashinfer-bench-ai-driven-kernel-deployment.md)**  
-  実装：✓ ・ リポジトリ内被引用：11  
-  実LLM serving由来のGPUカーネル課題を統一トレースで検証し、エージェント生成カーネルをSGLang/vLLMへ低オーバーヘッドで動的適用する閉ループ基盤。
 
 - **2026-09 · [LeapQuant: Efficient Linear Attention with Accurate Recurrent State Quantization](2026-2609.38166-leapquant-efficient-linear-attention-with-accurate-recurrent-state-quant.md)**  
   実装：[✓](https://github.com/leapquant/LeapQuant) ・ リポジトリ内被引用：10  
@@ -123,14 +119,6 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2026-02 · [WildCat: Near-Linear Attention in Theory and Practice](2026-2602.10056-wildcat-near-linear-attention-in-theory-and-practice.md)**  
   実装：[✓](https://github.com/microsoft/wildcat) ・ リポジトリ内被引用：4  
   WildCatは、長い入力に対する注意機構の二乗計算量を減らすため、全ての鍵をそのまま参照する代わりに少数の代表鍵を選び、残りの鍵の寄与を最適な重みへ集約する近似注意方式である。
-
-- **2026-01 · [Understanding Efficiency: Quantization, Batching, and Serving Strategies in LLM Energy Use](2026-2601.22362-understanding-efficiency-quantization-batching-and-serving-strategies-in.md)**  
-  実装：✓ ・ リポジトリ内被引用：4  
-  大規模言語モデル（Large Language モデル; LLM）の推論電力量は、モデルのパラメータ数や重みのビット幅だけでは決まらない。同じモデルを同じGPUで実行しても、事前充填（プリフィル）と逐次復号（デコード）では計算律速かメモリ律速かが異なり、要求を逐次処理するか連続バッチ化するかによってGPUの待機時間が大きく変わる。重要な結論は三つある。
-
-- **2026-01 · [TIRx: A Unified Tile Primitive ML Compiler Across Heterogeneous Backends](2026-2601.19092-tirx-a-unified-tile-primitive-ml-compiler-across-heterogeneous-backends.md)**  
-  実装：✓ ・ リポジトリ内被引用：4  
-  テンソルの物理配置、演算に参加するハードウェアチーム、プリミティブの実装選択を3つの明示的な接口で分離した機械学習コンパイラで、最新GPUと専用加速器の双方でベンダ水準のカーネル性能を保ちながら低水準コードを大幅に減らした。
 
 - **2026-10 · [LinQuant: Functional Invariances for Low-Precision Linear Recurrences](2026-2610.39418-linquant-functional-invariances-for-low-precision-linear-recurrences.md)**  
   実装：[✓](https://github.com/ntumm120/LinQuant) ・ リポジトリ内被引用：3  
@@ -508,35 +496,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：✓ ・ リポジトリ内被引用：1  
   SwiGLU前半を単一CUDAカーネルへ深く融合して中間活性のHBM往復を削減し、事前プロファイルでGPU・バッチ別のタイル方式を選んでSGLangのデコードを最大13.2%高速化する。
 
-- **2026-01 · [Syncopate: Efficient Multi-GPU AI Kernels via Automatic Chunk-Centric Compute-Communication Overlap](2026-2601.20595-syncopate-efficient-multi-gpu-ai-kernels-via-automatic-chunk-centric-com.md)**  
-  実装：[✓](https://github.com/tie-pilot-qxw/syncopate) ・ リポジトリ内被引用：1  
-  通信と計算を異なるCUDAストリームで同時実行する従来方式は、しばしばカーネル全体を単位として重ねるため、入力データの一部が先に到着しても、その部分を処理する計算を開始できない。全体平均1.3倍、最大4.7倍の高速化を報告し、特定の高度に最適化された手書き行列積と比較した性能は4GPU時で平均99.8%、8GPU時で104%だった。
-
-- **2026-01 · [SD-E2: Semantic Exploration for Reasoning Under Token Budgets](2026-2601.17982-sd-e2-semantic-exploration-for-reasoning-under-token-budgets.md)**  
-  実装：✓ ・ リポジトリ内被引用：1  
-  小型言語モデルに複雑な問題を解かせる際、複数の解法を試すことは有効だが、生成トークン数には限りがある。結果・形式・長さを用いるGRPO-CFLの76.80%、意味を考慮しない探索・活用方式GRPO-CFEEの80.52%も上回る。
-
-- **2026-01 · [RadixMLP -- Intra-batch Deduplication for Causal Transformers](2026-2601.15013-radixmlp-intra-batch-deduplication.md)**  
-  実装：[✓](https://github.com/michaelfeil/radix-mlp) ・ リポジトリ内被引用：1  
-  RadixMLPは、同一バッチに入った複数の系列が長い接頭辞を共有している場合、共有部分の多層パーセプトロン（MLP）、層正規化（LayerNorm）、線形射影、埋め込みなどを何度も実行する無駄を削減する方式である。
-
-- **2026-01 · [Mosaic: Unlocking Long-Context Inference for Diffusion LLMs via Global Memory Planning and Dynamic Peak Taming](2026-2601.06562-mosaic-unlocking-long-context-inference-for-diffusion-llms-via-global-me.md)**  
-  実装：[✓](https://github.com/flashserve/Mosaic) ・ リポジトリ内被引用：1  
-  Mosaicは、拡散型大規模言語モデル（diffusion-based Large Language モデル; dLLM）の長文脈生成で生じる、鍵・値キャッシュではなく一時活性化が容量の限界になるという問題を解く推論基盤である。過去KVを長期保持する手法だけでは、この大きな一時メモリを削れない。
-
-- **2026-01 · [LLMs can Compress LLMs: Adaptive Pruning by Agents](2026-2601.09694-llms-can-compress-llms-adaptive-pruning-by-agents.md)**  
-  実装：✓ ・ リポジトリ内被引用：1  
-  本論文は、大規模言語モデル（LLM）の重みを間引く際、全層へ同じ間引き率を割り当てるのではなく、別のLLMを方針決定器として使う。
-
-- **2026-01 · [LatencyPrism: Online Non-intrusive Latency Sculpting for SLO-Guaranteed LLM Inference](2026-2601.09258-latencyprism-online-non-intrusive-latency-sculpting-for-slo-guaranteed-l.md)**  
-  実装：✓ ・ リポジトリ内被引用：1  
-  LatencyPrismは、本番の大規模言語モデル（LLM）推論で、ユーザーの体感品質に影響する遅延の一時的な増大を、サービスを止めずに検知し、原因の切り分けに必要な実行情報を取得するシステムである。
-
-- **2026-01 · [AscendKernelGen: A Systematic Study of LLM-Based Kernel Generation for Neural Processing Units](2026-2601.07160-ascendkernelgen-a-systematic-study-of-llm-based-kernel-generation-for-ne.md)**  
-  実装：[✓](https://github.com/weich97/NPUKernelBench) ・ リポジトリ内被引用：1  
-  実在カーネルの推論過程を教師データ化し、実行失敗を訂正教師へ戻す2段学習で、汎用モデルでは実行成功率ほぼ0%だったAscend NPU向けカーネル生成を、レベル2でコンパイル95.5%・実行64.3%（Pass@10）まで引き上げた生成・評価一体の研究。
-
-### 直近12か月・未被引用（2026-01〜2026-12）
+### 直近12か月・未被引用（2026-02〜2027-01）
 
 - **2026-12 · [TimelyRT: Compiling LLM Serving Engines with Explicit Time](2026-2612.14413-timelyrt-compiling-llm-serving-engines-with-explicit-time.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -1302,23 +1262,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：[✓](https://github.com/qualcomm/hexagon-mlir) ・ リポジトリ内被引用：0  
   TritonカーネルとPyTorchモデルをMLIR経由でQualcomm Hexagon NPU向けに自動コンパイルし、演算子融合によるメガカーネル化とTCM活用、HVXベクトル化やダブルバッファリングで、ライブラリ方式のDRAM往復による帯域律速を避けるオープンソースコンパイル基盤。
 
-- **2026-01 · [Sawtooth Wavefront Reordering: Enhanced CuTile FlashAttention on NVIDIA GB10](2026-2601.16032-sawtooth-wavefront-reordering-enhanced-cutile-flashattention-on-nvidia-g.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  NVIDIA GB10（Grace Blackwell）上のFlashAttentionカーネルにおけるL1/L2キャッシュ挙動を解析し、KV作業集合が24 MiBのL2容量を超える長文脈（80K超）で循環走査の再利用距離がL2容量を上回る問題を特定したうえで…
-
-- **2026-01 · [Magellan: Autonomous Discovery of Novel Compiler Optimization Heuristics with AlphaEvolve](2026-2601.21096-magellan-autonomous-discovery-of-novel-compiler-optimization-heuristics-.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  MagellanはLLMのコード生成エージェント、進化的探索、外部のハイパーパラメータ調整器を閉ループで結び、LLVMやXLAのコンパイラ最適化パスに組み込めるC++の判断規則を自動発見する。生成したポリシーを実際のコンパイラへ挿入して再ビルドし、アプリケーションの最終バイナリサイズや実行時間を報酬にして改善する。
-
-- **2026-01 · [A Survey of Quantization in LLM: Unlocking Potential Hardware Efficiency](2026-740889701e27-a-survey-of-quantization-in-llm-unlocking-potential-hardware-efficiency.md)**  
-  実装：[✓](https://github.com/Qcompiler/llm_bench) ・ リポジトリ内被引用：0  
-  LLM量子化を事前学習・微調整・推論の三段階と対象部位で体系化し、数学的基礎、外れ値対策、KVキャッシュ量子化、カーネル生成までを整理したサーベイで、混合精度が低ビットでも精度を保つ鍵だと示す。
-
-### 2年前（2025-01〜2025-12）
-
-- **2025-01 · [FlashInfer: Efficient and Customizable Attention Engine for LLM Inference Serving](2025-2501.01005-flashinfer-attention-engine-serving.md)**  
-  実装：[✓](https://github.com/flashinfer-ai/flashinfer) ・ リポジトリ内被引用：308  
-  多様なKV配置と注意派生形をブロック疎形式と実行時コンパイルで統一し、可変系列長を固定CTAへ動的に負荷均衡しながらCUDAグラフ互換性も保つ、LLMサービング向け高性能注意エンジン。
+### 2年前（2025-02〜2026-01）
 
 - **2025-03 · [POD-Attention: Unlocking Full Prefill-Decode Overlap for Faster LLM Inference](2025-pod-attention.md)**  
   実装：[✓](https://github.com/microsoft/vattention/tree/main/pod_attn) ・ リポジトリ内被引用：70  
@@ -1372,6 +1316,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：[✓](https://github.com/Dao-AILab/sonic-moe) ・ リポジトリ内被引用：16  
   SonicMoEは混合専門家モデル（Mixture-of-Experts、MoE）の学習を対象に、専門家の細粒度化と高疎性化によって生じる三種類の非効率を同時に減らす。ICLR 2026正式版では、7B級の細粒度MoEでScatterMoEに対する活性値メモリ削減45%、Hopper世代GPUでの計算処理量1.86倍を報告する。
 
+- **2026-01 · [FlashInfer-Bench: Building the Virtuous Cycle for AI-driven LLM Systems](2026-2601.00227-flashinfer-bench-ai-driven-kernel-deployment.md)**  
+  実装：✓ ・ リポジトリ内被引用：11  
+  実LLM serving由来のGPUカーネル課題を統一トレースで検証し、エージェント生成カーネルをSGLang/vLLMへ低オーバーヘッドで動的適用する閉ループ基盤。
+
 - **2025-04 · [Efficient and Adaptable Overlapping for Computation and Communication via Signaling and Reordering](2025-2504.19519-efficient-and-adaptable-overlapping-for-computation-and-communication-vi.md)**  
   実装：[✓](https://github.com/infinigence/FlashOverlap) ・ リポジトリ内被引用：11  
   FlashOverlapは、複数GPUで大規模言語モデルを推論・学習するとき、行列積（general matrix multiplication、GEMM）と、それに依存するGPU間集団通信を重ねて実行する仕組みである。テンソル並列では、各GPUが計算した部分結果を全GPUで合計するAllReduceや、部分ごとに配布するReduceScatterを行う。
@@ -1415,6 +1363,14 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2025-04 · [Tilus: A Tile-Level GPGPU Programming Language for Low-Precision Computation](2025-2504.12984-tilus-a-tile-level-gpgpu-programming-language-for-low-precision-computat.md)**  
   実装：[✓](https://github.com/NVIDIA/tilus) ・ リポジトリ内被引用：5  
   一から八ビットの任意幅の低精度型を原生的に扱い、配置の代数と再解釈で配置変換を消しパイプライン化を保つタイル単位の言語で、低精度カーネルが既存コンパイラより一・七五倍と二・六一倍、手書きカーネルより一・二九倍と一・〇三倍速くなった。
+
+- **2026-01 · [Understanding Efficiency: Quantization, Batching, and Serving Strategies in LLM Energy Use](2026-2601.22362-understanding-efficiency-quantization-batching-and-serving-strategies-in.md)**  
+  実装：✓ ・ リポジトリ内被引用：4  
+  大規模言語モデル（Large Language モデル; LLM）の推論電力量は、モデルのパラメータ数や重みのビット幅だけでは決まらない。同じモデルを同じGPUで実行しても、事前充填（プリフィル）と逐次復号（デコード）では計算律速かメモリ律速かが異なり、要求を逐次処理するか連続バッチ化するかによってGPUの待機時間が大きく変わる。重要な結論は三つある。
+
+- **2026-01 · [TIRx: A Unified Tile Primitive ML Compiler Across Heterogeneous Backends](2026-2601.19092-tirx-a-unified-tile-primitive-ml-compiler-across-heterogeneous-backends.md)**  
+  実装：✓ ・ リポジトリ内被引用：4  
+  テンソルの物理配置、演算に参加するハードウェアチーム、プリミティブの実装選択を3つの明示的な接口で分離した機械学習コンパイラで、最新GPUと専用加速器の双方でベンダ水準のカーネル性能を保ちながら低水準コードを大幅に減らした。
 
 - **2025-12 · [Dynamic Large Concept Models: Latent Reasoning in an Adaptive Semantic Space](2025-2512.24617-dynamic-large-concept-models-latent-reasoning-in-an-adaptive-semantic-sp.md)**  
   実装：✓ ・ リポジトリ内被引用：4  
@@ -1512,6 +1468,34 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：✓ ・ リポジトリ内被引用：2  
   レイヤー正規化とソフトマックスの分母集約を、後続の線形層との可換性を使って行列積の後へ繰り延べ、集約をSIMD側で並行実行して遅延を隠す代数等価な演算融合を提案し、自社アクセラレータCorsairでLlama 2/3の推論遅延を約20%削減したと報告する無損失の最適化。
 
+- **2026-01 · [Syncopate: Efficient Multi-GPU AI Kernels via Automatic Chunk-Centric Compute-Communication Overlap](2026-2601.20595-syncopate-efficient-multi-gpu-ai-kernels-via-automatic-chunk-centric-com.md)**  
+  実装：[✓](https://github.com/tie-pilot-qxw/syncopate) ・ リポジトリ内被引用：1  
+  通信と計算を異なるCUDAストリームで同時実行する従来方式は、しばしばカーネル全体を単位として重ねるため、入力データの一部が先に到着しても、その部分を処理する計算を開始できない。全体平均1.3倍、最大4.7倍の高速化を報告し、特定の高度に最適化された手書き行列積と比較した性能は4GPU時で平均99.8%、8GPU時で104%だった。
+
+- **2026-01 · [SD-E2: Semantic Exploration for Reasoning Under Token Budgets](2026-2601.17982-sd-e2-semantic-exploration-for-reasoning-under-token-budgets.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  小型言語モデルに複雑な問題を解かせる際、複数の解法を試すことは有効だが、生成トークン数には限りがある。結果・形式・長さを用いるGRPO-CFLの76.80%、意味を考慮しない探索・活用方式GRPO-CFEEの80.52%も上回る。
+
+- **2026-01 · [RadixMLP -- Intra-batch Deduplication for Causal Transformers](2026-2601.15013-radixmlp-intra-batch-deduplication.md)**  
+  実装：[✓](https://github.com/michaelfeil/radix-mlp) ・ リポジトリ内被引用：1  
+  RadixMLPは、同一バッチに入った複数の系列が長い接頭辞を共有している場合、共有部分の多層パーセプトロン（MLP）、層正規化（LayerNorm）、線形射影、埋め込みなどを何度も実行する無駄を削減する方式である。
+
+- **2026-01 · [Mosaic: Unlocking Long-Context Inference for Diffusion LLMs via Global Memory Planning and Dynamic Peak Taming](2026-2601.06562-mosaic-unlocking-long-context-inference-for-diffusion-llms-via-global-me.md)**  
+  実装：[✓](https://github.com/flashserve/Mosaic) ・ リポジトリ内被引用：1  
+  Mosaicは、拡散型大規模言語モデル（diffusion-based Large Language モデル; dLLM）の長文脈生成で生じる、鍵・値キャッシュではなく一時活性化が容量の限界になるという問題を解く推論基盤である。過去KVを長期保持する手法だけでは、この大きな一時メモリを削れない。
+
+- **2026-01 · [LLMs can Compress LLMs: Adaptive Pruning by Agents](2026-2601.09694-llms-can-compress-llms-adaptive-pruning-by-agents.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  本論文は、大規模言語モデル（LLM）の重みを間引く際、全層へ同じ間引き率を割り当てるのではなく、別のLLMを方針決定器として使う。
+
+- **2026-01 · [LatencyPrism: Online Non-intrusive Latency Sculpting for SLO-Guaranteed LLM Inference](2026-2601.09258-latencyprism-online-non-intrusive-latency-sculpting-for-slo-guaranteed-l.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  LatencyPrismは、本番の大規模言語モデル（LLM）推論で、ユーザーの体感品質に影響する遅延の一時的な増大を、サービスを止めずに検知し、原因の切り分けに必要な実行情報を取得するシステムである。
+
+- **2026-01 · [AscendKernelGen: A Systematic Study of LLM-Based Kernel Generation for Neural Processing Units](2026-2601.07160-ascendkernelgen-a-systematic-study-of-llm-based-kernel-generation-for-ne.md)**  
+  実装：[✓](https://github.com/weich97/NPUKernelBench) ・ リポジトリ内被引用：1  
+  実在カーネルの推論過程を教師データ化し、実行失敗を訂正教師へ戻す2段学習で、汎用モデルでは実行成功率ほぼ0%だったAscend NPU向けカーネル生成を、レベル2でコンパイル95.5%・実行64.3%（Pass@10）まで引き上げた生成・評価一体の研究。
+
 - **2025-12 · [KV Admission: Learning What to Write for Efficient Long-Context LLM Inference](2025-2512.17452-kv-admission-learning-what-to-write-for-efficient-long-context-llm-infer.md)**  
   実装：[✓](https://github.com/EMCLab-Sinica/WG-KV) ・ リポジトリ内被引用：1  
   KV破棄（追い出し）は容量を制限できる一方、一度書いたKVを後で捨てるため、不要な書込みや一時的なメモリ使用を防ぎにくい。本論文はこの二方式に先立つ第三の操作として、KV受入れ（admission）を明示的に定式化する。
@@ -1571,6 +1555,18 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2025-02 · [PASER: Post-Training Data Selection for Efficient Pruned Large Language Model Recovery](2025-2502.12594-paser-post-training-data-selection-for-efficient-pruned-large-language-m.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   常識推論、知識、翻訳、文章生成などの一部だけが大きく損なわれる場合、汎用instructionデータを均等に使って回復学習しても、限られた学習予算を劣化していない能力へ使ったり、互いに矛盾する指示へ過適合したりする。PASERは、剪定済みLLMのどの能力がどれだけ変化したかを元モデルとの出力分布の差で推定し、その劣化に応じて回復学習データを選ぶ方式である。
+
+- **2026-01 · [Sawtooth Wavefront Reordering: Enhanced CuTile FlashAttention on NVIDIA GB10](2026-2601.16032-sawtooth-wavefront-reordering-enhanced-cutile-flashattention-on-nvidia-g.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  NVIDIA GB10（Grace Blackwell）上のFlashAttentionカーネルにおけるL1/L2キャッシュ挙動を解析し、KV作業集合が24 MiBのL2容量を超える長文脈（80K超）で循環走査の再利用距離がL2容量を上回る問題を特定したうえで…
+
+- **2026-01 · [Magellan: Autonomous Discovery of Novel Compiler Optimization Heuristics with AlphaEvolve](2026-2601.21096-magellan-autonomous-discovery-of-novel-compiler-optimization-heuristics-.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  MagellanはLLMのコード生成エージェント、進化的探索、外部のハイパーパラメータ調整器を閉ループで結び、LLVMやXLAのコンパイラ最適化パスに組み込めるC++の判断規則を自動発見する。生成したポリシーを実際のコンパイラへ挿入して再ビルドし、アプリケーションの最終バイナリサイズや実行時間を報酬にして改善する。
+
+- **2026-01 · [A Survey of Quantization in LLM: Unlocking Potential Hardware Efficiency](2026-740889701e27-a-survey-of-quantization-in-llm-unlocking-potential-hardware-efficiency.md)**  
+  実装：[✓](https://github.com/Qcompiler/llm_bench) ・ リポジトリ内被引用：0  
+  LLM量子化を事前学習・微調整・推論の三段階と対象部位で体系化し、数学的基礎、外れ値対策、KVキャッシュ量子化、カーネル生成までを整理したサーベイで、混合精度が低ビットでも精度を保つ鍵だと示す。
 
 - **2025-12 · [Poodle: Seamlessly Scaling Down Large Language Models with Just-in-Time Model Replacement](2025-2512.05525-poodle-seamlessly-scaling-down-large-language-models-with-just-in-time-m.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -1700,11 +1696,11 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：✓ ・ リポジトリ内被引用：0  
   通常のsoftmax注意では、注意スコアが有限であれば全トークンへ正の確率が割り当てられる。合成8192要素の閾値計算ではTorch二分法36.67msに対しHalley-bisection2.38ms、約15倍の改善を報告する。
 
-- **2025-01 · [Longer Attention Span: Increasing Transformer Context Length with Sparse Graph Processing Techniques](2025-2502.01659-longer-attention-span-increasing-transformer-context-length-with-sparse-.md)**  
-  実装：[✓](https://github.com/KLab-AI3/Graph-Processing-Attention-IPDPS-2025) ・ リポジトリ内被引用：0  
-  本論文の主張は、疎な注意機構 maskを使うだけではGPUの計算は必ずしも疎にならない、という実装上の問題を解決することである。
+### 3年前（2024-02〜2025-01）
 
-### 3年前（2024-01〜2024-12）
+- **2025-01 · [FlashInfer: Efficient and Customizable Attention Engine for LLM Inference Serving](2025-2501.01005-flashinfer-attention-engine-serving.md)**  
+  実装：[✓](https://github.com/flashinfer-ai/flashinfer) ・ リポジトリ内被引用：308  
+  多様なKV配置と注意派生形をブロック疎形式と実行時コンパイルで統一し、可変系列長を固定CTAへ動的に負荷均衡しながらCUDAグラフ互換性も保つ、LLMサービング向け高性能注意エンジン。
 
 - **2024-07 · [FlashAttention-3: Fast and Accurate Attention with Asynchrony and Low-precision](2024-2407.08608-flashattention-3-fast-and-accurate-attention-with-asynchrony-and-low-pre.md)**  
   実装：[✓](https://github.com/Dao-AILab/flash-attention) ・ リポジトリ内被引用：287  
@@ -1862,6 +1858,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：✓ ・ リポジトリ内被引用：1  
   複数FPGAへ大規模モデルを展開する基盤と自動ツールを整え、I-BERTの符号器を6台のFPGAで実働させ、最新FPGAでの推定では高性能GPUに近い遅延へ届くことを示した、大規模トランスフォーマーのFPGA実装の実現可能性の検証。
 
+- **2025-01 · [Longer Attention Span: Increasing Transformer Context Length with Sparse Graph Processing Techniques](2025-2502.01659-longer-attention-span-increasing-transformer-context-length-with-sparse-.md)**  
+  実装：[✓](https://github.com/KLab-AI3/Graph-Processing-Attention-IPDPS-2025) ・ リポジトリ内被引用：0  
+  本論文の主張は、疎な注意機構 maskを使うだけではGPUの計算は必ずしも疎にならない、という実装上の問題を解決することである。
+
 - **2024-11 · [QuAKE: Speeding up Model Inference Using Quick and Approximate Kernels for Exponential Non-Linearities](2024-2412.00408-quake-speeding-up-model-inference-using-quick-and-approximate-kernels-fo.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   推論高速化の議論は行列積に集中しがちだが、ソフトマックスやGELU、ロジスティック関数といった指数関数を含む非線形演算も、Transformerでは合計で推論時間の10%以上を占めることが論文の実測で示されている。これらの演算は要素ごとの処理であり、専用アクセラレータを持たない汎用CPUでは標準ライブラリの指数関数計算がそのまま律速になる。
@@ -1886,11 +1886,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：✓ ・ リポジトリ内被引用：0  
   モデル配置を織り込むタスク配置とGPUキャッシュ管理を統合した完全分散型スケジューラで、混在する機械学習ワークフローの平均遅延をHEFTの18.0秒から2.5秒へ下げ、キャッシュヒット率99パーセントを出す。
 
-- **2024-01 · [AutoChunk: Automated Activation Chunk for Memory-Efficient Long Sequence Inference](2024-2401.10652-autochunk-automated-activation-chunk-for-memory-efficient-long-sequence-.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  長系列推論で急増する活性値メモリに対し、計算グラフ上の合法なチャンク領域をチャンクフローの規則で全探索し、速度損失のコスト関数と動的計画法で最適な分割計画を選んで自動適用するコンパイラAutoChunkを提案した研究。
-
-### 4年前（2023-01〜2023-12）
+### 4年前（2023-02〜2024-01）
 
 - **2023-07 · [FlashAttention-2: Faster Attention with Better Parallelism and Work Partitioning](2023-2307.08691-flashattention-2.md)**  
   実装：[✓](https://github.com/Dao-AILab/flash-attention) ・ リポジトリ内被引用：772  
@@ -1932,6 +1928,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：[✓](https://github.com/JaredFern/Framework-Tax) ・ リポジトリ内被引用：1  
   小さなバッチでは基盤のカーネル起動などの固定費が推論遅延を支配し演算量が予測指標にならないことを実測で示し、静的コンパイル型の実行環境がバッチ一で即時実行型より平均七一・三八パーセント速いことと、幅は無償で増やせる一方で深さは遅延を増やすことを明らかにした。
 
+- **2024-01 · [AutoChunk: Automated Activation Chunk for Memory-Efficient Long Sequence Inference](2024-2401.10652-autochunk-automated-activation-chunk-for-memory-efficient-long-sequence-.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  長系列推論で急増する活性値メモリに対し、計算グラフ上の合法なチャンク領域をチャンクフローの規則で全探索し、速度損失のコスト関数と動的計画法で最適な分割計画を選んで自動適用するコンパイラAutoChunkを提案した研究。
+
 - **2023-10 · [Improving Computation and Memory Efficiency for Real-world Transformer Inference on GPUs](2023-dfdf93e19be2-improving-computation-and-memory-efficiency-for-real-world-transformer-i.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   系列長の裾の重い分布が生むゼロ埋めの冗長を、自己注意の有効ミニブロックだけを実行する細粒度処理とブロック配置、チャンク単位のメモリ管理で削り、モデル全体の遅延と中間結果のメモリを大きく減らす統合解法。
@@ -1940,7 +1940,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：[✓](https://github.com/intel/intel-extension-for-transformers) ・ リポジトリ内被引用：0  
   4x1ブロック疎性とINT8を前提に、VNNI向けJIT生成SpMMカーネルでCPUの疎なトランスフォーマー推論を高速化するスタック。既存疎ライブラリを1桁上回り、密GEMM比でも最大5倍。
 
-### 5年前（2022-01〜2022-12）
+### 5年前（2022-02〜2023-01）
 
 - **2022-05 · [FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness](2022-2205.14135-flashattention.md)**  
   実装：[✓](https://github.com/HazyResearch/flash-attention) ・ リポジトリ内被引用：1083  
@@ -1966,7 +1966,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：✓ ・ リポジトリ内被引用：0  
   BERTの非線形演算を行列積へ融合してGroq TSPの行列積ユニットを持続稼働させる実装で、バッチ1推論の決定的テール遅延130マイクロ秒と従来最速比6倍を達成したハードウェア実装研究。
 
-### 6年前（2021-01〜2021-12）
+### 6年前（2021-02〜2022-01）
 
 - **2021-02 · [TurboTransformers: An Efficient GPU Serving System For Transformer Models](2021-2010.05680-turbotransformers-an-efficient-gpu-serving-system-for-transformer-models.md)**  
   実装：[✓](https://github.com/Tencent/TurboTransformers) ・ リポジトリ内被引用：41  
@@ -1980,7 +1980,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：[✓](https://github.com/bytedance/lightseq) ・ リポジトリ内被引用：4  
   一方、推論の律速が行列積そのものではなく周辺処理へ移るというシステム上の問題を、具体的なカーネル構成と実測で説明した基礎的な実装研究である。
 
-### 7年前（2020-01〜2020-12）
+### 7年前（2020-02〜2021-01）
 
 - **2020-10 · [LightSeq: A High Performance Inference Library for Transformers](2020-2010.13887-lightseq-a-high-performance-inference-library-for-transformers.md)**  
   実装：[✓](https://github.com/bytedance/lightseq) ・ リポジトリ内被引用：23  
@@ -1990,7 +1990,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：✓ ・ リポジトリ内被引用：1  
   本論文は、モデル構造の探索とモバイル実行コンパイラの最適化を同一ループに入れることを提案する。Galaxy S20の系列長128の分類推論では、元のBERT-baseがCPU 257ms／GPU 186msであるのに対し、著者らの蒸留・NAS済みBERTはCPU 49ms／GPU 45msとなる。
 
-### 8年前（2019-01〜2019-12）
+### 8年前（2019-02〜2020-01）
 
 - **2019-06 · [Triton: An Intermediate Language and Compiler for Tiled Neural Network Computations](2019-triton-an-intermediate-language-and-compiler-for-tiled-neural-network-computations.md)**  
   実装：[✓](https://github.com/triton-lang/triton) ・ リポジトリ内被引用：283  
@@ -2000,7 +2000,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：[✓](https://github.com/asappresearch/flop) ・ リポジトリ内被引用：65  
   FLOP（Factorized Low-rank Pruning、因子化低ランク枝刈り）は、重みを個別にゼロ化する非構造的な枝刈りでは、パラメータ数を減らしても一般的な計算装置で速度が上がりにくいという問題に取り組む。
 
-### 9年前（2018-01〜2018-12）
+### 9年前（2018-02〜2019-01）
 
 - **2018-05 · [Online normalizer calculation for softmax](2018-1805.02867-online-normalizer-calculation-for-softmax.md)**  
   実装：[✓](https://github.com/NVIDIA/online-softmax) ・ リポジトリ内被引用：99  

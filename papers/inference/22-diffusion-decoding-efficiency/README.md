@@ -33,10 +33,10 @@ Include inference-time methods whose primary mechanism schedules, selects, branc
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/22-diffusion-decoding-efficiency/)
 
-分類は相互排他的。直近12か月は公開年月ベース（現在は **2026-01〜2026-12**）。直近12か月でリポジトリ内被引用が1件以上ある論文は注目枠へ分離し、それ以前は現在月から12か月単位の「2年前」「3年前」…に分け、各区分内を引用数順に並べる。「リポジトリ内被引用」は収録済み別論文の一次資料の参考文献欄を構造化した `references` から、同一リポジトリ内論文への参照を数える。
+分類は相互排他的。直近12か月は公開年月ベース（現在は **2026-02〜2027-01**）。直近12か月でリポジトリ内被引用が1件以上ある論文は注目枠へ分離し、それ以前は現在月から12か月単位の「2年前」「3年前」…に分け、各区分内を引用数順に並べる。「リポジトリ内被引用」は収録済み別論文の一次資料の参考文献欄を構造化した `references` から、同一リポジトリ内論文への参照を数える。
 「実装」は論文メタデータで明示されたコード／実装情報のみを表示し、未確認は `—` とする。
 
-### 注目：直近12か月・リポジトリ内で被引用（2026-01〜2026-12）
+### 注目：直近12か月・リポジトリ内で被引用（2026-02〜2027-01）
 
 - **2026-03 · [DAPD: Dependency-Aware Parallel Decoding via Attention for Diffusion LLMs](2026-2603.12996-dapd-dependency-aware-parallel-decoding-via-attention-for-diffusion-llms.md)**  
   実装：[✓](https://github.com/quasar529/DAPD) ・ リポジトリ内被引用：11  
@@ -118,7 +118,7 @@ Include inference-time methods whose primary mechanism schedules, selects, branc
   実装：✓ ・ リポジトリ内被引用：1  
   本論文は、マスク拡散型大規模言語モデル（dLLM）の生成時に、どの位置のマスクを先に確定するかを注意行列から決める学習不要の復号法Attn-Samplerを提案する。
 
-### 直近12か月・未被引用（2026-01〜2026-12）
+### 直近12か月・未被引用（2026-02〜2027-01）
 
 - **2026-12 · [Rider: Effective Acceleration of Rollback-Capable Diffusion Language Models](2026-2612.07680-rider-effective-acceleration-of-rollback-capable-diffusion-language-mode.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -248,19 +248,7 @@ Include inference-time methods whose primary mechanism schedules, selects, branc
   実装：✓ ・ リポジトリ内被引用：0  
   マスク長依存の対数確信度バイアス k log L を指数探索プロービングで除去した指標 CL(L) を用い、推論中に残長を双方向微調整することで追加学習なしに可変長穴埋め（HumanEval-Infilling +13.4pt）と汎用推論精度を両立させる手法。
 
-- **2026-01 · [ρ-EOS: Training-free Bidirectional Variable-Length Control for Masked Diffusion LLMs](2026-2601.22527-eos-training-free-bidirectional-variable-length-control-for-masked-diffu.md)**  
-  実装：[✓](https://github.com/yjyddq/rho-EOS) ・ リポジトリ内被引用：0  
-  マスク拡散LLMの各デノイジング歩で残余マスク位置における暗黙的EOS密度を計測し、過不足に応じてMASK長の拡張と縮小を単一ループかつ学習不要で両方向制御することで精度維持と実行時間削減を両立する手法。
-
-- **2026-01 · [Plan, Verify and Fill: A Structured Parallel Decoding Approach for Diffusion Language Models](2026-2601.12247-plan-verify-and-fill-a-structured-parallel-decoding-approach-for-diffusi.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  拡散言語モデルで構造的な計画トークンを検証付きで先に確定し、詰まれば自己回帰的な穴埋めへ切り替える学習不要の復号で、前向き計算回数を最大65パーセント削減した。
-
-- **2026-01 · [dLLM-ASR: A Faster Diffusion LLM-based Framework for Speech Recognition](2026-2601.17902-dllm-asr-a-faster-diffusion-llm-based-framework-for-speech-recognition.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  CTCの事前認識で拡散デコーダの開始点と生成長を与え、パディングの早期除去と信頼度によるトークン単位の早期退出で、音声認識の拡散デコードの冗長計算を削る枠組み。
-
-### 2年前（2025-01〜2025-12）
+### 2年前（2025-02〜2026-01）
 
 - **2025-08 · [Diffusion LLMs Can Do Faster-Than-AR Inference via Discrete Diffusion Forcing](2025-2508.09192-diffusion-llms-can-do-faster-than-ar-inference-via-discrete-diffusion-fo.md)**  
   実装：[✓](https://github.com/zhijie-group/Discrete-Diffusion-Forcing) ・ リポジトリ内被引用：44  
@@ -294,13 +282,25 @@ Include inference-time methods whose primary mechanism schedules, selects, branc
   実装：✓ ・ リポジトリ内被引用：5  
   本論文は、整合的文脈復号（coherent contextual デコード; CCD）を提案する。ステップ数の比は3.48倍で、得点差は3.91ポイントである。
 
-### 4年前（2023-01〜2023-12）
+- **2026-01 · [ρ-EOS: Training-free Bidirectional Variable-Length Control for Masked Diffusion LLMs](2026-2601.22527-eos-training-free-bidirectional-variable-length-control-for-masked-diffu.md)**  
+  実装：[✓](https://github.com/yjyddq/rho-EOS) ・ リポジトリ内被引用：0  
+  マスク拡散LLMの各デノイジング歩で残余マスク位置における暗黙的EOS密度を計測し、過不足に応じてMASK長の拡張と縮小を単一ループかつ学習不要で両方向制御することで精度維持と実行時間削減を両立する手法。
+
+- **2026-01 · [Plan, Verify and Fill: A Structured Parallel Decoding Approach for Diffusion Language Models](2026-2601.12247-plan-verify-and-fill-a-structured-parallel-decoding-approach-for-diffusi.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  拡散言語モデルで構造的な計画トークンを検証付きで先に確定し、詰まれば自己回帰的な穴埋めへ切り替える学習不要の復号で、前向き計算回数を最大65パーセント削減した。
+
+- **2026-01 · [dLLM-ASR: A Faster Diffusion LLM-based Framework for Speech Recognition](2026-2601.17902-dllm-asr-a-faster-diffusion-llm-based-framework-for-speech-recognition.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  CTCの事前認識で拡散デコーダの開始点と生成長を与え、パディングの早期除去と信頼度によるトークン単位の早期退出で、音声認識の拡散デコードの冗長計算を削る枠組み。
+
+### 4年前（2023-02〜2024-01）
 
 - **2023-05 · [Diffusion Language Models Generation Can Be Halted Early](2023-2305.10818-diffusion-language-models-generation-can-be-halted-early.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   拡散言語モデルの生成途中で予測分布が収束する現象を観測し、エントロピー・KL・トークン切替の基準で適応的に生成を止めることで、DDLMで約40%、SSDで10〜15%の生成時間削減を品質低下なしに得た早期停止の研究。
 
-### 8年前（2019-01〜2019-12）
+### 8年前（2019-02〜2020-01）
 
 - **2019-11 · [Mask-Predict: Parallel Decoding of Conditional Masked Language Models](2019-0bc18ef37a7d-mask-predict-parallel-decoding-of-conditional-masked-language-models.md)**  
   実装：[✓](https://github.com/facebookresearch/Mask-Predict) ・ リポジトリ内被引用：12  

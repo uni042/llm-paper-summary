@@ -37,18 +37,14 @@
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/23-model-routing-cascades/)
 
-分類は相互排他的。直近12か月は公開年月ベース（現在は **2026-01〜2026-12**）。直近12か月でリポジトリ内被引用が1件以上ある論文は注目枠へ分離し、それ以前は現在月から12か月単位の「2年前」「3年前」…に分け、各区分内を引用数順に並べる。「リポジトリ内被引用」は収録済み別論文の一次資料の参考文献欄を構造化した `references` から、同一リポジトリ内論文への参照を数える。
+分類は相互排他的。直近12か月は公開年月ベース（現在は **2026-02〜2027-01**）。直近12か月でリポジトリ内被引用が1件以上ある論文は注目枠へ分離し、それ以前は現在月から12か月単位の「2年前」「3年前」…に分け、各区分内を引用数順に並べる。「リポジトリ内被引用」は収録済み別論文の一次資料の参考文献欄を構造化した `references` から、同一リポジトリ内論文への参照を数える。
 「実装」は論文メタデータで明示されたコード／実装情報のみを表示し、未確認は `—` とする。
 
-### 注目：直近12か月・リポジトリ内で被引用（2026-01〜2026-12）
+### 注目：直近12か月・リポジトリ内で被引用（2026-02〜2027-01）
 
 - **2026-04 · [Task-Aware LLM Routing with Multi-Level Task-Profile-Guided Data Synthesis for Cold-Start Scenarios](2026-2604.09377-task-aware-llm-routing-with-multi-level-task-profile-guided-data-synthes.md)**  
   実装：[✓](https://github.com/less-and-less-bugs/ColdStartLLMRouter) ・ リポジトリ内被引用：4  
   ドメイン内学習データがないコールドスタートでもLLMルーティングを可能にするため、階層タスク分類から質問応答データを合成して学習し、潜在タスクタイプ変数と分類由来の事前分布による正則化で回帰型ルーターの汎化を高めた研究。
-
-- **2026-01 · [GlimpRouter: Efficient Collaborative Inference by Glimpsing One Token of Thoughts](2026-2601.05110-glimprouter-efficient-collaborative-inference-by-glimpsing-one-token-of-.md)**  
-  実装：[✓](https://github.com/Zengwh02/GlimpRouter) ・ リポジトリ内被引用：3  
-  大規模推論モデルは長い思考過程を生成するため、回答までの待ち時間と計算費用が大きい。トークン単位で常時切り替えると、判定とモデル切替が頻繁になりやすい。
 
 - **2026-07 · [WISERouter: LLM Routing with Workload Budget Constraint](2026-2607.23765-wiserouter-llm-routing-with-workload-budget-constraint.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
@@ -66,11 +62,7 @@
   実装：✓ ・ リポジトリ内被引用：1  
   バッチ全体の割当てを整数線形計画で解いて費用と容量を直接守る経路選択の枠組みで、敵対的なバッチ構成では問い単位の方式より最大24パーセント高い精度を示した。
 
-- **2026-01 · [Models Under SCOPE: Scalable and Controllable Routing via Pre-hoc Reasoning](2026-2601.22323-models-under-scope-scalable-and-controllable-routing-via-pre-hoc-reasoni.md)**  
-  実装：✓ ・ リポジトリ内被引用：1  
-  250問のアンカー行動指紋を検索し、GRPO強化学習した4B推定器で実行前に各モデルの正誤とトークン消費を推論予測することで、未知モデルへの無学習適応と予算制御可能なモデルルーティングを実現し最大+25.7%精度向上または95.1%コスト削減を達成する手法。
-
-### 直近12か月・未被引用（2026-01〜2026-12）
+### 直近12か月・未被引用（2026-02〜2027-01）
 
 - **2026-11 · [Scout Before You Route: Predicting Task Success and Token Count from a Small LLM Prefill](2026-2611.09028-scout-before-you-route-predicting-task-success-and-token-count-from-a-sm.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -184,11 +176,7 @@
   実装：✓ ・ リポジトリ内被引用：0  
   端末SLMの先頭トークン確率マージンから測る不確実性と無線干渉・サーバー帯域分割遅延を同時に最適化し、2段階貪欲法（GOA）でマルチユーザー環境におけるLLMオフロードの精度と平均遅延を両立させる制御手法。
 
-- **2026-01 · [Conditional Performance Guarantee for Large Reasoning Models](2026-2601.22790-conditional-performance-guarantee-for-large-reasoning-models.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  推論モデルと非思考モデルの振り分け保証を全体平均から集団単位へ細かくし、集団ごとに閾値を較正するG-PACと不確かさのクラスタリングで集団を学ぶC-PACで、集団ごとの性能損失を許容範囲に収めながら思考トークンを節約する統計的枠組み。
-
-### 2年前（2025-01〜2025-12）
+### 2年前（2025-02〜2026-01）
 
 - **2025-02 · [LLM Bandit: Cost-Efficient LLM Generation via Preference-Conditioned Dynamic Routing](2025-2502.02743-llm-bandit-cost-efficient-llm-generation-via-preference-conditioned-dyna.md)**  
   実装：✓ ・ リポジトリ内被引用：9  
@@ -201,6 +189,10 @@
 - **2025-07 · [R-Stitch: Dynamic Trajectory Stitching for Efficient Reasoning](2025-2507.17307-r-stitch-dynamic-trajectory-stitching-for-efficient-reasoning.md)**  
   実装：✓ ・ リポジトリ内被引用：5  
   R-Stitchは、長い思考過程（Chain-of-Thought、CoT）を生成する際、小型言語モデル（SLM）が確信を持って生成できる部分は小型側に任せ、難しいトークンだけ大型言語モデル（LLM）へ移す方式である。
+
+- **2026-01 · [GlimpRouter: Efficient Collaborative Inference by Glimpsing One Token of Thoughts](2026-2601.05110-glimprouter-efficient-collaborative-inference-by-glimpsing-one-token-of-.md)**  
+  実装：[✓](https://github.com/Zengwh02/GlimpRouter) ・ リポジトリ内被引用：3  
+  大規模推論モデルは長い思考過程を生成するため、回答までの待ち時間と計算費用が大きい。トークン単位で常時切り替えると、判定とモデル切替が頻繁になりやすい。
 
 - **2025-11 · [Confidence-Guided Stepwise Model Routing for Cost-Efficient Reasoning](2025-2511.06190-confidence-guided-stepwise-model-routing-for-cost-efficient-reasoning.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
@@ -222,6 +214,10 @@
   実装：✓ ・ リポジトリ内被引用：2  
   GATEKEEPERは、軽量な小型モデルと高精度だが高価な大型モデルを組み合わせる二段推論カスケードに対して、小型モデルの確信度そのものを委譲判断に適した形へ学習し直す方式である。評価は正答率と委譲率の曲線を主軸としており、実サービング基盤におけるGPU処理量や末尾遅延の改善を直接測ったものではない。
 
+- **2026-01 · [Models Under SCOPE: Scalable and Controllable Routing via Pre-hoc Reasoning](2026-2601.22323-models-under-scope-scalable-and-controllable-routing-via-pre-hoc-reasoni.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  250問のアンカー行動指紋を検索し、GRPO強化学習した4B推定器で実行前に各モデルの正誤とトークン消費を推論予測することで、未知モデルへの無学習適応と予算制御可能なモデルルーティングを実現し最大+25.7%精度向上または95.1%コスト削減を達成する手法。
+
 - **2025-11 · [PRISM: Privacy-Aware Routing for Adaptive Cloud-Edge LLM Inference via Semantic Sketch Collaboration](2025-2511.22788-prism-privacy-aware-routing-for-adaptive-cloud-edge-llm-inference-via-se.md)**  
   実装：[✓](https://github.com/Junfei-Z/PRISM) ・ リポジトリ内被引用：1  
   エッジのエンティティ感度解析と3経路ルーティング、重み適応2層LDP、および平文の意味スケッチを介したクラウド・エッジ再構成を統合し、従来LDP協調推論比で遅延・電力を半減しつつ品質を向上させた枠組み。
@@ -229,6 +225,10 @@
 - **2025-05 · [Automatic Transmission for LLM Tiers: Optimizing Cost and Accuracy in Large Language Models](2025-2505.20921-automatic-transmission-for-llm-tiers-optimizing-cost-and-accuracy-in-lar.md)**  
   実装：[✓](https://github.com/hyudsl/LLM-AT) ・ リポジトリ内被引用：1  
   過去の推論履歴と擬似正解ラベルを用いる学習不要の精度推定器で適切な初期LLM階層を選び、判定が不正解のときのみ上位階層へ昇格してAPI費用と遅延を抑える。
+
+- **2026-01 · [Conditional Performance Guarantee for Large Reasoning Models](2026-2601.22790-conditional-performance-guarantee-for-large-reasoning-models.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  推論モデルと非思考モデルの振り分け保証を全体平均から集団単位へ細かくし、集団ごとに閾値を較正するG-PACと不確かさのクラスタリングで集団を学ぶC-PACで、集団ごとの性能損失を許容範囲に収めながら思考トークンを節約する統計的枠組み。
 
 - **2025-09 · [From Deferral to Learning: Online In-Context Knowledge Distillation for LLM Cascades](2025-2509.22984-from-deferral-to-learning-online-in-context-knowledge-distillation-for-l.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -242,7 +242,7 @@
   実装：✓ ・ リポジトリ内被引用：0  
   モデルカスケードの回送判断を、小モデルの中間層由来の自信と、大モデルを呼ばずに自信を予測する補助モデルの双方向で決める方式を提案し、LLaMA-2 13B→70Bで同等精度の回送率を最大42.5%削減した研究。
 
-### 3年前（2024-01〜2024-12）
+### 3年前（2024-02〜2025-01）
 
 - **2024-04 · [Hybrid LLM: Cost-Efficient and Quality-Aware Query Routing](2024-2404.14618-hybrid-llm-cost-efficient-and-quality-aware-query-routing.md)**  
   実装：[✓](https://github.com/m365-core/hybrid_llm_routing) ・ リポジトリ内被引用：111  
@@ -268,7 +268,7 @@
   実装：[✓](https://github.com/saehanjo/smart-llms) ・ リポジトリ内被引用：0  
   最上位モデルの出力との一致率に統計的な保証を付けたうえで、安いモデルへの置き換えと混合配分を自動決定するAPI推論の費用削減枠組み。プロファイリングの早期打ち切りで検証費用自体も最適化し、GPT-4単独比で最大25.6倍の費用削減を達成する。
 
-### 4年前（2023-01〜2023-12）
+### 4年前（2023-02〜2024-01）
 
 - **2023-05 · [FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance](2023-2305.05176-frugalgpt-how-to-use-large-language-models-while-reducing-cost-and-impro.md)**  
   実装：[✓](https://github.com/stanford-futuredata/FrugalGPT) ・ リポジトリ内被引用：175  
@@ -282,13 +282,13 @@
   実装：✓ ・ リポジトリ内被引用：25  
   Tabiは、大型の言語モデルを用いた分類・回帰サービスで、すべての要求に同じ大きなモデルを実行する無駄を削減する推論システムである。サービスが例えば分類正答率95%以上という精度下限を指定すると、従来の推論基盤は平均精度が下限を超える単一モデルを選び、簡単な入力にも難しい入力にも同じ計算を行う。
 
-### 5年前（2022-01〜2022-12）
+### 5年前（2022-02〜2023-01）
 
 - **2022-03 · [E-LANG: Energy-Based Joint Inferencing of Super and Swift Language Models](2022-2203.00748-e-lang-energy-based-joint-inferencing-of-super-and-swift-language-models.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   大きなSuperと小さなSwiftを、Swiftの自由エネルギーで入力ごとに振り分ける動的推論で、再学習なしにT5で最大3.3倍、BERTで3.2倍の計算量削減とSuper同等以上の精度を両立する方式。
 
-### 7年前（2020-01〜2020-12）
+### 7年前（2020-02〜2021-01）
 
 - **2020-12 · [CascadeBERT: Accelerating Inference of Pre-trained Language Models via Calibrated Complete Models Cascade](2020-2012.14682-cascadebert-accelerating-inference-of-pre-trained-language-models-via-ca.md)**  
   実装：[✓](https://github.com/lancopku/CascadeBERT) ・ リポジトリ内被引用：15  

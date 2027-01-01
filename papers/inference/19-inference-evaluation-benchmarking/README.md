@@ -3,10 +3,10 @@
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/19-inference-evaluation-benchmarking/)
 
-分類は相互排他的。直近12か月は公開年月ベース（現在は **2026-01〜2026-12**）。直近12か月でリポジトリ内被引用が1件以上ある論文は注目枠へ分離し、それ以前は現在月から12か月単位の「2年前」「3年前」…に分け、各区分内を引用数順に並べる。「リポジトリ内被引用」は収録済み別論文の一次資料の参考文献欄を構造化した `references` から、同一リポジトリ内論文への参照を数える。
+分類は相互排他的。直近12か月は公開年月ベース（現在は **2026-02〜2027-01**）。直近12か月でリポジトリ内被引用が1件以上ある論文は注目枠へ分離し、それ以前は現在月から12か月単位の「2年前」「3年前」…に分け、各区分内を引用数順に並べる。「リポジトリ内被引用」は収録済み別論文の一次資料の参考文献欄を構造化した `references` から、同一リポジトリ内論文への参照を数える。
 「実装」は論文メタデータで明示されたコード／実装情報のみを表示し、未確認は `—` とする。
 
-### 注目：直近12か月・リポジトリ内で被引用（2026-01〜2026-12）
+### 注目：直近12か月・リポジトリ内で被引用（2026-02〜2027-01）
 
 - **2026-03 · [AIMER: Calibration-Free Task-Agnostic MoE Expert Pruning](2026-2603.18492-aimer-calibration-free-task-agnostic-moe-expert-pruning.md)**  
   実装：[✓](https://github.com/ZongfangLiu/AIMER) ・ リポジトリ内被引用：10  
@@ -127,18 +127,6 @@
 - **2026-03 · [DyLLM: Efficient Diffusion LLM Inference via Saliency-based Token Selection and Partial Attention](2026-2603.08026-dyllm-efficient-diffusion-llm-inference-via-saliency-based-token-selecti.md)**  
   実装：[✓](https://github.com/scale-snu/DyLLM) ・ リポジトリ内被引用：2  
   マスク拡散型の言語モデルは、応答系列をマスクから始め、複数トークンを並列に埋めながら反復的に復号する。salient位置ではFFNを再計算し、注意も正確に更新する。DyLLMは速度だけでなく品質を維持する運用点を探す方式である。
-
-- **2026-01 · [Rethinking the Value of Multi-Agent Workflow: A Strong Single Agent Baseline](2026-2601.12307-rethinking-the-value-of-multi-agent-workflow-a-strong-single-agent-basel.md)**  
-  実装：✓ ・ リポジトリ内被引用：2  
-  同質なマルチエージェントワークフローを単一エージェントの多ターン会話で実行し、共有KVキャッシュで重なる文脈の再入力を消すことで性能を保ったまま推論費用を下げ、さらに性能と費用を同時に狙う自動設計OneFlowでその利得を広げられることを示した研究。
-
-- **2026-01 · [ProfInfer: An eBPF-based Fine-Grained LLM Inference Profiler](2026-2601.20755-profinfer-an-ebpf-based-fine-grained-llm-inference-profiler.md)**  
-  実装：✓ ・ リポジトリ内被引用：2  
-  拡張バークレーパケットフィルタの動的プローブで推論エンジンを書き換えずに四つの粒度で計測し、演算子・時系列・統計の三つの図へ変換する、速度低下4パーセント未満の細粒度プロファイラ。
-
-- **2026-01 · [L³: Large Lookup Layers](2026-2601.21461-l-large-lookup-layers.md)**  
-  実装：✓ ・ リポジトリ内被引用：2  
-  このため、CPUに退避した専門家をGPUへ移す場合は、選択後の転送が計算の待ち時間になりやすい。推論速度はL³の配置に依存し、2.6B稼働モデルで最初のL³を第5層後に置くと、原著表2のバッチ1速度は密モデル776に対して772トークン/秒/系列だった。
 
 - **2026-12 · [LoopSeer: Budgeted Forest Verification for Looped Mixture-of-Experts Language Models](2026-2612.10513-loopseer-budgeted-forest-verification-for-looped-mixture-of-experts-lang.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -324,7 +312,7 @@
   実装：✓ ・ リポジトリ内被引用：1  
   ブロック拡散言語モデルのテスト時計算配分として、信頼度の平均で閾値を上下限つきで適応させるデコードと、探索は大きいブロック・推敲は小さいブロックで生成する2段階方式を提案し、高速化と精度向上を両立させた研究。
 
-### 直近12か月・未被引用（2026-01〜2026-12）
+### 直近12か月・未被引用（2026-02〜2027-01）
 
 - **2026-12 · [Which vLLM? Baseline Identity and Version Sensitivity in Multi-LoRA Serving Evaluations](2026-2612.25800-which-vllm-baseline-identity-and-version-sensitivity-in-multi-lora-servi.md)**  
   実装：[✓](https://github.com/kliukovkin/multi-lora-bench) ・ リポジトリ内被引用：0  
@@ -1118,51 +1106,7 @@
   実装：[✓](https://github.com/Aleph-Alpha-Research/1-Bit-Wonder) ・ リポジトリ内被引用：0  
   固定した推論メモリ予算の下でビット幅とパラメータ数の配分をスケーリング則で分析し、k-means量子化とQATにより1ビット重みが生成系下流タスクで最良になることを示した研究。
 
-- **2026-01 · [Which Quantization Should I Use? A Unified Evaluation of llama.cpp Quantization on Llama-3.1-8B-Instruct](2026-2601.14277-which-quantization-should-i-use-a-unified-evaluation-of-llama-cpp-quanti.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  同じ80億パラメータモデルを半精度から13形式へ変換し、五つの下流課題と困惑度と速度を統一条件で比べ、5ビットと調整のよい4ビットが容量を約3分の2減らしても品質をほぼ保ち、最も強い3ビットだけが推論課題で大きく崩れることを示した実務指針。
-
-- **2026-01 · [Tensor Program Superoptimization through Cost-Guided Symbolic Program Synthesis](2026-5223769ccd56-tensor-program-superoptimization-through-cost-guided-symbolic-program-sy.md)**  
-  実装：[✓](https://doi.org/10.5281/zenodo.17638076) ・ リポジトリ内被引用：0  
-  テンソルプログラムを記号実行で数式化し、スケッチ合成と実測コストモデルの分枝限定法で等価な高速プログラムを自動発見する超最適化器STENSO。NumPyで幾何平均3.8倍、JAXとPyTorchで1.6倍の高速化を報告する。
-
-- **2026-01 · [Pay for Hints, Not Answers: LLM Shepherding for Cost-Efficient Inference](2026-2601.22132-pay-for-hints-not-answers-llm-shepherding-for-cost-efficient-inference.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  大規模モデルの応答全体ではなく先頭の接頭辞だけをヒントとして買い、小規模モデルに最終応答を書かせる費用配分で、目標精度を保ちながら推論費用を33から65パーセント削減した。
-
-- **2026-01 · [Late Breaking Results: Quamba-SE: Soft-edge Quantizer for Activations in State Space Models](2026-2601.09451-late-breaking-results-quamba-se-soft-edge-quantizer-for-activations-in-s.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  SSM活性値の外れ値を切り捨てず、小さい値・通常値・外れ値へ3つのスケールを切り替えるソフトエッジ量子化器で通常値の精度を保ち、Mamba-130Mの平均精度をQuambaから最大0.83ポイント改善した。
-
-- **2026-01 · [Green LLM Techniques in Action: How Effective Are Existing Techniques for Improving the Energy Efficiency of LLM-Based Applications in Industry?](2026-2601.02512-green-llm-techniques-in-action-how-effective-are-existing-techniques-for.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  産業用チャットボット実物に大・小モデル協調、プロンプト最適化、量子化、バッチ処理を適用して電力実測した結果、複雑度で小モデルへ振り分ける方式だけが精度をほぼ保って60〜95%のエネルギー削減を達成し、大きな削減手法は精度を実務上許容できない水準まで落としたという実測研究。
-
-- **2026-01 · [FROST: Filtering Reasoning Outliers with Attention for Efficient Reasoning](2026-2601.19001-frost-filtering-reasoning-outliers-with-attention-for-efficient-reasonin.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  注意関数をSoftmax1へ替えて寄与の小さい推論文を生成されにくくする微調整方式で、トークンを約7割削りながら正解率を平均で改善した。
-
-- **2026-01 · [Forest Before Trees: Latent Superposition for Efficient Visual Reasoning](2026-2601.06803-forest-before-trees-latent-superposition-for-efficient-visual-reasoning.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  残りの視覚推論経路全体を有効窓とし、隠れ状態を窓内の未来意味の重ね合わせへ合わせる学習で、早すぎる意味の収束を防ぎながら推論トークンを97パーセント超減らす潜在視覚推論方式。
-
-- **2026-01 · [EntroCut: Entropy-Guided Adaptive Truncation for Efficient Chain-of-Thought Reasoning in Small-scale Large Reasoning Models](2026-2601.22617-entrocut-entropy-guided-adaptive-truncation-for-efficient-chain-of-thoug.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  反省トークンの地点で探査文字列への続きのエントロピーを測り、確信が十分なら思考を打ち切って応答段階へ移す学習不要の適応的打ち切りで、小規模な推論モデルのトークンを最大約40%削りながら精度をほぼ保つ方式。
-
-- **2026-01 · [Efficient Low-Precision GEMM on Ascend NPU: HGEMM's Synergy of Pipeline Scheduling, Tiling, and Memory Optimization](2026-acb7a0c83c9d-efficient-low-precision-gemm-on-ascend-npu-hgemm-s-synergy-of-pipeline-s.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  Ascend NPUのCubeとVectorの分離が招く転送と遊休を、二重ストリームのパイプライン、形適応タイリング、ShuffleK、SplitKで解消する半精度GEMMで、CATLASS比で平均3.56倍、利用率90%超を実測した研究。
-
-- **2026-01 · [AuroraEdge-V-2B: A Faster And Stronger Edge Visual Large Language Model](2026-2601.16615-auroraedge-v-2b-a-faster-and-stronger-edge-visual-large-language-model.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  視覚トークンを256個から64個へ圧縮し、圧縮前の視覚情報をテキストトークンへ融合して損失を補うことで、同規模モデルより約3倍高速に動作しながら11ベンチマーク中9件で最高スコアを取る2B級エッジ向け視覚言語モデルを構築した研究。
-
-- **2026-01 · [AC^2-VLA: Action-Context-Aware Adaptive Computation in Vision-Language-Action Models for Efficient Robotic Manipulation](2026-2601.19634-ac-2-vla-action-context-aware-adaptive-computation-in-vision-language-ac.md)**  
-  実装：[✓](https://github.com/SunnyYWD/AC-2-VLA) ・ リポジトリ内被引用：0  
-  前ステップの行動を主信号とする行動事前条件から、認知キャッシュの再利用・視覚トークンの枝刈り・層スキップの三つのゲートを一つのルーターで同時に出し、行動誘導自己蒸留で密な方策の振る舞いを保つことで、視覚言語行動モデルの推論をFLOPs 29.4%・実測1.79倍まで軽くしながら成功率を維持した適応計算の方式。
-
-### 2年前（2025-01〜2025-12）
+### 2年前（2025-02〜2026-01）
 
 - **2025-02 · [Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach](2025-2502.05171-scaling-up-test-time-compute-with-latent-reasoning-a-recurrent-depth-app.md)**  
   実装：[✓](https://github.com/seal-rg/recurrent-pretraining) ・ リポジトリ内被引用：79  
@@ -1179,10 +1123,6 @@
 - **2025-02 · [KernelBench: Can LLMs Write Efficient GPU Kernels?](2025-2502.10517-kernelbench-can-llms-write-efficient-gpu-kernels.md)**  
   実装：[✓](https://github.com/ScalingIntelligence/KernelBench) ・ リポジトリ内被引用：45  
   一般的なプログラム合成では単体試験に通ることを重視するが、GPUカーネルの実用性は入力形状、メモリ階層、並列実行、命令セットに左右される。正しくても遅い実装を成功とみなさないことが設計の中心にある。例えばDeepSeek-R1の fast1 は単一演算12%、複合演算36%、モデル全体2%である。
-
-- **2025-01 · [LLaVA-Mini: Efficient Image and Video Large Multimodal Models with One Vision Token](2025-2501.03895-llava-mini-efficient-image-and-video-large-multimodal-models-with-one-vi.md)**  
-  実装：[✓](https://github.com/ictnlp/LLaVA-Mini) ・ リポジトリ内被引用：45  
-  画像を1枚だけ扱う場合でも自己注意と中間活性の負荷が増え、動画ではフレーム数にほぼ比例して言語モデルの文脈が膨らむ。別の学習可能なクエリを使った圧縮器が、言語モデルへ渡す視覚トークンを最少1個にする。
 
 - **2025-04 · [Energy Considerations of Large Language Model Inference and Efficiency Optimizations](2025-2504.17674-energy-considerations-of-large-language-model-inference-and-efficiency-o.md)**  
   実装：✓ ・ リポジトリ内被引用：31  
@@ -1236,10 +1176,6 @@
   実装：✓ ・ リポジトリ内被引用：4  
   このサーベイは、複数の独立した大規模言語モデル（LLM）を一つのサービスで使い分ける際、どの要求をどのモデルへ送り、どの条件で上位モデルへ再実行するかを推論システムの最適化問題として整理する。本文中の最大98%費用削減などの値は引用した個別研究の結果であり、このサーベイの独立した再現実験ではない。
 
-- **2025-01 · [Resource-efficient Algorithms and Systems of Foundation Models: A Survey](2025-f103beecee83-resource-efficient-algorithms-and-systems-of-foundation-models-a-survey.md)**  
-  実装：✓ ・ リポジトリ内被引用：4  
-  Xu・Cai・Yin・Wang・Jin・Liuによる39ページの査読付きサーベイは、基盤モデルの「効率」を単一のモデル圧縮率やGPU演算速度として扱わず、モデル構造、学習・圧縮・推論アルゴリズム、実行システムという異なる介入点に分解する。
-
 - **2025-11 · [Revisiting Disaggregated Large Language Model Serving for Performance and Energy Implications](2026-2601.08833-revisiting-disaggregated-large-language-model-serving-for-performance-and-energy-implications.md)**  
   実装：✓ ・ リポジトリ内被引用：3  
   公平な2-GPU基準と複数KV転送階層・DVFSでプリフィル/デコード分離を再評価し、性能・省電力の優位が条件依存であることを示す。
@@ -1247,6 +1183,18 @@
 - **2025-11 · [OckBench: Measuring the Efficiency of LLM Reasoning](2025-2511.05722-ockbench-measuring-the-efficiency-of-llm-reasoning.md)**  
   実装：[✓](https://github.com/OckBench/OckBench) ・ リポジトリ内被引用：3  
   従来の正答率だけではこの差が見えず、ハードウェアの処理量だけではモデル自身がどれほど冗長に推論するかを分離できない。
+
+- **2026-01 · [Rethinking the Value of Multi-Agent Workflow: A Strong Single Agent Baseline](2026-2601.12307-rethinking-the-value-of-multi-agent-workflow-a-strong-single-agent-basel.md)**  
+  実装：✓ ・ リポジトリ内被引用：2  
+  同質なマルチエージェントワークフローを単一エージェントの多ターン会話で実行し、共有KVキャッシュで重なる文脈の再入力を消すことで性能を保ったまま推論費用を下げ、さらに性能と費用を同時に狙う自動設計OneFlowでその利得を広げられることを示した研究。
+
+- **2026-01 · [ProfInfer: An eBPF-based Fine-Grained LLM Inference Profiler](2026-2601.20755-profinfer-an-ebpf-based-fine-grained-llm-inference-profiler.md)**  
+  実装：✓ ・ リポジトリ内被引用：2  
+  拡張バークレーパケットフィルタの動的プローブで推論エンジンを書き換えずに四つの粒度で計測し、演算子・時系列・統計の三つの図へ変換する、速度低下4パーセント未満の細粒度プロファイラ。
+
+- **2026-01 · [L³: Large Lookup Layers](2026-2601.21461-l-large-lookup-layers.md)**  
+  実装：✓ ・ リポジトリ内被引用：2  
+  このため、CPUに退避した専門家をGPUへ移す場合は、選択後の転送が計算の待ち時間になりやすい。推論速度はL³の配置に依存し、2.6B稼働モデルで最初のL³を第5層後に置くと、原著表2のバッチ1速度は密モデル776に対して772トークン/秒/系列だった。
 
 - **2025-12 · [Vision Token Reduction via Attention-Driven Self-Compression for Efficient Multimodal Large Language Models](2025-2602.12618-vision-token-reduction-via-attention-driven-self-compression-for-efficie.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
@@ -1335,6 +1283,50 @@
 - **2025-02 · [Binary Neural Networks for Large Language Model: A Survey](2025-2502.19008-binary-neural-networks-for-large-language-model-a-survey.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   中心となるのは、BitNet、BitNet b1.58、BitNet a4.8、FBI-LLM、Bi-Mambaなど、重みの二値化・三値化を学習時から組み込む方式である。
+
+- **2026-01 · [Which Quantization Should I Use? A Unified Evaluation of llama.cpp Quantization on Llama-3.1-8B-Instruct](2026-2601.14277-which-quantization-should-i-use-a-unified-evaluation-of-llama-cpp-quanti.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  同じ80億パラメータモデルを半精度から13形式へ変換し、五つの下流課題と困惑度と速度を統一条件で比べ、5ビットと調整のよい4ビットが容量を約3分の2減らしても品質をほぼ保ち、最も強い3ビットだけが推論課題で大きく崩れることを示した実務指針。
+
+- **2026-01 · [Tensor Program Superoptimization through Cost-Guided Symbolic Program Synthesis](2026-5223769ccd56-tensor-program-superoptimization-through-cost-guided-symbolic-program-sy.md)**  
+  実装：[✓](https://doi.org/10.5281/zenodo.17638076) ・ リポジトリ内被引用：0  
+  テンソルプログラムを記号実行で数式化し、スケッチ合成と実測コストモデルの分枝限定法で等価な高速プログラムを自動発見する超最適化器STENSO。NumPyで幾何平均3.8倍、JAXとPyTorchで1.6倍の高速化を報告する。
+
+- **2026-01 · [Pay for Hints, Not Answers: LLM Shepherding for Cost-Efficient Inference](2026-2601.22132-pay-for-hints-not-answers-llm-shepherding-for-cost-efficient-inference.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  大規模モデルの応答全体ではなく先頭の接頭辞だけをヒントとして買い、小規模モデルに最終応答を書かせる費用配分で、目標精度を保ちながら推論費用を33から65パーセント削減した。
+
+- **2026-01 · [Late Breaking Results: Quamba-SE: Soft-edge Quantizer for Activations in State Space Models](2026-2601.09451-late-breaking-results-quamba-se-soft-edge-quantizer-for-activations-in-s.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  SSM活性値の外れ値を切り捨てず、小さい値・通常値・外れ値へ3つのスケールを切り替えるソフトエッジ量子化器で通常値の精度を保ち、Mamba-130Mの平均精度をQuambaから最大0.83ポイント改善した。
+
+- **2026-01 · [Green LLM Techniques in Action: How Effective Are Existing Techniques for Improving the Energy Efficiency of LLM-Based Applications in Industry?](2026-2601.02512-green-llm-techniques-in-action-how-effective-are-existing-techniques-for.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  産業用チャットボット実物に大・小モデル協調、プロンプト最適化、量子化、バッチ処理を適用して電力実測した結果、複雑度で小モデルへ振り分ける方式だけが精度をほぼ保って60〜95%のエネルギー削減を達成し、大きな削減手法は精度を実務上許容できない水準まで落としたという実測研究。
+
+- **2026-01 · [FROST: Filtering Reasoning Outliers with Attention for Efficient Reasoning](2026-2601.19001-frost-filtering-reasoning-outliers-with-attention-for-efficient-reasonin.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  注意関数をSoftmax1へ替えて寄与の小さい推論文を生成されにくくする微調整方式で、トークンを約7割削りながら正解率を平均で改善した。
+
+- **2026-01 · [Forest Before Trees: Latent Superposition for Efficient Visual Reasoning](2026-2601.06803-forest-before-trees-latent-superposition-for-efficient-visual-reasoning.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  残りの視覚推論経路全体を有効窓とし、隠れ状態を窓内の未来意味の重ね合わせへ合わせる学習で、早すぎる意味の収束を防ぎながら推論トークンを97パーセント超減らす潜在視覚推論方式。
+
+- **2026-01 · [EntroCut: Entropy-Guided Adaptive Truncation for Efficient Chain-of-Thought Reasoning in Small-scale Large Reasoning Models](2026-2601.22617-entrocut-entropy-guided-adaptive-truncation-for-efficient-chain-of-thoug.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  反省トークンの地点で探査文字列への続きのエントロピーを測り、確信が十分なら思考を打ち切って応答段階へ移す学習不要の適応的打ち切りで、小規模な推論モデルのトークンを最大約40%削りながら精度をほぼ保つ方式。
+
+- **2026-01 · [Efficient Low-Precision GEMM on Ascend NPU: HGEMM's Synergy of Pipeline Scheduling, Tiling, and Memory Optimization](2026-acb7a0c83c9d-efficient-low-precision-gemm-on-ascend-npu-hgemm-s-synergy-of-pipeline-s.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  Ascend NPUのCubeとVectorの分離が招く転送と遊休を、二重ストリームのパイプライン、形適応タイリング、ShuffleK、SplitKで解消する半精度GEMMで、CATLASS比で平均3.56倍、利用率90%超を実測した研究。
+
+- **2026-01 · [AuroraEdge-V-2B: A Faster And Stronger Edge Visual Large Language Model](2026-2601.16615-auroraedge-v-2b-a-faster-and-stronger-edge-visual-large-language-model.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  視覚トークンを256個から64個へ圧縮し、圧縮前の視覚情報をテキストトークンへ融合して損失を補うことで、同規模モデルより約3倍高速に動作しながら11ベンチマーク中9件で最高スコアを取る2B級エッジ向け視覚言語モデルを構築した研究。
+
+- **2026-01 · [AC^2-VLA: Action-Context-Aware Adaptive Computation in Vision-Language-Action Models for Efficient Robotic Manipulation](2026-2601.19634-ac-2-vla-action-context-aware-adaptive-computation-in-vision-language-ac.md)**  
+  実装：[✓](https://github.com/SunnyYWD/AC-2-VLA) ・ リポジトリ内被引用：0  
+  前ステップの行動を主信号とする行動事前条件から、認知キャッシュの再利用・視覚トークンの枝刈り・層スキップの三つのゲートを一つのルーターで同時に出し、行動誘導自己蒸留で密な方策の振る舞いを保つことで、視覚言語行動モデルの推論をFLOPs 29.4%・実測1.79倍まで軽くしながら成功率を維持した適応計算の方式。
 
 - **2025-12 · [Viability and Performance of a Private LLM Server for SMBs: A Benchmark Analysis of Qwen3-30B on Consumer-Grade Hardware](2025-2512.23029-viability-and-performance-of-a-private-llm-server-for-smbs-a-benchmark-a.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -1516,23 +1508,19 @@
   実装：✓ ・ リポジトリ内被引用：0  
   KVCrushは、長文脈のLLM推論でKVキャッシュを縮小する際に、重要度の高いトークンだけを残す既存方式の弱点を補う手法である。平均KV削減率約4倍の条件でも精度低下を小さく抑えられる一方、すべての個別課題でFullKVに勝つわけではない。
 
-### 3年前（2024-01〜2024-12）
-
-- **2024-01 · [BurstGPT: A Real-world Workload Dataset to Optimize LLM Serving Systems](2024-2401.17644-burstgpt-real-world-llm-serving-workload-dataset.md)**  
-  実装：[✓](https://github.com/HPMLL/BurstGPT) ・ リポジトリ内被引用：110  
-  Azure OpenAI GPTサービスの1031万件・213日分の実トレースと再生基盤BurstGPT-Perfを公開し、平均RPSだけを揃えた合成負荷では見えないバースト、会話間隔、応答長、失敗がサービング評価の結論を変えることを示す。
+### 3年前（2024-02〜2025-01）
 
 - **2024-03 · [The Unreasonable Ineffectiveness of the Deeper Layers](2024-2403.17887-the-unreasonable-ineffectiveness-of-the-deeper-layers.md)**  
   実装：✓ ・ リポジトリ内被引用：74  
   削除したい層数を決め、入力・出力間の角距離が最小の連続ブロックを選択し、実際に層を除去する。Llama-2系列の5-shot MMLUでは削除率45〜55%付近で急落するが、Qwen系列では約20%付近で急落する。
 
+- **2025-01 · [LLaVA-Mini: Efficient Image and Video Large Multimodal Models with One Vision Token](2025-2501.03895-llava-mini-efficient-image-and-video-large-multimodal-models-with-one-vi.md)**  
+  実装：[✓](https://github.com/ictnlp/LLaVA-Mini) ・ リポジトリ内被引用：45  
+  画像を1枚だけ扱う場合でも自己注意と中間活性の負荷が増え、動画ではフレーム数にほぼ比例して言語モデルの文脈が膨らむ。別の学習可能なクエリを使った圧縮器が、言語モデルへ渡す視覚トークンを最少1個にする。
+
 - **2024-04 · [Characterizing Power Management Opportunities for LLMs in the Cloud](2024-ad611bbc0cdc-characterizing-power-management-opportunities-for-llms-in-the-cloud.md)**  
   実装：✓ ・ リポジトリ内被引用：41  
   この観測を使い、優先度別の二段階電力制御を行うPOLCAを提案する。著者らは本番トレースから生成した合成負荷を用いた離散事象シミュレーションで、既存の電力予算のままサーバーを30%多く配置しても、設定した遅延SLOを満たし、通常条件で電力ブレーキを起こさない結果を示した。
-
-- **2024-01 · [Escape Sky-high Cost: Early-stopping Self-Consistency for Multi-step Reasoning](2024-2401.10480-escape-sky-high-cost-early-stopping-self-consistency-for-multi-step-reas.md)**  
-  実装：[✓](https://github.com/Yiwei98/ESC) ・ リポジトリ内被引用：36  
-  多段階推論では、単一の思考連鎖（Chain-of-Thought、CoT）だけで回答すると、途中の偶然の誤りがそのまま最終回答に伝わる。自己整合性（自己整合性、SC）は同一問題から複数の思考連鎖を独立に標本化し、最終回答を多数決してこの変動を抑える。しかしSCは難しい問題にも簡単な問題にも、事前に決めた最大標本数を一律に使う。
 
 - **2024-02 · [A Comprehensive Evaluation of Quantization Strategies for Large Language Models](2024-2402.16775-a-comprehensive-evaluation-of-quantization-strategies-for-large-language.md)**  
   実装：[✓](https://github.com/cordercorder/quant_eval) ・ リポジトリ内被引用：26  
@@ -1557,6 +1545,10 @@
 - **2024-04 · [Toward Inference-optimal Mixture-of-Expert Large Language Models](2024-2404.02852-toward-inference-optimal-mixture-of-expert-large-language-models.md)**  
   実装：✓ ・ リポジトリ内被引用：8  
   MoEのスケーリング則へ推論費用を組み込み、専門家数を増やした「損失最適」構成より、小さなMoEを多くのデータで学習する構成が配信費用まで含めて有利になる領域を示す。
+
+- **2025-01 · [Resource-efficient Algorithms and Systems of Foundation Models: A Survey](2025-f103beecee83-resource-efficient-algorithms-and-systems-of-foundation-models-a-survey.md)**  
+  実装：✓ ・ リポジトリ内被引用：4  
+  Xu・Cai・Yin・Wang・Jin・Liuによる39ページの査読付きサーベイは、基盤モデルの「効率」を単一のモデル圧縮率やGPU演算速度として扱わず、モデル構造、学習・圧縮・推論アルゴリズム、実行システムという異なる介入点に分解する。
 
 - **2024-06 · [Divergent Token Metrics: Measuring degradation to prune away LLM components -- and optimize quantization](2024-2311.01544-divergent-token-metrics-measuring-degradation-to-prune-away-llm-componen.md)**  
   実装：[✓](https://github.com/Aleph-Alpha/Divergent_Tokens) ・ リポジトリ内被引用：3  
@@ -1642,11 +1634,19 @@
   実装：✓ ・ リポジトリ内被引用：0  
   言語モデルの実運用基盤への実装を、E5とLlama-2で実行形式・数値形式・CPU/GPU別に実測し、推論速度が出力長で大きく変わるため区間ごとに評価すべきことと、8ビット量子化がf16より遅くなる逆転があることを示した計測研究。
 
-### 4年前（2023-01〜2023-12）
+### 4年前（2023-02〜2024-01）
+
+- **2024-01 · [BurstGPT: A Real-world Workload Dataset to Optimize LLM Serving Systems](2024-2401.17644-burstgpt-real-world-llm-serving-workload-dataset.md)**  
+  実装：[✓](https://github.com/HPMLL/BurstGPT) ・ リポジトリ内被引用：110  
+  Azure OpenAI GPTサービスの1031万件・213日分の実トレースと再生基盤BurstGPT-Perfを公開し、平均RPSだけを揃えた合成負荷では見えないバースト、会話間隔、応答長、失敗がサービング評価の結論を変えることを示す。
 
 - **2023-10 · [From Words to Watts: Benchmarking the Energy Costs of Large Language Model Inference](2023-2310.03003-from-words-to-watts-benchmarking-the-energy-costs-of-large-language-mode.md)**  
   実装：✓ ・ リポジトリ内被引用：46  
   対象は初代LLaMAの7B、13B、65Bで、NVIDIA V100とA100、自然言語指示のAlpaca、算術問題のGSM8Kを用いる。この研究は新しい注意演算や復号アルゴリズムを提案するものではない。
+
+- **2024-01 · [Escape Sky-high Cost: Early-stopping Self-Consistency for Multi-step Reasoning](2024-2401.10480-escape-sky-high-cost-early-stopping-self-consistency-for-multi-step-reas.md)**  
+  実装：[✓](https://github.com/Yiwei98/ESC) ・ リポジトリ内被引用：36  
+  多段階推論では、単一の思考連鎖（Chain-of-Thought、CoT）だけで回答すると、途中の偶然の誤りがそのまま最終回答に伝わる。自己整合性（自己整合性、SC）は同一問題から複数の思考連鎖を独立に標本化し、最終回答を多数決してこの変動を抑える。しかしSCは難しい問題にも簡単な問題にも、事前に決めた最大標本数を一律に使う。
 
 - **2023-10 · [Compressing LLMs: The Truth is Rarely Pure and Never Simple](2023-2310.01382-compressing-llms-the-truth-is-rarely-pure-and-never-simple.md)**  
   実装：[✓](https://github.com/VITA-Group/llm-kick) ・ リポジトリ内被引用：30  
@@ -1668,7 +1668,7 @@
   実装：✓ ・ リポジトリ内被引用：0  
   重み・中間結果・非線形演算まで含めたトランスフォーマ全体を、ブロック単位のシフト量子化と参照表で再学習なしに低ビット化し、精度低下一パーセント未満を多くの課題で示した研究。
 
-### 5年前（2022-01〜2022-12）
+### 5年前（2022-02〜2023-01）
 
 - **2022-02 · [A Survey on Model Compression and Acceleration for Pretrained Language Models](2022-2202.07105-a-survey-on-model-compression-and-acceleration-for-pretrained-language-m.md)**  
   実装：✓ ・ リポジトリ内被引用：10  
@@ -1678,7 +1678,7 @@
   実装：✓ ・ リポジトリ内被引用：1  
   モーメンタム Transformerは、通常のソフトマックス注意を線形化した際に失われる表現力を、最適化アルゴリズムのモーメンタムに着想を得た状態更新で補おうとする研究である。だが、LRAの平均正答率は標準ソフトマックスの58.70%を下回る56.04%であり、翻訳の生成速度も標準ソフトマックスの方が大きい。
 
-### 6年前（2021-01〜2021-12）
+### 6年前（2021-02〜2022-01）
 
 - **2021-10 · [Efficiently Modeling Long Sequences with Structured State Spaces](2021-2111.00396-efficiently-modeling-long-sequences-with-structured-state-spaces.md)**  
   実装：[✓](https://github.com/HazyResearch/state-spaces) ・ リポジトリ内被引用：147  

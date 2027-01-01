@@ -7,10 +7,10 @@
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/08-edge-on-device-llm-systems/)
 
-分類は相互排他的。直近12か月は公開年月ベース（現在は **2026-01〜2026-12**）。直近12か月でリポジトリ内被引用が1件以上ある論文は注目枠へ分離し、それ以前は現在月から12か月単位の「2年前」「3年前」…に分け、各区分内を引用数順に並べる。「リポジトリ内被引用」は収録済み別論文の一次資料の参考文献欄を構造化した `references` から、同一リポジトリ内論文への参照を数える。
+分類は相互排他的。直近12か月は公開年月ベース（現在は **2026-02〜2027-01**）。直近12か月でリポジトリ内被引用が1件以上ある論文は注目枠へ分離し、それ以前は現在月から12か月単位の「2年前」「3年前」…に分け、各区分内を引用数順に並べる。「リポジトリ内被引用」は収録済み別論文の一次資料の参考文献欄を構造化した `references` から、同一リポジトリ内論文への参照を数える。
 「実装」は論文メタデータで明示されたコード／実装情報のみを表示し、未確認は `—` とする。
 
-### 注目：直近12か月・リポジトリ内で被引用（2026-01〜2026-12）
+### 注目：直近12か月・リポジトリ内で被引用（2026-02〜2027-01）
 
 - **2026-05 · [An Efficient Context Management System for On-Device LLMaaS (Libra; preprint: LLM as a System Service on Mobile Devices)](2024-2403.11805-llm-as-a-system-service-on-mobile-devices.md)**  
   実装：✓ ・ リポジトリ内被引用：21  
@@ -39,10 +39,6 @@
 - **2026-09 · [mzCache: On-Device LLM Memory Management under Multitasking](2026-2609.01338-mzcache-on-device-llm-memory-management-under-multitasking.md)**  
   実装：✓ ・ リポジトリ内被引用：6  
   スマートフォンで大規模言語モデル（LLM）を端末内実行すると、モデル重みだけでなく、会話履歴を再計算せずに利用する鍵・値キャッシュ（KVキャッシュ）が長時間RAMを占有する。mzCacheはこの問題を、端末での退避後の復帰時間を最小化するメモリ管理として扱う。
-
-- **2026-01 · [Native LLM and MLLM Inference at Scale on Apple Silicon](2026-2601.19139-native-llm-and-mllm-inference-at-scale-on-apple-silicon.md)**  
-  実装：[✓](https://github.com/waybarrios/vllm-mlx) ・ リポジトリ内被引用：6  
-  Apple SiliconはCPUとGPUが同じ物理メモリを利用する統合メモリ構成を持つため、一般的な独立GPU環境とはモデル重みや中間状態の管理条件が異なる。
 
 - **2026-06 · [VLMCache: Efficient On-Device Vision-Language Model Inference](2026-35c4f3816b37-vlmcache-efficient-on-device-vision-language-model-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：5  
@@ -164,7 +160,7 @@
   実装：✓ ・ リポジトリ内被引用：1  
   応答間の意味的一致を教師信号にし、デバイス側モデルのプリフィル隠れ状態を再利用する軽量予測器とクラスタ別ベイズ最適化閾値で、3層協調推論のルーティングを適応化した研究。
 
-### 直近12か月・未被引用（2026-01〜2026-12）
+### 直近12か月・未被引用（2026-02〜2027-01）
 
 - **2026-12 · [Resource-Constrained LLM Inference in Edge Computing Systems with Provable Guarantees](2026-2612.23325-resource-constrained-llm-inference-in-edge-computing-systems-with-provab.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -502,35 +498,7 @@
   実装：✓ ・ リポジトリ内被引用：0  
   文脈枠の小さい小規模モデル向けに、対話履歴を外部に置いてクエリごとに必要分だけ取り出すパイプラインを作り、鍵事実の回復率を切り捨ての6倍にしながらトークンと遅延も減らした。
 
-- **2026-01 · [ViTrail: Transmission-Inference Co-Design for Vision Transformer-Based Mobile Video Analytics](2026-2601.21362-vitrail-transmission-inference-co-design-for-vision-transformer-based-mo.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  領域ごとの混合解像度を伝送とViT推論で共有し、設置精度で実行時設定を選ぶ共同設計により、300ペアで最高の平均描画精度0.640と、最も正確な比較対象比で遅延38%減を達成した。
-
-- **2026-01 · [SwiftKV: An Edge-Oriented Attention Algorithm and Multi-Head Accelerator for Fast, Efficient LLM Decoding](2026-2601.10953-swiftkv-an-edge-oriented-attention-algorithm-and-multi-head-accelerator-.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  KVキャッシュを一度だけ走査する単一パス注意と、注意と行列ベクトル積を同じ演算器で担う多ヘッドFPGA加速器で、エッジデコードの注意遅延を43パーセントから3.19パーセントへ下げる。
-
-- **2026-01 · [QEIL v2: Heterogeneous Computing for Edge Intelligence via Roofline-Derived Pareto-Optimal Energy Modeling and Multi-Objective Orchestration](2026-2602.06057-qeil-v2-heterogeneous-computing-for-edge-intelligence-via-roofline-deriv.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  CPU/iGPU/NPU/GPUの異種エッジ環境でのLLM推論配置を、ルーフライン基盤の算術飽和指数DASI・メモリ圧迫CPQ・CMOS熱収率Φと運動量付き多目的焼きなましPGSAM、さらに自己検証カスケードEAC/ARDE+CSVETで最適化するQEIL v2を提案し、7モデル群でエネルギー半減超と高IPWを達成した。
-
-- **2026-01 · [Performance Modeling & Mapping of LLM Inference on Heterogeneous Vectorized CGRAs](2026-c2dfdc370fc8-performance-modeling-mapping-of-llm-inference-on-heterogeneous-vectorize.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  CGRAへLLM推論を載せるための、誤差0.9%の解析的性能モデルとマッピング基盤。処理要素数やベクトルサイズの設計空間を高速に探索でき、ワットあたり性能で関連研究の1.8倍から2.8倍を示した。
-
-- **2026-01 · [Peek2: Regex-free Byte-level Byte-Pair Encoding Pretokenizer for LLM Inference on Edge Devices](2026-2601.05833-peek2-regex-free-byte-level-byte-pair-encoding-pretokenizer-for-llm-infe.md)**  
-  実装：[✓](https://github.com/omegacoleman/tokenizers_peek2) ・ リポジトリ内被引用：0  
-  ｃｌ１００ｋ系の事前分割を、先頭２文字の７カテゴリ化と７×７分岐決定表の１回参照へ置き換えて正規表現を排除し、線形時間・定数メモリでバグ互換の分割を保ったまま事前分割単体を最大２．４８倍、符号化全体を最大１．１４倍高速化した。
-
-- **2026-01 · [EdgeFormer: Latency-Aware Collaborative Multi-Head Attention of Transformer Inference in Edge Networks](2026-b7d0d144f4ff-edgeformer-latency-aware-collaborative-multi-head-attention-of-transform.md)**  
-  実装：[✓](https://github.com/yymmine/EdgeFormer) ・ リポジトリ内被引用：0  
-  複数台へモデルを分けて載せる従来の分割は静的で、計算機ごとの負荷や資源の変動に追随できず、注意機構についても、意味的に重要なヘッドと冗長なヘッドを区別せず一律に扱っていた。
-
-- **2026-01 · [Advancing Model Refinement: Muon-Optimized Distillation and Quantization for LLM Deployment](2026-2601.09865-advancing-model-refinement-muon-optimized-distillation-and-quantization-.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  合成データ、蒸留、LoRA、ハイパーパラメータ最適化、GPTQ量子化を束ねたエッジ配備パイプラインと最適化器比較の検証を提示したが、第2版の著者訂正で中核の精度知見が実験基盤の不備により無効と明示された論文。信頼できるのはメモリと遅延の実測のみである。
-
-### 2年前（2025-01〜2025-12）
+### 2年前（2025-02〜2026-01）
 
 - **2025-05 · [EdgeShard: Efficient LLM Inference via Collaborative Edge Computing](2025-d6d0a70f5bc4-edgeshard-efficient-llm-inference-via-collaborative-edge-computing.md)**  
   実装：✓ ・ リポジトリ内被引用：47  
@@ -576,13 +544,13 @@
   実装：✓ ・ リポジトリ内被引用：7  
   スマートフォン上で大規模言語モデルを動かす際、モデルの全重みをDRAMに置けないことが最大の制約になる。さらに現在の層の活性化ベクトルから数層先の活性重みを予測して先読みし、複数層の重みをフラッシュ上で近接配置する。
 
+- **2026-01 · [Native LLM and MLLM Inference at Scale on Apple Silicon](2026-2601.19139-native-llm-and-mllm-inference-at-scale-on-apple-silicon.md)**  
+  実装：[✓](https://github.com/waybarrios/vllm-mlx) ・ リポジトリ内被引用：6  
+  Apple SiliconはCPUとGPUが同じ物理メモリを利用する統合メモリ構成を持つため、一般的な独立GPU環境とはモデル重みや中間状態の管理条件が異なる。
+
 - **2025-10 · [Efficient LLM Inference over Heterogeneous Edge Networks with Speculative Decoding](2025-2510.11331-heterogeneous-edge-speculative-decoding.md)**  
   実装：✓ ・ リポジトリ内被引用：6  
   小基地局に下書きモデル、大基地局に対象モデルを置き、要求の下書き・検証を二段パイプライン化し、無線帯域・バッチ境界・投機長を調整して往復遅延を減らす方式。
-
-- **2025-01 · [MoE²: Optimizing Collaborative Inference for Edge Large Language Models](2025-2501.09410-moe-optimizing-collaborative-inference-for-edge-large-language-models.md)**  
-  実装：✓ ・ リポジトリ内被引用：4  
-  MoE²（Mixture-of-Edge-Experts）は、単一の大規模言語モデル内部に小さな専門家層を並べる方式ではなく、独立した端末・サーバーに配置された複数の大規模言語モデルそのものを専門家として扱う協調推論基盤である。
 
 - **2025-08 · [End-to-End On-Device Quantization-Aware Training for LLMs at Inference Cost](2025-2509.00031-end-to-end-on-device-quantization-aware-training-for-llms-at-inference-c.md)**  
   実装：✓ ・ リポジトリ内被引用：3  
@@ -659,6 +627,34 @@
 - **2025-04 · [Mosaic: Composite Projection Pruning for Resource-efficient LLMs](2025-2504.06323-mosaic-composite-projection-pruning-for-resource-efficient-llms.md)**  
   実装：[✓](https://github.com/blessonvar/Mosaic) ・ リポジトリ内被引用：1  
   Mosaicは、事前学習済み大規模言語モデルを限られたメモリの装置へ配置するため、Transformerの各線形射影に異なる削減率を割り当てる方式である。通常の非構造化枝刈りは重みを零化するため品質を比較的保てるが、重み行列の寸法を縮めない限り汎用の密行列演算ではメモリや時間の削減に結びつきにくい。
+
+- **2026-01 · [ViTrail: Transmission-Inference Co-Design for Vision Transformer-Based Mobile Video Analytics](2026-2601.21362-vitrail-transmission-inference-co-design-for-vision-transformer-based-mo.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  領域ごとの混合解像度を伝送とViT推論で共有し、設置精度で実行時設定を選ぶ共同設計により、300ペアで最高の平均描画精度0.640と、最も正確な比較対象比で遅延38%減を達成した。
+
+- **2026-01 · [SwiftKV: An Edge-Oriented Attention Algorithm and Multi-Head Accelerator for Fast, Efficient LLM Decoding](2026-2601.10953-swiftkv-an-edge-oriented-attention-algorithm-and-multi-head-accelerator-.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  KVキャッシュを一度だけ走査する単一パス注意と、注意と行列ベクトル積を同じ演算器で担う多ヘッドFPGA加速器で、エッジデコードの注意遅延を43パーセントから3.19パーセントへ下げる。
+
+- **2026-01 · [QEIL v2: Heterogeneous Computing for Edge Intelligence via Roofline-Derived Pareto-Optimal Energy Modeling and Multi-Objective Orchestration](2026-2602.06057-qeil-v2-heterogeneous-computing-for-edge-intelligence-via-roofline-deriv.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  CPU/iGPU/NPU/GPUの異種エッジ環境でのLLM推論配置を、ルーフライン基盤の算術飽和指数DASI・メモリ圧迫CPQ・CMOS熱収率Φと運動量付き多目的焼きなましPGSAM、さらに自己検証カスケードEAC/ARDE+CSVETで最適化するQEIL v2を提案し、7モデル群でエネルギー半減超と高IPWを達成した。
+
+- **2026-01 · [Performance Modeling & Mapping of LLM Inference on Heterogeneous Vectorized CGRAs](2026-c2dfdc370fc8-performance-modeling-mapping-of-llm-inference-on-heterogeneous-vectorize.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  CGRAへLLM推論を載せるための、誤差0.9%の解析的性能モデルとマッピング基盤。処理要素数やベクトルサイズの設計空間を高速に探索でき、ワットあたり性能で関連研究の1.8倍から2.8倍を示した。
+
+- **2026-01 · [Peek2: Regex-free Byte-level Byte-Pair Encoding Pretokenizer for LLM Inference on Edge Devices](2026-2601.05833-peek2-regex-free-byte-level-byte-pair-encoding-pretokenizer-for-llm-infe.md)**  
+  実装：[✓](https://github.com/omegacoleman/tokenizers_peek2) ・ リポジトリ内被引用：0  
+  ｃｌ１００ｋ系の事前分割を、先頭２文字の７カテゴリ化と７×７分岐決定表の１回参照へ置き換えて正規表現を排除し、線形時間・定数メモリでバグ互換の分割を保ったまま事前分割単体を最大２．４８倍、符号化全体を最大１．１４倍高速化した。
+
+- **2026-01 · [EdgeFormer: Latency-Aware Collaborative Multi-Head Attention of Transformer Inference in Edge Networks](2026-b7d0d144f4ff-edgeformer-latency-aware-collaborative-multi-head-attention-of-transform.md)**  
+  実装：[✓](https://github.com/yymmine/EdgeFormer) ・ リポジトリ内被引用：0  
+  複数台へモデルを分けて載せる従来の分割は静的で、計算機ごとの負荷や資源の変動に追随できず、注意機構についても、意味的に重要なヘッドと冗長なヘッドを区別せず一律に扱っていた。
+
+- **2026-01 · [Advancing Model Refinement: Muon-Optimized Distillation and Quantization for LLM Deployment](2026-2601.09865-advancing-model-refinement-muon-optimized-distillation-and-quantization-.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  合成データ、蒸留、LoRA、ハイパーパラメータ最適化、GPTQ量子化を束ねたエッジ配備パイプラインと最適化器比較の検証を提示したが、第2版の著者訂正で中核の精度知見が実験基盤の不備により無効と明示された論文。信頼できるのはメモリと遅延の実測のみである。
 
 - **2025-12 · [TOGGLE: Temporal Logic-Guided Large Language Model Compression for Edge](2025-2512.16855-toggle-temporal-logic-guided-large-language-model-compression-for-edge.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -764,11 +760,7 @@
   実装：✓ ・ リポジトリ内被引用：0  
   端末規模で計算量と総パラメータを揃えた公平な比較によりMoEが密モデルを上回ることを示し、重み分解エキスパートと、入れ替えを6倍減らすブロック単位選択損失でオフロード推論を1.5倍高速化した研究。
 
-- **2025-01 · [Lightweight and Post-Training Structured Pruning for On-Device Large Lanaguage Models](2025-2501.15255-lightweight-and-post-training-structured-pruning-for-on-device-large-lan.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  LLMを小型GPUやエッジデバイスへ配置する際、重み行列の疎化だけでは、専用の疎行列カーネルがなければ実行速度を改善しにくい。層やニューロンを物理的に削除する構造化剪定は、通常の密行列演算でもパラメータ数・演算量を減らせるが、削除による品質低下が大きくなりやすい。削除後は、校正入力に対する元の線形出力を最小二乗問題で再構成するマスク調整を行う。
-
-### 3年前（2024-01〜2024-12）
+### 3年前（2024-02〜2025-01）
 
 - **2024-06 · [PowerInfer-2: Fast Large Language Model Inference on a Smartphone](2024-2406.06282-powerinfer-2-fast-large-language-model-inference-on-a-smartphone.md)**  
   実装：[✓](https://github.com/Tiiny-AI/PowerInfer) ・ リポジトリ内被引用：94  
@@ -786,9 +778,9 @@
   実装：[✓](https://github.com/brave-experiments/MELT-public) ・ リポジトリ内被引用：18  
   モデル読込み中の操作不能、端末の発熱、連続実行での動作周波数低下、バッテリー消費、量子化による回答品質の劣化も重要である。原著の評価条件では4ビットモデルの生成スループットが3ビットモデルより平均24.77%高かった。
 
-- **2024-01 · [BlockFFN: Towards End-Side Acceleration-Friendly Mixture-of-Experts with Chunk-Level Activation Sparsity](2025-2507.08771-blockffn-towards-end-side-acceleration-friendly-mixture-of-experts.md)**  
-  実装：[✓](https://github.com/thunlp/BlockFFN) ・ リポジトリ内被引用：5  
-  要点: BlockFFNは、混合専門家（Mixture-of-Experts; MoE）の「1トークン当たりは疎でも、複数トークンをまとめるとほぼ全専門家が必要になる」という弱点を狙う。
+- **2025-01 · [MoE²: Optimizing Collaborative Inference for Edge Large Language Models](2025-2501.09410-moe-optimizing-collaborative-inference-for-edge-large-language-models.md)**  
+  実装：✓ ・ リポジトリ内被引用：4  
+  MoE²（Mixture-of-Edge-Experts）は、単一の大規模言語モデル内部に小さな専門家層を並べる方式ではなく、独立した端末・サーバーに配置された複数の大規模言語モデルそのものを専門家として扱う協調推論基盤である。
 
 - **2024-09 · [Hermes: Memory-Efficient Pipeline Inference for Large Models on Edge Devices](2024-2409.04249-hermes-memory-efficient-pipeline-inference-for-large-models-on-edge-devi.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -805,6 +797,10 @@
 - **2024-06 · [Crayon: Customized On-Device LLM via Instant Adapter Blending and Edge-Server Hybrid Inference](2024-2406.07007-crayon-customized-on-device-llm-via-instant-adapter-blending-and-edge-se.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   基礎LoRAのプールを共同学習しておき、利用者の少量の例との類似度で即座に合成してカスタムLoRAを作ることで端末内学習なしにカスタマイズし、2割だけサーバーへ逃がすハイブリッドと合わせてMMLU平均を31.0から47.6パーセントへ上げた研究。
+
+- **2025-01 · [Lightweight and Post-Training Structured Pruning for On-Device Large Lanaguage Models](2025-2501.15255-lightweight-and-post-training-structured-pruning-for-on-device-large-lan.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  LLMを小型GPUやエッジデバイスへ配置する際、重み行列の疎化だけでは、専用の疎行列カーネルがなければ実行速度を改善しにくい。層やニューロンを物理的に削除する構造化剪定は、通常の密行列演算でもパラメータ数・演算量を減らせるが、削除による品質低下が大きくなりやすい。削除後は、校正入力に対する元の線形出力を最小二乗問題で再構成するマスク調整を行う。
 
 - **2024-12 · [Deploying Foundation Model Powered Agent Services: A Survey](2024-2412.13437-deploying-foundation-model-powered-agent-services-a-survey.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -826,7 +822,7 @@
   実装：✓ ・ リポジトリ内被引用：0  
   重み行列の特異値エントロピーを有効性制約付きで最大化する数理計画により、学習なしでモバイル向け生成言語モデルの建築を決め、OPT-350Mと同等以上の精度をパラメータ82%削減で達成しJetson Nanoで4.9倍高速なモデル群MeRinoを設計した研究。
 
-### 4年前（2023-01〜2023-12）
+### 4年前（2023-02〜2024-01）
 
 - **2023-08 · [EdgeMoE: Empowering Sparse Large Language Models on Mobile Devices](2023-2308.14352-edgemoe.md)**  
   実装：[✓](https://github.com/UbiquitousLearning/mllm) ・ リポジトリ内被引用：78  
@@ -835,6 +831,10 @@
 - **2023-09 · [LLMCad: Fast and Scalable On-device Large Language Model Inference](2023-2309.04255-llmcad-fast-and-scalable-on-device-large-language-model-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：32  
   端末で言語モデルを動かす場合、モデル重みがメモリ容量を超えると、生成のたびにストレージから重みを読み直すことがある。原著の構成は三つの機構からなる。Jetson TX2/Orin NXとAndroidスマートフォンで、標準の大型モデル単独生成に対してトークン当たり平均時間をIoT端末で2.9〜9.3倍、スマートフォンで3.47〜4.67倍短縮したと報告する。
+
+- **2024-01 · [BlockFFN: Towards End-Side Acceleration-Friendly Mixture-of-Experts with Chunk-Level Activation Sparsity](2025-2507.08771-blockffn-towards-end-side-acceleration-friendly-mixture-of-experts.md)**  
+  実装：[✓](https://github.com/thunlp/BlockFFN) ・ リポジトリ内被引用：5  
+  要点: BlockFFNは、混合専門家（Mixture-of-Experts; MoE）の「1トークン当たりは疎でも、複数トークンをまとめるとほぼ全専門家が必要になる」という弱点を狙う。
 
 - **2023-04 · [SwiftTron: An Efficient Hardware Accelerator for Quantized Transformers](2023-2304.03986-swifttron-an-efficient-hardware-accelerator-for-quantized-transformers.md)**  
   実装：[✓](https://github.com/albertomarchisio/SwiftTron) ・ リポジトリ内被引用：1  
@@ -848,7 +848,7 @@
   実装：✓ ・ リポジトリ内被引用：0  
   FNetは、MHA層全体を2次元離散フーリエ変換（DFT）で置き換え、出力の実部だけを次へ渡すフーリエ注意を提案し、GPU上では大きな高速化を示した。
 
-### 5年前（2022-01〜2022-12）
+### 5年前（2022-02〜2023-01）
 
 - **2022-06 · [Language model compression with weighted low-rank factorization](2022-2207.00112-language-model-compression-with-weighted-low-rank-factorization.md)**  
   実装：✓ ・ リポジトリ内被引用：73  
@@ -866,7 +866,7 @@
   実装：✓ ・ リポジトリ内被引用：0  
   エッジのパイプライン並列推論で、段間の活性値転送を学習後量子化で圧縮し、帯域変動に合わせてビット幅を自動で切り替えることで、帯域が落ちても処理性能を保ち、2ビットでも実用精度を維持する。
 
-### 6年前（2021-01〜2021-12）
+### 6年前（2021-02〜2022-01）
 
 - **2021-07 · [FLAT: An Optimized Dataflow for Mitigating Attention Performance Bottlenecks](2021-2107.06419-flat-an-optimized-dataflow-for-mitigating-attention-performance-bottlene.md)**  
   実装：✓ ・ リポジトリ内被引用：4  
@@ -880,7 +880,7 @@
   実装：✓ ・ リポジトリ内被引用：0  
   ブロック構造化剪定による単一共有バックボーンと強化学習で探したDVFS周波数別パターン集合を45ms以下で切替協調させ、モバイル実機のバッテリ駆動推論回数を最大4.96倍へ延長した枠組み。
 
-### 7年前（2020-01〜2020-12）
+### 7年前（2020-02〜2021-01）
 
 - **2020-11 · [EdgeBERT: Sentence-Level Energy Optimizations for Latency-Aware Multi-Task NLP Inference](2020-2011.14203-edgebert-sentence-level-energy-optimizations-for-latency-aware-multi-tas.md)**  
   実装：✓ ・ リポジトリ内被引用：26  
@@ -890,7 +890,7 @@
   実装：[✓](https://github.com/mit-han-lab/hardware-aware-transformers) ・ リポジトリ内被引用：19  
   Transformerの推論速度を改善するため、パラメータ数や浮動小数点演算回数（FLOPs）を減らすことは一般的だが、演算量が同じモデルでも機器によって実測遅延は大きく異なる。HAT（Hardware-Aware Transformers）はこの差を設計時に扱う。
 
-### 9年前（2018-01〜2018-12）
+### 9年前（2018-02〜2019-01）
 
 - **2018-09 · [Intelligence Beyond the Edge: Inference on Intermittent Embedded Systems](2018-1810.07751-intelligence-beyond-the-edge-inference-on-intermittent-embedded-systems.md)**  
   実装：[✓](https://github.com/CMUAbstract/SONIC) ・ リポジトリ内被引用：1  

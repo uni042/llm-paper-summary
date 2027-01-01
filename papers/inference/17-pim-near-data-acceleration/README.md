@@ -28,10 +28,10 @@
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/17-pim-near-data-acceleration/)
 
-分類は相互排他的。直近12か月は公開年月ベース（現在は **2026-01〜2026-12**）。直近12か月でリポジトリ内被引用が1件以上ある論文は注目枠へ分離し、それ以前は現在月から12か月単位の「2年前」「3年前」…に分け、各区分内を引用数順に並べる。「リポジトリ内被引用」は収録済み別論文の一次資料の参考文献欄を構造化した `references` から、同一リポジトリ内論文への参照を数える。
+分類は相互排他的。直近12か月は公開年月ベース（現在は **2026-02〜2027-01**）。直近12か月でリポジトリ内被引用が1件以上ある論文は注目枠へ分離し、それ以前は現在月から12か月単位の「2年前」「3年前」…に分け、各区分内を引用数順に並べる。「リポジトリ内被引用」は収録済み別論文の一次資料の参考文献欄を構造化した `references` から、同一リポジトリ内論文への参照を数える。
 「実装」は論文メタデータで明示されたコード／実装情報のみを表示し、未確認は `—` とする。
 
-### 注目：直近12か月・リポジトリ内で被引用（2026-01〜2026-12）
+### 注目：直近12か月・リポジトリ内で被引用（2026-02〜2027-01）
 
 - **2026-03 · [PIMphony: Overcoming Bandwidth and Capacity Inefficiency in PIM-Based Long-Context LLM Inference System](2026-ff07d7af9733-pimphony-overcoming-bandwidth-and-capacity-inefficiency-in-pim-based-long-context-llm-inference-system.md)**  
   実装：✓ ・ リポジトリ内被引用：10  
@@ -49,10 +49,6 @@
   実装：✓ ・ リポジトリ内被引用：2  
   HBMベースダイ上で重みを読み出しながら逆量子化し、GPU側CUDA逆量子化と中間重みの余分なHBM往復を除去する近メモリ推論機構。
 
-- **2026-01 · [CD-PIM: A High-Bandwidth and Compute-Efficient LPDDR5-Based PIM for Low-Batch LLM Acceleration on Edge-Device](2026-2601.12298-cd-pim-a-high-bandwidth-and-compute-efficient-lpddr5-based-pim-for-low-b.md)**  
-  実装：✓ ・ リポジトリ内被引用：2  
-  LPDDR5の各バンクを4疑似バンクへ分割して内部帯域を広げ、行列ベクトル積と行列積の同時実行モードと非対称なKVキャッシュ配置を組み合わせ、端末の低バッチ推論のデコードを高速化するメモリ内計算アーキテクチャ。
-
 - **2026-08 · [NOVA: Technology-Architecture Co-Design of Near-Memory Processing for Attention-SSM-MoE Hybrid LLM Inference](2026-2608.22613-nova-technology-architecture-co-design-near-memory-hybrid-llm-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   4F² DRAMと近メモリ演算器を組み合わせ、注意・SSM・MoEごとに実行層を選び並列化して、GPU比較で平均4.5倍のデコードスループットを報告する推論アクセラレータ。
@@ -65,7 +61,7 @@
   実装：✓ ・ リポジトリ内被引用：1  
   モノリシック3次元DRAMの中でルックアップテーブルを大規模並列に照会し、逆量子化なしの低ビット推論を行うメモリ内処理加速器。毎秒1264トークンを0.16ワットで処理し、既存の表引き・近接メモリ方式より高いエネルギー効率を示す。
 
-### 直近12か月・未被引用（2026-01〜2026-12）
+### 直近12か月・未被引用（2026-02〜2027-01）
 
 - **2026-12 · [LLM-PTP: A Transparent and Adaptive GPU+PIM Co-Design for LLM Inference](2026-2612.36251-llm-ptp-a-transparent-and-adaptive-gpu-pim-co-design-for-llm-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -139,7 +135,7 @@
   実装：[✓](https://github.com/superstarghy/MoEwithPIM) ・ リポジトリ内被引用：0  
   MoEの疎な活性化を利用してPIMクロスバー間で周辺回路を共有し、負荷ソート型グルーピングと動的スケジューリングで競合を抑え、GOキャッシュでエキスパート選択ルーティングの生成を可能にして、面積効率を最大2.2倍、生成エネルギーを最大10.1倍改善するハードウェア設計。
 
-### 2年前（2025-01〜2025-12）
+### 2年前（2025-02〜2026-01）
 
 - **2025-10 · [Stratum: System-Hardware Co-Design with Tiered Monolithic 3D-Stackable DRAM for Efficient MoE Serving](2025-stratum-system-hardware-co-design-with-tiered-monolithic-3d-stackable-dram-for-efficient-moe-serving.md)**  
   実装：✓ ・ リポジトリ内被引用：21  
@@ -168,6 +164,10 @@
 - **2025-11 · [LUT-LLM: Efficient Large Language Model Inference with Memory-based Computations on FPGAs](2025-2511.06174-lut-llm-efficient-large-language-model-inference-with-memory-based-computations-on-fpgas.md)**  
   実装：[✓](https://github.com/LUT-FPGA/LUT-LLM) ・ リポジトリ内被引用：3  
   活性値・重み共同ベクトル量子化で線形層を2次元表引きへ変換し、AMD V80上のQwen3 1.7BでGPU比1.10〜3.29倍高速化を示す。
+
+- **2026-01 · [CD-PIM: A High-Bandwidth and Compute-Efficient LPDDR5-Based PIM for Low-Batch LLM Acceleration on Edge-Device](2026-2601.12298-cd-pim-a-high-bandwidth-and-compute-efficient-lpddr5-based-pim-for-low-b.md)**  
+  実装：✓ ・ リポジトリ内被引用：2  
+  LPDDR5の各バンクを4疑似バンクへ分割して内部帯域を広げ、行列ベクトル積と行列積の同時実行モードと非対称なKVキャッシュ配置を組み合わせ、端末の低バッチ推論のデコードを高速化するメモリ内計算アーキテクチャ。
 
 - **2025-12 · [KVNAND: Efficient On-Device Large Language Model Inference Using DRAM-Free In-Flash Computing](2025-2512.03608-kvnand-dram-free-in-flash-computing.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
@@ -213,7 +213,7 @@
   実装：✓ ・ リポジトリ内被引用：0  
   マルチモーダルTransformer向けに、再構成可能なタイル単位デジタルCIMマクロ、混合定常クロスフォワーディング・データフロー、書き換えを計算と重ねる細粒度パイプラインを組み合わせ、ViLBERTで非ストリーミング比2.63倍・層単位ストリーミング比1.28倍の高速化を合成評価で示したCIMアクセラレータ。
 
-### 3年前（2024-01〜2024-12）
+### 3年前（2024-02〜2025-01）
 
 - **2024-04 · [AttAcc! Unleashing the Power of PIM for Batched Transformer-based Generative Model Inference](2024-attacc-unleashing-the-power-of-pim-for-batched-transformer-based-generative-model-inference.md)**  
   実装：[✓](https://github.com/scale-snu/attacc_simulator) ・ リポジトリ内被引用：56  
@@ -259,13 +259,13 @@
   実装：✓ ・ リポジトリ内被引用：0  
   FPGAのLUT-6真理値表に量子化重みを直接埋め込むハイブリッド・ビットシリアルMAC機構とスペクトラルクラスタリング＋焼きなまし配置配線（TLMAC）を提案し、3ビットImageNet級ResNet-18全基本ブロックを単一XCVU13P FPGAへ実装してLogicShrinkage比6〜12倍のLUT削減と71.8%級精度を両立した。
 
-### 4年前（2023-01〜2023-12）
+### 4年前（2023-02〜2024-01）
 
 - **2023-08 · [Samsung PIM/PNM for Transformer based AI: Energy Efficiency on PIM/PNM Cluster](2023-0a1390643d73-samsung-pim-pnm-for-transformer-based-ai-energy-efficiency-on-pim-pnm-cl.md)**  
   実装：✓ ・ リポジトリ内被引用：6  
   この研究は、SamsungがHot Chips 35で公開した、メモリ内処理（processing-in-メモリ、PIM）とメモリ近傍処理（processing-near-メモリ、PNM）のシステム実装報告である。
 
-### 5年前（2022-01〜2022-12）
+### 5年前（2022-02〜2023-01）
 
 - **2022-04 · [TransPIM: A Memory-based Acceleration via Software-Hardware Co-Design for Transformer](2022-392657209cc9-transpim-a-memory-based-acceleration-via-software-hardware-co-design-for.md)**  
   実装：✓ ・ リポジトリ内被引用：31  

@@ -27,14 +27,10 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/15-inference-simulation-emulation/)
 
-分類は相互排他的。直近12か月は公開年月ベース（現在は **2026-01〜2026-12**）。直近12か月でリポジトリ内被引用が1件以上ある論文は注目枠へ分離し、それ以前は現在月から12か月単位の「2年前」「3年前」…に分け、各区分内を引用数順に並べる。「リポジトリ内被引用」は収録済み別論文の一次資料の参考文献欄を構造化した `references` から、同一リポジトリ内論文への参照を数える。
+分類は相互排他的。直近12か月は公開年月ベース（現在は **2026-02〜2027-01**）。直近12か月でリポジトリ内被引用が1件以上ある論文は注目枠へ分離し、それ以前は現在月から12か月単位の「2年前」「3年前」…に分け、各区分内を引用数順に並べる。「リポジトリ内被引用」は収録済み別論文の一次資料の参考文献欄を構造化した `references` から、同一リポジトリ内論文への参照を数える。
 「実装」は論文メタデータで明示されたコード／実装情報のみを表示し、未確認は `—` とする。
 
-### 注目：直近12か月・リポジトリ内で被引用（2026-01〜2026-12）
-
-- **2026-01 · [AIConfigurator: Lightning-Fast Configuration Optimization for Multi-Framework LLM Serving](2026-2601.06288-aiconfigurator-multi-framework-llm-serving.md)**  
-  実装：✓ ・ リポジトリ内被引用：25  
-  実GPUで測った演算・通信性能から複数のLLMサービング構成をCPU上で予測し、並列化やバッチ、プリフィル・デコード分離を探索して遅延目標を満たす候補を選ぶ。
+### 注目：直近12か月・リポジトリ内で被引用（2026-02〜2027-01）
 
 - **2026-02 · [LLMServingSim 2.0: A Unified Simulator for Heterogeneous and Disaggregated LLM Serving Infrastructure](2026-2602.23036-llmservingsim-2-heterogeneous-disaggregated-simulator.md)**  
   実装：[✓](https://github.com/casys-kaist/LLMServingSim) ・ リポジトリ内被引用：24  
@@ -48,17 +44,9 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
   実装：✓ ・ リポジトリ内被引用：10  
   SweetSpotは、大規模言語モデル（LLM）の推論で、入力トークン数と生成トークン数が変化したときの出力1トークン当たり電力量を予測する解析モデルである。単に出力が短ければ省エネルギーとは限らない。一方、出力を長くし続けると逐次復号（デコード）で参照するキー・値キャッシュ（KV キャッシュ）が増え、各ステップの計算とメモリアクセスが増える。
 
-- **2026-01 · [ScaleSim: Serving Large-Scale Multi-Agent Simulation with Invocation Distance-Based Memory Management](2026-2601.21473-scalesim-serving-large-scale-multi-agent-simulation-with-invocation-dist.md)**  
-  実装：✓ ・ リポジトリ内被引用：8  
-  ScaleSimは、多数の大規模言語モデル利用エージェントを同時に動かすシミュレーションにおいて、GPUメモリ上のエージェント固有状態を、次にどのエージェントが言語モデルを呼び出すかというアプリケーション側の予測に基づいて管理する配信システムである。
-
 - **2026-06 · [KernelSight-LM: A Kernel-Level LLM Inference Simulator](2026-2606.28565-kernelsight-lm-kernel-level-inference-simulator.md)**  
   実装：✓ ・ リポジトリ内被引用：7  
   GPUカーネル予測と実運用サービングの離散事象モデルを統合し、未計測GPUでもカーネル誤差12.1%、対象計測ありで3.8%を達成。
-
-- **2026-01 · [Revati: Transparent GPU-Free Time-Warp Emulation for LLM Serving](2026-2601.00397-revati-transparent-gpu-free-time-warp-emulation.md)**  
-  実装：✓ ・ リポジトリ内被引用：7  
-  実LLMサーバ制御コードをそのまま走らせ、GPU計算だけ仮想時間へ置換して5%未満の誤差と約5〜17倍の評価高速化を狙うGPU不要エミュレータ。
 
 - **2026-09 · [Characterizing High Bandwidth Flash for LLM Serving](2026-2609.39131-characterizing-high-bandwidth-flash-for-llm-serving.md)**  
   実装：✓ ・ リポジトリ内被引用：6  
@@ -75,10 +63,6 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - **2026-03 · [DyQ-VLA: Dynamic Quantization and Compensation for VLA models with Runtime Error Awareness](2026-2603.07904-dyq-vla-temporal-dynamic-aware-quantization-for-embodied-vision-language.md)**  
   実装：[✓](https://anonymous.4open.science/r/DyQ-VLA-7F51/) ・ リポジトリ内被引用：5  
   DyQ-VLAの2026年10月4日公開の第3版は、量子化によって変わる実行時の行動と誤差の相関を明示的に測り、並進と回転で異なる制御を行う。LIBEROおよびRoboTwin 2.0の評価では、BF16に対する推論単位の速度改善が1.74〜1.81倍、成功した実行全体にわたるモデル推論時間の改善が1.88〜1.93倍となった。
-
-- **2026-01 · [SynPerf: A Hybrid Analytical-ML Framework for GPU Performance Prediction](2026-2601.14910-synperf-a-hybrid-analytical-ml-framework-for-gpu-performance-prediction.md)**  
-  実装：✓ ・ リポジトリ内被引用：5  
-  カーネルをタスクへ分解し命令パイプラインごとの需要を解析してから学習モデルで実行時間を予測するGPU性能モデルで、11種のGPUでカーネル誤差6.1パーセントまで下げ、性能上限の診断で融合MoEを最大1.7倍速くした。
 
 - **2026-02 · [TOM: A Ternary Read-only Memory Accelerator for LLM-powered Edge Intelligence](2026-2602.20662-tom-a-ternary-read-only-memory-accelerator-for-llm-powered-edge-intellig.md)**  
   実装：✓ ・ リポジトリ内被引用：4  
@@ -192,11 +176,7 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
   実装：✓ ・ リポジトリ内被引用：1  
   FleetOptは、長文脈LLM推論のGPUをすべて最大入力長に合わせて確保すると、多くの短い要求に対してKVキャッシュ枠が過大になる問題を扱う。境界をわずかに超えた要求は、推論エンジンへ入れる前にゲートウェイで文章を抽出圧縮し、短文脈プールへ移せるようにする。
 
-- **2026-01 · [QMC: Efficient SLM Edge Inference via Outlier-Aware Quantization and Emergent Memories Co-Design](2026-2601.14549-qmc-efficient-slm-edge-inference-via-outlier-aware-quantization-and-emer.md)**  
-  実装：✓ ・ リポジトリ内被引用：1  
-  外れ値の重みをMRAM、内側の重みをノイズ配慮型量子化でReRAMへ分けて置く量子化とメモリの協調設計で、端末向け小規模モデルのメモリ・エネルギー・遅延を16ビット比で大きく削減した。
-
-### 直近12か月・未被引用（2026-01〜2026-12）
+### 直近12か月・未被引用（2026-02〜2027-01）
 
 - **2026-12 · [RIHA: An RRAM-in-HBM Architecture for Capacity and Bandwidth Scaling in Long-Context LLM Inference](2026-2612.07388-riha-an-rram-in-hbm-architecture-for-capacity-and-bandwidth-scaling-in-l.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -482,15 +462,19 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
   実装：✓ ・ リポジトリ内被引用：0  
   FlashAttentionの融合で表に出てきたチップ内SRAMアクセスのエネルギー支配に対し、演算子を縦積みの処理要素層へ分けて中間結果をレジスタ間で直接流す3次元アクセラレータと泡のない縦パイプラインのスケジューリングで、エネルギーを最大93パーセント減らし最大7.6倍速くするハードウェアとデータフローの協調設計。
 
-- **2026-01 · [Mugi: Value Level Parallelism For Efficient LLMs](2026-2601.10823-mugi-value-level-parallelism-for-efficient-llms.md)**  
-  実装：[✓](https://zenodo.org/records/18063514) ・ リポジトリ内被引用：0  
-  Mugiは、値レベル並列性（Value Level Parallelism; VLP）という、数値が一致する複数の演算に対して中間結果を共有するハードウェア方式を、LLMの推論へ適用した研究である。
+### 2年前（2025-02〜2026-01）
 
-- **2026-01 · [Enabling Software-Defined Tiered LLM Inference Continuum on Passive Optical Network](2026-8ba26f80596b-enabling-software-defined-tiered-llm-inference-continuum-on-passive-opti.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  光アクセス網TWDM-PONのONUとOLT自体を推論ノード化し、信頼度のβ分位点しきい値による層間オフロードと、混雑時に第2波長を起動する時間・波長ハイブリッドスライシングで、推論遅延を最大50%削減するソフトウェア定義型の階層推論基盤。
+- **2026-01 · [AIConfigurator: Lightning-Fast Configuration Optimization for Multi-Framework LLM Serving](2026-2601.06288-aiconfigurator-multi-framework-llm-serving.md)**  
+  実装：✓ ・ リポジトリ内被引用：25  
+  実GPUで測った演算・通信性能から複数のLLMサービング構成をCPU上で予測し、並列化やバッチ、プリフィル・デコード分離を探索して遅延目標を満たす候補を選ぶ。
 
-### 2年前（2025-01〜2025-12）
+- **2026-01 · [ScaleSim: Serving Large-Scale Multi-Agent Simulation with Invocation Distance-Based Memory Management](2026-2601.21473-scalesim-serving-large-scale-multi-agent-simulation-with-invocation-dist.md)**  
+  実装：✓ ・ リポジトリ内被引用：8  
+  ScaleSimは、多数の大規模言語モデル利用エージェントを同時に動かすシミュレーションにおいて、GPUメモリ上のエージェント固有状態を、次にどのエージェントが言語モデルを呼び出すかというアプリケーション側の予測に基づいて管理する配信システムである。
+
+- **2026-01 · [Revati: Transparent GPU-Free Time-Warp Emulation for LLM Serving](2026-2601.00397-revati-transparent-gpu-free-time-warp-emulation.md)**  
+  実装：✓ ・ リポジトリ内被引用：7  
+  実LLMサーバ制御コードをそのまま走らせ、GPU計算だけ仮想時間へ置換して5%未満の誤差と約5〜17倍の評価高速化を狙うGPU不要エミュレータ。
 
 - **2025-07 · [Quantifying the Energy Consumption and Carbon Emissions of LLM Inference via Simulations](2025-2507.11417-quantifying-the-energy-consumption-and-carbon-emissions-of-llm-inference.md)**  
   実装：[✓](https://github.com/ozcanmiraay/vidur-energy) ・ リポジトリ内被引用：7  
@@ -512,9 +496,9 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
   実装：✓ ・ リポジトリ内被引用：6  
   本研究は、一つの大規模言語モデル（LLM）を高速化するのではなく、複数のモデル推論・外部検索・ツール実行を含むエージェント全体を、異なる計算特性を持つ装置へ配置することを目的とする。音声対話エージェントを例にすると、音声認識、文脈検索、LLMによる応答生成、検索API、音声合成は互いに依存するが、同じGPUを使う必要はない。
 
-- **2025-01 · [Serving Long-Context LLMs at the Mobile Edge: Test-Time Reinforcement Learning-based Model Caching and Inference Offloading](2025-2501.14205-serving-long-context-llms-at-the-mobile-edge-test-time-reinforcement-lea.md)**  
-  実装：✓ ・ リポジトリ内被引用：4  
-  長文脈エージェント向けに、エッジへのモデルキャッシュとエッジ／クラウド間の推論オフロードをテスト時にも学習する強化学習T2DRLで一体に決め、二重オランダ式オークションで資源配分を補うことで、比較対象よりシステム費用を少なくとも30パーセント下げる枠組み。
+- **2026-01 · [SynPerf: A Hybrid Analytical-ML Framework for GPU Performance Prediction](2026-2601.14910-synperf-a-hybrid-analytical-ml-framework-for-gpu-performance-prediction.md)**  
+  実装：✓ ・ リポジトリ内被引用：5  
+  カーネルをタスクへ分解し命令パイプラインごとの需要を解析してから学習モデルで実行時間を予測するGPU性能モデルで、11種のGPUでカーネル誤差6.1パーセントまで下げ、性能上限の診断で融合MoEを最大1.7倍速くした。
 
 - **2025-06 · [MoE-GPS: Guidlines for Prediction Strategy for Dynamic Expert Duplication in MoE Load Balancing](2025-2506.07366-moe-gps-guidlines-for-prediction-strategy-for-dynamic-expert-duplication.md)**  
   実装：✓ ・ リポジトリ内被引用：3  
@@ -536,6 +520,10 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
   実装：✓ ・ リポジトリ内被引用：2  
   圧縮重みの解凍をコア近傍アクセラレータへ逃がし、アウトオブオーダ起動で遅延を隠すDECAと、三資源で性能を説明する三次元ルーフサーフェスモデルにより、圧縮行列演算を最大4倍、70B級モデルの次トークン生成を1.6倍から2.6倍高速化する。
 
+- **2026-01 · [QMC: Efficient SLM Edge Inference via Outlier-Aware Quantization and Emergent Memories Co-Design](2026-2601.14549-qmc-efficient-slm-edge-inference-via-outlier-aware-quantization-and-emer.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  外れ値の重みをMRAM、内側の重みをノイズ配慮型量子化でReRAMへ分けて置く量子化とメモリの協調設計で、端末向け小規模モデルのメモリ・エネルギー・遅延を16ビット比で大きく削減した。
+
 - **2025-11 · [NX-CGRA: A Programmable Hardware Accelerator for Core Transformer Algorithms on Edge Devices](2025-2511.17235-nx-cgra-a-programmable-hardware-accelerator-for-core-transformer-algorit.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   エッジのトランスフォーマー推論向けに、演算用のPEとメモリ操作専用のMOBを分けた再構成可能アレイで、行列積からソフトマックスまでをソフトウェアでプログラムして実行するアクセラレータ。22nm合成で面積0.178平方ミリメートルに収まり、行列積で面積あたり効率11.29TOPS/W/mm2を記録した。
@@ -552,9 +540,13 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
   実装：[✓](https://github.com/Wenyueh/latency_optimization_with_priority_constraints) ・ リポジトリ内被引用：1  
   本論文は、LLMのオンライン推論に到着する要求を単なる先着順や予測実行時間順ではなく、要求文面から推定される緊急度を第一の優先基準として実行するスケジューラを提案する。実データ条件で最も緊急な要求の正規化待ち時間がFCFS比最大167.3倍短縮した条件がある。
 
-- **2025-01 · [Atleus: Accelerating Transformers on the Edge Enabled by 3D Heterogeneous Manycore Architectures](2025-2501.09588-atleus-accelerating-transformers-on-the-edge-enabled-by-3d-heterogeneous.md)**  
-  実装：✓ ・ リポジトリ内被引用：1  
-  静的な重み計算をReRAMのメモリ内計算へ、動的計算とLoRAをシストリックアレイへ分担させ、3次元積層と層内パイプラインでつなぐことで、書き換え耐久の問題を避けながら微調整と推論の両方をGPU比最大56倍の速度と64.5倍のエネルギー効率で実行するエッジ向け異種アクセラレータ。
+- **2026-01 · [Mugi: Value Level Parallelism For Efficient LLMs](2026-2601.10823-mugi-value-level-parallelism-for-efficient-llms.md)**  
+  実装：[✓](https://zenodo.org/records/18063514) ・ リポジトリ内被引用：0  
+  Mugiは、値レベル並列性（Value Level Parallelism; VLP）という、数値が一致する複数の演算に対して中間結果を共有するハードウェア方式を、LLMの推論へ適用した研究である。
+
+- **2026-01 · [Enabling Software-Defined Tiered LLM Inference Continuum on Passive Optical Network](2026-8ba26f80596b-enabling-software-defined-tiered-llm-inference-continuum-on-passive-opti.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  光アクセス網TWDM-PONのONUとOLT自体を推論ノード化し、信頼度のβ分位点しきい値による層間オフロードと、混雑時に第2波長を起動する時間・波長ハイブリッドスライシングで、推論遅延を最大50%削減するソフトウェア定義型の階層推論基盤。
 
 - **2025-12 · [TEAS: TOKEN- AND ENERGY-AWARE AUTOSCALING FOR COST-EFFICIENT LLM SERVING](2025-e4d39853fadd-teas-token-and-energy-aware-autoscaling-for-cost-efficient-llm-serving.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -668,7 +660,7 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
   実装：✓ ・ リポジトリ内被引用：0  
   テンソル並列のオールリデュースを無線チャネルの重ね合わせで一括計算するオーバー・ジ・エア集約と、モデル割り当てとビームフォーミングの混合時間スケール最適化により、端末側分散推論の生成時間をデジタル集約比で最大約3倍短縮した研究。
 
-### 3年前（2024-01〜2024-12）
+### 3年前（2024-02〜2025-01）
 
 - **2024-05 · [Vidur: A Large-Scale Simulation Framework For LLM Inference](2024-2405.05465-vidur-a-large-scale-simulation-framework-for-llm-inference.md)**  
   実装：[✓](https://github.com/microsoft/vidur) ・ リポジトリ内被引用：103  
@@ -701,6 +693,14 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - **2024-11 · [Anda: Unlocking Efficient LLM Inference with a Variable-Length Grouped Activation Data Format](2024-2411.15982-anda-unlocking-efficient-llm-inference-with-a-variable-length-grouped-ac.md)**  
   実装：✓ ・ リポジトリ内被引用：5  
   AndaはこのFP-INT行列積を対象に、活性値の格納形式、各演算モジュールへ割り当てる精度、専用回路の三つを共同最適化する研究である。
+
+- **2025-01 · [Serving Long-Context LLMs at the Mobile Edge: Test-Time Reinforcement Learning-based Model Caching and Inference Offloading](2025-2501.14205-serving-long-context-llms-at-the-mobile-edge-test-time-reinforcement-lea.md)**  
+  実装：✓ ・ リポジトリ内被引用：4  
+  長文脈エージェント向けに、エッジへのモデルキャッシュとエッジ／クラウド間の推論オフロードをテスト時にも学習する強化学習T2DRLで一体に決め、二重オランダ式オークションで資源配分を補うことで、比較対象よりシステム費用を少なくとも30パーセント下げる枠組み。
+
+- **2025-01 · [Atleus: Accelerating Transformers on the Edge Enabled by 3D Heterogeneous Manycore Architectures](2025-2501.09588-atleus-accelerating-transformers-on-the-edge-enabled-by-3d-heterogeneous.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  静的な重み計算をReRAMのメモリ内計算へ、動的計算とLoRAをシストリックアレイへ分担させ、3次元積層と層内パイプラインでつなぐことで、書き換え耐久の問題を避けながら微調整と推論の両方をGPU比最大56倍の速度と64.5倍のエネルギー効率で実行するエッジ向け異種アクセラレータ。
 
 - **2024-12 · [Distributed Inference with Minimal Off-Chip Traffic for Transformers on Low-Power MCUs](2024-2412.04372-distributed-inference-with-minimal-off-chip-traffic-for-transformers-on-.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -738,11 +738,7 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
   実装：✓ ・ リポジトリ内被引用：0  
   ストリーミングデータフロー実行モデルへSDPAを行単位に載せ替え、割り算の順序替えとオンラインソフトマックスで深いFIFOを消し、中間メモリをO(N)からO(1)へ落とせることをサイクル精度シミュレーションで示した実装研究。
 
-- **2024-01 · [Eloquent: A More Robust Transmission Scheme for LLM Token Streaming](2024-2401.12961-eloquent-a-more-robust-transmission-scheme-for-llm-token-streaming.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  新規トークンのパケットへ未確認トークンを同梱して各パケットを単独で描画可能にし、不安定回線での再送待ちによる描画停止を、既定シミュレーション条件で再送方式比71.0パーセント、パケット複製方式比31.6パーセント減らしたLLMトークンストリーミング向け転送方式。
-
-### 4年前（2023-01〜2023-12）
+### 4年前（2023-02〜2024-01）
 
 - **2023-12 · [LLMCompass: Enabling Efficient Hardware Design for Large Language Model Inference](2023-2312.03134-llmcompass-enabling-efficient-hardware-design-for-large-language-model-i.md)**  
   実装：[✓](https://github.com/PrincetonUniversity/LLMCompass) ・ リポジトリ内被引用：51  
@@ -760,6 +756,10 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
   実装：[✓](https://github.com/zhuhanqing/Lightening-Transformer) ・ リポジトリ内被引用：1  
   両辺とも動的な行列積を光の干渉で一括計算する動的フォトニックテンソルコアと光配信による入力共有で、従来の光加速器比でエネルギー2.6倍以上・遅延12倍以上の改善をシミュレーションで示したTransformer向け光加速器。
 
+- **2024-01 · [Eloquent: A More Robust Transmission Scheme for LLM Token Streaming](2024-2401.12961-eloquent-a-more-robust-transmission-scheme-for-llm-token-streaming.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  新規トークンのパケットへ未確認トークンを同梱して各パケットを単独で描画可能にし、不安定回線での再送待ちによる描画停止を、既定シミュレーション条件で再送方式比71.0パーセント、パケット複製方式比31.6パーセント減らしたLLMトークンストリーミング向け転送方式。
+
 - **2023-12 · [DEAP: Design Space Exploration for DNN Accelerator Parallelism](2023-2312.15388-deap-design-space-exploration-for-dnn-accelerator-parallelism.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   モデル並列で分割したワークロードを、Timeloopによるチップ内推定とトポロジに基づくチップ間通信推定を組み合わせたDeapSimで評価し、並列化戦略・トポロジ・チップ構成の設計空間を探索する枠組み。接続の有無がレイテンシを大きく左右し、トポロジ間の差は小さいという傾向をシミュレーションで示すが、定量結果は図中心で絶対値の提示は限られる。
@@ -768,13 +768,13 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
   実装：[✓](https://github.com/HKUST-KnowComp/Knowledge-Constrained-Decoding) ・ リポジトリ内被引用：0  
   凍結した言語モデルの生成を参照知識へ根拠づけるため、幻覚の開始点を予測する分類器のスコアでモンテカルロ木探索を誘導し、重みの追加学習なしに知識対話と要約の事実性を高めるデコード方式。
 
-### 7年前（2020-01〜2020-12）
+### 7年前（2020-02〜2021-01）
 
 - **2020-02 · [A3: Accelerating Attention Mechanisms in Neural Networks with Approximation](2020-2002.10941-a3-accelerating-attention-mechanisms-in-neural-networks-with-approximati.md)**  
   実装：✓ ・ リポジトリ内被引用：37  
   通常の注意機構は、クエリベクトルと全キー行の内積を求め、softmaxで正規化し、値ベクトルを重み付き合成する。保守的設定は近似によるタスク精度の低下をおおむね1%に抑える一方、積極的設定はおおむね8%の精度低下を伴う。
 
-### 10年前（2017-01〜2017-12）
+### 10年前（2017-02〜2018-01）
 
 - **2017-12 · [Ray: A Distributed Framework for Emerging AI Applications](2017-1712.05889-ray-a-distributed-framework-for-emerging-ai-applications.md)**  
   実装：[✓](https://github.com/ray-project/ray) ・ リポジトリ内被引用：46  
