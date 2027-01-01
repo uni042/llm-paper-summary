@@ -3,7 +3,7 @@
 主要LLMの新規公開・一般提供を**model family別**に整理する。
 
 - 初回バックフィル対象: **2026-03-04〜2026-09-05**
-- リリース情報の最終確認: **2026-12-26**
+- リリース情報の最終確認: **2027-01-02**（FW/LLM更新が7日滞ったため巡回でミューズが代行。対象期間は2026-12-27〜2027-01-02で、未収録だった12-21 Voxtral 3.1と12-23 GLM-5.4重み公開も拾い上げ）
 - 用語・可読性の最終監査: **2026-09-07**
 
 2026-09-24に主要提供元の公式公開を再確認し、OpenAIのGPT-6 Sol / LunaとAnthropicのClaude Opus 5.5を追加した。GPT-6 Sol / LunaはAstra世代の能力をより低cost帯へ展開し、Claude Opus 5.5はOpus 5比の性能・効率・安全性を更新する。トップ表は各model familyの最新リリースを示す。
@@ -28,6 +28,12 @@ modelを比較するときは「flagship」「frontier」のような宣伝上�
 
 | リリース日 | モデル | 系統 | 概要 | 詳細 |
 |---|---|---|---|---|
+| 2026-12-31 | Grok 5（beta） | Grok | SpaceX Super Intelligenceの新frontier modelが申請制betaで公開（一般提供ではない）。1.8T parameterのlooped transformer、coding・engineering・knowledge work向け。API価格は入力$2 / cached $0.2 / 出力$6（各100万token）でbeta期間は50%割引、1M-token long contextはbeta後3倍価格で提供予定。性能・速度は同社報告値。 | [Grok系](grok.md) |
+| 2026-12-30 | Qwen-Audio-4 / Qwen-Image-3.5 | Qwen | Alibaba Cloud Model StudioでAPI提供開始（重み公開なし）。Audio-4はASR（153言語）・ASR-Streaming・TTS（138言語）・native full-duplexのLiveの4種。Image-3.5は生成・編集統合で参照画像最大10枚、100回超の反復編集でのpixel-level一貫性とRGBA透明出力（Alibaba報告）。 | [Qwen系](qwen.md) |
+| 2026-12-29 | MiniCPM-o 5.5（重み公開） | MiniCPM | OpenBMBのnative full-duplex omni-modal agent model。35B-A3B MoEでlive video・audioを処理しながら発話・推論・tool実行を並行。BF16 / GGUF / GPTQ / AWQ / INT4をApache-2.0で公開。評価値とLES 2.0のmemory削減はOpenBMB報告値。 | [MiniCPM系](minicpm.md) |
+| 2026-12-28 | Kimi K3.2 Flash API開始 | Kimi | 12-22発表モデルのAPI提供（`kimi-k3.2-flash`）が開始。1M-token context、入力$0.30 / cached $0.006 / 出力$1.20、reasoning effort 5段階（既定max）。重み公開はこの時点で未実施。 | [Kimi系](kimi.md) |
+| 2026-12-23 | GLM-5.4（重み公開） | GLM | 11-23発表のLoop Transformer flagship（約754B）の重みをMXFP8 / FP8 / BF16で公開。licenseは独自のGLM-5.4 Licenseで、年間売上10億ドル超のMaaS事業者は商用利用前にZ.aiのsecurity reviewが必要。 | [GLM系](glm.md) |
+| 2026-12-21 | Voxtral 3.1（Public Preview） | Mistral | 音声モデル4種（Mini / Small Transcribe、Mini Transcribe Realtime、Mini TTS）がMistral API / AI StudioでPublic Preview。54言語の文字起こし、sub-500ms realtime、39言語TTS。重み公開の案内なし。 | [Mistral系](mistral.md) |
 | 2026-12-21 | GPT-Ada（Voyager限定） | OpenAI GPT | 招待制プログラム「OpenAI Voyager」向けの限定frontier model（一般API/ChatGPT非公開）。半導体設計やkernel最適化等を対象とし、OpenAIはCodex上のGPT-6.3 Astraのスループット30%超向上などを報告。 | [OpenAI GPT系](openai-gpt.md) |
 | 2026-12-21 | GPT-6.2 Cyber（限定公開） | OpenAI GPT | `GPT-6.2 Astra` のcybersecurity特化バリアント（一般公開ではなく審査済みDaybreak Redメンバー限定、API / Codex提供）。脆弱性探索・exploit開発・web pentesting向けに事後学習され、Preparedness評価はCybersecurity Critical、Bio-Chem High、AI Self-Improvement High（同社報告）。 | [OpenAI GPT系](openai-gpt.md) |
 | 2026-12-18 | Muse Glimmer 1.5 | Meta Muse | open-weightローカルモデル新版。総約29.6B dense、text / image / video入力、context 1M+ token。BF16＋QAD学習のINT4 / NVFP4＋DFlash-2 drafterをApache-2.0で公開し、`muse-inference` も同時公開。 | [Meta Muse系](meta-muse.md) |
@@ -81,6 +87,7 @@ modelを比較するときは「flagship」「frontier」のような宣伝上�
 - [Kimi系](kimi.md)
 - [GLM系](glm.md)
 - [MiniMax系](minimax.md)
+- [MiniCPM系](minicpm.md)
 - [Phi系](phi.md)
 - [Meta Muse系](meta-muse.md)
 - [StepFun系](stepfun.md)

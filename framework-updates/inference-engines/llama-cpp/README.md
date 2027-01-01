@@ -100,6 +100,19 @@ b11888からb11912までの差分を追加。すべてpre-release開発ビルド
 
 一次資料: https://github.com/ggml-org/llama.cpp/releases/tag/b11901 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11905 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11909 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11910 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11912
 
+## 2026-12-31 — llama.cpp v1.3.0（正式版）
+
+正式版が v1.2.0 から **v1.3.0**（2026-12-31T14:33Z、pre-releaseではない。対応nightly buildは b13865）へ進んだ。b13712以降の開発ビルド分を含む。
+
+- **新規model対応**: Mistral 5 Nano / Flash（NemoChonk architecture、visionと内蔵multi-token prediction）、GLM-5.4 text推論（loop実行）、MiniCPM-o 5.5、Muse Glimmer 1.5のimage / video入力、Granite Docling V2、Microsoft Aion Instruct、Quark hybrid、HY4 Flash向けDFly2 draft等。
+- **MoE cacheの階層化**: model fileとdevice cacheの間にdisk-backed host RAM tierを追加し、expertがsystem RAMに収まらないMoEでも段階的に保持できるようにした。context作成時のcache warmupと、`--moe-cache-fit` による自動sizingも追加。
+- **server prompt cacheの永続化**: `llama-server` のprompt cacheをdiskへ保存し、再起動後も再利用可能にした。あわせてshared-prefix / preemption scheduling、service-backed `llama serve`、multimodal / server APIの拡張を収録。
+- **KV・activation**: mapped-fileによるsparse-KV offloadと、opt-inのBF16 activationを追加。
+- **tokenizer**: `std::regex` 依存を専用BPE pre-tokenizer engineへ置換し、Unicode edge caseとHF tokenizerとの不一致を減らす方向。drop-inとされるが、tokenizer回帰testは推奨される。
+- **ggml v1.4.0**: 基盤tensor libraryを更新。Ubuntu ROCm buildはこのreleaseで無効化（DISABLED）されており、LinuxでAMD GPUを使う場合はVulkan buildかsource buildが必要。
+
+一次資料: https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0
+
 ## 2026-12-25 — llama.cpp b13697〜b13712（開発ビルド）
 
 b13696の続き。開発ビルドは b13712（2026-12-25 UTC）まで進んだ（この帯で公式releases APIにより存在を確認したタグは b13697〜b13710・b13712 の15件、いずれもpre-releaseで正式版はv1.2.0のまま）。性能倍率は各release noteに未公表のため記録しない。

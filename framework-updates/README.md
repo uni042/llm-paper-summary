@@ -2,7 +2,7 @@
 
 主要LLMフレームワークで起きた、**推論速度・学習速度・memory使用量・GPU間通信・offload方式を実質的に変える更新**を、このページから追えるように継続管理する。
 
-- フレームワーク差分の最終確認: **2026-12-26**
+- フレームワーク差分の最終確認: **2027-01-02**（FW/LLM更新が7日滞ったため巡回でミューズが代行）
 - 用語・可読性の最終監査: **2026-09-07**
 
 この2つは分けて扱う。2026-10-02の差分確認で、TensorRT Edge-LLMとvLLM-Omniを独立した継続監視対象へ追加した。TensorRT-LLM / vLLM本体とは別ページで、edge / physical-AI推論とomni-modality multi-stage serving固有の主要更新を追跡する。
@@ -68,6 +68,12 @@
 ---
 
 ## 最新更新
+
+### 2027-01-02 — llama.cpp v1.3.0（正式版）／モデル更新6件（代行更新）
+
+- **モデル更新（2026-12-27〜2027-01-02分＋未収録拾い上げ）**: Grok 5 beta（12-31、申請制、1.8T looped transformer）、Qwen-Audio-4 / Qwen-Image-3.5（12-30、API提供）、MiniCPM-o 5.5重み公開（12-29、35B-A3B、Apache-2.0）、Kimi K3.2 Flash API開始（12-28、重みは未公開）、GLM-5.4重み公開（12-23、独自license）、Voxtral 3.1 Public Preview（12-21）、Codestral 25.08 retire（12-31、代替案内なし）。詳細はLLMリリース一覧側（llm-releases/）。
+- **llama.cpp v1.3.0（正式版、2026-12-31 14:33 UTC、nightly build b13865）**: Mistral 5 Nano / Flash（NemoChonk、vision・内蔵MTP）、GLM-5.4 text、MiniCPM-o 5.5、Muse Glimmer 1.5のimage / video入力等へ対応。MoE cacheにdisk-backed host RAM tier・warmup・自動sizing（`--moe-cache-fit`）を追加し、`llama-server` のprompt cacheをdiskへ永続化して再起動後も再利用可能に。sparse-KV offload、BF16 activation、shared-prefix / preemption scheduling、service-backed `llama serve`、`std::regex` を置換する専用BPE pre-tokenizer engineを収録。ggmlはv1.4.0へ更新。Ubuntu ROCm buildはこのreleaseで無効化されており、Linux AMD GPU利用者はVulkanかsource buildが必要。[llama.cpp](inference-engines/llama-cpp/)
+- その他の監視対象フレームワークに新規正式リリースなし（vLLM v0.36.0 / SGLang v1.0.1 / Ollama v0.40.26 / ExLlamaV3 v1.7.6 / TensorRT-LLM正式版v1.3.0（1.4系はrc9 tag・PyPI配布まででGA未リリースのため記録対象外）/ KTransformers v0.7.3 / TorchTitan v0.5.0 / DeepSpeed v0.20.4 / HF Transformers v5.27.1等は前回確認時点のまま）。収録済みLLM系列のうち上記以外（Claude / OpenAI GPT / Gemini / DeepSeek / Gemma / Llama / Phi / StepFun / Liquid AI / Recursive / Microsoft MAI / Meta Muse / NVIDIA Nemotron）に新規正式リリースなし。Gemini 3.8 / 3.6 Flashの標準料金への移行（2027-01-01、入力$1.50 / 出力$7.50）は既存モデルの価格改定として記録のみ。River-1-Base（12-31、2.66T / active 52.8Bのbase model重み公開）は新規系列候補として判断事項に残し、ページ化はしていない。
 
 ### 2026-12-26 — vLLM v0.36.0／ExLlamaV3 v1.7.6／Ollama v0.40.26（正式版化）／llama.cpp開発ビルド b13712まで
 
