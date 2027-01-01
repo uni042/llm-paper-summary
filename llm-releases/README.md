@@ -3,7 +3,7 @@
 主要LLMの新規公開・一般提供を**model family別**に整理する。
 
 - 初回バックフィル対象: **2026-03-04〜2026-09-05**
-- リリース情報の最終確認: **2027-01-02**（FW/LLM更新が7日滞ったため巡回でミューズが代行。対象期間は2026-12-27〜2027-01-02で、未収録だった12-21 Voxtral 3.1と12-23 GLM-5.4重み公開も拾い上げ）
+- リリース情報の最終確認: **2027-01-02**（FW/LLM更新が7日滞ったため巡回でミューズが代行。対象期間は2026-12-27〜2027-01-02で、未収録だった12-21 Voxtral 3.1と12-23 GLM-5.4重み公開も拾い上げ）。2027-01-02にユーザー承認を受け、River-1-Baseを新規系列として追加
 - 用語・可読性の最終監査: **2026-09-07**
 
 2026-09-24に主要提供元の公式公開を再確認し、OpenAIのGPT-6 Sol / LunaとAnthropicのClaude Opus 5.5を追加した。GPT-6 Sol / LunaはAstra世代の能力をより低cost帯へ展開し、Claude Opus 5.5はOpus 5比の性能・効率・安全性を更新する。トップ表は各model familyの最新リリースを示す。
@@ -29,6 +29,7 @@ modelを比較するときは「flagship」「frontier」のような宣伝上�
 | リリース日 | モデル | 系統 | 概要 | 詳細 |
 |---|---|---|---|---|
 | 2026-12-31 | Grok 5（beta） | Grok | SpaceX Super Intelligenceの新frontier modelが申請制betaで公開（一般提供ではない）。1.8T parameterのlooped transformer、coding・engineering・knowledge work向け。API価格は入力$2 / cached $0.2 / 出力$6（各100万token）でbeta期間は50%割引、1M-token long contextはbeta後3倍価格で提供予定。性能・速度は同社報告値。 | [Grok系](grok.md) |
+| 2026-12-31 | River-1-Base（重み公開） | River | River AIの新規系列。2.66T総パラメータ／52.8B active（50.4× sparsity）のMoE base modelで、native 1,048,576-token context、15.42T tokensで事前学習。instruction tuningなしの純base checkpointをHugging Faceで公開。licenseは独自のRiver Open Model Licenseで、商用利用・fine-tuning・再配布可、配布する派生モデル名に「River」を含めることが条件。評価値は同社報告値。 | [River系](river.md) |
 | 2026-12-30 | Qwen-Audio-4 / Qwen-Image-3.5 | Qwen | Alibaba Cloud Model StudioでAPI提供開始（重み公開なし）。Audio-4はASR（153言語）・ASR-Streaming・TTS（138言語）・native full-duplexのLiveの4種。Image-3.5は生成・編集統合で参照画像最大10枚、100回超の反復編集でのpixel-level一貫性とRGBA透明出力（Alibaba報告）。 | [Qwen系](qwen.md) |
 | 2026-12-29 | MiniCPM-o 5.5（重み公開） | MiniCPM | OpenBMBのnative full-duplex omni-modal agent model。35B-A3B MoEでlive video・audioを処理しながら発話・推論・tool実行を並行。BF16 / GGUF / GPTQ / AWQ / INT4をApache-2.0で公開。評価値とLES 2.0のmemory削減はOpenBMB報告値。 | [MiniCPM系](minicpm.md) |
 | 2026-12-28 | Kimi K3.2 Flash API開始 | Kimi | 12-22発表モデルのAPI提供（`kimi-k3.2-flash`）が開始。1M-token context、入力$0.30 / cached $0.006 / 出力$1.20、reasoning effort 5段階（既定max）。重み公開はこの時点で未実施。 | [Kimi系](kimi.md) |

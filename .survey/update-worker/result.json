@@ -1,30 +1,17 @@
 {
   "schema_version": 1,
-  "attempt_id": "muse-fwllm-20270102",
+  "attempt_id": "muse-fwllm-20270102-river",
   "kind": "framework_llm_update",
   "ok": true,
   "updated_paths": [
-    "framework-updates/README.md",
-    "framework-updates/inference-engines/llama-cpp/README.md",
     "llm-releases/README.md",
-    "llm-releases/glm.md",
-    "llm-releases/grok.md",
-    "llm-releases/kimi.md",
-    "llm-releases/minicpm.md",
-    "llm-releases/mistral.md",
-    "llm-releases/qwen.md"
+    "llm-releases/river.md"
   ],
-  "created_paths": [],
+  "created_paths": [
+    "llm-releases/river.md"
+  ],
   "updated_existing_paths": [
-    "framework-updates/README.md",
-    "framework-updates/inference-engines/llama-cpp/README.md",
-    "llm-releases/README.md",
-    "llm-releases/glm.md",
-    "llm-releases/grok.md",
-    "llm-releases/kimi.md",
-    "llm-releases/minicpm.md",
-    "llm-releases/mistral.md",
-    "llm-releases/qwen.md"
+    "llm-releases/README.md"
   ],
-  "summary": "2027-01-02 JST (FW/LLM substitute update by Muse patrol; last attempt antigravity-fwllm-20261226, 7-day lag): Added Grok 5 beta (2026-12-31, application-only, 1.8T looped transformer, API $2/$0.2 cached/$6 per 1M tokens with 50% beta discount), Qwen-Audio-4 family and Qwen-Image-3.5 (2026-12-30, Model Studio API), MiniCPM-o 5.5 open weights (2026-12-29, 35B-A3B MoE, Apache-2.0), Kimi K3.2 Flash API launch (2026-12-28, kimi-k3.2-flash, weights still unpublished), and picked up previously unrecorded GLM-5.4 open weights (2026-12-23, custom GLM-5.4 License with $1B MaaS security-review gate), Voxtral 3.1 Public Preview (2026-12-21) and Codestral 25.08 retirement (2026-12-31, no replacement). Frameworks: llama.cpp v1.3.0 GA (2026-12-31, Mistral 5 / GLM-5.4 / MiniCPM-o 5.5 support, disk-backed MoE host cache tier, persistent server prompt cache, ggml v1.4.0). No other tracked framework GA releases (TensorRT-LLM 1.4 remains RC-only) and no other tracked LLM series releases; River-1-Base left as a new-series candidate for user judgment."
+  "summary": "2027-01-02 JST (user-approved new series addition following the 2027-01-02 patrol substitute update): Added River-1-Base (River AI, released 2026-12-31) as a new llm-releases series page (llm-releases/river.md) and a top-table row in llm-releases/README.md. Verified against primary sources (river.ai announcement and Hugging Face model card riverai-org/River-1-Base): 2.66T total / 52.8B active MoE base model (50.4x sparsity, 62 all-Latent-MoE layers, 1,536 routed experts top-16 plus 2 shared, 46 sliding-window GQA + 16 Projected MLA layers, native 1,048,576-token context, ~235B Engram conditional memory), pretrained on 15.42T tokens, pure base checkpoint with no instruction tuning, weights on Hugging Face (254 BF16 safetensors shards, 4,957.64 GiB) under the custom River Open Model License (commercial use/fine-tuning/redistribution allowed; distributed derivatives must carry 'River' in their name). Training/evaluation figures are River-reported values. No vLLM/SGLang serving recipe confirmed on the model card."
 }
