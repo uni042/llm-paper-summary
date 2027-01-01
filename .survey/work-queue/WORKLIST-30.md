@@ -1,7 +1,7 @@
 # Scheduled worker :30 worklist
 
 Worker: `scheduled-chat-30`  
-Generated: `2027-01-01T08:28:21+00:00`
+Generated: `2027-01-01T10:26:39+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -46,7 +46,7 @@ ready総数: **7** / 未claim総数: **7** / このworker向け: **2**
 | 17 | 10 | 2 | 2 | DOI:10.1007/s13042-026-03317-9 | PLS-ZO: projected latent subspace zeroth-order optimization for parameter-efficient fine-tuning | 2026-09-29 | International Journal of Machine Learning and Cybernetics | 0 | 2 | 99-other-inference-systems | [source](https://doi.org/10.1007/s13042-026-03317-9) |
 | 18 | 4 | 2 | 2 | DOI:10.1016/j.sysarc.2025.103597 | Adaptive scheduling of online inference pipelines at the edge: A post-hoc request-oriented approach | 2025-10-01 | Journal of systems architecture | 4 | 2 | 11-llm-serving-scheduling-disaggregation | [source](https://doi.org/10.1016/j.sysarc.2025.103597) |
 | 19 | 2 | 2 | 2 | arXiv:2510.19471 | Re-evaluating Minimum Bayes Risk Decoding for Automatic Speech Recognition | 2025-10-22 | arXiv.org | 2 | 2 |  | [source](https://arxiv.org/abs/2510.19471) |
-| 20 | 137 | 2 | 2 | DOI:10.1007/s11227-026-08508-3 | SAIA: a seamless Slurm-native solution for HPC-based services | 2026-05-08 | Journal of Supercomputing | 27 | 2 | HPC上でのLLMサービングの系譜。SlurmネイティブなChat AIや、Slurmを使うスケーラブルなマイクロサービス方式等の先行実装に対して、Kubernetes側の管理プレーンとGrafanaアラート駆動の自動スケーリングまでを一体で示した立場を取る, LLM Serving / Scheduling / Disaggregation | [source](https://doi.org/10.1007/s11227-026-08508-3) |
+| 20 | 138 | 2 | 2 | DOI:10.1007/s11227-026-08508-3 | SAIA: a seamless Slurm-native solution for HPC-based services | 2026-05-08 | Journal of Supercomputing | 28 | 2 | HPC上でのLLMサービングの系譜。SlurmネイティブなChat AIや、Slurmを使うスケーラブルなマイクロサービス方式等の先行実装に対して、Kubernetes側の管理プレーンとGrafanaアラート駆動の自動スケーリングまでを一体で示した立場を取る, LLM Serving / Scheduling / Disaggregation | [source](https://doi.org/10.1007/s11227-026-08508-3) |
 | 21 | 10 | 2 | 2 | arXiv:2610.21496 | OPRD: On-Policy Reminder Distillation for Long-Horizon Coding Agents | 2026-10-15 | arXiv.org | 0 | 2 |  | [source](https://arxiv.org/abs/2610.21496) |
 | 22 | 10 | 2 | 2 | arXiv:2611.20419 | Reasoning Again with a Quarter of the Experts: Retry First, Then Train | 2026-11-16 |  | 0 | 2 | GPTQ系の重みのみ量子化と、推論モデルの長い思考過程の効率化研究の系譜に、過程レベルの失敗診断と選択的な高精度介入を持ち込んだ研究 | [source](https://arxiv.org/abs/2611.20419) |
 | 23 | 0 | 2 | 2 | SemanticScholar:db25ffd7326808c718a1813a941808de4c78ee76 | Efﬁﬁcent Language Modeling of Long-Term Dependencies | 2020 |  | 0 | 2 | sparse attention / long-context Transformer | [source](https://www.semanticscholar.org/paper/db25ffd7326808c718a1813a941808de4c78ee76) |
@@ -217,8 +217,8 @@ ready総数: **7** / 未claim総数: **7** / このworker向け: **2**
 | 188 | 107 | 1 | 1 | DOI:10.1016/j.neucom.2026.134838 | A lifecycle-oriented survey of LLM-based agents: Workflow, graph augmentation, and future directions | 2026-08-01 | Neurocomputing | 7 | 1 |  | [source](https://doi.org/10.1016/j.neucom.2026.134838) |
 | 189 | 104 | 1 | 1 | DOI:10.1016/j.infsof.2025.107977 | Evaluating and improving LLM-based competitive program generation | 2026-03-01 | Information and Software Technology | 4 | 1 |  | [source](https://doi.org/10.1016/j.infsof.2025.107977) |
 | 190 | 103 | 1 | 1 | DOI:10.1016/j.neucom.2026.133280 | Graph-enhanced Mamba: Efficient spatiotemporal sequence modeling with selective state space and graph neural networks | 2026-03-01 | Neurocomputing | 3 | 1 | 注意カーネル最適化 / 入出力認識アルゴリズム / 長文脈 / GPUメモリ階層 | [source](https://doi.org/10.1016/j.neucom.2026.133280) |
-| 191 | 102 | 1 | 1 | DOI:10.1016/j.eswa.2026.131600 | Improving cross-lingual dependency parsing via LLM-based transferring and self-optimizing synthetic data augmentation | 2026-06-01 | Expert systems with applications | 2 | 1 |  | [source](https://doi.org/10.1016/j.eswa.2026.131600) |
-| 192 | 102 | 1 | 1 | DOI:10.1016/j.neucom.2026.134565 | DiffuSteer: Conditional generative steering of large language models in activation space | 2026-07-01 | Neurocomputing | 2 | 1 | 15-inference-early-exit | [source](https://doi.org/10.1016/j.neucom.2026.134565) |
+| 191 | 102 | 1 | 1 | DOI:10.1016/j.eswa.2026.131704 | CORE: A cognitive science-inspired framework for task-adaptive reasoning enhancement in large language models | 2026-06-01 | Expert systems with applications | 2 | 1 | Conditional Computation | [source](https://doi.org/10.1016/j.eswa.2026.131704) |
+| 192 | 102 | 1 | 1 | DOI:10.1016/j.patcog.2026.113922 | MEERA: Multimodal experts for evidence routing and sparse LLM adaptation in sentiment analysis | 2026-05-01 | Pattern Recognition | 2 | 1 |  | [source](https://doi.org/10.1016/j.patcog.2026.113922) |
 | 193 | 101 | 1 | 1 | DOI:10.1007/s00530-025-02158-w | Cross-modal spatio-temporal fusion weakly supervised video anomaly detection based on large-scale vision-language models | 2026-02-03 | Multimedia Systems | 1 | 1 | state space models / selective SSM / recurrent inference / hardware-aware sequence modeling | [source](https://doi.org/10.1007/s00530-025-02158-w) |
 | 194 | 101 | 1 | 1 | DOI:10.1007/s12647-026-00908-3 | HIAPLLM: IoT-Enabled Hybrid Edge–Cloud LLM for Real-Time, Privacy-Preserving Air Quality Advisories in India | 2026-02-24 | MAPAN | 1 | 1 |  | [source](https://doi.org/10.1007/s12647-026-00908-3) |
 | 195 | 101 | 1 | 1 | DOI:10.1016/j.imavis.2026.105895 | Integrating spatial features and dynamically learned temporal features via contrastive learning for video temporal grounding in LLM | 2026-03-01 | Image and Vision Computing | 1 | 1 |  | [source](https://doi.org/10.1016/j.imavis.2026.105895) |

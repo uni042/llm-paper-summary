@@ -1,7 +1,7 @@
 # Scheduled worker :00 worklist
 
 Worker: `scheduled-chat-00`  
-Generated: `2027-01-01T08:28:21+00:00`
+Generated: `2027-01-01T10:26:39+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -91,7 +91,7 @@ ready総数: **7** / 未claim総数: **7** / このworker向け: **3**
 | 61 | 10 | 1 | 1 | arXiv:2612.23031 | Mixture-of-Quants: Hosting High-Precision LLMs at Low-Precision Memory Bandwidth | 2026-10-08 |  | 0 | 1 | 99-other-inference-systems | [source](https://arxiv.org/abs/2612.23031) |
 | 62 | 10 | 1 | 1 | DOI:10.1007/s10723-026-09853-6 | A Fine-Grained Pipeline Parallel Inference Framework for LLM Deployment in Heterogeneous Edge Clusters | 2026-12-01 | Journal of Grid Computing | 0 | 1 |  | [source](https://doi.org/10.1007/s10723-026-09853-6) |
 | 63 | 9 | 1 | 1 | DOI:10.1016/j.iot.2022.100644 | Server load and network-aware adaptive deep learning inference offloading for edge platforms | 2022-11-01 | Internet of Things | 9 | 1 |  | [source](https://doi.org/10.1016/j.iot.2022.100644) |
-| 64 | 104 | 1 | 1 | DOI:10.1016/j.patcog.2026.114306 | Causal mixture-of-experts for robust multimodal fusion | 2026-06-23 | Pattern Recognition | 4 | 1 | Adaptive computation／cache-aware MoE | [source](https://doi.org/10.1016/j.patcog.2026.114306) |
+| 64 | 105 | 1 | 1 | DOI:10.1016/j.patcog.2026.114306 | Causal mixture-of-experts for robust multimodal fusion | 2026-12-01 | Pattern Recognition | 5 | 1 | Adaptive computation／cache-aware MoE | [source](https://doi.org/10.1016/j.patcog.2026.114306) |
 | 65 | 10 | 1 | 1 | arXiv:2604.17476 | Privatar: Scalable Privacy-preserving Multi-user VR via Secure Offloading | 2026-04-19 | arXiv.org | 0 | 1 |  | [source](https://arxiv.org/abs/2604.17476) |
 | 66 | 1 | 1 | 1 | arXiv:2501.04489 | Collaborative Inference Acceleration with Non-Penetrative Tensor Partitioning | 2025-01-08 | IEEE International Conference on Acoustics, Speech, and Signal Processing | 1 | 1 |  | [source](https://arxiv.org/abs/2501.04489) |
 | 67 | 101 | 1 | 1 | arXiv:2612.15005 | LoopDAS: Delta-Guided Activation Sparsity for Efficient Inference in Looped Language Models | 2026-12-09 |  | 1 | 1 | 活性スパース性の観測研究や、閾値処理や予測で活性を削る方式に対し、バッチ処理の行列積そのものを疎形式で実行するカーネル群を提示した研究 | [source](https://arxiv.org/abs/2612.15005) |
@@ -218,8 +218,8 @@ ready総数: **7** / 未claim総数: **7** / このworker向け: **3**
 | 188 | 110 | 1 | 1 | DOI:10.1007/978-981-92-1462-4_23 | MITS: Enhanced Tree Search Reasoning for LLMs via Pointwise Mutual Information | 2026-06-07 | Lecture Notes in Computer Science | 10 | 1 | 自己整合性などの全体トレース型テスト時スケーリングと、信頼度でトレースを選別する方式の間にあり、分岐位置の特定と継続の将来評価を分離して局所介入へ寄せた研究 | [source](https://doi.org/10.1007/978-981-92-1462-4_23) |
 | 189 | 104 | 1 | 1 | DOI:10.1016/j.eswa.2026.133044 | Intention-behavior consistency-based automated failure attribution for LLM-driven multi-agent systems | 2026-06-01 | Expert systems with applications | 4 | 1 |  | [source](https://doi.org/10.1016/j.eswa.2026.133044) |
 | 190 | 103 | 1 | 1 | DOI:10.1016/j.infsof.2026.108030 | Consensus planning boosts LLM code generation | 2026-04-01 | Information and Software Technology | 3 | 1 |  | [source](https://doi.org/10.1016/j.infsof.2026.108030) |
-| 191 | 102 | 1 | 1 | DOI:10.1016/j.aei.2026.105060 | An autonomous AI Agent framework for dynamic assembly quality control via LLM-based heuristic evolution | 2026-11-01 | Advanced Engineering Informatics | 2 | 1 |  | [source](https://doi.org/10.1016/j.aei.2026.105060) |
-| 192 | 102 | 1 | 1 | DOI:10.1016/j.inffus.2026.104478 | CoSE: connectivity-oriented semantic enhancement for mitigating hallucinations in multimodal LLMs | 2026-05-01 | Information Fusion | 2 | 1 |  | [source](https://doi.org/10.1016/j.inffus.2026.104478) |
+| 191 | 102 | 1 | 1 | DOI:10.1016/j.eswa.2026.131600 | Improving cross-lingual dependency parsing via LLM-based transferring and self-optimizing synthetic data augmentation | 2026-06-01 | Expert systems with applications | 2 | 1 |  | [source](https://doi.org/10.1016/j.eswa.2026.131600) |
+| 192 | 102 | 1 | 1 | DOI:10.1016/j.neucom.2026.134565 | DiffuSteer: Conditional generative steering of large language models in activation space | 2026-07-01 | Neurocomputing | 2 | 1 | 15-inference-early-exit | [source](https://doi.org/10.1016/j.neucom.2026.134565) |
 | 193 | 101 | 1 | 1 | DOI:10.1007/s00371-026-04582-z | Cross-modal alignment enhancement for lightweight large vision language models | 2026-08-19 | The Visual Computer | 1 | 1 | 12-multimodal-inference | [source](https://doi.org/10.1007/s00371-026-04582-z) |
 | 194 | 101 | 1 | 1 | DOI:10.1007/s10664-026-10856-w | Robustness evaluation and enhancement of LLMs in code generation: an empirical study | 2026-04-07 | Empirical Software Engineering | 1 | 1 | LLM Serving / Scheduling / Disaggregation | [source](https://doi.org/10.1007/s10664-026-10856-w) |
 | 195 | 101 | 1 | 1 | DOI:10.1016/j.eswa.2026.133777 | Planning as graphs: Adaptive agentic planning for LLM agents | 2026-07-01 | Expert systems with applications | 1 | 1 |  | [source](https://doi.org/10.1016/j.eswa.2026.133777) |
@@ -454,7 +454,7 @@ ready総数: **7** / 未claim総数: **7** / このworker向け: **3**
 | 424 | 137 | 1 | 1 | SemanticScholar:b12ccd118974839db290f15c989649b2b5188636 | Layer-Wise Coordination between Encoder and Decoder for Neural Machine Translation | 2018 | Neural Information Processing Systems | 127 | 1 |  | [source](https://www.semanticscholar.org/paper/b12ccd118974839db290f15c989649b2b5188636) |
 | 425 | 113 | 1 | 1 | DOI:10.1016/j.neunet.2023.03.017 | Multi-level Feature Interaction and Efficient Non-Local Information Enhanced Channel Attention for image dehazing | 2023-03-01 | Neural Networks | 113 | 1 |  | [source](https://doi.org/10.1016/j.neunet.2023.03.017) |
 | 426 | 110 | 1 | 1 | DOI:10.1038/s41588-024-02044-7 | A scalable variational inference approach for increased mixed-model association power | 2025-01-09 | Nature Genetics | 110 | 1 | PyTorch 2 torch.compileの設計と評価を報告する論文。 | [source](https://doi.org/10.1038/s41588-024-02044-7) |
-| 427 | 108 | 1 | 1 | SemanticScholar:b5b2dad83e10c335e4c079e69b7a11fb79cc10b1 | KungFu: Making Training in Distributed Machine Learning Adaptive | 2020 | USENIX Symposium on Operating Systems Design and Implementation | 98 | 1 |  | [source](https://www.semanticscholar.org/paper/b5b2dad83e10c335e4c079e69b7a11fb79cc10b1) |
+| 427 | 106 | 1 | 1 | DOI:10.1016/j.ast.2026.112040 | A Physics-Informed Graph Attention Network with Sparse Temporal Block Selection for Aircraft Hydraulic System Fault Diagnosis | 2026-02-01 | Aerospace Science and Technology | 6 | 1 | inference-systems | [source](https://doi.org/10.1016/j.ast.2026.112040) |
 | 428 | 105 | 1 | 1 | DOI:10.1109/JIOT.2026.3666558 | SIREN: Multiobjective Game-Theoretic Scheduler Based on Memory-Driven Gray Wolf Optimization in Fog–Cloud Computing | 2026-06-01 | IEEE Internet of Things Journal | 5 | 1 | 層単位の静的分割によるエッジ・クラウド協調推論に対し、ヘッド単位の細粒度分割と安定性保証付きの学習型動的制御を組み合わせた研究 | [source](https://doi.org/10.1109/JIOT.2026.3666558) |
 | 429 | 104 | 1 | 1 | DOI:10.1016/j.measurement.2026.120384 | MWSN: A Multi-Head Wide Kernel Deep Convolutional Siamese Network for residual current fault noise-resistant diagnosis | 2026-03-01 | Measurement | 4 | 1 |  | [source](https://doi.org/10.1016/j.measurement.2026.120384) |
 | 430 | 104 | 1 | 1 | DOI:10.1145/3840389 | A Survey of Distributed Asynchronous Many-Task Models and Their Applications | 2026-08-14 | ACM Computing Surveys | 4 | 1 |  | [source](https://doi.org/10.1145/3840389) |

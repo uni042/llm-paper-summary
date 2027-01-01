@@ -1,7 +1,7 @@
 # Scheduled worker :45 worklist
 
 Worker: `scheduled-chat-45`  
-Generated: `2027-01-01T08:28:21+00:00`
+Generated: `2027-01-01T10:26:39+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -216,8 +216,8 @@ ready総数: **7** / 未claim総数: **7** / このworker向け: **2**
 | 187 | 117 | 1 | 1 | DOI:10.1016/j.ipm.2025.104477 | Transformer-based large language foundation models for text generation: A comprehensive literature review for different languages and application domains | 2026-03-01 | Information Processing & Management | 17 | 1 |  | [source](https://doi.org/10.1016/j.ipm.2025.104477) |
 | 188 | 105 | 1 | 1 | DOI:10.1016/j.wpi.2026.102430 | Structured LLM-based patent comparison across three evaluation dimensions | 2026-03-01 | World Patent Information | 5 | 1 |  | [source](https://doi.org/10.1016/j.wpi.2026.102430) |
 | 189 | 104 | 1 | 1 | DOI:10.1016/j.ipm.2025.104509 | Problem decomposition guided by reasoning utility for complex reasoning in LLMs | 2026-04-01 | Information Processing & Management | 4 | 1 |  | [source](https://doi.org/10.1016/j.ipm.2025.104509) |
-| 190 | 103 | 1 | 1 | DOI:10.1016/j.patcog.2026.113922 | MEERA: Multimodal experts for evidence routing and sparse LLM adaptation in sentiment analysis | 2026-05-01 | Pattern Recognition | 3 | 1 |  | [source](https://doi.org/10.1016/j.patcog.2026.113922) |
-| 191 | 102 | 1 | 1 | DOI:10.1016/j.eswa.2026.131704 | CORE: A cognitive science-inspired framework for task-adaptive reasoning enhancement in large language models | 2026-06-01 | Expert systems with applications | 2 | 1 | Conditional Computation | [source](https://doi.org/10.1016/j.eswa.2026.131704) |
+| 190 | 102 | 1 | 1 | DOI:10.1016/j.aei.2026.105060 | An autonomous AI Agent framework for dynamic assembly quality control via LLM-based heuristic evolution | 2026-11-01 | Advanced Engineering Informatics | 2 | 1 |  | [source](https://doi.org/10.1016/j.aei.2026.105060) |
+| 191 | 102 | 1 | 1 | DOI:10.1016/j.inffus.2026.104478 | CoSE: connectivity-oriented semantic enhancement for mitigating hallucinations in multimodal LLMs | 2026-05-01 | Information Fusion | 2 | 1 |  | [source](https://doi.org/10.1016/j.inffus.2026.104478) |
 | 192 | 102 | 1 | 1 | DOI:10.1016/j.sysarc.2026.103941 | GLS: Empowering HPC/AI workflow scheduling with GNN-encoded large language models | 2026-08-01 | Journal of systems architecture | 2 | 1 |  | [source](https://doi.org/10.1016/j.sysarc.2026.103941) |
 | 193 | 101 | 1 | 1 | DOI:10.1007/s00530-026-02276-z | Tabamba: a Mamba-Transformer hybrid model for table structure recognition | 2026-05-06 | Multimedia Systems | 1 | 1 | state space models / selective SSM / recurrent inference / hardware-aware sequence modeling | [source](https://doi.org/10.1007/s00530-026-02276-z) |
 | 194 | 101 | 1 | 1 | DOI:10.1016/j.bspc.2025.109294 | Enhancing knee contact force prediction using transformer networks: A comparative study with LSTM and MLP | 2026-04-01 | Biomedical Signal Processing and Control | 1 | 1 |  | [source](https://doi.org/10.1016/j.bspc.2025.109294) |
@@ -452,7 +452,7 @@ ready総数: **7** / 未claim総数: **7** / このworker向け: **2**
 | 423 | 171 | 1 | 1 | SemanticScholar:2eace6acf43e28cc19876b9983d1c64c54c14c1d | SHEPHERD: Serving DNNs in the Wild | 2023 | Symposium on Networked Systems Design and Implementation | 161 | 1 |  | [source](https://www.semanticscholar.org/paper/2eace6acf43e28cc19876b9983d1c64c54c14c1d) |
 | 424 | 116 | 1 | 1 | DOI:10.1016/j.gmod.2026.101331 | MagicGeo: Training-free text-guided geometric diagram generation | 2026-06-01 | Graphical Models | 16 | 1 |  | [source](https://doi.org/10.1016/j.gmod.2026.101331) |
 | 425 | 110 | 1 | 1 | DOI:10.1038/s41563-026-02600-y | Strategies of high-accuracy memristor-based analogue computing in memory for artificial intelligence | 2026-05-11 | Nature Materials | 10 | 1 |  | [source](https://doi.org/10.1038/s41563-026-02600-y) |
-| 426 | 109 | 1 | 1 | DOI:10.1016/j.ast.2026.112040 | A Physics-Informed Graph Attention Network with Sparse Temporal Block Selection for Aircraft Hydraulic System Fault Diagnosis | 2026-02-01 | Aerospace Science and Technology | 9 | 1 | inference-systems | [source](https://doi.org/10.1016/j.ast.2026.112040) |
+| 426 | 108 | 1 | 1 | SemanticScholar:b5b2dad83e10c335e4c079e69b7a11fb79cc10b1 | KungFu: Making Training in Distributed Machine Learning Adaptive | 2020 | USENIX Symposium on Operating Systems Design and Implementation | 98 | 1 |  | [source](https://www.semanticscholar.org/paper/b5b2dad83e10c335e4c079e69b7a11fb79cc10b1) |
 | 427 | 105 | 1 | 1 | DOI:10.1109/IPDPS65963.2026.00022 | SLEEK: Compressing Memory Copies for Floating-Point Data on GPUs | 2026-05-25 | IEEE International Parallel and Distributed Processing Symposium | 5 | 1 | Training Offload / Memory Systems | [source](https://doi.org/10.1109/IPDPS65963.2026.00022) |
 | 428 | 104 | 1 | 1 | DOI:10.1016/j.aquaculture.2026.743930 | A full-cycle diseased largemouth bass (Micropterus salmoides) diagnosis and treatment method integrating improved YOLOv12n and model pruning: From disease warning to medication | 2026-03-01 | Aquaculture | 4 | 1 | 21-static-structured-pruning | [source](https://doi.org/10.1016/j.aquaculture.2026.743930) |
 | 429 | 104 | 1 | 1 | DOI:10.1109/JSSC.2025.3604724 | Onyx: A 12-nm Programmable Accelerator for Dense and Sparse Applications | 2026-05-01 | IEEE Journal of Solid-State Circuits | 4 | 1 |  | [source](https://doi.org/10.1109/JSSC.2025.3604724) |
