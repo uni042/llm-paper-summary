@@ -1,7 +1,7 @@
 # Scheduled worker :00 worklist
 
 Worker: `scheduled-chat-00`  
-Generated: `2027-01-01T17:44:38+00:00`
+Generated: `2027-01-01T18:48:11+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -270,10 +270,10 @@ ready総数: **7** / 未claim総数: **7** / このworker向け: **3**
 | 240 | 9 | 1 | 1 | SemanticScholar:8bf02bb6762641924feb5bade378ef57024cc534 | Reliable Decision-Making for Multi-Agent LLM Systems |  |  | 9 | 1 |  | [source](https://www.semanticscholar.org/paper/8bf02bb6762641924feb5bade378ef57024cc534) |
 | 241 | 8 | 1 | 1 | DOI:10.1007/978-3-031-72640-8_16 | Bayesian Evidential Deep Learning for Online Action Detection | 2024 | European Conference on Computer Vision | 8 | 1 | 注意の近似で計算量を下げる効率化Transformerの系譜に対し、近似を一切入れず計算順序の書き換えだけで逐次推論の冗長性を消す研究 | [source](https://doi.org/10.1007/978-3-031-72640-8_16) |
 | 242 | 8 | 1 | 1 | DOI:10.1016/j.eswa.2025.128612 | Law LLM unlearning via interfere prompt, review output and update parameter: new challenges, method and baseline | 2025-11-01 | Expert systems with applications | 8 | 1 |  | [source](https://doi.org/10.1016/j.eswa.2025.128612) |
-| 243 | 8 | 1 | 1 | DOI:10.1016/j.neucom.2025.129578 | ViT-CAPS: Vision transformer with contrastive adaptive prompt segmentation | 2025-04-01 | Neurocomputing | 8 | 1 |  | [source](https://doi.org/10.1016/j.neucom.2025.129578) |
-| 244 | 8 | 1 | 1 | SemanticScholar:b648239a698981a33509fe626e8f602393ab9617 | Large Language Models as Hyper-Heuristics for Combinatorial Optimization |  |  | 8 | 1 |  | [source](https://www.semanticscholar.org/paper/b648239a698981a33509fe626e8f602393ab9617) |
-| 245 | 7 | 1 | 1 | DOI:10.1007/978-3-031-04580-6_27 | Mitigating the Effects of RRAM Process Variation on the Accuracy of Artificial Neural Networks | 2021 | International Conference / Workshop on Embedded Computer Systems: Architectures, Modeling and Simulation | 7 | 1 |  | [source](https://doi.org/10.1007/978-3-031-04580-6_27) |
-| 246 | 7 | 1 | 1 | DOI:10.1016/j.eswa.2025.129987 | Building adaptative and transparent cyber agents with local language models | 2025-10-01 | Expert systems with applications | 7 | 1 |  | [source](https://doi.org/10.1016/j.eswa.2025.129987) |
+| 243 | 8 | 1 | 1 | DOI:10.1016/j.knosys.2025.114389 | Toward Transformer-compatible multivariate time series learning via visibility graph-based structural encoding | 2025-09-01 | Knowledge-Based Systems | 8 | 1 |  | [source](https://doi.org/10.1016/j.knosys.2025.114389) |
+| 244 | 8 | 1 | 1 | SemanticScholar:306bbb8a7c3945b543b81438902a798488c6ef09 | Rationale-Guided Distillation for E-Commerce Relevance Classification: Bridging Large Language Models and Lightweight Cross-Encoders | 2025 | International Conference on Computational Linguistics | 8 | 1 | Training Offload / Memory Systems | [source](https://www.semanticscholar.org/paper/306bbb8a7c3945b543b81438902a798488c6ef09) |
+| 245 | 8 | 1 | 1 | SemanticScholar:d5f0e623ccd0d3343a01eb32fd2c3cc984152f38 | Topology-of-Question-Decomposition: Enhancing Large Language Models with Information Retrieval for Knowledge-Intensive Tasks | 2025 | International Conference on Computational Linguistics | 8 | 1 |  | [source](https://www.semanticscholar.org/paper/d5f0e623ccd0d3343a01eb32fd2c3cc984152f38) |
+| 246 | 7 | 1 | 1 | DOI:10.1007/s41809-024-00152-8 | Language as a cognitive and social tool at the time of large language models | 2024-11-02 | Journal of Cultural Cognitive Science | 7 | 1 |  | [source](https://doi.org/10.1007/s41809-024-00152-8) |
 | 247 | 7 | 1 | 1 | DOI:10.1016/j.knosys.2025.114527 | Uncovering novel scientific insights with a synergistic GNN-LLM framework | 2025-09-01 | Knowledge-Based Systems | 7 | 1 | inference-systems | [source](https://doi.org/10.1016/j.knosys.2025.114527) |
 | 248 | 7 | 1 | 1 | SemanticScholar:3e743ca313e9df7f2c488a102d5d5f4125fa9ad0 | LLMs on the Fly: Text-to-JSON for Custom API Calling | 2024 | Annual Conference of the Spanish Society for Natural Language Processing | 7 | 1 | LLM Serving / Scheduling / Disaggregation | [source](https://www.semanticscholar.org/paper/3e743ca313e9df7f2c488a102d5d5f4125fa9ad0) |
 | 249 | 7 | 1 | 1 | SemanticScholar:bb3f6ff6d4ae0e74a5f46a3cb3697446915980cb | Recent Trends in China’s Large Language Model Landscape | 2023 |  | 7 | 1 |  | [source](https://www.semanticscholar.org/paper/bb3f6ff6d4ae0e74a5f46a3cb3697446915980cb) |

@@ -1,7 +1,7 @@
 # Scheduled worker :30 worklist
 
 Worker: `scheduled-chat-30`  
-Generated: `2027-01-01T17:44:38+00:00`
+Generated: `2027-01-01T18:48:11+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -232,7 +232,7 @@ ready総数: **7** / 未claim総数: **7** / このworker向け: **2**
 | 203 | 55 | 1 | 1 | SemanticScholar:942aec6e9dddcaa6700e14a2f6e1b77164a092cb | HyperGrid Transformers: Towards A Single Model for Multiple Tasks | 2021 | International Conference on Learning Representations | 45 | 1 |  | [source](https://www.semanticscholar.org/paper/942aec6e9dddcaa6700e14a2f6e1b77164a092cb) |
 | 204 | 50 | 1 | 1 | DOI:10.1016/j.istruc.2024.105929 | Transformer-based structural seismic response prediction | 2024-03-01 | Structures | 50 | 1 |  | [source](https://doi.org/10.1016/j.istruc.2024.105929) |
 | 205 | 43 | 1 | 1 | DOI:10.1016/j.cag.2025.104338 | AgentCoord: Visually exploring coordination strategy for LLM-based multi-agent collaboration | 2025-08-09 | Computers & Graphics | 43 | 1 |  | [source](https://doi.org/10.1016/j.cag.2025.104338) |
-| 206 | 38 | 1 | 1 | DOI:10.1016/j.eswa.2024.126357 | Collaboration between intelligent agents and large language models: A novel approach for enhancing code generation capability | 2025-04-01 | Expert systems with applications | 38 | 1 |  | [source](https://doi.org/10.1016/j.eswa.2024.126357) |
+| 206 | 38 | 1 | 1 | DOI:10.1016/j.cose.2024.104213 | AECR: Automatic attack technique intelligence extraction based on fine-tuned large language model | 2025-03-01 | Computers & security | 38 | 1 | 注意カーネル最適化 / 入出力認識アルゴリズム / 長文脈 / GPUメモリ階層 | [source](https://doi.org/10.1016/j.cose.2024.104213) |
 | 207 | 32 | 1 | 1 | SemanticScholar:4c55a58372f12aed456f90991fa93df9c53e413e | Cerebro: A Layered Data Platform for Scalable Deep Learning | 2021 | Conference on Innovative Data Systems Research | 32 | 1 |  | [source](https://www.semanticscholar.org/paper/4c55a58372f12aed456f90991fa93df9c53e413e) |
 | 208 | 29 | 1 | 1 | DOI:10.1016/j.engappai.2024.109491 | Multi-stage guided code generation for Large Language Models | 2025-01-01 | Engineering applications of artificial intelligence | 29 | 1 |  | [source](https://doi.org/10.1016/j.engappai.2024.109491) |
 | 209 | 29 | 1 | 1 | SemanticScholar:ccf84c100fa78c599d0e901a3754ff044aa6bd9e | Encoding Recurrence into Transformers | 2023 | International Conference on Learning Representations | 19 | 1 |  | [source](https://www.semanticscholar.org/paper/ccf84c100fa78c599d0e901a3754ff044aa6bd9e) |
@@ -269,10 +269,10 @@ ready総数: **7** / 未claim総数: **7** / このworker向け: **2**
 | 240 | 9 | 1 | 1 | SemanticScholar:ec34e40cfff80f3496bbec82658ba391fc6ded68 | Learning to skip state updates in recurrent neural networks | 2017-08-01 |  | 9 | 1 |  | [source](https://www.semanticscholar.org/paper/ec34e40cfff80f3496bbec82658ba391fc6ded68) |
 | 241 | 8 | 1 | 1 | DOI:10.1007/s42514-019-00018-4 | Performance analysis of deep learning workloads using roofline trajectories | 2019-11-29 | CCF Transactions on High Performance Computing | 8 | 1 |  | [source](https://doi.org/10.1007/s42514-019-00018-4) |
 | 242 | 8 | 1 | 1 | DOI:10.1016/j.inffus.2025.103336 | VisualRWKV-HM: Enhancing linear visual-language models via hybrid mixing | 2025-06-01 | Information Fusion | 8 | 1 |  | [source](https://doi.org/10.1016/j.inffus.2025.103336) |
-| 243 | 8 | 1 | 1 | SemanticScholar:1ea031bb17ea54edff9ea66599e50c0f72d2ce1e | Evolving LLMs’ Self-Refinement Capability via Iterative Preference Optimization |  |  | 8 | 1 |  | [source](https://www.semanticscholar.org/paper/1ea031bb17ea54edff9ea66599e50c0f72d2ce1e) |
-| 244 | 8 | 1 | 1 | SemanticScholar:d190c34f8707b5eb270a5ecedf5405770fd6bbc9 | Context-lite Multi-turn Reinforcement Learning for LLM Agents |  |  | 8 | 1 |  | [source](https://www.semanticscholar.org/paper/d190c34f8707b5eb270a5ecedf5405770fd6bbc9) |
-| 245 | 7 | 1 | 1 | DOI:10.1007/s00766-025-00450-9 | A design science research approach to Large Language Model-Based Agents for Requirements Specification (LLMBA4RS) in low-code applications | 2025-09-13 | Requirements Engineering | 7 | 1 | LLM Serving / Scheduling / Disaggregation | [source](https://doi.org/10.1007/s00766-025-00450-9) |
-| 246 | 7 | 1 | 1 | DOI:10.1016/j.iot.2025.101666 | An integrated IDS for the Internet of Vehicles using a Large Language Model framework | 2025-06-01 | Internet of Things | 7 | 1 | LLM Serving / Scheduling / Disaggregation | [source](https://doi.org/10.1016/j.iot.2025.101666) |
+| 243 | 8 | 1 | 1 | DOI:10.1016/j.neucom.2025.129578 | ViT-CAPS: Vision transformer with contrastive adaptive prompt segmentation | 2025-04-01 | Neurocomputing | 8 | 1 |  | [source](https://doi.org/10.1016/j.neucom.2025.129578) |
+| 244 | 8 | 1 | 1 | SemanticScholar:b648239a698981a33509fe626e8f602393ab9617 | Large Language Models as Hyper-Heuristics for Combinatorial Optimization |  |  | 8 | 1 |  | [source](https://www.semanticscholar.org/paper/b648239a698981a33509fe626e8f602393ab9617) |
+| 245 | 7 | 1 | 1 | DOI:10.1007/978-3-031-04580-6_27 | Mitigating the Effects of RRAM Process Variation on the Accuracy of Artificial Neural Networks | 2021 | International Conference / Workshop on Embedded Computer Systems: Architectures, Modeling and Simulation | 7 | 1 |  | [source](https://doi.org/10.1007/978-3-031-04580-6_27) |
+| 246 | 7 | 1 | 1 | DOI:10.1016/j.eswa.2025.129987 | Building adaptative and transparent cyber agents with local language models | 2025-10-01 | Expert systems with applications | 7 | 1 |  | [source](https://doi.org/10.1016/j.eswa.2025.129987) |
 | 247 | 7 | 1 | 1 | SemanticScholar:0df5ae32bb9520498f1f6a10a8987cbae06de351 | Automated Text Identification: Multilingual Transformer-based Models Approach | 2023 | IberLEF@SEPLN | 7 | 1 |  | [source](https://www.semanticscholar.org/paper/0df5ae32bb9520498f1f6a10a8987cbae06de351) |
 | 248 | 7 | 1 | 1 | SemanticScholar:67c0891943ebc021b47f7d9622f6538f8b43430c | Directed Graph Transformers | 2024 | Trans. Mach. Learn. Res. | 7 | 1 |  | [source](https://www.semanticscholar.org/paper/67c0891943ebc021b47f7d9622f6538f8b43430c) |
 | 249 | 6 | 1 | 1 | DOI:10.1007/978-3-031-30872-7_19 | NNBits: Bit Profiling with a Deep Learning Ensemble Based Distinguisher | 2023-04-19 | The Cryptographer's Track at RSA Conference | 6 | 1 |  | [source](https://doi.org/10.1007/978-3-031-30872-7_19) |
