@@ -1,7 +1,7 @@
 # Scheduled worker :30 worklist
 
 Worker: `scheduled-chat-30`  
-Generated: `2027-01-01T23:54:16+00:00`
+Generated: `2027-01-02T06:23:00+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -234,7 +234,7 @@ ready総数: **7** / 未claim総数: **7** / このworker向け: **2**
 | 205 | 43 | 1 | 1 | DOI:10.1016/j.cag.2025.104338 | AgentCoord: Visually exploring coordination strategy for LLM-based multi-agent collaboration | 2025-08-09 | Computers & Graphics | 43 | 1 |  | [source](https://doi.org/10.1016/j.cag.2025.104338) |
 | 206 | 38 | 1 | 1 | DOI:10.1016/j.cose.2024.104213 | AECR: Automatic attack technique intelligence extraction based on fine-tuned large language model | 2025-03-01 | Computers & security | 38 | 1 | 注意カーネル最適化 / 入出力認識アルゴリズム / 長文脈 / GPUメモリ階層 | [source](https://doi.org/10.1016/j.cose.2024.104213) |
 | 207 | 32 | 1 | 1 | SemanticScholar:4c55a58372f12aed456f90991fa93df9c53e413e | Cerebro: A Layered Data Platform for Scalable Deep Learning | 2021 | Conference on Innovative Data Systems Research | 32 | 1 |  | [source](https://www.semanticscholar.org/paper/4c55a58372f12aed456f90991fa93df9c53e413e) |
-| 208 | 29 | 1 | 1 | DOI:10.1016/j.engappai.2024.109491 | Multi-stage guided code generation for Large Language Models | 2025-01-01 | Engineering applications of artificial intelligence | 29 | 1 |  | [source](https://doi.org/10.1016/j.engappai.2024.109491) |
+| 208 | 30 | 1 | 1 | SemanticScholar:f91f8c6d1c960b340054896201982bcab5997a8b | Un modèle Transformer Génératif Pré-entrainé pour le  _  _  _  _  _  _ français (Generative Pre-trained Transformer in  _  _  _  _  _  _ (French) We introduce a French adaptation from the well-known GPT model) | 2021 | JEPTALNRECITAL | 30 | 1 |  | [source](https://www.semanticscholar.org/paper/f91f8c6d1c960b340054896201982bcab5997a8b) |
 | 209 | 29 | 1 | 1 | SemanticScholar:ccf84c100fa78c599d0e901a3754ff044aa6bd9e | Encoding Recurrence into Transformers | 2023 | International Conference on Learning Representations | 19 | 1 |  | [source](https://www.semanticscholar.org/paper/ccf84c100fa78c599d0e901a3754ff044aa6bd9e) |
 | 210 | 25 | 1 | 1 | SemanticScholar:ce4aacbb954ee47308e0341265c8ff1765315b4a | Are CAPTCHAs Still Bot-hard? Generalized Visual CAPTCHA Solving with Agentic Vision Language Model | 2025 | USENIX Security Symposium | 25 | 2 |  | [source](https://www.semanticscholar.org/paper/ce4aacbb954ee47308e0341265c8ff1765315b4a) |
 | 211 | 23 | 1 | 1 | SemanticScholar:bd55dc24da4110ca58286f1ef59c88b0290c9cd9 | DictFormer: Tiny Transformer with Shared Dictionary | 2022 | International Conference on Learning Representations | 13 | 1 |  | [source](https://www.semanticscholar.org/paper/bd55dc24da4110ca58286f1ef59c88b0290c9cd9) |
@@ -246,7 +246,7 @@ ready総数: **7** / 未claim総数: **7** / このworker向け: **2**
 | 217 | 17 | 1 | 1 | DOI:10.1016/j.inffus.2025.104057 | Survey of uncertainty estimation in LLMs - Sources, methods, applications, and challenges | 2025-12-01 | Information Fusion | 17 | 1 |  | [source](https://doi.org/10.1016/j.inffus.2025.104057) |
 | 218 | 16 | 1 | 1 | DOI:10.1007/s11227-025-07102-3 | DALO-APR: LLM-based automatic program repair with data augmentation and loss function optimization | 2025-03-21 | Journal of Supercomputing | 6 | 1 | PyTorch 2 torch.compileの設計と評価を報告する論文。 | [source](https://doi.org/10.1007/s11227-025-07102-3) |
 | 219 | 15 | 1 | 1 | DOI:10.1007/s11831-025-10266-z | Diffusion Models and Generative Artificial Intelligence: Frameworks, Applications and Challenges | 2025-04-02 | Archives of Computational Methods in Engineering | 15 | 1 | Weight Quantization / Compression | [source](https://doi.org/10.1007/s11831-025-10266-z) |
-| 220 | 14 | 1 | 1 | DOI:10.1016/j.apenergy.2025.126295 | A hybrid correction framework using disentangled seasonal-trend representations and MoE for NWP solar irradiance forecast | 2025 | Applied Energy | 14 | 1 |  | [source](https://doi.org/10.1016/j.apenergy.2025.126295) |
+| 220 | 15 | 1 | 1 | SemanticScholar:29d072f388c1daf5d7b68165e6b0048dd043b15f | On the Decision Boundaries of Deep Neural Networks: A Tropical Geometry Perspective | 2020-02-20 | arXiv.org | 15 | 1 |  | [source](https://www.semanticscholar.org/paper/29d072f388c1daf5d7b68165e6b0048dd043b15f) |
 | 221 | 14 | 1 | 1 | SemanticScholar:6a5f48ab985543e01416f690ed4afbfd1d04f29d | WenLan 2.0: Make AI Imagine via a Multimodal Foundation Model | 2021 | arXiv.org | 14 | 1 | Training Offload / Memory Systems | [source](https://www.semanticscholar.org/paper/6a5f48ab985543e01416f690ed4afbfd1d04f29d) |
 | 222 | 13 | 1 | 1 | SemanticScholar:fdd1a896371f0b8d8f7eb323093c492daa5bf28f | Pre-Tokenization of Numbers for Large Language Models | 2024 | Tiny Papers @ ICLR | 3 | 1 | post-training quantization / second-order compression / weight-only LLM inference | [source](https://www.semanticscholar.org/paper/fdd1a896371f0b8d8f7eb323093c492daa5bf28f) |
 | 223 | 11 | 1 | 1 | DOI:10.1016/j.jss.2025.112635 | CodeSpeak: Improving smart contract vulnerability detection via LLM-assisted code analysis | 2026-01-01 | Journal of Systems and Software | 11 | 1 |  | [source](https://doi.org/10.1016/j.jss.2025.112635) |

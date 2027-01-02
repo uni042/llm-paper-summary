@@ -1,7 +1,7 @@
 # Scheduled worker :45 worklist
 
 Worker: `scheduled-chat-45`  
-Generated: `2027-01-01T23:54:16+00:00`
+Generated: `2027-01-02T06:23:01+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -504,7 +504,7 @@ ready総数: **7** / 未claim総数: **7** / このworker向け: **2**
 | 475 | 47 | 1 | 1 | DOI:10.1109/TMC.2024.3457793 | Joint Optimization of Device Placement and Model Partitioning for Cooperative DNN Inference in Heterogeneous Edge Computing | 2025-01-01 | IEEE Transactions on Mobile Computing | 47 | 1 |  | [source](https://doi.org/10.1109/TMC.2024.3457793) |
 | 476 | 45 | 1 | 1 | DOI:10.1145/3229543.3229544 | HiPS: Hierarchical Parameter Synchronization in Large-Scale Distributed Machine Learning | 2018-08-07 | NetAI@SIGCOMM | 35 | 1 |  | [source](https://doi.org/10.1145/3229543.3229544) |
 | 477 | 43 | 1 | 1 | DOI:10.1007/s10766-021-00717-y | A Comparative Survey of Big Data Computing and HPC: From a Parallel Programming Model to a Cluster Architecture | 2021-05-26 | International journal of parallel programming | 43 | 1 |  | [source](https://doi.org/10.1007/s10766-021-00717-y) |
-| 478 | 39 | 1 | 1 | SemanticScholar:7f8f66a202f6be467bc0e5a3589096bbb6714fa0 | Selective Brain Damage: Measuring the Disparate Impact of Model Pruning | 2019-11-13 | arXiv.org | 39 | 1 |  | [source](https://www.semanticscholar.org/paper/7f8f66a202f6be467bc0e5a3589096bbb6714fa0) |
+| 478 | 39 | 1 | 1 | DOI:10.1016/j.compind.2025.104330 | Enhancing retrieval-augmented generation for interoperable industrial knowledge representation and inference toward cognitive digital twins | 2025-10-01 | Computers in industry (Print) | 39 | 1 | LLM Serving / Scheduling / Disaggregation | [source](https://doi.org/10.1016/j.compind.2025.104330) |
 | 479 | 38 | 1 | 1 | SemanticScholar:4b30d6d47152c171ee4f3544f375bf9cb4e5cf75 | Memory Harvesting in Multi-GPU Systems with Hierarchical Unified Virtual Memory | 2022 | USENIX Annual Technical Conference | 28 | 1 |  | [source](https://www.semanticscholar.org/paper/4b30d6d47152c171ee4f3544f375bf9cb4e5cf75) |
 | 480 | 36 | 1 | 1 | DOI:10.1145/3427093 | Efficient Auto-Tuning of Parallel Programs with Interdependent Tuning Parameters via Auto-Tuning Framework (ATF) | 2021-01-20 | ACM Transactions on Architecture and Code Optimization (TACO) | 36 | 1 | inference-systems | [source](https://doi.org/10.1145/3427093) |
 | 481 | 34 | 1 | 1 | DOI:10.1145/3503222.3507721 | Astraea: towards QoS-aware and resource-efficient multi-stage GPU services | 2022-02-28 | International Conference on Architectural Support for Programming Languages and Operating Systems | 34 | 1 |  | [source](https://doi.org/10.1145/3503222.3507721) |
